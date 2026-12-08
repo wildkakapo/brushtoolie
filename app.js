@@ -54,6 +54,7 @@
     hidden: new Set(store.get("hiddenMods", [])), // mod keys unticked in the Mods checklist
     query: "",
     selected: null,
+    brush: null,     // tile index the room planner paints with
     req: store.get("req", []),
     who: store.get("who", ""),
   };
@@ -201,7 +202,7 @@
     const sh = SHEETS[t.s];
     const label = t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "";
     return h("button", {
-      class: "tile" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : ""),
+      class: "tile" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : "") + (state.brush === idx ? " isbrush" : ""),
       "data-i": idx,
       title: label ? `${t.name}\n${label}` : t.name,
       style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");${thumbVars(t)}`,
@@ -502,6 +503,7 @@
         ` · sheet ${sh.name}`),
       h("div", { class: "tags" }, tags),
       h("div", { class: "actions" }, reqBtn,
+        h("button", { class: "btn", onclick: () => { openPlanner(true); useBrush(idx); } }, "▦ Place in a room"),
         h("button", { class: "btn", onclick: () => showSheet(t.s) }, "Show whole sheet")),
       rows.length ? h("table", { class: "props" }, h("tbody", {}, rows.map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", {}, v || "✓"))))) :
         h("p", { class: "muted", style: "font-size:12px" }, "No tile properties defined for this sprite."),
@@ -612,7 +614,10 @@
 
     document.addEventListener("click", (e) => {
       const tile = e.target.closest(".tile[data-i]");
-      if (tile && !tile.closest(".reqitem")) openDetail(+tile.dataset.i);
+      if (!tile || tile.closest(".reqitem, #planner")) return;
+      // while designing, a click picks the brush (Shift-click still opens the details)
+      if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(+tile.dataset.i);
+      else openDetail(+tile.dataset.i);
     });
     $("#closeDetail").addEventListener("click", closeDetail);
 
@@ -622,6 +627,7 @@
     $("#modsAll").addEventListener("click", () => { state.hidden.clear(); saveHidden(); });
     $("#modsNone").addEventListener("click", () => { CAT.mods.forEach((m) => state.hidden.add(m.key)); saveHidden(); });
 
+    $("#openPlanner").addEventListener("click", () => openPlanner(!designing()));
     $("#openReq").addEventListener("click", () => { renderReq(); $("#reqPanel").hidden = false; });
     $("#closeReq").addEventListener("click", () => ($("#reqPanel").hidden = true));
     $("#reqPanel").addEventListener("click", (e) => { if (e.target.id === "reqPanel") $("#reqPanel").hidden = true; });
@@ -647,6 +653,35 @@
     window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(relayoutPlaceholders, 150); });
   }
 
+  // ---------- room planner ----------
+  let planner = null;
+  const designing = () => !$("#planner").hidden;
+  function openPlanner(on) {
+    const el = $("#planner");
+    el.hidden = !on;
+    document.body.classList.toggle("designing", on);
+    $("#openPlanner").classList.toggle("on", on);
+    store.set("planner", on);
+    if (!on) return;
+    const hgt = store.get("plannerH", null);
+    if (hgt) el.style.height = hgt;
+    if (!planner) {
+      planner = Planner.create({
+        TILES, SHEETS, CAT, COLS, BY_NAME, toast, copy,
+        thumb: (i) => tileEl(i, { noLabel: true }),
+        close: () => openPlanner(false),
+        saveHeight: (v) => store.set("plannerH", v),
+      });
+    }
+    planner.shown();
+  }
+  function useBrush(idx) {
+    state.brush = idx;
+    document.querySelectorAll(".tile.isbrush").forEach((el) => el.classList.remove("isbrush"));
+    document.querySelectorAll(`#sections .tile[data-i="${idx}"]`).forEach((el) => el.classList.add("isbrush"));
+    planner.setBrush(idx);
+  }
+
   async function start() {
     document.body.insertAdjacentHTML("afterbegin", Art.sprite());
     setBg(store.get("bg", "dark"));
@@ -663,6 +698,7 @@
     const idx = m ? BY_NAME.get(decodeURIComponent(m[1])) : null;
     if (idx != null) { state.sheet = TILES[idx].s; openDetail(idx, false); }
     renderMain();
+    if (store.get("planner", false)) openPlanner(true);
   }
   start();
 })();

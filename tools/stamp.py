@@ -18,7 +18,7 @@ def main():
         digest = hashlib.sha1(open(os.path.join(ROOT, name), "rb").read()).hexdigest()[:8]
         return f'{attr}="{name}?v={digest}"'
 
-    new = re.sub(r'(src|href)="((?:app|catalog-art)\.js|styles\.css)(?:\?v=\w+)?"', stamp, html)
+    new = re.sub(r'(src|href)="((?:app|catalog-art|planner)\.js|styles\.css)(?:\?v=\w+)?"', stamp, html)
     if new != html:
         open(INDEX, "w").write(new)
     for line in re.findall(r'(?:src|href)="[^"]+\?v=\w+"', new):
