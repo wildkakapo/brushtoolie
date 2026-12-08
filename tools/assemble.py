@@ -51,6 +51,16 @@ def kind_of(t):
     return None
 
 
+def floorish(t):
+    """A floor overlay that covers part of a square: a rug piece, a hole in the floor, floor art. Pieced together like
+    floors (the rug's inner seams run to the diamond's edges; its outer border stays inside the square)."""
+    b = t.get("b")
+    if not b:
+        return False
+    x, y, w, h = b
+    return y >= 120 and y + h >= 170 and h <= 60 and w >= 40
+
+
 def smooth(p):
     if len(p) < SMOOTH:
         return p
@@ -97,14 +107,19 @@ def profiles(cell, kind):
         return {"L": smooth(left), "R": smooth(right), "T": smooth(top), "B": smooth(bottom)}
     # floor diamond: the four edges, each indexed by column within its half
     out = {}
+    # Only an edge that runs along the square's own edge can be a seam: a rug's outer border sits inside the square,
+    # and two rugs' borders would otherwise "match" end to end.
     for side, xs, top in (("UL", range(0, 48), True), ("UR", range(48, 96), True), ("LL", range(0, 48), False), ("LR", range(48, 96), False)):
-        p = []
+        p, on = [], 0
         for x in xs:
             ys = [y for y in range(140, CH) if op(x, y)]
             if not ys:
                 continue
-            p.append(band(x, ys[0], 0, 1) if top else band(x, ys[-1], 0, -1))
-        out[side] = smooth(p)
+            y = ys[0] if top else ys[-1]
+            want = 144 + abs(x - 47.5) / 2 if top else 191 - abs(x - 47.5) / 2
+            on += abs(y - want) <= 2.5
+            p.append(band(x, y, 0, 1) if top else band(x, y, 0, -1))
+        out[side] = smooth(p) if on >= 0.8 * len(xs) else []
     return out
 
 
@@ -116,7 +131,7 @@ def dist(a, b):
 
 
 def mean_rgb(p):
-    return tuple(sum(c[k] for c in p) / len(p) for k in range(3)) if p else (0, 0, 0)
+    return tuple(sum(c[k] for c in p) / len(p) for k in range(3)) if p else (-999, -999, -999)
 
 
 # seams: (from side of A, to side of B, grid step from A to B)
@@ -233,8 +248,143 @@ def layout(items, lk, idx):
     return comps
 
 
+def load_fixes():
+    """tools/assembly_fixes.txt: what looking at the results said. "reject <sprite>": whatever got pieced together with
+    that tile is wrong, leave it in pieces. "grow <sprite>": that rug or sign is missing pieces, look further."""
+    out = {"reject": set(), "grow": set()}
+    path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
+    if os.path.exists(path):
+        for line in open(path):
+            w = line.split("#")[0].split()
+            if len(w) >= 2 and w[0] in out:
+                out[w[0]].update(w[1:])
+    return out
+
+
+FIXES = load_fixes()
+
+
+# a floor piece's neighbour in each direction: (this piece's side, the neighbour's side)
+FLOOR_SIDES = {(1, 0): ("LR", "UL"), (-1, 0): ("UL", "LR"), (0, 1): ("LL", "UR"), (0, -1): ("UR", "LL")}
+
+
+def complete_floor(comps, ps, prof, group, grow=frozenset()):
+    """Fill in what's missing: every pattern is whole, so its other pieces are somewhere in the sheet, among the tiles
+    group.py put with it (same name). Over and over, the best-fitting move is made: a loose piece (or a smaller
+    patch of the same thing) goes into a free square next to a pattern when it fits every neighbour it touches there.
+    A rug's border (an edge inside the square) can only sit at the outside, never against an inner seam."""
+    comps = [dict(c) for c in comps]
+    placed = {p for c in comps for p in c}
+    # how big this thing gets: the biggest one the strict matching found whole. A sheet often has the same rug
+    # several times (one group, one name), so its loose pieces make more of that size, not one long chain.
+    target = collections.Counter()
+    for c in comps:
+        for g in {group.get(p) for p in c} - {None}:
+            target[g] = max(target[g], len(c))
+    members = collections.defaultdict(list)
+    for p in ps:
+        if group.get(p):
+            members[group[p]].append(p)
+    comps += [{p: (0, 0)} for p in ps if p not in placed and len(members.get(group.get(p), ())) >= 2]
+
+    def seam(x, n, d):
+        sx, sn = FLOOR_SIDES[d]
+        a, b = prof[x][sx], prof[n][sn]
+        if not a and not b:
+            return None  # two outer borders side by side: says nothing
+        return dist(a, b) if a and b else 1e9  # a border against a seam: these don't go together
+
+    while True:
+        where = {p: ci for ci, c in enumerate(comps) for p in c}
+        best = None
+        for ci, C in enumerate(comps):
+            gs = {group.get(p) for p in C} - {None}
+            if not gs:
+                continue
+            occ = {v: p for p, v in C.items()}
+            slots = {(c + dc, r + dr) for c, r in occ for dc, dr in FLOOR_SIDES} - occ.keys()
+            cap = max(target[g] for g in gs)
+            # a rug looked at and found to be missing pieces (tools/assembly_fixes.txt, "grow"): a cut edge that
+            # nothing sits against yet means a piece is missing there, however big the rug already is. (Not for
+            # every rug: a rug's border can run right to the square's edge too, and then rugs chain end to end.)
+            inset = any(not prof[p][side] for p in C for side in ("UL", "UR", "LL", "LR"))
+            open_slots = {(c + d[0], r + d[1]) for (c, r), p in occ.items() for d in FLOOR_SIDES
+                          if prof[p][FLOOR_SIDES[d][0]]} - occ.keys() if inset and grow & set(C) else set()
+            box = (min(c for c, _ in occ), min(r for _, r in occ), max(c for c, _ in occ), max(r for _, r in occ))
+            inside = lambda v: box[0] <= v[0] <= box[2] and box[1] <= v[1] <= box[3]
+            cands = {q for g in gs for q in members[g]}
+            if grow & set(C):  # its missing piece may have been given another name: look all round it in the sheet
+                cands |= {q for q in ps if any(abs(q - p) <= 16 for p in C)}
+            for q in cands:
+                di = where.get(q)
+                if di == ci:
+                    continue
+                D = comps[di] if di is not None else {q: (0, 0)}
+                if len(D) > len(C) or (len(D) == len(C) and di is not None and di < ci):
+                    continue  # the bigger one takes the smaller
+                for sc, sr in slots:
+                    oc, orr = sc - D[q][0], sr - D[q][1]
+                    new = {p: (c + oc, r + orr) for p, (c, r) in D.items()}
+                    if any(v in occ for v in new.values()):
+                        continue
+                    hole = len(D) == 1 and inside((sc, sr))
+                    if not hole and (sc, sr) not in open_slots and len(C) + len(D) > cap:
+                        continue  # a hole always gets filled; growing stops at the size of a whole one
+                    ds, bad = [], False
+                    for p, (c, r) in new.items():
+                        for d in FLOOR_SIDES:
+                            n = occ.get((c + d[0], r + d[1]))
+                            if n is None:
+                                continue
+                            sd = seam(p, n, d)
+                            if sd is None:
+                                continue
+                            if sd > LOOSE_ABS:
+                                bad = True
+                                break
+                            ds.append(sd)
+                        if bad:
+                            break
+                    if bad or not ds:
+                        continue
+                    score = sum(ds) / len(ds) - 3 * len(ds)
+                    if best is None or score < best[0]:
+                        best = (score, ci, di, new)
+        if best is None:
+            break
+        _, ci, di, new = best
+        comps[ci].update(new)
+        if di is not None:
+            comps[di] = {}
+        comps = [c for c in comps if c]
+    out = []
+    for c in comps:
+        if len(c) >= 2:
+            c0 = min(v[0] for v in c.values()); r0 = min(v[1] for v in c.values())
+            out.append({p: (x - c0, y - r0) for p, (x, y) in c.items()})
+    return out
+
+
+def rectangle(comp):
+    """The biggest filled rectangle of a laid-out piece (tile -> (col, row)), moved to 0, 0."""
+    at = {v: k for k, v in comp.items()}
+    cs = sorted({c for c, _ in at}); rs = sorted({r for _, r in at})
+    best = {}
+    for c0 in cs:
+        for c1 in cs:
+            for r0 in rs:
+                for r1 in rs:
+                    if c1 < c0 or r1 < r0 or (c1 - c0 + 1) * (r1 - r0 + 1) <= len(best):
+                        continue
+                    cells = [(c, r) for c in range(c0, c1 + 1) for r in range(r0, r1 + 1)]
+                    if all(x in at for x in cells):
+                        best = {at[x]: (x[0] - c0, x[1] - r0) for x in cells}
+    return best
+
+
 def main():
     cat = json.load(open(CATALOG))
+    cats = [c["id"] for c in cat["categories"]]
     for m in cat["mods"]:  # forget an earlier run's placements
         for sh in m["sheets"]:
             for t in sh["tiles"]:
@@ -246,7 +396,7 @@ def main():
             tiles = sh["tiles"]
             by_kind = collections.defaultdict(list)
             for pos, t in enumerate(tiles):
-                k = kind_of(t)
+                k = kind_of(t) or ("F" if cats[t["c"]] in ("rugs", "floors") and floorish(t) else None)
                 if k:
                     by_kind[k].append(pos)
             if not any(len(v) >= 2 for v in by_kind.values()):
@@ -260,12 +410,15 @@ def main():
                     for pos in ps:
                         cell = im.crop(((pos % COLS) * CW, (pos // COLS) * CH, (pos % COLS) * CW + CW, (pos // COLS) * CH + CH))
                         prof[pos] = profiles(cell, k)
-            found = {}
+            found, grow = {}, set()
             for k, ps in by_kind.items():
                 ps = [p for p in ps if prof.get(p)]
                 if len(ps) >= 2:
                     idx = {p: tiles[p]["i"] for p in ps}
                     found[k] = layout(ps, links(ps, prof, k, idx), idx)
+                    if k == "F":
+                        grow = {p for p in ps if f'{sh["name"]}_{tiles[p]["i"]}' in FIXES["grow"]}
+                        found[k] = complete_floor(found[k], ps, prof, {p: tiles[p].get("g") for p in ps}, grow)
             # a mural's W and N versions: about the same size, nearest in color
             def look(comp):
                 cs = [c for p in comp for side in ("L", "R", "T", "B") for c in prof[p][side]]
@@ -297,7 +450,13 @@ def main():
                     g += [(p, [c, 0, rmax - r]) for p, (c, r) in n.items()]     # N wall: screen-right is dx + 1
                 groups.append((g, "wall"))
             for f in found.get("F", []):
+                if all(cats[tiles[p]["c"]] == "rugs" for p in f) and not grow & set(f):
+                    f = rectangle(f)  # a rug is a rectangle; border pieces can also fit together in L and Z shapes
+                    if len(f) < 2:
+                        continue
                 groups.append(([(p, [c, r, 0]) for p, (c, r) in f.items()], "floor"))
+            groups = [(g, what) for g, what in groups
+                      if not any(f'{sh["name"]}_{tiles[p]["i"]}' in FIXES["reject"] for p, _ in g)]
             for g, what in groups:
                 for p, a in g:
                     t = tiles[p]

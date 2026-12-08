@@ -15,7 +15,7 @@ Opens http://127.0.0.1:8642.
 The left sidebar is the catalog panel, like the Sims' build/buy panel: a small house or floor plan to click, and a grid of icons under it. The tiles fill the rest of the screen.
 
 - **Build tab** (like The Sims' Build mode): every tile, sorted by what it is. Pick a piece from the house picture or the icons (walls, floors, doors, windows, roofs, stairs, fences, plants, street, grime), or a furnishing by function (seating, tables, beds, storage, kitchen, lighting…).
-- **Rooms tab** (like Buy mode by room): every tile, sorted by where it goes. Pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage, garden and Structure & Exterior (doors, windows, roofs, stairs and fences, which fit any room; click the plan's outer walls). Community lots are shops, bars, medical, public, fun, industrial and police/military. Under **Styles**, **Cyberpunk** gathers the tiles that fit a neon / high-tech look (furniture too): arcade and pinball machines, neon signs and lights, servers and computers, glass and chrome tables, black and neon-colored furniture, disco floors, graffiti. The room's categories (Walls, Floors, Seating, Storage, Lighting…) show as tabs above the tiles. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
+- **Rooms tab** (like Buy mode by room): every tile, sorted by where it goes. Pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage, garden and Structure & Exterior (doors, windows, roofs, stairs and fences, which fit any room; click the plan's outer walls). Community lots are shops, bars, medical, public, fun, industrial and police/military. Under **Styles**, **Cyberpunk** gathers the tiles that fit a neon / high-tech look (furniture too), picked by eye from every item in the catalog: neon signs and lights, arcade and pinball machines, computers, servers and screens, sci-fi and lab gear (the whole Subzero lab), black / chrome / glass furniture, club floors and lights, vivid graffiti, synthwave and space art. The room's categories (Walls, Floors, Seating, Storage, Lighting…) show as tabs above the tiles. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
 - **Subcategories**: once a category is picked, a row of tabs above the tiles splits it further, e.g. Floors → Wood, Marble & Stone, Tiles & Linoleum, Concrete, Paving & Roads, Dirt/Grass/Water…; Walls → Trim & Moulding, Tiled, Wallpaper & Painted, Wood, Brick & Stone, Concrete & Metal, Ruins…; Seating → Sofas, Armchairs, Chairs, Stools…
 - **Color**: the swatch row above the tiles (red, orange, yellow, green, blue, purple, pink, brown, beige, white, grey, black) narrows whatever you're looking at to tiles with that color. It works with rooms, types and search, and you can also type a color into the search, e.g. `red couch`.
 - **Mods** button (top bar): a checklist of the collection's tile mods. Untick a mod to hide its tiles everywhere, e.g. if the server doesn't run it. "Project Zomboid (vanilla)" is in the list too, if you only want modded tiles. Remembered in your browser.
@@ -24,7 +24,8 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
 - **Favorites** (★ button, top right): click a tile, then **Add to favorites**. Starred tiles get a ★ in the gallery. In the Favorites panel you can add a note to each one, then **Copy list** or **Copy tile names** to paste them anywhere, e.g. to an admin on Discord. Saved in your browser.
 - **One item per object**: the parts and rotations of one thing show as a single catalog item, drawn whole (both halves of a couch, the corner of a wall) with a stack behind it and its piece count. Items run on as one grid under each category heading, whatever mod pack they come from; the sheet and mod pack show once you open one. Click it to open it up: an object shows each of its facings and then every piece; a wall pattern shows the full wall, then its walls & corners, window frames, door frames and other pieces in that texture. The same pattern in another color is its own item; when there are others, a **Colors** row at the top of an opened item switches between them. **‹ Back** (or Esc) returns to the list. **Show whole sheet** still lists every tile one by one.
-- **Pieced together**: murals, wide windows, rugs and other pictures made of several tiles show as one item drawn
+- **Pieced together**: murals, wide windows, rugs, floor patterns, long shop signs, billboards, double doors and gates,
+  graffiti and other things a mod cut into one tile per square show as one item drawn
   whole ("pieced together, 8 wide × 4 high"). Open it to see the full picture large on a W and an N wall, then every
   piece. Click the big picture to place it whole in a room (it opens the planner if needed); while designing, clicking
   the item paints the whole picture (**R** swaps between its W- and N-wall versions, **T** goes back
@@ -38,7 +39,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group, assemble and themes)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group, assemble, pieces and themes)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -91,10 +92,22 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   other's, clearly better than anything else and better than the tile fits itself (so plain repeating textures stay
   apart). Each tile's place goes in `a` = [dx, dy, level]; the gallery draws the whole picture as one item and the
   room planner paints it whole.
-- `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17). A tile
-  joins by its own in-game name (neon, arcade, server, chrome…), by its sheet (arcade, neon, computer, scifi…), or
-  for furniture by material and color words (steel, glass, black leather, modern purple…), minus a list of words that
-  clash (wood, vintage, rustic…). A few more join because they glow: lots of bright magenta, cyan or green pixels.
-  `--dry` writes the picks to a JSON file without touching the catalog.
+  Rug and floor overlay pieces (which don't fill the whole square) join too, but only along edges that run on the
+  square's own edge, so two rugs' borders can't chain end to end; a rug comes out as a whole rectangle.
+- `tools/pieces.py` pieces together objects and signs cut into one sprite per square (shop signs, billboards, big
+  graffiti, double doors and gates, big machines). Two tiles near each other in a sheet are neighbours when one, set
+  one square over or one storey up, carries on where the other stops: their outlines meet along an unbroken straight
+  cut with matching colors, and neither fits a copy of itself that way (counters, fences and trims are made to
+  repeat). Places go in `a` = [dx, dy, level, version]; pieces of an object with several facings keep their group, so
+  **R** turns the whole object. A sign on a W wall only carries on along that wall (and the same for N), so signs
+  don't get joined round a corner.
+- `tools/assembly_fixes.txt` holds corrections from looking at every pieced-together result by eye: `reject <sprite>`
+  leaves whatever got joined with that tile in pieces, and `grow <sprite>` marks a rug, sign or object that came out
+  with pieces missing, so `assemble.py` / `pieces.py` keep looking past its usual size for squares that fit on, until
+  nothing more does. Both scripts read it.
+- `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17) from
+  `tools/cyberpunk.txt`, a list of sprite names picked by looking at every item in the catalog (plus every
+  `subzero_*` sheet). Tiles pieced together with a picked one come along. To change the collection, edit the list and
+  run `.venv/bin/python -I tools/themes.py`.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.

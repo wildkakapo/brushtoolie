@@ -431,11 +431,13 @@ window.Planner = (() => {
     }
     // A pieced-together picture (mural, floor pattern; t.a = [dx, dy, level]) as one brush: every piece of it that
     // faces the same way as idx, or null if idx isn't part of one.
-    const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 140 ? "F" : b[0] <= 2 ? "W" : "N"; };
+    // (t.a[3] numbers the versions of a pieced-together object or sign; a mural's versions are its W and N faces)
+    const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 100 ? "F" : b[0] <= 2 ? "W" : "N"; };
+    const compKey = (i) => (TILES[i].a.length > 3 ? `k${TILES[i].a[3]}` : faceOf(i));
     function wholeParts(idx) {
       const t = TILES[idx], ms = t.a && t.g ? api.members(t.g) : null;
       if (!ms) return null;
-      const parts = ms.filter((j) => TILES[j].a && faceOf(j) === faceOf(idx)).map((j) => { const [dx, dy, l] = TILES[j].a; return { idx: j, dx, dy, l }; });
+      const parts = ms.filter((j) => TILES[j].a && compKey(j) === compKey(idx)).map((j) => { const [dx, dy, l] = TILES[j].a; return { idx: j, dx, dy, l }; });
       return parts.length > 1 ? parts : null;
     }
     function setBrush(idx, whole) {
@@ -457,10 +459,16 @@ window.Planner = (() => {
     }
     function rotateBrush(dir) {
       if (brush.idx == null) return;
-      if (brush.whole) { // a mural: its version for the other wall
-        const other = api.members(TILES[brush.idx].g).find((j) => TILES[j].a && faceOf(j) !== faceOf(brush.idx) && faceOf(j) !== "F");
-        if (other == null) { api.toast("This picture only comes for one wall"); return; }
-        setBrush(other, true);
+      if (brush.whole) { // a mural: its version for the other wall; a pieced-together object: its next version
+        const key = compKey(brush.idx), keys = [];
+        for (const j of api.members(TILES[brush.idx].g)) {
+          if (!TILES[j].a || compKey(j) === "F" || keys.some(([k]) => k === compKey(j)) || !wholeParts(j)) continue;
+          keys.push([compKey(j), j]);
+        }
+        keys.sort((a, b) => (a[0] < b[0] ? -1 : 1));
+        const at = keys.findIndex(([k]) => k === key);
+        if (keys.length < 2 || at < 0) { api.toast(key[0] === "k" ? "This only comes one way round" : "This picture only comes for one wall"); return; }
+        setBrush(keys[(at + (dir < 0 ? keys.length - 1 : 1)) % keys.length][1], true);
         return;
       }
       const r = rotated(brush.idx, dir);

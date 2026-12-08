@@ -225,20 +225,31 @@
   // Walls: an inside corner (corner piece, a wall each way); objects: every part of their front-most facing.
   // Pieced-together pictures (tools/assemble.py): each tile knows its place, t.a = [dx, dy, level].
   // A mural has a W-wall and an N-wall version; a floor pattern lies flat.
-  const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 140 ? "F" : b[0] <= 2 ? "W" : "N"; };
+  const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 100 ? "F" : b[0] <= 2 ? "W" : "N"; };
   const isAssembled = (g) => GROUPS.get(g).some((i) => TILES[i].a);
-  function assembledParts(members, face) {
-    return members.filter((i) => TILES[i].a && faceOf(i) === face).map((i) => { const [dx, dy, l] = TILES[i].a; return { idx: i, dx, dy, l }; });
-  }
+  // which whole picture of its group a piece belongs to: a mural's W or N version, a floor pattern, or (t.a[3], from
+  // tools/pieces.py) one version of a pieced-together object or sign
+  const compKey = (i) => (TILES[i].a.length > 3 ? `k${TILES[i].a[3]}` : faceOf(i));
   function assembledComps(members) {
-    return ["W", "N", "F"].map((f) => assembledParts(members, f)).filter((ps) => ps.length > 1)
-      .map((parts) => ({ parts, rep: parts.reduce((a, p) => (p.dx + p.dy + p.l < a.dx + a.dy + a.l ? p : a)).idx }));
+    const by = new Map();
+    for (const i of members) {
+      if (!TILES[i].a) continue;
+      const k = compKey(i), [dx, dy, l] = TILES[i].a;
+      if (!by.has(k)) by.set(k, []);
+      by.get(k).push({ idx: i, dx, dy, l });
+    }
+    return [...by.entries()].filter(([, ps]) => ps.length > 1)
+      .map(([key, parts]) => ({ key, parts, rep: parts.reduce((a, p) => (p.dx + p.dy + p.l < a.dx + a.dy + a.l ? p : a)).idx }));
   }
   // "8 wide × 4 high" for a mural, "3 × 2" for a floor pattern
   function assembledSize(members) {
     const c = assembledComps(members)[0];
     if (!c) return null;
     const span = (k) => Math.max(...c.parts.map((p) => p[k])) - Math.min(...c.parts.map((p) => p[k])) + 1;
+    if (c.key[0] === "k") {
+      const sq = span("dx") * span("dy") > 1 ? `${span("dx")} × ${span("dy")} squares` : null;
+      return [sq, span("l") > 1 ? `${span("l")} storeys high` : null].filter(Boolean).join(", ");
+    }
     if (faceOf(c.rep) === "F") return `${span("dx")} × ${span("dy")} squares`;
     const wide = faceOf(c.rep) === "W" ? span("dy") : span("dx"), high = span("l");
     return `${wide} wide${high > 1 ? ` × ${high} high` : ""}`;
@@ -271,8 +282,8 @@
     if (named && !isWallGroup(g)) return [named.GroupName, named.CustomName].filter(Boolean).join(" ");
     if (isAssembled(g) && !named) {
       const c = assembledComps(ms)[0];
-      if (c && faceOf(c.rep) === "F") return "Floor pattern";
-      if (c && c.parts.length >= 3 && !isWallGroup(g)) return "Mural";
+      if (c && c.key[0] !== "k" && faceOf(c.rep) === "F") return "Floor pattern";
+      if (c && c.key[0] !== "k" && c.parts.length >= 3 && !isWallGroup(g)) return "Mural";
     }
     if (isWallGroup(g)) return `${CAT.subs[t.u].label} wall`;
     // unnamed twins / look-alike runs: what kind of thing it is
@@ -281,7 +292,7 @@
   }
   function groupSummary(g) {
     const ms = GROUPS.get(g);
-    if (isAssembled(g)) return [`pieced together, ${assembledSize(ms)}`, `${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
+    if (isAssembled(g)) return [["pieced together", assembledSize(ms)].filter(Boolean).join(", "), `${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
     if (isWallGroup(g)) return [`${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
     const faces = new Set(ms.map((i) => (TILES[i].p || {}).Facing).filter(Boolean)).size;
     const parts = Math.max(...FACES.map((f) => partsOfFacing(ms, f).length));
@@ -299,8 +310,9 @@
     const fam = FAMILY_OF.get(g);
     if (fam) sec("Colors", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
     if (isAssembled(g)) {
-      const name = { W: "On a W wall", N: "On an N wall", F: "Whole pattern" };
-      sec("Pieced together", assembledComps(ms).map((comp) => ({ comp, label: name[faceOf(comp.rep)], whole: true, big: true })));
+      const name = { W: "On a W wall", N: "On an N wall", F: "Whole pattern" }, comps = assembledComps(ms);
+      sec("Pieced together", comps.map((comp, n) => ({ comp, whole: true, big: true,
+        label: name[comp.key] || (comps.length > 1 ? `Version ${n + 1}` : "Whole") })));
       sec("Every piece", ms);
     } else if (isWallGroup(g)) {
       const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
