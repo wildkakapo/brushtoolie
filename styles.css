@@ -140,9 +140,9 @@ input { font: inherit; color: inherit; }
 }
 .tile:hover { box-shadow: 0 0 0 1px #6a7078; }
 .tile.sel { box-shadow: 0 0 0 2px var(--accent); }
-.tile.inreq::after {
-  content: ""; position: absolute; top: 4px; right: 4px; width: 9px; height: 9px;
-  border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--tile-bg);
+.tile.inreq::after {  /* favorite star */
+  content: "★"; position: absolute; top: 2px; right: 4px; font-size: 13px; line-height: 1;
+  color: var(--accent-2); text-shadow: 0 0 2px #000, 0 0 2px #000;
 }
 .tile .lbl {
   position: absolute; left: 0; right: 0; bottom: 0;
@@ -198,7 +198,7 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 .related h4 { font-size: 12px; color: var(--muted); font-weight: 600; margin: 16px 0 8px; text-transform: uppercase; letter-spacing: .06em; }
 .related .grid { --tile: 48px; gap: 4px; }
 
-/* ---------- request modal ---------- */
+/* ---------- favorites modal ---------- */
 .modal {
   position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20;
   display: grid; place-items: center; padding: 16px;

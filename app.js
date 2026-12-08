@@ -1,4 +1,4 @@
-/* Brushtoolie — browse Project Zomboid mod tiles Sims-style (Build / Rooms) and build brushtool requests. */
+/* Brushtoolie — browse Project Zomboid mod tiles Sims-style (Build / Rooms) and keep a list of favorites. */
 (() => {
   "use strict";
 
@@ -467,7 +467,7 @@
     const title = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : sh.name;
     const rows = Object.entries(p).sort(([a], [b]) => a.localeCompare(b));
     const reqBtn = h("button", { class: "btn primary", onclick: () => { toggleReq(t.name); openDetail(idx, false); } },
-      inReq(t.name) ? "✓ In request list" : "+ Add to request");
+      inReq(t.name) ? "★ In favorites" : "☆ Add to favorites");
 
     let related = [];
     if (p.CustomName) related = sh.tiles.filter((i) => i !== idx && TILES[i].p && TILES[i].p.CustomName === p.CustomName && TILES[i].p.GroupName === p.GroupName);
@@ -512,7 +512,7 @@
     history.replaceState(null, "", location.pathname);
   }
 
-  // ---------- request list ----------
+  // ---------- favorites (stored as "req" so lists saved before the rename survive) ----------
   function inReq(name) { return state.req.some((r) => r.name === name); }
   function saveReq() {
     store.set("req", state.req);
@@ -524,7 +524,7 @@
     saveReq();
     const idx = BY_NAME.get(name);
     document.querySelectorAll(`.tile[data-i="${idx}"]`).forEach((el) => el.classList.toggle("inreq", inReq(name)));
-    toast(inReq(name) ? `Added ${name}` : `Removed ${name}`);
+    toast(inReq(name) ? `★ Added ${name} to favorites` : `Removed ${name} from favorites`);
   }
   function describe(name) {
     const idx = BY_NAME.get(name);
@@ -536,7 +536,7 @@
     const ul = $("#reqItems");
     ul.textContent = "";
     if (!state.req.length) {
-      ul.append(h("li", { class: "reqempty" }, "Nothing here yet. Click a tile, then “Add to request”."));
+      ul.append(h("li", { class: "reqempty" }, "No favorites yet. Click a tile, then “Add to favorites”."));
       return;
     }
     state.req.forEach((r, k) => {
@@ -547,7 +547,7 @@
         h("div", {},
           h("div", { class: "nm" }, r.name),
           h("div", { class: "sub" }, [d.label, d.mod].filter(Boolean).join(" · ")),
-          h("input", { type: "text", value: r.note, placeholder: "Note: how many, where it goes…",
+          h("input", { type: "text", value: r.note, placeholder: "Note…",
             oninput: (e) => { state.req[k].note = e.target.value; store.set("req", state.req); } })),
         h("button", { class: "btn small ghost danger", title: "Remove", onclick: () => { toggleReq(r.name); renderReq(); } }, "Remove")));
     });
@@ -555,7 +555,7 @@
   function requestText() {
     const lines = [];
     const who = $("#reqWho").value.trim();
-    lines.push(`**Brushtool request${who ? ` — ${who}` : ""}** (${state.req.length} tile${state.req.length === 1 ? "" : "s"})`);
+    lines.push(`**Favorite tiles${who ? ` — ${who}` : ""}** (${state.req.length} tile${state.req.length === 1 ? "" : "s"})`);
     state.req.forEach((r, k) => {
       const d = describe(r.name);
       const bits = [d.label, d.mod].filter(Boolean).join(", ");
@@ -619,10 +619,10 @@
     $("#reqPanel").addEventListener("click", (e) => { if (e.target.id === "reqPanel") $("#reqPanel").hidden = true; });
     $("#reqWho").value = state.who;
     $("#reqWho").addEventListener("input", (e) => store.set("who", e.target.value));
-    $("#copyReq").addEventListener("click", () => state.req.length ? copy(requestText(), "Request copied — paste it to an admin") : toast("Request list is empty"));
-    $("#copyNames").addEventListener("click", () => state.req.length ? copy(state.req.map((r) => r.name).join("\n"), "Tile names copied") : toast("Request list is empty"));
+    $("#copyReq").addEventListener("click", () => state.req.length ? copy(requestText(), "Favorites copied") : toast("No favorites yet"));
+    $("#copyNames").addEventListener("click", () => state.req.length ? copy(state.req.map((r) => r.name).join("\n"), "Tile names copied") : toast("No favorites yet"));
     $("#clearReq").addEventListener("click", () => {
-      if (!state.req.length || !confirm("Remove all tiles from the request list?")) return;
+      if (!state.req.length || !confirm("Remove all favorites?")) return;
       state.req = []; saveReq(); renderReq();
       document.querySelectorAll(".tile.inreq").forEach((el) => el.classList.remove("inreq"));
     });

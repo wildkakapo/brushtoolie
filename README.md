@@ -2,7 +2,7 @@
 
 A local tile gallery for the Project Zomboid (Build 42) mods in the server's Workshop collection
 ([3476386799](https://steamcommunity.com/sharedfiles/filedetails/?id=3476386799)). Browse and search every
-modded tile, plus the base game's own (vanilla) tiles, then build a list of tiles to ask an admin to place with the brush tool.
+modded tile, plus the base game's own (vanilla) tiles, and star your favorites.
 
 ## Use it
 
@@ -22,7 +22,7 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Show whole sheet** (in a tile's details) shows every tile from that sheet; clear it with the × on its chip.
 - **Search** matches sprite name, sheet name, the tile's in-game name (`CustomName`/`GroupName`) and mod title. Every word must match, e.g. `blue couch`. Press `/` to jump to search.
 - **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
-- **Request list**: add tiles, write a note on each (how many, where), then **Copy request message** and paste it to an admin on Discord. The list is saved in your browser.
+- **Favorites** (★ button, top right): click a tile, then **Add to favorites**. Starred tiles get a ★ in the gallery. In the Favorites panel you can add a note to each one, then **Copy list** or **Copy tile names** to paste them anywhere, e.g. to an admin on Discord. Saved in your browser.
 - Links like `http://127.0.0.1:8642/#t=d_furniture_couches_01_1` open a specific tile.
 
 ## Update after mods change
