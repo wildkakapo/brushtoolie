@@ -153,48 +153,51 @@
 
   // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub),
   // otherwise just sheet by sheet.
+  // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub). Under a
+  // heading the items run on as one grid, whatever sheet or mod pack they come from (that shows once you open
+  // an item); the grid is cut into chunks so only what's near the screen gets drawn. "Show whole sheet" lists
+  // the sheet piece by piece.
+  const CHUNK = 240;
   function currentGroups() {
     if (state.group != null) return groupView(state.group);
     const pass = makeFilter();
-    const headBy = state.sheet != null ? null : state.type == null ? "type" : state.sub == null ? "sub" : null;
-    const buckets = new Map(); // key -> {s, hk, tiles}
+    if (state.sheet != null) {
+      const tiles = SHEETS[state.sheet].tiles.filter((i) => pass(TILES[i]));
+      return { groups: tiles.length ? [{ s: state.sheet, tiles, n: tiles.length }] : [], total: tiles.length, sheets: 1 };
+    }
+    const headBy = state.type == null ? "type" : state.sub == null ? "sub" : null;
+    const buckets = new Map(); // heading -> {hk, items, n}
+    const open = new Map();    // group number -> its item
+    const sheets = new Set();
     let total = 0;
-    const sheetIdxs = state.sheet == null ? SHEETS.map((_, i) => i) : [state.sheet];
-    for (const s of sheetIdxs) {
-      for (const i of SHEETS[s].tiles) {
+    SHEETS.forEach((sh, s) => {
+      for (const i of sh.tiles) {
         const t = TILES[i];
         if (!pass(t)) continue;
         const hk = headBy === "type" ? t.c : headBy === "sub" ? t.u : null;
-        const key = `${hk}:${s}`;
-        let b = buckets.get(key);
-        if (!b) buckets.set(key, (b = { s, hk, tiles: [], n: 0, open: new Map() }));
+        let b = buckets.get(hk);
+        if (!b) buckets.set(hk, (b = { hk, items: [], n: 0 }));
         b.n++;
         total++;
-        // one item per object / wall pattern (unless showing a whole sheet piece by piece)
-        if (t.g && state.sheet == null && GROUPS.get(t.g).length > 1) {
-          const e = b.open.get(t.g);
+        sheets.add(s);
+        // one item per object / wall pattern
+        if (t.g && GROUPS.get(t.g).length > 1) {
+          const k = `${hk}:${t.g}`, e = open.get(k);
           if (e) { e.members.push(i); continue; }
           const ne = { g: t.g, members: [i] };
-          b.open.set(t.g, ne);
-          b.tiles.push(ne);
-        } else b.tiles.push(i);
+          open.set(k, ne);
+          b.items.push(ne);
+        } else b.items.push(i);
       }
+    });
+    const list = [...buckets.values()];
+    if (headBy) list.sort((a, b) => (headBy === "type" ? typeRank(a.hk) - typeRank(b.hk) : a.hk - b.hk));
+    const groups = [];
+    for (const b of list) {
+      if (headBy) groups.push({ heading: b.hk, kind: headBy, count: b.n, items: b.items.length });
+      for (let k = 0; k < b.items.length; k += CHUNK) groups.push({ chunk: true, tiles: b.items.slice(k, k + CHUNK) });
     }
-    let groups = [...buckets.values()];
-    if (headBy) {
-      const rank = headBy === "type" ? typeRank : (u) => u;
-      groups.sort((a, b) => rank(a.hk) - rank(b.hk)); // stable: keeps mod/sheet order within a heading
-      const per = {};
-      for (const g of groups) per[g.hk] = (per[g.hk] || 0) + g.n;
-      const out = [];
-      let last = null;
-      for (const g of groups) {
-        if (g.hk !== last) { out.push({ heading: g.hk, kind: headBy, count: per[g.hk] }); last = g.hk; }
-        out.push(g);
-      }
-      groups = out;
-    }
-    return { groups, total, sheets: buckets.size };
+    return { groups, total, sheets: sheets.size };
   }
 
   // ---------- groups: one object in all its facings, or one wall pattern ----------
@@ -354,8 +357,14 @@
         const isSub = g.kind === "sub";
         const c = CAT.categories[isSub ? CAT.subs[g.heading].type : g.heading];
         frag.append(h("h2", { class: "type-head" + (isSub ? " sub" : "") }, icon(c.id), isSub ? CAT.subs[g.heading].label : c.label,
-          h("span", { class: "n" }, `${fmt(g.count)} tiles`),
+          h("span", { class: "n" }, g.items !== g.count ? `${fmt(g.items)} items · ${fmt(g.count)} tiles` : `${fmt(g.count)} tiles`),
           h("button", { class: "btn small ghost", onclick: () => (isSub ? selectSub(g.heading) : selectType(g.heading)) }, "Only these")));
+        continue;
+      }
+      if (g.chunk) {
+        const sec = h("section", { class: "section chunk" }, h("div", { class: "grid", style: `height:${estimateHeight(g.tiles.length)}px` }));
+        sec._tiles = g.tiles;
+        frag.append(sec);
         continue;
       }
       const sh = SHEETS[g.s];

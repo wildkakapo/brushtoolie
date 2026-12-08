@@ -116,6 +116,7 @@ input { font: inherit; color: inherit; }
 .crumbs .btn { margin-left: auto; }
 
 .section { margin: 6px 0 22px; }
+.section.chunk { margin: 0 0 6px; }  /* a heading's items run on as one grid, in chunks */
 .section-head {
   display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
   padding: 4px 0 8px; border-bottom: 1px solid var(--line); margin-bottom: 10px;
