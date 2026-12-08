@@ -61,7 +61,6 @@
 
   const main = $("#main"), sectionsEl = $("#sections");
   let observer;
-  let revealSubs = false; // scroll the sidebar down to the subcategory list after the next render
 
   async function load() {
     const res = await fetch("data/catalog.json", { cache: "no-cache" }); // revalidate: GitHub Pages caches 10 min
@@ -301,9 +300,18 @@
     c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
   }
 
-  // Color swatches above the tiles (rooms, types and subcategories live in the sidebar).
+  // Above the tiles: the picked type's subcategories as tabs (Sims 3 style), then color swatches.
   function renderFacets(counts) {
     const box = $("#facets");
+    if (state.type != null) {
+      const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0 || state.sub === u);
+      if (subs.length > 1 || state.sub != null) {
+        const tab = (on, label, n, onclick) => h("button", { class: "stab" + (on ? " on" : ""), onclick }, label, h("span", { class: "n" }, fmt(n)));
+        box.append(h("div", { class: "subtabs" },
+          tab(state.sub == null, "All", subs.reduce((a, u) => a + counts.subs[u], 0), () => selectSub(null)),
+          subs.map((u) => tab(state.sub === u, CAT.subs[u].label, counts.subs[u], () => selectSub(state.sub === u ? null : u)))));
+      }
+    }
     if (CAT.colors.length) box.append(h("div", { class: "facet-row colors" },
       h("span", { class: "rowlbl" }, "Color"),
       CAT.colors.map((col, j) => h("button", {
@@ -383,19 +391,7 @@
         body.append(h("div", { class: "igrid all" }, ibtn(state.type == null, "rooms", "All", sum(types), () => selectType(null))), typeGrid(types));
       }
     }
-    // subcategories of the picked type, at the bottom of the panel
-    if (state.type != null) {
-      const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0 || state.sub === u);
-      if (subs.length > 1 || state.sub != null) {
-        body.append(h("div", { class: "igroup" }, icon(CAT.categories[state.type].id), `${short(CAT.categories[state.type].label)} · kinds`));
-        body.append(h("div", { class: "slist" },
-          h("button", { class: "sbtn" + (state.sub == null ? " on" : ""), onclick: () => selectSub(null) }, "All", h("span", { class: "n" }, fmt(subs.reduce((a, u) => a + counts.subs[u], 0)))),
-          subs.map((u) => h("button", { class: "sbtn" + (state.sub === u ? " on" : ""), onclick: () => selectSub(state.sub === u ? null : u) },
-            CAT.subs[u].label, h("span", { class: "n" }, fmt(counts.subs[u]))))));
-      }
-    }
     body.scrollTop = scroll;
-    if (revealSubs) { $(".slist", body)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); revealSubs = false; }
   }
 
   // ---------- navigation ----------
@@ -409,7 +405,6 @@
   }
   function selectType(c) {
     state.type = c;
-    revealSubs = c != null;
     state.sub = null;
     state.sheet = null;
     renderMain();

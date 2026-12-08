@@ -273,17 +273,7 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 .ibtn:hover { border-color: #4a5058; background: #2c3138; }
 .ibtn.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; }
 .ibtn.on .ico, .ibtn.on .in { color: #1a1a1a; }
-/* subcategory list at the bottom of the panel */
-.slist { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
-.sbtn {
-  display: flex; align-items: center; gap: 6px; min-width: 0; text-align: left; cursor: pointer;
-  background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px;
-  color: var(--text); font-size: 12px;
-}
-.sbtn .n { margin-left: auto; color: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
-.sbtn:hover { border-color: #4a5058; }
-.sbtn.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; font-weight: 600; }
-.sbtn.on .n { color: #3a2f12; }
+
 .crumb-home {
   display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; cursor: pointer;
   color: var(--text); font-weight: 700; padding: 2px 4px; border-radius: 6px;
@@ -294,10 +284,19 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 .crumbs .wslink { color: var(--accent-2); font-size: 12px; }
 .chip .ico { width: 15px; height: 15px; }
 
-.facets { display: grid; gap: 8px; padding: 0 0 12px; }
+.facets { display: grid; gap: 10px; padding: 0 0 12px; }
+/* subcategory tabs above the tiles */
+.subtabs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.stab {
+  display: flex; align-items: center; gap: 8px; min-width: 0; text-align: left; cursor: pointer;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 8px 11px;
+  color: var(--text); font-size: 13px; font-weight: 600;
+}
+.stab .n { margin-left: auto; color: var(--muted); font-size: 11px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.stab:hover { border-color: #4a5058; background: #2c3138; }
+.stab.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; }
+.stab.on .n { color: #3a2f12; }
 .facet-row { display: flex; gap: 6px; flex-wrap: wrap; }
-.facet-row.subs .facet { padding: 4px 10px; font-size: 12px; border-style: dashed; }
-.facet-row.subs .facet.on { border-style: solid; }
 .facet-row.colors { align-items: center; gap: 7px; }
 .rowlbl { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
 .swatch {
