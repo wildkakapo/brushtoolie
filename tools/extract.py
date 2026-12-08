@@ -151,6 +151,8 @@ def main():
     colors.main()
     import group  # one catalog item per object (parts + facings) and per wall pattern (needs the bounds)
     group.main()
+    import assemble  # piece murals and floor patterns back together (needs the groups)
+    assemble.main()
 
 
 if __name__ == "__main__":

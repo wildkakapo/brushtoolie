@@ -98,7 +98,7 @@
           const colorLabels = CAT.colors.filter((_, j) => k & (1 << j)).map((x) => x.label);
           const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...colorLabels]
             .filter(Boolean).join(" ").toLowerCase();
-          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, g: t.g || 0, hay }) - 1;
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, g: t.g || 0, a: t.a || null, hay }) - 1;
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
           if (t.g) { const gm = GROUPS.get(t.g); gm ? gm.push(idx) : GROUPS.set(t.g, [idx]); }
@@ -223,7 +223,28 @@
   }
   // What to draw for a group's catalog item, from `members`: {parts: [{idx, dx, dy, l}], rep: tile to brush / open}.
   // Walls: an inside corner (corner piece, a wall each way); objects: every part of their front-most facing.
+  // Pieced-together pictures (tools/assemble.py): each tile knows its place, t.a = [dx, dy, level].
+  // A mural has a W-wall and an N-wall version; a floor pattern lies flat.
+  const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 140 ? "F" : b[0] <= 2 ? "W" : "N"; };
+  const isAssembled = (g) => GROUPS.get(g).some((i) => TILES[i].a);
+  function assembledParts(members, face) {
+    return members.filter((i) => TILES[i].a && faceOf(i) === face).map((i) => { const [dx, dy, l] = TILES[i].a; return { idx: i, dx, dy, l }; });
+  }
+  function assembledComps(members) {
+    return ["W", "N", "F"].map((f) => assembledParts(members, f)).filter((ps) => ps.length > 1)
+      .map((parts) => ({ parts, rep: parts.reduce((a, p) => (p.dx + p.dy + p.l < a.dx + a.dy + a.l ? p : a)).idx }));
+  }
+  // "8 wide × 4 high" for a mural, "3 × 2" for a floor pattern
+  function assembledSize(members) {
+    const c = assembledComps(members)[0];
+    if (!c) return null;
+    const span = (k) => Math.max(...c.parts.map((p) => p[k])) - Math.min(...c.parts.map((p) => p[k])) + 1;
+    if (faceOf(c.rep) === "F") return `${span("dx")} × ${span("dy")} squares`;
+    const wide = faceOf(c.rep) === "W" ? span("dy") : span("dx"), high = span("l");
+    return `${wide} wide${high > 1 ? ` × ${high} high` : ""}`;
+  }
   function composite(members) {
+    if (members.some((i) => TILES[i].a)) { const c = assembledComps(members)[0]; if (c) return c; }
     const W = members.find((i) => has(i, "WallW")), N = members.find((i) => has(i, "WallN")), C = members.find((i) => has(i, "WallNW"));
     if (W != null && N != null) {
       const parts = C != null ? [{ idx: C, dx: 0, dy: 0 }, { idx: W, dx: 0, dy: 1 }, { idx: N, dx: 1, dy: 0 }]
@@ -248,6 +269,11 @@
     const ms = GROUPS.get(g), t = TILES[ms[0]];
     const named = ms.map((i) => TILES[i].p).find((q) => q && q.CustomName);
     if (named && !isWallGroup(g)) return [named.GroupName, named.CustomName].filter(Boolean).join(" ");
+    if (isAssembled(g) && !named) {
+      const c = assembledComps(ms)[0];
+      if (c && faceOf(c.rep) === "F") return "Floor pattern";
+      if (c && c.parts.length >= 3 && !isWallGroup(g)) return "Mural";
+    }
     if (isWallGroup(g)) return `${CAT.subs[t.u].label} wall`;
     // unnamed twins / look-alike runs: what kind of thing it is
     const sub = CAT.subs[t.u].label, type = CAT.categories[t.c].label;
@@ -255,6 +281,7 @@
   }
   function groupSummary(g) {
     const ms = GROUPS.get(g);
+    if (isAssembled(g)) return [`pieced together, ${assembledSize(ms)}`, `${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
     if (isWallGroup(g)) return [`${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
     const faces = new Set(ms.map((i) => (TILES[i].p || {}).Facing).filter(Boolean)).size;
     const parts = Math.max(...FACES.map((f) => partsOfFacing(ms, f).length));
@@ -271,7 +298,11 @@
     // the same pattern / object in its other colors: each its own item, one click away
     const fam = FAMILY_OF.get(g);
     if (fam) sec("Colors", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
-    if (isWallGroup(g)) {
+    if (isAssembled(g)) {
+      const name = { W: "On a W wall", N: "On an N wall", F: "Whole pattern" };
+      sec("Pieced together", assembledComps(ms).map((comp) => ({ comp, label: name[faceOf(comp.rep)], whole: true })));
+      sec("Every piece", ms);
+    } else if (isWallGroup(g)) {
       const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
         : has(i, "WindowW") || has(i, "WindowN") ? 1 : has(i, "DoorWallW") || has(i, "DoorWallN") ? 2 : 3;
       sec("Full wall", [{ comp: composite(ms) }]);
@@ -338,7 +369,7 @@
     const label = opts.label || (opts.g ? groupLabel(opts.g) : t.name);
     return h("button", {
       class: "tile comp" + (opts.g ? " stack" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
-      "data-i": rep, "data-g": opts.g || null,
+      "data-i": rep, "data-g": opts.g || null, "data-whole": opts.whole ? 1 : null,
       title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all` : `${label}\n${t.name}`,
       style: `--m:${m};--aw:${COLS * cw}`,
     }, cells.map(({ t: ct, ox, oy }) => h("i", {
@@ -348,7 +379,7 @@
   // an entry of a section: a tile index, a collapsed group {g, members}, or a drawing {comp, label}
   function entryEl(e) {
     if (typeof e === "number") return tileEl(e);
-    if (e.comp) return compEl(e.comp, { label: e.label });
+    if (e.comp) return compEl(e.comp, { label: e.label, whole: e.whole });
     return compEl(composite(e.members), { g: e.g, cur: e.cur });
   }
 
@@ -798,9 +829,10 @@
       if (!tile || tile.closest(".reqitem, #planner")) return;
       const idx = +tile.dataset.i;
       // a stacked item (one object / wall pattern) opens up to show every piece; while designing it's also the brush
-      if (tile.dataset.g && !e.shiftKey) { if (designing()) useBrush(idx); openGroup(+tile.dataset.g); return; }
-      // while designing, a click picks the brush (Shift-click still opens the details)
-      if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(idx);
+      if (tile.dataset.g && !e.shiftKey) { if (designing()) useBrush(idx, isAssembled(+tile.dataset.g)); openGroup(+tile.dataset.g); return; }
+      // while designing, a click picks the brush (Shift-click still opens the details); a pieced-together picture
+      // paints whole
+      if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(idx, !!tile.dataset.whole);
       else openDetail(idx);
     });
     $("#closeDetail").addEventListener("click", closeDetail);
@@ -861,8 +893,8 @@
     }
     planner.shown();
   }
-  function useBrush(idx) {
-    planner.setBrush(idx); // calls markBrush back
+  function useBrush(idx, whole) {
+    planner.setBrush(idx, whole); // calls markBrush back
   }
   // light up the catalog tile(s) of the current brush (also when it changes in the planner: R, Alt-click)
   function markBrush(idx) {

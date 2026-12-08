@@ -174,7 +174,7 @@ window.Planner = (() => {
       if (last && last.n === name && !g) return false; // dragging over a square that already has it
       if (kind === "wall") {
         const slot = wallSlot(idx);
-        s.o = s.o.filter((o) => !(kindOf(BY_NAME.get(o.n)) === "wall" && overlaps(wallSlot(BY_NAME.get(o.n)), slot)));
+        s.o = s.o.filter((o) => !(o.l === (l || 0) && kindOf(BY_NAME.get(o.n)) === "wall" && overlaps(wallSlot(BY_NAME.get(o.n)), slot)));
       }
       s.o.push({ n: name, g: g || 0, l: l || 0 });
       return true;
@@ -429,14 +429,24 @@ window.Planner = (() => {
       root.querySelector('[data-act="grid"]').classList.toggle("on", showGrid);
       canvas.classList.toggle("erasing", tool === "erase");
     }
-    function setBrush(idx) {
-      brush = { idx, parts: partsOf(idx) };
+    // A pieced-together picture (mural, floor pattern; t.a = [dx, dy, level]) as one brush: every piece of it that
+    // faces the same way as idx, or null if idx isn't part of one.
+    const faceOf = (i) => { const b = TILES[i].b || [0, 0, 0, 0]; return b[1] >= 140 ? "F" : b[0] <= 2 ? "W" : "N"; };
+    function wholeParts(idx) {
+      const t = TILES[idx], ms = t.a && t.g ? api.members(t.g) : null;
+      if (!ms) return null;
+      const parts = ms.filter((j) => TILES[j].a && faceOf(j) === faceOf(idx)).map((j) => { const [dx, dy, l] = TILES[j].a; return { idx: j, dx, dy, l }; });
+      return parts.length > 1 ? parts : null;
+    }
+    function setBrush(idx, whole) {
+      const all = whole ? wholeParts(idx) : null;
+      brush = { idx, parts: all || partsOf(idx), whole: !!all };
       const t = TILES[idx], p = t.p || {};
       const thumb = root.querySelector(".pl-thumb");
       thumb.textContent = "";
       thumb.append(api.thumb(idx));
       const label = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : t.name;
-      const extra = [brush.parts.length > 1 ? `${brush.parts.length} squares` : null, p.Facing ? `facing ${p.Facing}` : null].filter(Boolean).join(" · ");
+      const extra = [brush.whole ? `whole picture, ${brush.parts.length} pieces` : brush.parts.length > 1 ? `${brush.parts.length} squares` : null, p.Facing ? `facing ${p.Facing}` : null].filter(Boolean).join(" · ");
       root.querySelector(".pl-bname").innerHTML = "";
       root.querySelector(".pl-bname").append(
         Object.assign(document.createElement("b"), { textContent: label }),
@@ -447,12 +457,19 @@ window.Planner = (() => {
     }
     function rotateBrush(dir) {
       if (brush.idx == null) return;
+      if (brush.whole) { // a mural: its version for the other wall
+        const other = api.members(TILES[brush.idx].g).find((j) => TILES[j].a && faceOf(j) !== faceOf(brush.idx) && faceOf(j) !== "F");
+        if (other == null) { api.toast("This picture only comes for one wall"); return; }
+        setBrush(other, true);
+        return;
+      }
       const r = rotated(brush.idx, dir);
       if (r == null) { api.toast("This piece has no other facings"); return; }
       setBrush(r);
     }
     function pieceBrush(dir) {
       if (brush.idx == null) return;
+      if (brush.whole) { setBrush(brush.idx); api.toast("Painting single pieces: T steps through them"); return; }
       const n = otherPiece(brush.idx, dir);
       if (n == null) { api.toast(rotated(brush.idx, 1) != null ? "No other pieces: R turns it" : "This piece has no other pieces"); return; }
       setBrush(n);

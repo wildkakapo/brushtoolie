@@ -24,6 +24,10 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
 - **Favorites** (★ button, top right): click a tile, then **Add to favorites**. Starred tiles get a ★ in the gallery. In the Favorites panel you can add a note to each one, then **Copy list** or **Copy tile names** to paste them anywhere, e.g. to an admin on Discord. Saved in your browser.
 - **One item per object**: the parts and rotations of one thing show as a single catalog item, drawn whole (both halves of a couch, the corner of a wall) with a stack behind it and its piece count. Items run on as one grid under each category heading, whatever mod pack they come from; the sheet and mod pack show once you open one. Click it to open it up: an object shows each of its facings and then every piece; a wall pattern shows the full wall, then its walls & corners, window frames, door frames and other pieces in that texture. The same pattern in another color is its own item; when there are others, a **Colors** row at the top of an opened item switches between them. **‹ Back** (or Esc) returns to the list. **Show whole sheet** still lists every tile one by one.
+- **Pieced together**: murals, wide windows, rugs and other pictures made of several tiles show as one item drawn
+  whole ("pieced together, 8 wide × 4 high"). Open it to see it on a W and an N wall and every piece. While
+  designing, clicking it paints the whole picture (**R** swaps between its W- and N-wall versions, **T** goes back
+  to single pieces).
 - **Design a room** (top bar): an isometric room planner in the middle, with the catalog in a panel on its right, drawn the way the game draws tiles. Drag the bars between the sidebar, the room and the catalog to resize them (double-click a bar to reset). Click a tile in the catalog to pick it as your brush (clicking a grouped item also opens it up to show its rotations) (Shift-click still opens its details, and a tile's details have **Place in a room**), then click the grid to place it. Dragging paints floors and walls, big objects (beds, cars, counters) go down with all their squares, **R** rotates to the object's other facings (and swaps a wall between its two sides), **T** steps through the item's other pieces that aren't turns of it (a wall pattern's wall, corner, window frame, door frame…; Shift+R / Shift+T go back), right-click or **E** erases (a big object goes as a whole), **Alt**-click picks up what's under the mouse, **Ctrl/⌘+Z** undoes. Scroll to zoom, Space- or middle-drag to pan. **Copy tile names** lists every tile in the room; **Save picture** downloads it as a PNG. The room is saved in your browser.
 - Links like `http://127.0.0.1:8642/#t=d_furniture_couches_01_1` open a specific tile.
 
@@ -33,7 +37,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~10 min, includes categorize, bounds, colors and group)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group and assemble)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -80,5 +84,11 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   with the same shapes in different colors get a shared color family number (`v`), which links them.
 - `favicon.svg` is the tab icon (the logo, dark on solid gold, with bolder lines); `sh tools/favicons.sh` renders `favicon.ico` (with a filled
   16px version from `tools/favicon-16.svg`) and `apple-touch-icon.png` from it using headless Chrome.
+- `tools/assemble.py` pieces tiles that are parts of one bigger picture back together: wall murals cut into strips
+  (the Melos Soviet mosaics, billboards), wide windows and doors, and floor patterns (rugs, borders, holes, floor
+  art). It reads a thin band of color along each tile's edges and links two tiles when one's edge runs on into the
+  other's, clearly better than anything else and better than the tile fits itself (so plain repeating textures stay
+  apart). Each tile's place goes in `a` = [dx, dy, level]; the gallery draws the whole picture as one item and the
+  room planner paints it whole.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.
