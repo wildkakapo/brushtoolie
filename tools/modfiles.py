@@ -6,6 +6,10 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORKSHOP = os.path.expanduser("~/Library/Application Support/Steam/steamapps/workshop/content/108600")
+GAME_MEDIA = os.path.expanduser(
+    "~/Library/Application Support/Steam/steamapps/common/ProjectZomboid/Project Zomboid.app/Contents/Java/media")
+# The base game's world tiles (UI, icons, weather etc. are left out).
+VANILLA_PACKS = ["Tiles2x.pack", "Tiles2x.floor.pack", "Overlays2x.pack", "JumboTrees2x.pack", "JumboTreesBigs2x.pack"]
 
 
 def _version_key(d):
@@ -60,3 +64,13 @@ def collection_mods():
                 packs=packs,
                 tiles=tiles,
             )
+
+
+def vanilla():
+    """The base game as one more source, listed after the mods (a mod that re-skins a vanilla sprite wins,
+    like it does on the server). Yields nothing if the game isn't installed."""
+    packs = [os.path.join(GAME_MEDIA, "texturepacks", p) for p in VANILLA_PACKS]
+    packs = [p for p in packs if os.path.isfile(p)]
+    tiles = sorted(glob.glob(os.path.join(GAME_MEDIA, "tile_definitions", "*.tiles")))
+    if packs:
+        yield dict(workshop_id="vanilla", title="Project Zomboid (vanilla)", mod_dir="vanilla", packs=packs, tiles=tiles)

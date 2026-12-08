@@ -1,4 +1,4 @@
-"""Extract every tile sprite from the collection's mods into per-tilesheet WebP atlases + a JSON catalog.
+"""Extract every tile sprite from the collection's mods (and the base game, as "vanilla") into per-tilesheet WebP atlases + a JSON catalog.
 
 Usage: .venv/bin/python -I tools/extract.py [--only WORKSHOP_ID ...] [--cell 64]
 Output: data/atlas/<sheet>.webp, data/catalog.json
@@ -15,7 +15,7 @@ import time
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(__file__))
-from modfiles import ROOT, collection_mods  # noqa: E402
+from modfiles import ROOT, collection_mods, vanilla  # noqa: E402
 from pzformats import iter_pack_pages, read_tiles  # noqa: E402
 
 COLS = 8
@@ -60,15 +60,18 @@ def main():
     catalog = {"generated": time.strftime("%Y-%m-%d %H:%M"), "cell": [cw, ch], "cols": COLS, "mods": []}
     atlas_names = set()
 
-    for mod in collection_mods():
+    for mod in [*collection_mods(), *vanilla()]:
         if args.only and mod["workshop_id"] not in args.only:
             continue
         t0 = time.time()
         # Tile definitions: sheet name -> list of props per index
         defs = {}
         for p in mod["tiles"]:
-            for s in read_tiles(p):
-                defs.setdefault(s["name"], s)
+            try:
+                for s in read_tiles(p):
+                    defs.setdefault(s["name"], s)
+            except Exception as err:  # e.g. a .patch.tiles in a format we don't read
+                print(f"  skipped {os.path.basename(p)}: {err}", flush=True)
 
         # Render every sprite into its own cell-sized thumbnail, grouped by sheet.
         sheets = {}  # sheet -> {index: Image}
@@ -144,6 +147,8 @@ def main():
     categorize.main()
     import bounds  # visible area of every tile, for the square cropped thumbnails
     bounds.main()
+    import colors  # main colors of every tile, for the color filter (needs the bounds)
+    colors.main()
 
 
 if __name__ == "__main__":

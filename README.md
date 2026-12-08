@@ -2,7 +2,7 @@
 
 A local tile gallery for the Project Zomboid (Build 42) mods in the server's Workshop collection
 ([3476386799](https://steamcommunity.com/sharedfiles/filedetails/?id=3476386799)). Browse and search every
-modded tile, then build a list of tiles to ask an admin to place with the brush tool.
+modded tile, plus the base game's own (vanilla) tiles, then build a list of tiles to ask an admin to place with the brush tool.
 
 ## Use it
 
@@ -17,7 +17,8 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Build tab** (like The Sims' Build mode): pick a piece type from the house or the icons: walls, floors, doors, windows, roofs, stairs, fences, plants, street, grime.
 - **Rooms tab** (like Buy mode by room): pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage and garden. Community lots are shops, bars, medical, public, fun, industrial and police/military. Inside a room, chips across the top filter by function: Walls, Floors, Seating, Tables, Beds, Storage, Kitchen, Lighting, Decor and so on. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
 - **Subcategories**: once a type is picked, a second row of chips splits it further, e.g. Floors → Wood, Marble & Stone, Tiles & Linoleum, Concrete, Paving & Roads, Dirt/Grass/Water…; Walls → Trim & Moulding, Tiled, Wallpaper & Painted, Wood, Brick & Stone, Concrete & Metal, Ruins…; Seating → Sofas, Armchairs, Chairs, Stools…
-- **Mods** button (top bar): a checklist of the collection's tile mods. Untick a mod to hide its tiles everywhere, e.g. if the server doesn't run it. Remembered in your browser.
+- **Color**: the swatch row above the tiles (red, orange, yellow, green, blue, purple, pink, brown, beige, white, grey, black) narrows whatever you're looking at to tiles with that color. It works with rooms, types and search, and you can also type a color into the search, e.g. `red couch`.
+- **Mods** button (top bar): a checklist of the collection's tile mods. Untick a mod to hide its tiles everywhere, e.g. if the server doesn't run it. "Project Zomboid (vanilla)" is in the list too, if you only want modded tiles. Remembered in your browser.
 - **Show whole sheet** (in a tile's details) shows every tile from that sheet; clear it with the × on its chip.
 - **Search** matches sprite name, sheet name, the tile's in-game name (`CustomName`/`GroupName`) and mod title. Every word must match, e.g. `blue couch`. Press `/` to jump to search.
 - **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
@@ -30,7 +31,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~5 min, includes categorize + bounds)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~10 min, includes categorize, bounds and colors)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -41,7 +42,9 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
 ## How it works
 
 - `tools/modfiles.py` finds each mod's Build 42 files (`common/` + the highest `42.x` folder) in
-  `~/Library/Application Support/Steam/steamapps/workshop/content/108600/`.
+  `~/Library/Application Support/Steam/steamapps/workshop/content/108600/`, and the base game's world tiles
+  (`Tiles2x`, `Tiles2x.floor`, `Overlays2x`, the Jumbo Trees packs, and `media/tile_definitions/*.tiles`) in the
+  Steam game folder. Vanilla is read after the mods, so a mod that re-skins a vanilla sprite wins, as on the server.
 - `tools/pzformats.py` reads the game's `.pack` texture packs and `.tiles` tile definitions.
 - `tools/extract.py` cuts every sprite out, packs each tile sheet into one WebP thumbnail atlas
   (96×192 cells), and writes `data/catalog.json` with sprite names and their useful properties.
@@ -56,5 +59,7 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
 - `tools/bounds.py` measures the visible pixels of every tile, so the gallery can show square thumbnails cropped to
   the sprite (game sprites sit on a tall 1:2 canvas that is mostly empty). The tile's detail panel still shows the
   full canvas.
+- `tools/colors.py` sorts every tile's visible pixels into 12 color buckets and tags the tile with each color that
+  covers at least a fifth of it (plus its main one), for the color filter.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.

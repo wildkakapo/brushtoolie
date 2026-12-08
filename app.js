@@ -22,6 +22,8 @@
   const Art = window.CatalogArt;
   const icon = Art.icon;
   const fmt = (n) => n.toLocaleString();
+  // Steam Workshop page of a mod (the base game has none)
+  const modUrl = (mod) => (mod.id === "vanilla" ? null : `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`);
 
   // Display order of types: Build pieces; in Rooms, walls & floors first, then furnishings by function (Sims-ish).
   const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "overlays"];
@@ -45,6 +47,7 @@
     room: null,      // room index           } a room holds types,
     type: null,      // type (category) index } a type holds subcategories
     sub: null,       // subcategory index     }
+    color: null,     // color index (cuts across the rest)
     sheet: null,     // sheet index: "show whole sheet" (ignores the other filters)
     hidden: new Set(store.get("hiddenMods", [])), // mod keys unticked in the Mods checklist
     query: "",
@@ -67,6 +70,7 @@
     CAT.mods.forEach((mod) => (mod.key = `${mod.id}/${mod.modDir}`));
     TYPE_IDX = Object.fromEntries(CAT.categories.map((c, i) => [c.id, i]));
     ROOM_IDX = Object.fromEntries(CAT.rooms.map((r, i) => [r.id, i]));
+    CAT.colors = CAT.colors || [];
     SUBS_OF = CAT.categories.map(() => []);
     CAT.subs.forEach((s, k) => SUBS_OF[s.type].push(k));
     CAT.mods.forEach((mod, m) => {
@@ -77,11 +81,13 @@
         sh.tiles.forEach((t, pos) => {
           const name = sh.name === "" ? String(t.i) : `${sh.name}_${t.i}`;
           const p = t.p || null;
+          const k = t.k || 0;
           const c = t.c || 0, r = t.r || 0, u = t.u == null ? SUBS_OF[c][SUBS_OF[c].length - 1] : t.u;
           const roomLabels = CAT.rooms.filter((_, k) => r & (1 << k)).map((x) => x.label);
-          const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels]
+          const colorLabels = CAT.colors.filter((_, j) => k & (1 << j)).map((x) => x.label);
+          const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...colorLabels]
             .filter(Boolean).join(" ").toLowerCase();
-          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, b: t.b, hay }) - 1;
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, hay }) - 1;
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
         });
@@ -98,14 +104,16 @@
 
   // ---------- filtering ----------
   // Does tile t pass the current filters? The levels nest room > type > sub; ignore = "room" | "type" | "sub"
-  // drops that level and the ones under it (for the counts shown on that level's buttons).
+  // drops that level and the ones under it (for the counts shown on that level's buttons). ignore = "color"
+  // drops only the color filter, which cuts across everything.
   function makeFilter(ignore) {
     const terms = state.query.toLowerCase().split(/\s+/).filter(Boolean);
     const { view, sheet } = state;
     if (sheet != null) return (t) => t.s === sheet;
     const room = ignore === "room" ? null : state.room;
     const type = ignore === "room" || ignore === "type" ? null : state.type;
-    const sub = ignore ? null : state.sub;
+    const sub = ignore && ignore !== "color" ? null : state.sub;
+    const color = ignore === "color" || state.color == null ? 0 : 1 << state.color;
     const shown = CAT.mods.map((m) => !state.hidden.has(m.key));
     return (t) => {
       if (!shown[t.m]) return false;
@@ -114,6 +122,7 @@
       if (room != null && !hasRoom(t, room)) return false;
       if (type != null && t.c !== type) return false;
       if (sub != null && t.u !== sub) return false;
+      if (color && !(t.k & color)) return false;
       for (const w of terms) if (!t.hay.includes(w)) return false;
       return true;
     };
@@ -121,16 +130,18 @@
 
   // Counts per room / type / subcategory (for the sidebar grid and the chip rows).
   function facetCounts() {
-    const fr = makeFilter("room"), ft = makeFilter("type"), fu = makeFilter("sub");
+    const fr = makeFilter("room"), ft = makeFilter("type"), fu = makeFilter("sub"), fc = makeFilter("color");
     const types = new Array(CAT.categories.length).fill(0);
     const rooms = new Array(CAT.rooms.length).fill(0);
     const subs = new Array(CAT.subs.length).fill(0);
+    const colors = new Array(CAT.colors.length).fill(0);
     for (const t of TILES) {
+      if (t.k && fc(t)) for (let j = 0; j < colors.length; j++) if (t.k & (1 << j)) colors[j]++;
       if (ft(t)) types[t.c]++;
       if (fu(t)) subs[t.u]++;
       if (fr(t)) for (let k = 0; k < rooms.length; k++) if (t.r & (1 << k)) rooms[k]++;
     }
-    return { types, rooms, subs };
+    return { types, rooms, subs, colors };
   }
 
   // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub),
@@ -275,18 +286,29 @@
     if (state.room != null) c.append(sep(), chip(CAT.rooms[state.room].id, CAT.rooms[state.room].label, () => selectRoom(null)));
     if (state.type != null) c.append(sep(), chip(CAT.categories[state.type].id, CAT.categories[state.type].label, () => selectType(null)));
     if (state.sub != null) c.append(sep(), chip(null, CAT.subs[state.sub].label, () => selectSub(null)));
+    if (state.color != null) c.append(sep(), h("span", { class: "chip" }, h("span", { class: "dotsw", style: `--sw:${CAT.colors[state.color].hex}` }),
+      CAT.colors[state.color].label, h("button", { class: "chipx", "aria-label": "Clear color", onclick: () => selectColor(null) }, "×")));
     if (state.sheet != null) {
       const sh = SHEETS[state.sheet], mod = CAT.mods[sh.m];
       c.append(sep(), chip("walls", `Sheet ${sh.name}`, () => { state.sheet = null; renderMain(); }),
         h("span", {}, mod.title),
-        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗"));
+        modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗") : null);
     }
     c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
   }
 
-  // Sims-style sub-tabs above the tiles: what's in the picked room, then the picked type's subcategories.
+  // Sims-style sub-tabs above the tiles: what's in the picked room, then the picked type's subcategories,
+  // then color swatches.
   function renderFacets(counts) {
     const box = $("#facets");
+    if (CAT.colors.length) box.append(h("div", { class: "facet-row colors" },
+      h("span", { class: "rowlbl" }, "Color"),
+      CAT.colors.map((col, j) => h("button", {
+        class: "swatch" + (state.color === j ? " on" : ""), style: `--sw:${col.hex}`,
+        title: `${col.label} · ${fmt(counts.colors[j])} tiles`, "aria-label": col.label, "aria-pressed": String(state.color === j),
+        disabled: !counts.colors[j] && state.color !== j, onclick: () => selectColor(state.color === j ? null : j),
+      })),
+      state.color != null ? h("button", { class: "btn small ghost", onclick: () => selectColor(null) }, `${CAT.colors[state.color].label} only · clear`) : null));
     const row = (cls, allOn, allLabel, allN, onAll, items) => h("div", { class: "facet-row " + cls },
       h("button", { class: "facet" + (allOn ? " on" : ""), onclick: onAll }, allLabel, h("span", { class: "n" }, fmt(allN))), items);
     if (state.view === "rooms") {
@@ -390,6 +412,11 @@
     }
     renderMain();
   }
+  function selectColor(j) {
+    state.color = j;
+    state.sheet = null;
+    renderMain();
+  }
   function selectRoom(k) {
     state.room = k;
     state.sheet = null;
@@ -397,7 +424,7 @@
     renderMain();
   }
   function goHome() {
-    Object.assign(state, { type: null, sub: null, room: null, sheet: null, query: "" });
+    Object.assign(state, { type: null, sub: null, room: null, color: null, sheet: null, query: "" });
     $("#q").value = "";
     renderMain();
   }
@@ -420,7 +447,7 @@
       ul.append(h("li", {},
         h("input", { type: "checkbox", id, checked: !state.hidden.has(mod.key), onchange: (e) => setModShown(mod.key, e.target.checked) }),
         h("label", { for: id }, h("span", { class: "nm" }, mod.title), h("span", { class: "n" }, fmt(mod.count))),
-        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener", title: "Workshop page" }, "↗")));
+        modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener", title: "Workshop page" }, "↗") : h("span")));
     }
   }
   function saveHidden() { store.set("hiddenMods", [...state.hidden]); renderModPicker(); renderMain(); }
@@ -463,7 +490,7 @@
         h("button", { class: "btn small", onclick: () => copy(t.name, "Copied tile name") }, "Copy")),
       h("h2", { class: "dtitle" }, title),
       h("p", { class: "dsub" }, "From ",
-        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener" }, mod.title),
+        modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener" }, mod.title) : mod.title,
         ` · sheet ${sh.name}`),
       h("div", { class: "tags" }, tags),
       h("div", { class: "actions" }, reqBtn,
