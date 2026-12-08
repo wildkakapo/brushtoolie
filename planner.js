@@ -37,6 +37,32 @@ window.Planner = (() => {
       if ("WallW" in p || "DoorWallW" in p || "WallWTrans" in p) return "W";
       return null;
     }
+    // which wall a piece is made for, from its props: "W" (WallW, WindowW, doorW...), "N", "NW" (corner) or null
+    function sideOf(idx) {
+      const p = TILES[idx].p;
+      if (!p) return null;
+      if ("WallNW" in p) return "NW";
+      for (const k in p) if (k.length > 1 && /^[A-Za-z]+[WN]$/.test(k) && k !== "IsLow") return k.slice(-1);
+      return null;
+    }
+    // The next piece of the same thing that isn't a turn of this one (T): a wall pattern's wall -> corner ->
+    // window frame -> door frame..., kept on the same side; an item's other shapes.
+    function otherPiece(idx, dir) {
+      const t = TILES[idx], p = t.p || {};
+      const ms = t.g ? api.members(t.g) : null;
+      if (!ms || ms.length < 2) return null;
+      let cands;
+      if (p.Facing) {
+        cands = ms.filter((j) => { const q = TILES[j].p || {}; return q.Facing === p.Facing && (q.SpriteGridPos || "0,0") === "0,0"; });
+      } else {
+        const sd = sideOf(idx);
+        cands = sd === "W" || sd === "N" ? ms.filter((j) => { const s2 = sideOf(j); return s2 === sd || s2 === "NW" || s2 == null; })
+          : sd === "NW" ? ms.filter((j) => { const s2 = sideOf(j); return s2 === "W" || s2 === "NW" || s2 == null; }) : ms;
+      }
+      if (!cands.includes(idx)) cands = [idx, ...cands];
+      if (cands.length < 2) return null;
+      return cands[(cands.indexOf(idx) + dir + cands.length) % cands.length];
+    }
     const overlaps = (a, b) => a && b && (a === b || a === "NW" || b === "NW");
 
     // ---------- brushes: one tile, or every part of a big object ----------
@@ -76,6 +102,18 @@ window.Planner = (() => {
         }
         return null;
       }
+      // its W / N twin: the nearest piece of its group on the other side (window W <-> window N...), or the other
+      // half of a mirror-image pair
+      const ms = t.g ? api.members(t.g) : null;
+      const side = sideOf(idx);
+      if (ms && (side === "W" || side === "N")) {
+        const want = side === "W" ? "N" : "W";
+        // pair the k-th piece of one side with the k-th of the other (sheet order), so R always turns back
+        const mine = ms.filter((j) => sideOf(j) === side).sort((a, b) => a - b);
+        const other = ms.filter((j) => sideOf(j) === want).sort((a, b) => a - b);
+        if (other.length) return other[Math.min(mine.indexOf(idx), other.length - 1)];
+      }
+      if (ms && ms.length === 2 && !side) return ms[0] === idx ? ms[1] : ms[0];
       const slot = wallSlot(idx);
       if (slot === "N" || slot === "W") { // walls come in W/N pairs next to each other in the sheet
         const want = slot === "N" ? "W" : "N";
@@ -175,6 +213,7 @@ window.Planner = (() => {
         <div class="pl-brush" title="Current brush: click a tile in the catalog to change it"><div class="pl-thumb"></div><div class="pl-bname"></div></div>
         <div class="pl-tools">
           <button class="btn small" data-act="rotate" title="Rotate the brush (R, Shift+R the other way)">⟳ Rotate</button>
+          <button class="btn small" data-act="piece" title="Next piece of the same thing: wall, corner, window frame, door frame… (T, Shift+T back)">⇄ Piece</button>
           <button class="btn small" data-act="erase" title="Eraser (E). Right-click always erases">⌫ Erase</button>
           <span class="pl-sep"></span>
           <button class="btn small" data-act="undo" title="Undo (Ctrl/⌘+Z)">↶</button>
@@ -191,7 +230,7 @@ window.Planner = (() => {
         <button class="x pl-close" data-act="close" aria-label="Close the planner" title="Close the planner">×</button>
       </div>
       <div class="pl-stage"><canvas></canvas>
-        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
+        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> next piece · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
       </div>
 `;
     const stage = root.querySelector(".pl-stage");
@@ -372,6 +411,7 @@ window.Planner = (() => {
       if (mod || e.altKey) return;
       const k = e.key.toLowerCase();
       if (k === "r") rotateBrush(e.shiftKey ? -1 : 1);
+      else if (k === "t") pieceBrush(e.shiftKey ? -1 : 1);
       else if (k === "e") setTool(tool === "erase" ? "brush" : "erase");
       else if (k === "b") setTool("brush");
       else if (k === "g") { showGrid = !showGrid; syncButtons(); dirty(); }
@@ -411,6 +451,12 @@ window.Planner = (() => {
       if (r == null) { api.toast("This piece has no other facings"); return; }
       setBrush(r);
     }
+    function pieceBrush(dir) {
+      if (brush.idx == null) return;
+      const n = otherPiece(brush.idx, dir);
+      if (n == null) { api.toast(rotated(brush.idx, 1) != null ? "No other pieces: R turns it" : "This piece has no other pieces"); return; }
+      setBrush(n);
+    }
     function updateCount() {
       let n = 0;
       for (const s of squares.values()) n += (s.f ? 1 : 0) + s.o.length;
@@ -447,6 +493,7 @@ window.Planner = (() => {
     root.querySelector(".pl-bar").addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
       if (act === "rotate") rotateBrush(1);
+      else if (act === "piece") pieceBrush(1);
       else if (act === "erase") setTool(tool === "erase" ? "brush" : "erase");
       else if (act === "undo") undo();
       else if (act === "redo") redo();

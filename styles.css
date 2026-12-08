@@ -461,6 +461,7 @@ body.designing .main .tile { cursor: copy; }
 /* a stack of cards behind it says "there's more inside" */
 .tile.stack { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53; }
 .tile.stack:hover { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #7a8088, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #61666d, 0 0 0 1px #6a7078; }
+.tile.stack.cur { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53, 0 0 0 2px var(--accent-2); }
 .tile.stack.sel { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53, 0 0 0 2px var(--accent); }
 .tile.stack .gn {
   position: absolute; right: 3px; bottom: 3px; z-index: 1; pointer-events: none;

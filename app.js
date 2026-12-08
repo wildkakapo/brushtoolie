@@ -43,6 +43,8 @@
   const BY_NAME = new Map(); // sprite name -> tile index
   const SHEETS = [];         // flat: {m, name, file, rows, tiles:[tileIdx]}
   const GROUPS = new Map();  // group number -> tile indexes: one object (all its parts and facings) or one wall pattern
+  const FAMILIES = new Map(); // family number -> group numbers: the same pattern / object in other colours
+  const FAMILY_OF = new Map(); // group number -> family number
 
   // ---------- state ----------
   const state = {
@@ -100,6 +102,10 @@
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
           if (t.g) { const gm = GROUPS.get(t.g); gm ? gm.push(idx) : GROUPS.set(t.g, [idx]); }
+          if (t.v && t.g && !FAMILY_OF.has(t.g)) {
+            FAMILY_OF.set(t.g, t.v);
+            const fm = FAMILIES.get(t.v); fm ? fm.push(t.g) : FAMILIES.set(t.v, [t.g]);
+          }
         });
         SHEETS.push(entry);
         mod.sheetIdx.push(sIdx);
@@ -249,15 +255,22 @@
   }
   function groupSummary(g) {
     const ms = GROUPS.get(g);
-    if (isWallGroup(g)) return `${ms.length} pieces`;
+    if (isWallGroup(g)) return [`${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
     const faces = new Set(ms.map((i) => (TILES[i].p || {}).Facing).filter(Boolean)).size;
     const parts = Math.max(...FACES.map((f) => partsOfFacing(ms, f).length));
-    return [faces > 1 ? `${faces} facings` : null, parts > 1 ? `${parts} squares` : null, `${ms.length} pieces`].filter(Boolean).join(" · ");
+    return [faces > 1 ? `${faces} facings` : null, parts > 1 ? `${parts} squares` : null, `${ms.length} pieces`, colorsNote(g)].filter(Boolean).join(" · ");
+  }
+  function colorsNote(g) {
+    const f = FAMILY_OF.get(g);
+    return f ? `${FAMILIES.get(f).length} colours` : null;
   }
   // Every piece of one group: the whole thing in each facing first, then the pieces sorted by what they are.
   function groupView(g) {
     const ms = GROUPS.get(g), s = TILES[ms[0]].s, out = [];
     const sec = (title, tiles) => { if (tiles.length) out.push({ s, title, tiles, n: tiles.length }); };
+    // the same pattern / object in its other colours: each its own item, one click away
+    const fam = FAMILY_OF.get(g);
+    if (fam) sec("Colours", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
     if (isWallGroup(g)) {
       const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
         : has(i, "WindowW") || has(i, "WindowN") ? 1 : has(i, "DoorWallW") || has(i, "DoorWallN") ? 2 : 3;
@@ -324,7 +337,7 @@
     const n = opts.g ? GROUPS.get(opts.g).length : 0;
     const label = opts.label || (opts.g ? groupLabel(opts.g) : t.name);
     return h("button", {
-      class: "tile comp" + (opts.g ? " stack" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
+      class: "tile comp" + (opts.g ? " stack" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
       "data-i": rep, "data-g": opts.g || null,
       title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all` : `${label}\n${t.name}`,
       style: `--m:${m};--aw:${COLS * cw}`,
@@ -336,7 +349,7 @@
   function entryEl(e) {
     if (typeof e === "number") return tileEl(e);
     if (e.comp) return compEl(e.comp, { label: e.label });
-    return compEl(composite(e.members), { g: e.g });
+    return compEl(composite(e.members), { g: e.g, cur: e.cur });
   }
 
   // ---------- main ----------
@@ -828,6 +841,7 @@
         thumb: (i) => tileEl(i, { noLabel: true }),
         close: () => openPlanner(false),
         brushed: markBrush,
+        members: (g) => GROUPS.get(g) || null,
       });
     }
     planner.shown();
