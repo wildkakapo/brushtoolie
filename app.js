@@ -300,7 +300,7 @@
     if (fam) sec("Colors", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
     if (isAssembled(g)) {
       const name = { W: "On a W wall", N: "On an N wall", F: "Whole pattern" };
-      sec("Pieced together", assembledComps(ms).map((comp) => ({ comp, label: name[faceOf(comp.rep)], whole: true })));
+      sec("Pieced together", assembledComps(ms).map((comp) => ({ comp, label: name[faceOf(comp.rep)], whole: true, big: true })));
       sec("Every piece", ms);
     } else if (isWallGroup(g)) {
       const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
@@ -335,19 +335,19 @@
     const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
     const m = Math.max(bw + 6, bh + 6, 40); // a little margin; don't blow tiny props up past ~2.4x
     const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
-    const x = -(col * cw + bx) + (m - bw) / 2, y = -(row * ch + by) + (m - bh) / 2;
-    return `--m:${m};--x:${x};--y:${y};--aw:${COLS * cw}`;
+    // the sprite's own atlas cell, placed so its visible part sits centred (nothing from the next cell shows)
+    return `--m:${m};--px:${(m - bw) / 2 - bx};--py:${(m - bh) / 2 - by};--bx:${-col * cw};--by:${-row * ch};--aw:${COLS * cw}`;
   }
   function tileEl(idx, opts = {}) {
     const t = TILES[idx];
     const sh = SHEETS[t.s];
     const label = t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "";
     return h("button", {
-      class: "tile" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : "") + (state.brush === idx ? " isbrush" : ""),
+      class: "tile one" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : "") + (state.brush === idx ? " isbrush" : ""),
       "data-i": idx,
       title: label ? `${t.name}\n${label}` : t.name,
-      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");${thumbVars(t)}`,
-    }, opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
+      style: thumbVars(t),
+    }, h("i", { style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}")` }), opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
   }
 
   // A whole object or wall drawn from several sprites, each cut from its atlas cell and put where the game would
@@ -368,9 +368,10 @@
     const n = opts.g ? GROUPS.get(opts.g).length : 0;
     const label = opts.label || (opts.g ? groupLabel(opts.g) : t.name);
     return h("button", {
-      class: "tile comp" + (opts.g ? " stack" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
+      class: "tile comp" + (opts.g ? " stack" : "") + (opts.big ? " big" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
       "data-i": rep, "data-g": opts.g || null, "data-whole": opts.whole ? 1 : null,
-      title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all` : `${label}\n${t.name}`,
+      title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all`
+        : opts.whole ? `${label}\nClick to place the whole picture in a room` : `${label}\n${t.name}`,
       style: `--m:${m};--aw:${COLS * cw}`,
     }, cells.map(({ t: ct, ox, oy }) => h("i", {
       style: `background-image:url("data/atlas/${encodeURIComponent(SHEETS[ct.s].file)}");--px:${ox + sx};--py:${oy + sy};--bx:${-(ct.pos % COLS) * cw};--by:${-Math.floor(ct.pos / COLS) * ch}`,
@@ -379,7 +380,7 @@
   // an entry of a section: a tile index, a collapsed group {g, members}, or a drawing {comp, label}
   function entryEl(e) {
     if (typeof e === "number") return tileEl(e);
-    if (e.comp) return compEl(e.comp, { label: e.label, whole: e.whole });
+    if (e.comp) return compEl(e.comp, { label: e.label, whole: e.whole, big: e.big });
     return compEl(composite(e.members), { g: e.g, cur: e.cur });
   }
 
@@ -593,10 +594,11 @@
       const idle = "Click a room";
       body.append(h("div", { class: "mini-diagram" }, host, hint(idle, state.room != null ? CAT.rooms[state.room].label : null)));
       wireDiagram(host, "data-room", (id) => selectRoom(ROOM_IDX[id] === state.room ? null : ROOM_IDX[id]), (id) => `${rooms[id].label} · ${fmt(rooms[id].count)}`);
-      for (const group of ["home", "lot"]) {
+      const GROUP_LABEL = { home: "Home", lot: "Community lots", style: "Styles" };
+      for (const group of ["home", "lot", "style"]) {
         const rows = CAT.rooms.map((r, k) => ({ r, k })).filter(({ r, k }) => r.group === group && counts.rooms[k]);
         if (!rows.length) continue;
-        body.append(h("div", { class: "igroup" }, group === "home" ? "Home" : "Community lots"));
+        body.append(h("div", { class: "igroup" }, GROUP_LABEL[group]));
         body.append(h("div", { class: "igrid" }, rows.map(({ r, k }) => ibtn(state.room === k, r.id, r.label, counts.rooms[k], () => selectRoom(state.room === k ? null : k)))));
       }
       if (state.room != null) host.querySelectorAll(`[data-room="${CAT.rooms[state.room].id}"]`).forEach((p) => p.classList.add("on"));
@@ -830,6 +832,8 @@
       const idx = +tile.dataset.i;
       // a stacked item (one object / wall pattern) opens up to show every piece; while designing it's also the brush
       if (tile.dataset.g && !e.shiftKey) { if (designing()) useBrush(idx, isAssembled(+tile.dataset.g)); openGroup(+tile.dataset.g); return; }
+      // a whole pieced-together picture: straight into the room planner as one brush
+      if (tile.dataset.whole && !e.shiftKey) { if (!designing()) openPlanner(true); useBrush(idx, true); return; }
       // while designing, a click picks the brush (Shift-click still opens the details); a pieced-together picture
       // paints whole
       if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(idx, !!tile.dataset.whole);
@@ -885,7 +889,7 @@
     if (!planner) {
       planner = Planner.create({
         TILES, SHEETS, CAT, COLS, BY_NAME, toast, copy,
-        thumb: (i) => tileEl(i, { noLabel: true }),
+        thumb: (i, parts) => (parts && parts.length > 1 ? compEl({ parts, rep: i }, { noLabel: true }) : tileEl(i, { noLabel: true })),
         close: () => openPlanner(false),
         brushed: markBrush,
         members: (g) => GROUPS.get(g) || null,

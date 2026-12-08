@@ -153,6 +153,8 @@ def main():
     group.main()
     import assemble  # piece murals and floor patterns back together (needs the groups)
     assemble.main()
+    import themes  # style collections (Cyberpunk) for the Rooms tab (needs the rooms)
+    themes.main()
 
 
 if __name__ == "__main__":

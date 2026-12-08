@@ -456,15 +456,19 @@ body.designing .main .tile { cursor: copy; }
 .pl-close:hover { border-color: var(--accent); color: var(--accent-2); }
 
 /* ---------- grouped items: one object / wall pattern drawn whole ---------- */
-.tile.comp { overflow: hidden; }
-.tile.comp > i {
+.tile.comp, .tile.one { overflow: hidden; }
+.tile.comp > i, .tile.one > i {
   position: absolute; pointer-events: none; background-repeat: no-repeat;
   left: calc(var(--tile) * var(--px) / var(--m)); top: calc(var(--tile) * var(--py) / var(--m));
   width: calc(var(--tile) * 96 / var(--m)); height: calc(var(--tile) * 192 / var(--m));
   background-size: calc(var(--tile) * var(--aw) / var(--m)) auto;
   background-position: calc(var(--tile) * var(--bx) / var(--m)) calc(var(--tile) * var(--by) / var(--m));
 }
-.tile.comp .lbl { z-index: 1; }
+.tile.comp .lbl, .tile.one .lbl { z-index: 1; }
+/* a pieced-together picture (mural, rug...) drawn big when its item is open: the whole graphic, up to 460px */
+.grid { container-type: inline-size; }
+.tile.comp.big { --tile: min(460px, 100cqw); grid-column: 1 / -1; }
+.tile.comp.big .lbl { display: block; }
 /* a stack of cards behind it says "there's more inside" */
 .tile.stack { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53; }
 .tile.stack:hover { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #7a8088, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #61666d, 0 0 0 1px #6a7078; }

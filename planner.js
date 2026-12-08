@@ -444,7 +444,7 @@ window.Planner = (() => {
       const t = TILES[idx], p = t.p || {};
       const thumb = root.querySelector(".pl-thumb");
       thumb.textContent = "";
-      thumb.append(api.thumb(idx));
+      thumb.append(api.thumb(idx, brush.whole ? brush.parts : null));
       const label = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : t.name;
       const extra = [brush.whole ? `whole picture, ${brush.parts.length} pieces` : brush.parts.length > 1 ? `${brush.parts.length} squares` : null, p.Facing ? `facing ${p.Facing}` : null].filter(Boolean).join(" · ");
       root.querySelector(".pl-bname").innerHTML = "";

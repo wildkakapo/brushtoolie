@@ -196,27 +196,37 @@ def links(items, prof, kind, idx):
     return out
 
 
-def layout(items, lk):
-    """Grid places for connected tiles: list of {tile: (col, row)} with 2+ tiles."""
+def layout(items, lk, idx):
+    """Grid places for connected tiles: list of {tile: (col, row)} with 2+ tiles. Links between tiles that are next
+    to each other in the sheet are followed first, so a best-match link elsewhere (a mural's edges can wrap around)
+    can't pull a piece out of the place its sheet neighbours give it."""
+    import heapq
     adj = collections.defaultdict(list)
     for a, b, (dc, dr) in lk:
-        adj[a].append((b, dc, dr)); adj[b].append((a, -dc, -dr))
+        near = abs(idx[a] - idx[b]) in (1, COLS)
+        adj[a].append((0 if near else 1, b, dc, dr)); adj[b].append((0 if near else 1, a, -dc, -dr))
     seen, comps = set(), []
     for s in items:
         if s in seen or s not in adj:
             continue
-        place, taken, q = {s: (0, 0)}, {(0, 0)}, [s]
+        place, taken = {s: (0, 0)}, {(0, 0)}
         seen.add(s)
-        while q:
-            a = q.pop()
+        heap, n = [], 0
+        def push(a):
+            nonlocal n
+            for pr, b, dc, dr in adj[a]:
+                n += 1
+                heapq.heappush(heap, (pr, n, a, b, dc, dr))
+        push(s)
+        while heap:
+            _, _, a, b, dc, dr = heapq.heappop(heap)
+            if b in place or b in seen:  # placed here, or already part of another picture
+                continue
             ca, ra = place[a]
-            for b, dc, dr in adj[a]:
-                if b in place or b in seen:  # placed here, or already part of another picture
-                    continue
-                p = (ca + dc, ra + dr)
-                if p in taken:  # two tiles want one square: leave it to the first
-                    continue
-                place[b] = p; taken.add(p); seen.add(b); q.append(b)
+            p = (ca + dc, ra + dr)
+            if p in taken:  # two tiles want one square: leave it to the first
+                continue
+            place[b] = p; taken.add(p); seen.add(b); push(b)
         if len(place) >= 2:
             c0 = min(c for c, _ in place.values()); r0 = min(r for _, r in place.values())
             comps.append({t: (c - c0, r - r0) for t, (c, r) in place.items()})
@@ -254,7 +264,8 @@ def main():
             for k, ps in by_kind.items():
                 ps = [p for p in ps if prof.get(p)]
                 if len(ps) >= 2:
-                    found[k] = layout(ps, links(ps, prof, k, {p: tiles[p]["i"] for p in ps}))
+                    idx = {p: tiles[p]["i"] for p in ps}
+                    found[k] = layout(ps, links(ps, prof, k, idx), idx)
             # a mural's W and N versions: about the same size, nearest in color
             def look(comp):
                 cs = [c for p in comp for side in ("L", "R", "T", "B") for c in prof[p][side]]

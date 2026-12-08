@@ -15,7 +15,7 @@ Opens http://127.0.0.1:8642.
 The left sidebar is the catalog panel, like the Sims' build/buy panel: a small house or floor plan to click, and a grid of icons under it. The tiles fill the rest of the screen.
 
 - **Build tab** (like The Sims' Build mode): every tile, sorted by what it is. Pick a piece from the house picture or the icons (walls, floors, doors, windows, roofs, stairs, fences, plants, street, grime), or a furnishing by function (seating, tables, beds, storage, kitchen, lighting…).
-- **Rooms tab** (like Buy mode by room): every tile, sorted by where it goes. Pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage, garden and Structure & Exterior (doors, windows, roofs, stairs and fences, which fit any room; click the plan's outer walls). Community lots are shops, bars, medical, public, fun, industrial and police/military. The room's categories (Walls, Floors, Seating, Storage, Lighting…) show as tabs above the tiles. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
+- **Rooms tab** (like Buy mode by room): every tile, sorted by where it goes. Pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage, garden and Structure & Exterior (doors, windows, roofs, stairs and fences, which fit any room; click the plan's outer walls). Community lots are shops, bars, medical, public, fun, industrial and police/military. Under **Styles**, **Cyberpunk** gathers the tiles that fit a neon / high-tech look (furniture too): arcade and pinball machines, neon signs and lights, servers and computers, glass and chrome tables, black and neon-colored furniture, disco floors, graffiti. The room's categories (Walls, Floors, Seating, Storage, Lighting…) show as tabs above the tiles. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
 - **Subcategories**: once a category is picked, a row of tabs above the tiles splits it further, e.g. Floors → Wood, Marble & Stone, Tiles & Linoleum, Concrete, Paving & Roads, Dirt/Grass/Water…; Walls → Trim & Moulding, Tiled, Wallpaper & Painted, Wood, Brick & Stone, Concrete & Metal, Ruins…; Seating → Sofas, Armchairs, Chairs, Stools…
 - **Color**: the swatch row above the tiles (red, orange, yellow, green, blue, purple, pink, brown, beige, white, grey, black) narrows whatever you're looking at to tiles with that color. It works with rooms, types and search, and you can also type a color into the search, e.g. `red couch`.
 - **Mods** button (top bar): a checklist of the collection's tile mods. Untick a mod to hide its tiles everywhere, e.g. if the server doesn't run it. "Project Zomboid (vanilla)" is in the list too, if you only want modded tiles. Remembered in your browser.
@@ -25,8 +25,9 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Favorites** (★ button, top right): click a tile, then **Add to favorites**. Starred tiles get a ★ in the gallery. In the Favorites panel you can add a note to each one, then **Copy list** or **Copy tile names** to paste them anywhere, e.g. to an admin on Discord. Saved in your browser.
 - **One item per object**: the parts and rotations of one thing show as a single catalog item, drawn whole (both halves of a couch, the corner of a wall) with a stack behind it and its piece count. Items run on as one grid under each category heading, whatever mod pack they come from; the sheet and mod pack show once you open one. Click it to open it up: an object shows each of its facings and then every piece; a wall pattern shows the full wall, then its walls & corners, window frames, door frames and other pieces in that texture. The same pattern in another color is its own item; when there are others, a **Colors** row at the top of an opened item switches between them. **‹ Back** (or Esc) returns to the list. **Show whole sheet** still lists every tile one by one.
 - **Pieced together**: murals, wide windows, rugs and other pictures made of several tiles show as one item drawn
-  whole ("pieced together, 8 wide × 4 high"). Open it to see it on a W and an N wall and every piece. While
-  designing, clicking it paints the whole picture (**R** swaps between its W- and N-wall versions, **T** goes back
+  whole ("pieced together, 8 wide × 4 high"). Open it to see the full picture large on a W and an N wall, then every
+  piece. Click the big picture to place it whole in a room (it opens the planner if needed); while designing, clicking
+  the item paints the whole picture (**R** swaps between its W- and N-wall versions, **T** goes back
   to single pieces).
 - **Design a room** (top bar): an isometric room planner in the middle, with the catalog in a panel on its right, drawn the way the game draws tiles. Drag the bars between the sidebar, the room and the catalog to resize them (double-click a bar to reset). Click a tile in the catalog to pick it as your brush (clicking a grouped item also opens it up to show its rotations) (Shift-click still opens its details, and a tile's details have **Place in a room**), then click the grid to place it. Dragging paints floors and walls, big objects (beds, cars, counters) go down with all their squares, **R** rotates to the object's other facings (and swaps a wall between its two sides), **T** steps through the item's other pieces that aren't turns of it (a wall pattern's wall, corner, window frame, door frame…; Shift+R / Shift+T go back), right-click or **E** erases (a big object goes as a whole), **Alt**-click picks up what's under the mouse, **Ctrl/⌘+Z** undoes. Scroll to zoom, Space- or middle-drag to pan. **Copy tile names** lists every tile in the room; **Save picture** downloads it as a PNG. The room is saved in your browser.
 - Links like `http://127.0.0.1:8642/#t=d_furniture_couches_01_1` open a specific tile.
@@ -37,7 +38,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group and assemble)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group, assemble and themes)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -90,5 +91,10 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   other's, clearly better than anything else and better than the tile fits itself (so plain repeating textures stay
   apart). Each tile's place goes in `a` = [dx, dy, level]; the gallery draws the whole picture as one item and the
   room planner paints it whole.
+- `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17). A tile
+  joins by its own in-game name (neon, arcade, server, chrome…), by its sheet (arcade, neon, computer, scifi…), or
+  for furniture by material and color words (steel, glass, black leather, modern purple…), minus a list of words that
+  clash (wood, vintage, rustic…). A few more join because they glow: lots of bright magenta, cyan or green pixels.
+  `--dry` writes the picks to a JSON file without touching the catalog.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.
