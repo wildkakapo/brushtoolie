@@ -233,13 +233,19 @@
       const rep = (parts.find((p) => !p.dx && !p.dy && !p.l) || parts[0]).idx;
       return { parts, rep };
     }
-    return { parts: [{ idx: members[0], dx: 0, dy: 0 }], rep: members[0] };
+    // anything else: its biggest piece (a whole floor rather than a half, the full sign rather than an end)
+    const area = (i) => { const b = TILES[i].b; return b ? b[2] * b[3] : 0; };
+    const big = members.reduce((a, i) => (area(i) > area(a) ? i : a), members[0]);
+    return { parts: [{ idx: big, dx: 0, dy: 0 }], rep: big };
   }
   function groupLabel(g) {
-    const ms = GROUPS.get(g), t = TILES[ms[0]], p = t.p || {};
+    const ms = GROUPS.get(g), t = TILES[ms[0]];
     const named = ms.map((i) => TILES[i].p).find((q) => q && q.CustomName);
     if (named && !isWallGroup(g)) return [named.GroupName, named.CustomName].filter(Boolean).join(" ");
-    return `${SHEETS[t.s].name} wall`;
+    if (isWallGroup(g)) return `${CAT.subs[t.u].label} wall`;
+    // unnamed twins / look-alike runs: what kind of thing it is
+    const sub = CAT.subs[t.u].label, type = CAT.categories[t.c].label;
+    return /^(Other|Misc)/i.test(sub) ? type : sub;
   }
   function groupSummary(g) {
     const ms = GROUPS.get(g);

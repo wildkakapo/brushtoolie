@@ -72,7 +72,10 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   covers at least a fifth of it (plus its main one), for the color filter.
 - `tools/group.py` gives the tiles that are one thing a shared group number: the same in-game name in a sheet
   (split into colour variants where a facing/part repeats), and the walls, corners and window/door frames of a wall
-  sheet that share a texture (W/N faces paired up, then clustered by average colour). The gallery shows each group as
-  one item.
+  sheet that share a texture (W/N faces paired up, then clustered by average colour). What's left is paired with its
+  W/N twin (the props say so, or the next few tiles hold its mirror image: paintings, posters, fences, windows), and in
+  material and multi-piece categories (floors, roofs, overlays, trim, fences, signs, lighting, street…) pieces of the
+  same texture anywhere in the sheet join up, as do look-alike neighbours (not for floors, where neighbours are
+  usually different woods or tiles). The gallery shows each group as one item, drawn from its biggest piece.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.
