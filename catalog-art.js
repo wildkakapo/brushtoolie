@@ -51,6 +51,7 @@ window.CatalogArt = (() => {
     medical: '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
     public: '<path d="M3 21h18M4 10h16M12 3l9 5H3zM6 10v9M10 10v9M14 10v9M18 10v9"/>',
     military: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+    structure: '<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/>',
     unsorted: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/>',
     // ui
     search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
@@ -74,73 +75,275 @@ window.CatalogArt = (() => {
 
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  /* House cutaway. parts: {id: {label, count}} for build types. */
-  function house(parts) {
-    const p = (id, body) => {
-      const info = parts[id];
-      if (!info) return "";
-      return `<g class="part" data-type="${id}" tabindex="0" role="button" aria-label="${esc(info.label)}"><title>${esc(info.label)} · ${info.count.toLocaleString()} tiles</title>${body}</g>`;
+  /* ---- isometric helpers: 2:1 projection like the game. Units: x runs to the lower right, y to the lower
+     left, z up. box() draws the three faces you can see (top, +y face, +x face). ---- */
+  function isoKit(ox, oy, u) {
+    const C = Math.cos(Math.PI / 6);
+    const P = (x, y, z = 0) => [ox + (x - y) * C * u, oy + (x + y) * 0.5 * u - z * u];
+    const f = (n) => n.toFixed(1);
+    const pts = (list) => list.map((p) => P(...p).map(f).join(",")).join(" ");
+    const poly = (fill, list, extra = "") => `<polygon points="${pts(list)}" fill="${fill}" ${extra}/>`;
+    const seg = (a, b, stroke, w = 1, extra = "") => {
+      const [x1, y1] = P(...a), [x2, y2] = P(...b);
+      return `<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round" ${extra}/>`;
     };
-    const bricks = [];
-    for (let y = 168; y < 300; y += 14) {
-      const off = ((y - 168) / 14) % 2 ? 0 : 16;
-      bricks.push(`<path d="M178 ${y}H442" class="ln"/>`);
-      for (let x = 178 + off; x < 442; x += 32) bricks.push(`<path d="M${x} ${y}v14" class="ln"/>`);
+    const box = (x0, x1, y0, y1, z0, z1, top, left, right, extra = "") =>
+      poly(left, [[x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]], extra) +
+      poly(right, [[x1, y0, z0], [x1, y1, z0], [x1, y1, z1], [x1, y0, z1]], extra) +
+      poly(top, [[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]], extra);
+    const circ = (p, r, fill, extra = "") => { const [cx, cy] = P(...p); return `<circle cx="${f(cx)}" cy="${f(cy)}" r="${r}" fill="${fill}" ${extra}/>`; };
+    return { P, poly, seg, box, circ };
+  }
+
+  // A clickable part. The same part can appear in several places in the drawing (paving at the front and the
+  // back); only the first one takes keyboard focus.
+  function partMaker(attr, info) {
+    const seen = new Set();
+    return (id, body) => {
+      const it = info[id];
+      if (!it) return "";
+      const first = !seen.has(id);
+      seen.add(id);
+      return `<g class="part" ${attr}="${id}" ${first ? 'tabindex="0" ' : ""}role="button" aria-label="${esc(it.label)}">` +
+        `<title>${esc(it.label)} · ${it.count.toLocaleString()} tiles</title>${body}</g>`;
+    };
+  }
+
+  /* Build mode picker: a little isometric diorama of a house on its lot. parts: {typeId: {label, count}} */
+  function house(parts) {
+    const { P, poly, seg, box, circ } = isoKit(252, 116, 26);
+    const g = partMaker("data-type", parts);
+    const HX = 5.4, HY = 4.8, BASE = 0.4, TOP = 2.7, RISE = 1.5, OV = 0.3;
+    const slope = RISE / (HY / 2);
+    const roofZ = (y) => TOP + RISE - Math.abs(y - HY / 2) * slope;  // roof height above a given y
+    const out = [];
+
+    // --- the lot: grass slab with dirt sides, road and sidewalk along the front right
+    out.push(box(-2, 10, -1.5, 8.6, -0.45, 0, "#5f8c46", "#6b4d33", "#57402b"));
+    out.push(poly("rgba(0,0,0,.16)", [[0.5, 0.6], [HX + 0.7, 0.6], [HX + 0.7, HY + 0.7], [0.5, HY + 0.7]]));  // house shadow
+    const paving = [];
+    paving.push(poly("#3a3e44", [[8.3, -1.5], [10, -1.5], [10, 8.6], [8.3, 8.6]]));
+    for (let y = -1.2; y < 8.4; y += 1.1) paving.push(seg([9.15, y, 0], [9.15, y + 0.55, 0], "#e2c868", 2));
+    paving.push(poly("#bdb6a8", [[7.2, -1.5], [8.3, -1.5], [8.3, 8.6], [7.2, 8.6]]));
+    paving.push(seg([8.3, -1.5, 0], [8.3, 8.6, 0], "#8d877b", 2));
+    for (let y = -0.5; y < 8.6; y += 1) paving.push(seg([7.2, y, 0], [8.3, y, 0], "#a39c8f", 1));
+    for (let x = HX + 0.95; x < 7.15; x += 0.42) paving.push(poly("#cbbf9f", [[x, 2.05], [x + 0.32, 2.05], [x + 0.32, 2.75], [x, 2.75]]));
+    out.push(g("floors", paving.join("")));
+
+    // --- side fence (left), behind the house
+    const pickets = (plane, from, to, fixed) => {
+      const s = [];
+      const at = (a, z) => (plane === "y" ? [a, fixed, z] : [fixed, a, z]);
+      s.push(poly("#cfc7b6", [at(from, 0.2), at(to, 0.2), at(to, 0.3), at(from, 0.3)]));
+      s.push(poly("#cfc7b6", [at(from, 0.52), at(to, 0.52), at(to, 0.62), at(from, 0.62)]));
+      for (let a = from; a < to - 0.1; a += 0.42) {
+        s.push(poly("#f1ece1", [at(a, 0), at(a + 0.2, 0), at(a + 0.2, 0.72), at(a + 0.1, 0.84), at(a, 0.72)], 'stroke="#a8a090" stroke-width=".6"'));
+      }
+      return s.join("");
+    };
+    out.push(g("fences", pickets("x", 3.6, 7.9, -1.75)));
+
+    // --- tree, left of the house
+    const tree = [];
+    tree.push(`<ellipse cx="${P(-0.5, 6.6)[0].toFixed(1)}" cy="${P(-0.5, 6.6)[1].toFixed(1)}" rx="34" ry="13" fill="rgba(0,0,0,.2)"/>`);
+    tree.push(box(-0.95, -0.65, 6.15, 6.45, 0, 1.4, "#6b4a2c", "#5d3f25", "#4c331e"));
+    tree.push(circ([-0.6, 6.5, 2.3], 24, "#2f5a28"));
+    tree.push(circ([-1.3, 6.1, 2.7], 22, "#3a6b30"));
+    tree.push(circ([-0.2, 6.9, 2.5], 21, "#3a6b30"));
+    tree.push(circ([-0.9, 6.4, 3.3], 20, "#467c38"));
+    tree.push(circ([-1.2, 6.0, 3.25], 11, "#5a9447"));
+    tree.push(circ([-0.5, 6.7, 2.9], 9, "#5a9447"));
+    out.push(g("plants", tree.join("")));
+
+    // --- house body
+    const walls = [];
+    walls.push(box(0, HX, 0, HY, 0, BASE, "#8f897e", "#8a8479", "#77716a"));                      // foundation
+    walls.push(poly("#ddd0b6", [[0, HY, BASE], [HX, HY, BASE], [HX, HY, TOP], [0, HY, TOP]]));      // front-left wall
+    walls.push(poly("#c5b69b", [[HX, 0, BASE], [HX, HY, BASE], [HX, HY, TOP], [HX, 0, TOP]]));      // front-right wall
+    walls.push(poly("#c5b69b", [[HX, 0, TOP], [HX, HY, TOP], [HX, HY / 2, TOP + RISE]]));          // gable
+    for (let z = BASE + 0.26; z < TOP; z += 0.26) {                                                  // siding boards
+      walls.push(seg([0, HY, z], [HX, HY, z], "rgba(80,60,30,.18)", 1));
+      walls.push(seg([HX, 0, z], [HX, HY, z], "rgba(80,60,30,.18)", 1));
     }
-    const pickets = [];
-    for (let x = 472; x <= 572; x += 20) pickets.push(`<path d="M${x} 312V258l7-9 7 9v54" class="fill"/>`);
-    return `<svg class="diagram house" viewBox="0 0 640 400" role="group" aria-label="House: pick a building piece">
-      <defs><pattern id="pave" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 14h28M14 0v14M0 28h28" class="ln"/></pattern></defs>
-      ${p("floors", `<path d="M10 312h620v58a8 8 0 01-8 8H18a8 8 0 01-8-8z" class="fill"/><path d="M10 312h620v58a8 8 0 01-8 8H18a8 8 0 01-8-8z" fill="url(#pave)"/>`)}
-      ${p("walls", `<rect x="178" y="168" width="264" height="144" class="fill"/>${bricks.join("")}`)}
-      ${p("roofs", `<path d="M156 170L310 70l154 100z" class="fill"/><path d="M190 148h240M222 127h176M254 106h112" class="ln"/><rect x="380" y="78" width="26" height="62" class="fill"/><path d="M376 78h34" class="ln strong"/>`)}
-      ${p("overlays", `<path d="M188 266c8-6 22-4 30 2 6 5 4 12 0 14v12c0 3-4 3-4 0v-8c-3 2-8 2-10 0v14c0 3-4 3-4 0v-16c-8-1-14-8-12-18z" class="fill"/>`)}
-      ${p("windows", `<rect x="204" y="190" width="62" height="52" class="fill"/><path d="M235 190v52M204 216h62" class="ln"/><rect x="354" y="190" width="62" height="52" class="fill"/><path d="M385 190v52M354 216h62" class="ln"/>`)}
-      ${p("doors", `<path d="M286 312V222a24 24 0 0148 0v90z" class="fill"/><circle cx="324" cy="270" r="3" class="dot"/>`)}
-      ${p("stairs", `<path d="M270 312h80v12h12v12h12v10H246v-10h12v-12h12z" class="fill"/><path d="M262 324h96M250 336h120" class="ln"/><path d="M246 346v-40M374 346v-40M246 306l24-6M374 306l-24-6" class="ln strong"/>`)}
-      ${p("fences", `${pickets.join("")}<path d="M464 272h116M464 298h116" class="ln strong"/>`)}
-      ${p("plants", `<path d="M96 312v-60" class="ln strong"/><path d="M96 262c-32 0-52-22-52-50 0-34 26-62 52-74 26 12 52 40 52 74 0 28-20 50-52 50z" class="fill"/><path d="M96 250l-18-20M96 232l16-18" class="ln"/><ellipse cx="140" cy="306" rx="22" ry="10" class="fill"/>`)}
-      ${p("street", `<path d="M606 346V150a14 14 0 00-14-14h-6" class="ln strong"/><path d="M578 136h18v10a9 9 0 01-18 0z" class="fill"/><path d="M596 346h20" class="ln strong"/>`)}
+    for (let z = TOP + 0.26; z < TOP + RISE - 0.1; z += 0.26) {
+      const half = (TOP + RISE - z) / slope;
+      walls.push(seg([HX, HY / 2 - half, z], [HX, HY / 2 + half, z], "rgba(80,60,30,.18)", 1));
+    }
+    walls.push(circ([HX, HY / 2, TOP + 0.6], 6, "#8a7a62", 'stroke="#f3efe6" stroke-width="2"'));    // attic vent
+    for (const [a, b] of [[[0, HY, BASE], [0, HY, TOP]], [[HX, HY, BASE], [HX, HY, TOP]], [[HX, 0, BASE], [HX, 0, TOP]]]) {
+      walls.push(seg(a, b, "#f4efe5", 3));                                                         // corner trim
+    }
+    walls.push(seg([0, HY, TOP], [HX, HY, TOP], "#f4efe5", 2.5));
+    out.push(g("walls", walls.join("")));
+
+    // --- grime on the wall
+    const stain = [[3.9, 0.55], [4.3, 0.5], [4.7, 0.62], [5.05, 0.55], [5.0, 0.95], [4.75, 1.25], [4.4, 1.1], [4.05, 1.3], [3.85, 1.0]];
+    out.push(g("overlays",
+      poly("rgba(58,44,30,.62)", stain.map(([x, z]) => [x, HY, z])) +
+      seg([4.2, HY, 1.05], [4.18, HY, 0.6], "rgba(58,44,30,.6)", 2) + seg([4.6, HY, 1.0], [4.62, HY, 0.45], "rgba(58,44,30,.55)", 1.6) +
+      seg([4.85, HY, 1.6], [4.6, HY, 1.35], "rgba(40,30,20,.7)", 1) + seg([4.6, HY, 1.35], [4.7, HY, 1.15], "rgba(40,30,20,.7)", 1)));
+
+    // --- windows (frame, glass, cross bars, sill; shutters on the long side)
+    const z0 = BASE + 0.75, z1 = BASE + 1.75;
+    const winY = (a, b) =>
+      poly("#3d5b3a", [[a - 0.32, HY, z0], [a - 0.06, HY, z0], [a - 0.06, HY, z1], [a - 0.32, HY, z1]]) +
+      poly("#3d5b3a", [[b + 0.06, HY, z0], [b + 0.32, HY, z0], [b + 0.32, HY, z1], [b + 0.06, HY, z1]]) +
+      poly("#f4efe5", [[a - 0.06, HY, z0 - 0.06], [b + 0.06, HY, z0 - 0.06], [b + 0.06, HY, z1 + 0.06], [a - 0.06, HY, z1 + 0.06]]) +
+      poly("url(#bt-glass)", [[a, HY, z0], [b, HY, z0], [b, HY, z1], [a, HY, z1]]) +
+      seg([(a + b) / 2, HY, z0], [(a + b) / 2, HY, z1], "#f4efe5", 2) + seg([a, HY, (z0 + z1) / 2], [b, HY, (z0 + z1) / 2], "#f4efe5", 2) +
+      box(a - 0.1, b + 0.1, HY, HY + 0.12, z0 - 0.14, z0 - 0.06, "#ffffff", "#d9d2c4", "#cfc8ba");
+    const winX = (a, b) =>
+      poly("#f4efe5", [[HX, a - 0.06, z0 - 0.06], [HX, b + 0.06, z0 - 0.06], [HX, b + 0.06, z1 + 0.06], [HX, a - 0.06, z1 + 0.06]]) +
+      poly("url(#bt-glass2)", [[HX, a, z0], [HX, b, z0], [HX, b, z1], [HX, a, z1]]) +
+      seg([HX, (a + b) / 2, z0], [HX, (a + b) / 2, z1], "#f4efe5", 2) + seg([HX, a, (z0 + z1) / 2], [HX, b, (z0 + z1) / 2], "#f4efe5", 2) +
+      box(HX, HX + 0.12, a - 0.1, b + 0.1, z0 - 0.14, z0 - 0.06, "#ffffff", "#d9d2c4", "#cfc8ba");
+    out.push(g("windows", winY(0.75, 1.75) + winY(2.75, 3.6) + winX(0.55, 1.35) + winX(3.5, 4.3)));
+
+    // --- front door with a little canopy
+    const d0 = 2.0, d1 = 2.85, dz = BASE + 1.85;
+    out.push(g("doors",
+      poly("#f4efe5", [[HX, d0 - 0.1, BASE], [HX, d1 + 0.1, BASE], [HX, d1 + 0.1, dz + 0.1], [HX, d0 - 0.1, dz + 0.1]]) +
+      poly("#7a4423", [[HX, d0, BASE], [HX, d1, BASE], [HX, d1, dz], [HX, d0, dz]]) +
+      poly("#8c5230", [[HX, d0 + 0.12, BASE + 1.0], [HX, d1 - 0.12, BASE + 1.0], [HX, d1 - 0.12, dz - 0.15], [HX, d0 + 0.12, dz - 0.15]]) +
+      poly("#8c5230", [[HX, d0 + 0.12, BASE + 0.15], [HX, d1 - 0.12, BASE + 0.15], [HX, d1 - 0.12, BASE + 0.85], [HX, d0 + 0.12, BASE + 0.85]]) +
+      circ([HX, d1 - 0.16, BASE + 0.95], 2.2, "#e8c35a") +
+      box(HX, HX + 0.45, d0 - 0.25, d1 + 0.25, dz + 0.12, dz + 0.22, "#7b3f33", "#5e2f26", "#6c372c")));
+
+    // --- chimney (behind the ridge, so drawn before the roof) and the roof
+    const roof = [];
+    roof.push(box(1.0, 1.6, 0.9, 1.5, TOP, TOP + RISE + 0.75, "#4d342b", "#9c5643", "#86493a"));
+    roof.push(box(0.92, 1.68, 0.82, 1.58, TOP + RISE + 0.75, TOP + RISE + 0.88, "#5a4038", "#7d4537", "#6c3b2f"));
+    const eaveZ = roofZ(HY + OV);
+    roof.push(poly("#7b3f33", [[-OV, HY / 2, TOP + RISE], [HX + OV, HY / 2, TOP + RISE], [HX + OV, HY + OV, eaveZ], [-OV, HY + OV, eaveZ]]));
+    for (let y = HY / 2 + 0.32; y < HY + OV; y += 0.32) roof.push(seg([-OV, y, roofZ(y)], [HX + OV, y, roofZ(y)], "rgba(40,15,10,.35)", 1));
+    for (let x = 0; x < HX + OV; x += 0.6) {                                                        // staggered shingle joints
+      for (let y = HY / 2 + 0.32, k = 0; y < HY + OV - 0.3; y += 0.32, k++) {
+        const xx = x + (k % 2 ? 0.3 : 0);
+        if (xx < HX + OV - 0.05) roof.push(seg([xx, y, roofZ(y)], [xx, y + 0.32, roofZ(y + 0.32)], "rgba(40,15,10,.22)", 1));
+      }
+    }
+    const band = (y0, y1) => poly("#5e2f26", [[HX + OV, y0, roofZ(y0)], [HX + OV, y1, roofZ(y1)], [HX + OV, y1, roofZ(y1) - 0.16], [HX + OV, y0, roofZ(y0) - 0.16]]);
+    roof.push(band(-OV, HY / 2) + band(HY / 2, HY + OV));
+    roof.push(seg([HX + OV, -OV, roofZ(-OV) - 0.17], [HX + OV, HY / 2, TOP + RISE - 0.17], "#f4efe5", 1.6));
+    roof.push(seg([HX + OV, HY / 2, TOP + RISE - 0.17], [HX + OV, HY + OV, eaveZ - 0.17], "#f4efe5", 1.6));
+    roof.push(seg([-OV, HY / 2, TOP + RISE], [HX + OV, HY / 2, TOP + RISE], "#5e2f26", 3));       // ridge cap
+    roof.push(seg([-OV, HY + OV, eaveZ], [HX + OV, HY + OV, eaveZ], "#f4efe5", 2));                 // gutter
+    out.push(g("roofs", roof.join("")));
+
+    // --- deck in front of the long wall (more floors)
+    const deck = [box(0.5, 4.6, HY, HY + 1.3, 0, 0.3, "#a87b4d", "#7f5a36", "#6d4c2e")];
+    for (let y = HY + 0.22; y < HY + 1.3; y += 0.22) deck.push(seg([0.5, y, 0.3], [4.6, y, 0.3], "rgba(70,45,20,.35)", 1));
+    out.push(g("floors", deck.join("")));
+
+    // --- porch steps up to the door
+    const steps = [];
+    for (let i = 0; i < 3; i++) {
+      const x0 = HX + i * 0.3, zt = BASE * (3 - i) / 3;
+      steps.push(box(x0, x0 + 0.3, d0 - 0.15, d1 + 0.15, 0, zt, "#ddd6c9", "#b5aea1", "#a39c90"));
+    }
+    steps.push(seg([HX + 0.9, d0 - 0.15, 0], [HX + 0.9, d0 - 0.15, 0.75], "#3b3f45", 2) + seg([HX, d0 - 0.15, BASE + 0.75], [HX + 0.9, d0 - 0.15, 0.75], "#3b3f45", 2));
+    out.push(g("stairs", steps.join("")));
+
+    // --- bush with flowers by the deck
+    out.push(g("plants",
+      circ([4.95, 6.55, 0.45], 13, "#355f2c") + circ([5.3, 6.35, 0.6], 11, "#43773a") + circ([4.7, 6.75, 0.55], 10, "#43773a") +
+      circ([5.05, 6.5, 0.85], 8, "#55904a") + circ([4.8, 6.6, 0.75], 2.4, "#e78fb3") + circ([5.25, 6.4, 0.95], 2.4, "#f2d16b") +
+      circ([5.1, 6.65, 0.55], 2.4, "#e78fb3")));
+
+    // --- front fence
+    out.push(g("fences", pickets("y", -1.6, 6.8, 8.0)));
+
+    // --- street furniture: mailbox and a street lamp with a warm glow
+    const [lx, ly] = P(7.75, 7.0, 3.05);
+    out.push(g("street",
+      seg([7.55, 3.4, 0], [7.55, 3.4, 0.8], "#3b3f45", 2.5) + box(7.4, 7.75, 3.25, 3.55, 0.8, 1.05, "#2f5f8f", "#28507a", "#214467") +
+      `<circle cx="${lx.toFixed(1)}" cy="${(ly + 4).toFixed(1)}" r="26" fill="url(#bt-glow)"/>` +
+      seg([7.75, 7.0, 0], [7.75, 7.0, 3.0], "#2b2e33", 3.5) + seg([7.75, 7.0, 0], [7.75, 7.0, 0.25], "#2b2e33", 6) +
+      `<path d="M${(lx - 7).toFixed(1)} ${(ly - 2).toFixed(1)}h14l-3 8h-8z" fill="#2b2e33"/>` +
+      `<circle cx="${lx.toFixed(1)}" cy="${(ly + 7).toFixed(1)}" r="3.4" fill="#ffe7a6"/>`));
+
+    return `<svg class="diagram house" viewBox="0 0 520 380" role="group" aria-label="House: pick a building piece">
+      <defs>
+        <linearGradient id="bt-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe9f3"/><stop offset="1" stop-color="#5f93ad"/></linearGradient>
+        <linearGradient id="bt-glass2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d7e6"/><stop offset="1" stop-color="#4f7f98"/></linearGradient>
+        <radialGradient id="bt-glow"><stop offset="0" stop-color="rgba(255,214,120,.8)"/><stop offset="1" stop-color="rgba(255,214,120,0)"/></radialGradient>
+      </defs>
+      ${out.join("\n")}
     </svg>`;
   }
 
-  /* Floor plan. rooms: {id: {label, count}} */
+  /* Rooms picker: a top-down floor plan with floors and furniture outlines. rooms: {roomId: {label, count}}.
+     compact: the sidebar version, big icons and no text. */
   function floorplan(rooms, compact = false) {
-    // short names fit the drawn rooms; full names are in the tooltip and the hint line
+    const g = partMaker("data-room", rooms);
     const SHORT = { living: "Living", bedroom: "Bedroom", kids: "Kids", bathroom: "Bath", office: "Office",
       kitchen: "Kitchen", dining: "Dining", garage: "Garage", garden: "Garden" };
-    const r = (id, x, y, w, hgt, iconSize = 30, at = null) => {
+    const FLOOR = { living: "wood", dining: "wood", office: "wood", bedroom: "carpet", kids: "carpet2",
+      kitchen: "check", bathroom: "tile", garage: "concrete" };
+    const furn = (d) => `<g class="furn">${d}</g>`;
+    const R = (x, y, w, h, rx = 3) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}"/>`;
+    const Cc = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}"/>`;
+    const FURN = {
+      bedroom: R(58, 58, 72, 96, 5) + R(64, 62, 28, 16) + R(96, 62, 28, 16) + R(140, 60, 26, 26) + R(140, 150, 40, 26),
+      kids: R(204, 56, 42, 66, 4) + R(208, 60, 34, 14) + Cc(268, 150, 9) + Cc(284, 168, 6) + R(256, 60, 34, 22),
+      bathroom: R(306, 48, 32, 74, 12) + `<ellipse cx="365" cy="168" rx="10" ry="13"/>` + R(356, 176, 18, 8) + R(346, 50, 30, 18, 6),
+      office: R(394, 52, 84, 26) + Cc(436, 94, 11) + R(470, 104, 16, 70),
+      living: R(54, 318, 112, 28, 6) + R(54, 248, 28, 98, 6) + R(98, 246, 82, 58, 4) + R(196, 252, 12, 64) + Cc(118, 214, 10),
+      dining: R(250, 250, 72, 62, 8) + R(258, 234, 14, 12) + R(300, 234, 14, 12) + R(258, 316, 14, 12) + R(300, 316, 14, 12),
+      kitchen: R(362, 200, 122, 24) + R(460, 200, 24, 120) + R(380, 292, 62, 32, 4) + R(362, 226, 26, 30),
+      garage: R(512, 226, 78, 126, 20) + R(522, 250, 58, 26, 8) + R(522, 312, 58, 20, 6),
+    };
+    const room = (id, x, y, w, h, at = null) => {
       const info = rooms[id];
       if (!info) return "";
-      const [cx, cy] = at || [x + w / 2, y + hgt / 2];
-      if (compact) {  // small sidebar version: big icon, no text (names are in the tooltip and the hint line)
-        const s = Math.min(iconSize * 2, 56);
-        return `<g class="part room" data-room="${id}" tabindex="0" role="button" aria-label="${esc(info.label)}">
-          <title>${esc(info.label)} · ${info.count.toLocaleString()} tiles</title>
-          <rect x="${x}" y="${y}" width="${w}" height="${hgt}" class="fill"/>
-          <use href="#i-${id}" x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}" class="glyph"/>
-        </g>`;
-      }
-      return `<g class="part room" data-room="${id}" tabindex="0" role="button" aria-label="${esc(info.label)}">
-        <title>${esc(info.label)} · ${info.count.toLocaleString()} tiles</title>
-        <rect x="${x}" y="${y}" width="${w}" height="${hgt}" class="fill"/>
-        <use href="#i-${id}" x="${cx - iconSize / 2}" y="${cy - iconSize / 2 - 14}" width="${iconSize}" height="${iconSize}" class="glyph"/>
-        <text x="${cx}" y="${cy + 18}" class="lbl">${esc(SHORT[id] || info.label)}</text>
-        <text x="${cx}" y="${cy + 33}" class="cnt">${info.count.toLocaleString()}</text>
-      </g>`;
+      const [cx, cy] = at || [x + w / 2, y + h / 2];
+      const r = compact ? 25 : 19, s = compact ? 30 : 24;
+      const label = compact ? "" :
+        `<text x="${cx}" y="${cy + r + 16}" class="lbl">${esc(SHORT[id] || info.label)}</text>`;
+      return g(id, `<rect x="${x}" y="${y}" width="${w}" height="${h}" class="floor" fill="url(#fp-${FLOOR[id]})"/>` +
+        (FURN[id] ? furn(FURN[id]) : "") +
+        `<rect x="${x}" y="${y}" width="${w}" height="${h}" class="hlbox"/>` +
+        `<circle cx="${cx}" cy="${cy}" r="${r}" class="badge"/>` +
+        `<use href="#i-${id}" x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}" class="glyph"/>` + label);
     };
+    const gardenInfo = rooms.garden;
+    const garden = gardenInfo ? g("garden",
+      `<rect x="4" y="4" width="632" height="412" rx="22" fill="url(#fp-grass)" class="floor"/>` +
+      `<g class="furn garden-deco">` +
+      [[124, 392], [124, 404], [140, 398]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="5" fill="#cbbf9f" stroke="none"/>`).join("") +
+      `</g>` +
+      [[22, 24, 14], [616, 26, 13], [618, 398, 15], [22, 396, 13], [590, 330, 30]].map(([x, y, r]) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="#2f5a28"/><circle cx="${x - r / 3}" cy="${y - r / 3}" r="${r * 0.55}" fill="#4f8a3f"/>`).join("") +
+      `<rect x="4" y="4" width="632" height="412" rx="22" class="hlbox"/>` +
+      `<circle cx="564" cy="110" r="${compact ? 25 : 19}" class="badge"/>` +
+      `<use href="#i-garden" x="${564 - (compact ? 15 : 12)}" y="${110 - (compact ? 15 : 12)}" width="${compact ? 30 : 24}" height="${compact ? 30 : 24}" class="glyph"/>` +
+      (compact ? "" : `<text x="564" y="${110 + 35}" class="lbl">Garden</text>`)) : "";
     return `<svg class="diagram plan" viewBox="0 0 640 420" role="group" aria-label="Floor plan: pick a room">
-      ${r("garden", 4, 4, 632, 412, 30, compact ? [564, 110] : [564, 100])}
-      <rect x="40" y="40" width="452" height="340" class="house-outline"/>
-      ${r("bedroom", 40, 40, 150, 150)}
-      ${r("kids", 190, 40, 110, 150, 26)}
-      ${r("bathroom", 300, 40, 82, 150, 26)}
-      ${r("office", 382, 40, 110, 150, 26)}
-      ${r("living", 40, 190, 180, 190)}
-      ${r("dining", 220, 190, 132, 190)}
-      ${r("kitchen", 352, 190, 140, 190)}
-      ${r("garage", 492, 190, 118, 190, 28)}
-      <path d="M190 112v24M300 100v28M382 100v28M120 190h30M280 190h30M420 190h30M220 290v34M352 290v34M492 300v40" class="door-gap"/>
+      <defs>
+        <pattern id="fp-wood" width="64" height="12" patternUnits="userSpaceOnUse"><rect width="64" height="12" fill="#8e6943"/><path d="M0 11.5h64M22 0v12M54 0v12" stroke="#6f5032" stroke-width="1"/><path d="M0 4h64" stroke="rgba(255,255,255,.06)"/></pattern>
+        <pattern id="fp-carpet" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#6f5f88"/><circle cx="2" cy="2" r=".8" fill="#7c6c96"/></pattern>
+        <pattern id="fp-carpet2" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#4d8792"/><circle cx="2" cy="2" r=".8" fill="#5b96a1"/></pattern>
+        <pattern id="fp-check" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#d9d1c0"/><rect width="11" height="11" fill="#b9af9b"/><rect x="11" y="11" width="11" height="11" fill="#b9af9b"/></pattern>
+        <pattern id="fp-tile" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#b4d0d7"/><path d="M0 13.5h14M13.5 0v14" stroke="#8fb0b8"/></pattern>
+        <pattern id="fp-concrete" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#7d8083"/><circle cx="7" cy="9" r="1.2" fill="#8b8e91"/><circle cx="27" cy="21" r="1" fill="#6f7275"/><circle cx="16" cy="33" r="1.3" fill="#8b8e91"/><path d="M0 39.5h40" stroke="#6c6f72"/></pattern>
+        <pattern id="fp-grass" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#4c7a3c"/><rect width="14" height="28" fill="#558743"/></pattern>
+      </defs>
+      ${garden}
+      ${room("bedroom", 40, 40, 150, 150)}
+      ${room("kids", 190, 40, 110, 150)}
+      ${room("bathroom", 300, 40, 82, 150)}
+      ${room("office", 382, 40, 110, 150)}
+      ${room("living", 40, 190, 180, 190)}
+      ${room("dining", 220, 190, 132, 190)}
+      ${room("kitchen", 352, 190, 140, 190)}
+      ${room("garage", 492, 190, 118, 190)}
+      <path d="M40 190H492M190 40V190M300 40V190M382 40V190M220 190V380M352 190V380" class="iwall"/>
+      <path d="M492 190H610V380H492" class="iwall garage-wall"/>
+      ${rooms.structure ? g("structure", `<rect x="40" y="40" width="452" height="340" class="owall hit"/><rect x="40" y="40" width="452" height="340" class="owall"/>` +
+        `<circle cx="40" cy="40" r="${compact ? 25 : 19}" class="badge"/>` +
+        `<use href="#i-structure" x="${40 - (compact ? 15 : 12)}" y="${40 - (compact ? 15 : 12)}" width="${compact ? 30 : 24}" height="${compact ? 30 : 24}" class="glyph"/>`)
+        : `<rect x="40" y="40" width="452" height="340" class="owall"/>`}
+      <path d="M100 190h34M232 190h34M402 190h34M190 96v34M300 120v34M382 120v34M220 300v34M352 300v34M492 256v34M130 380h34" class="dgap"/>
     </svg>`;
   }
 

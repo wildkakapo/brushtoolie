@@ -248,21 +248,55 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 /* sidebar catalog panel: small diagram + icon grid */
 .side-body { flex: 1; overflow: auto; padding: 10px 10px 24px; }
 .mini-diagram { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px 6px 4px; margin-bottom: 10px; }
-.diagram .part.on .fill { fill: rgba(200, 162, 74, .55); stroke: var(--accent-2); }
-.plan .room.on .glyph { color: #1a1a1a; }
-.igroup { margin: 12px 2px 6px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.igrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-.ibtn {
-  display: grid; justify-items: center; align-content: center; gap: 3px; min-width: 0;
-  background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px;
-  padding: 8px 4px 6px; cursor: pointer; color: var(--text);
+.igroup {
+  display: flex; align-items: center; gap: 6px;
+  margin: 14px 2px 7px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
 }
-.ibtn .ico { width: 24px; height: 24px; }
+.igroup .ico { width: 14px; height: 14px; }
+.igroup::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+.igrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.igrid.all { grid-template-columns: 1fr; margin-top: 10px; }
+.igrid.all .ibtn { grid-template-columns: auto 1fr auto; justify-items: start; padding: 6px 12px 6px 6px; gap: 10px; }
+.igrid.all .ibtn .orb { width: 30px; height: 30px; }
+.igrid.all .ibtn .ico { width: 17px; height: 17px; }
+.igrid.all .ibtn .il { font-size: 12.5px; }
+/* Sims-style catalog button: a glossy round "orb" holding the glyph, gold when picked */
+.ibtn {
+  display: grid; justify-items: center; align-content: center; gap: 4px; min-width: 0;
+  background: linear-gradient(180deg, #2f353d, #252a31); border: 1px solid #3a414a; border-radius: 12px;
+  padding: 9px 4px 7px; cursor: pointer; color: var(--text);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 1px 2px rgba(0, 0, 0, .3);
+  transition: transform .1s, border-color .12s, background .12s;
+}
+.ibtn .orb {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #a9d6f5 0%, #4b95c8 38%, #1f5d8c 75%, #173f60 100%);
+  box-shadow: inset 0 -3px 6px rgba(0, 0, 0, .35), inset 0 2px 2px rgba(255, 255, 255, .35), 0 2px 4px rgba(0, 0, 0, .45);
+  position: relative;
+}
+.ibtn .orb::before { /* specular highlight */
+  content: ""; position: absolute; left: 18%; right: 18%; top: 6%; height: 38%; border-radius: 50%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0));
+}
+.ibtn .ico { width: 22px; height: 22px; color: #fff; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .45)); position: relative; }
 .ibtn .il { font-size: 11.5px; font-weight: 600; line-height: 1.15; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ibtn .in { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.ibtn:hover { border-color: #4a5058; }
-.ibtn.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; }
-.ibtn.on .ico, .ibtn.on .in { color: #1a1a1a; }
+.ibtn:hover { border-color: #5a8db3; transform: translateY(-1px); }
+.ibtn:hover .orb { filter: brightness(1.12); }
+.ibtn.on { background: linear-gradient(180deg, #3d3523, #2c271c); border-color: var(--accent); }
+.ibtn.on .orb { background: radial-gradient(circle at 35% 28%, #fff1b8 0%, #f0c654 38%, #c18f22 75%, #7d5a12 100%); }
+.ibtn.on .il { color: var(--accent-2); }
+/* subcategory list at the bottom of the panel */
+.slist { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.sbtn {
+  display: flex; align-items: center; gap: 6px; min-width: 0; text-align: left; cursor: pointer;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px;
+  color: var(--text); font-size: 12px;
+}
+.sbtn .n { margin-left: auto; color: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.sbtn:hover { border-color: #5a8db3; }
+.sbtn.on { background: linear-gradient(180deg, #f3cf63, #c9992f); border-color: #f3cf63; color: #1a1a1a; font-weight: 600; }
+.sbtn.on .n { color: #3a2f12; }
 .crumb-home {
   display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; cursor: pointer;
   color: var(--text); font-weight: 700; padding: 2px 4px; border-radius: 6px;
@@ -311,28 +345,31 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 
 .diagram { width: 100%; height: auto; display: block; }
 .diagram-hint { margin: 6px 2px 0; color: var(--muted); font-size: 12px; min-height: 1.4em; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.diagram .part { cursor: pointer; outline: none; }
-.diagram .fill { fill: #3a4048; stroke: #6c7480; stroke-width: 2; transition: fill .12s, stroke .12s; }
-.diagram .ln { fill: none; stroke: #5c636d; stroke-width: 1.5; }
-.diagram .ln.strong { stroke: #78808b; stroke-width: 3; stroke-linecap: round; }
-.diagram .dot { fill: #c8a24a; }
-.diagram .part:hover .fill, .diagram .part:focus-visible .fill { fill: rgba(200, 162, 74, .35); stroke: var(--accent-2); }
-.diagram .part:hover .ln, .diagram .part:focus-visible .ln { stroke: var(--accent-2); }
-.house [data-type=plants] .fill { fill: #3f5a34; }
-.house [data-type=floors] .fill { fill: #34383e; }
-.house [data-type=roofs] > .fill:first-of-type { fill: #4a3a36; }
-.house [data-type=overlays] .fill { fill: #2a2622; stroke: #5a4a3a; }
+.diagram .part { cursor: pointer; outline: none; transition: filter .12s; }
+.diagram .part.hl, .diagram .part:focus-visible { filter: brightness(1.18) drop-shadow(0 0 3px rgba(255, 214, 110, .95)); }
+.diagram .part.on { filter: brightness(1.12) drop-shadow(0 0 2px #ffd66e) drop-shadow(0 0 5px rgba(255, 200, 80, .8)); }
+.house { background: radial-gradient(ellipse at 50% 30%, #3a4d5c 0%, #232b33 70%); border-radius: 8px; }
 /* floor plan */
-.plan .room .fill { fill: #2f343a; stroke: #808892; stroke-width: 3; }
-.plan [data-room=garden] .fill { fill: #2c3a28; stroke: #3e5236; stroke-width: 2; rx: 18; }
-.plan [data-room=garage] .fill { fill: #33363a; stroke-dasharray: 8 5; }
-.plan .house-outline { fill: none; stroke: #9aa2ac; stroke-width: 6; pointer-events: none; }
-.plan .door-gap { stroke: #2f343a; stroke-width: 7; pointer-events: none; }
-.plan .glyph { color: #c9c6bf; pointer-events: none; }
-.plan .lbl { fill: var(--text); font: 600 14px ui-sans-serif, -apple-system, sans-serif; text-anchor: middle; pointer-events: none; }
-.plan .cnt { fill: var(--muted); font: 11.5px ui-sans-serif, -apple-system, sans-serif; text-anchor: middle; pointer-events: none; }
-.plan .room:hover .fill, .plan .room:focus-visible .fill { fill: rgba(200, 162, 74, .3); stroke: var(--accent-2); }
-.plan .room:hover .glyph, .plan .room:focus-visible .glyph { color: var(--accent-2); }
+.plan .floor { stroke: none; }
+.plan .furn { fill: rgba(255, 255, 255, .16); stroke: rgba(0, 0, 0, .25); stroke-width: 1.5; pointer-events: none; }
+.plan .garden-deco { fill: none; stroke: none; }
+.plan .hlbox { fill: transparent; stroke: none; }
+.plan .part.hl .hlbox, .plan .part:focus-visible .hlbox { fill: rgba(255, 214, 110, .22); }
+.plan .part.on .hlbox { fill: rgba(255, 200, 80, .3); }
+.plan .part.hl, .plan .part.on { filter: none; }
+.plan .iwall { fill: none; stroke: #efe6d2; stroke-width: 5; pointer-events: none; }
+.plan .garage-wall { stroke-dasharray: 10 6; }
+.plan .owall { fill: none; stroke: #f6efe0; stroke-width: 9; pointer-events: none; }
+.plan .owall.hit { stroke: transparent; stroke-width: 22; pointer-events: stroke; }
+.plan [data-room=structure].hl .owall:not(.hit), .plan [data-room=structure].on .owall:not(.hit) { stroke: #ffd66e; }
+.plan .dgap { fill: none; stroke: #a07a4e; stroke-width: 6; pointer-events: none; }
+.plan .badge {
+  fill: rgba(22, 30, 40, .72); stroke: rgba(255, 255, 255, .55); stroke-width: 2; pointer-events: none;
+}
+.plan .glyph { color: #fff; pointer-events: none; }
+.plan .part.hl .badge { fill: #2a6a9b; stroke: #fff; }
+.plan .part.on .badge { fill: #d7a636; stroke: #fff3c4; }
+.plan .lbl { fill: #fff; font: 700 14px ui-sans-serif, -apple-system, sans-serif; text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: rgba(0, 0, 0, .7); stroke-width: 3px; }
 
 /* detail tags */
 .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 4px; }

@@ -25,13 +25,15 @@
   // Steam Workshop page of a mod (the base game has none)
   const modUrl = (mod) => (mod.id === "vanilla" ? null : `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`);
 
-  // Display order of types: Build pieces; in Rooms, walls & floors first, then furnishings by function (Sims-ish).
+  // Both views hold every tile, like the Sims 3 catalog: Build sorts it by what a piece is (structure first,
+  // then furnishings by function); Rooms sorts it by where it goes (walls & floors, furnishings, then structure).
   const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "overlays"];
   const BUY_ORDER = ["seating", "tables", "beds", "storage", "kitchen", "bathroom", "electronics", "lighting", "curtains",
     "rugs", "paintings", "decor", "signs", "fun", "medical", "crafting", "industrial", "animals"];
-  const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "street", "other"];
+  const ALL_ORDER = [...BUILD_ORDER, ...BUY_ORDER, "other"];
+  const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "doors", "windows", "stairs", "roofs", "fences", "street", "overlays", "other"];
   const VIEWS = { build: "Build", rooms: "Rooms" };
-  const orderFor = (view) => (view === "build" ? BUILD_ORDER : ROOMS_ORDER);
+  const orderFor = (view) => (view === "build" ? ALL_ORDER : ROOMS_ORDER);
   // "Police, Military & Bunker" -> "Police": short names for the icon grid (full name in the tooltip)
   const short = (label) => label.split(/ & |, /)[0].replace(/ Room$/, "");
 
@@ -59,6 +61,7 @@
 
   const main = $("#main"), sectionsEl = $("#sections");
   let observer;
+  let revealSubs = false; // scroll the sidebar down to the subcategory list after the next render
 
   async function load() {
     const res = await fetch("data/catalog.json", { cache: "no-cache" }); // revalidate: GitHub Pages caches 10 min
@@ -71,6 +74,10 @@
     TYPE_IDX = Object.fromEntries(CAT.categories.map((c, i) => [c.id, i]));
     ROOM_IDX = Object.fromEntries(CAT.rooms.map((r, i) => [r.id, i]));
     CAT.colors = CAT.colors || [];
+    // Doors, windows, roofs etc. belong to no particular room: file them under the house itself, so the Rooms
+    // view holds every tile too.
+    const STRUCT = CAT.rooms.push({ id: "structure", label: "Structure & Exterior", group: "home" }) - 1;
+    ROOM_IDX.structure = STRUCT;
     SUBS_OF = CAT.categories.map(() => []);
     CAT.subs.forEach((s, k) => SUBS_OF[s.type].push(k));
     CAT.mods.forEach((mod, m) => {
@@ -82,7 +89,7 @@
           const name = sh.name === "" ? String(t.i) : `${sh.name}_${t.i}`;
           const p = t.p || null;
           const k = t.k || 0;
-          const c = t.c || 0, r = t.r || 0, u = t.u == null ? SUBS_OF[c][SUBS_OF[c].length - 1] : t.u;
+          const c = t.c || 0, r = t.r || 1 << STRUCT, u = t.u == null ? SUBS_OF[c][SUBS_OF[c].length - 1] : t.u;
           const roomLabels = CAT.rooms.filter((_, k) => r & (1 << k)).map((x) => x.label);
           const colorLabels = CAT.colors.filter((_, j) => k & (1 << j)).map((x) => x.label);
           const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...colorLabels]
@@ -98,7 +105,6 @@
     $("#stats").textContent = `${fmt(TILES.length)} tiles · ${fmt(SHEETS.length)} sheets · ${CAT.mods.length} mods`;
   }
 
-  const isBuild = (c) => CAT.categories[c].view === "build";
   const hasRoom = (t, room) => (t.r & (1 << room)) !== 0;
   const typeRank = (c) => { const i = orderFor(state.view).indexOf(CAT.categories[c].id); return i < 0 ? 999 : i; };
 
@@ -108,7 +114,7 @@
   // drops only the color filter, which cuts across everything.
   function makeFilter(ignore) {
     const terms = state.query.toLowerCase().split(/\s+/).filter(Boolean);
-    const { view, sheet } = state;
+    const { sheet } = state;
     if (sheet != null) return (t) => t.s === sheet;
     const room = ignore === "room" ? null : state.room;
     const type = ignore === "room" || ignore === "type" ? null : state.type;
@@ -117,8 +123,6 @@
     const shown = CAT.mods.map((m) => !state.hidden.has(m.key));
     return (t) => {
       if (!shown[t.m]) return false;
-      if (view === "build" && !isBuild(t.c)) return false;
-      if (view === "rooms" && !t.r) return false;
       if (room != null && !hasRoom(t, room)) return false;
       if (type != null && t.c !== type) return false;
       if (sub != null && t.u !== sub) return false;
@@ -297,8 +301,7 @@
     c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
   }
 
-  // Sims-style sub-tabs above the tiles: what's in the picked room, then the picked type's subcategories,
-  // then color swatches.
+  // Color swatches above the tiles (rooms, types and subcategories live in the sidebar).
   function renderFacets(counts) {
     const box = $("#facets");
     if (CAT.colors.length) box.append(h("div", { class: "facet-row colors" },
@@ -309,21 +312,6 @@
         disabled: !counts.colors[j] && state.color !== j, onclick: () => selectColor(state.color === j ? null : j),
       })),
       state.color != null ? h("button", { class: "btn small ghost", onclick: () => selectColor(null) }, `${CAT.colors[state.color].label} only · clear`) : null));
-    const row = (cls, allOn, allLabel, allN, onAll, items) => h("div", { class: "facet-row " + cls },
-      h("button", { class: "facet" + (allOn ? " on" : ""), onclick: onAll }, allLabel, h("span", { class: "n" }, fmt(allN))), items);
-    if (state.view === "rooms") {
-      const types = ROOMS_ORDER.map((id) => TYPE_IDX[id]).filter((c) => c != null && counts.types[c] > 0);
-      if (types.length) box.append(row("types", state.type == null, "All", types.reduce((a, c) => a + counts.types[c], 0), () => selectType(null),
-        types.map((c) => h("button", { class: "facet" + (state.type === c ? " on" : ""), onclick: () => selectType(state.type === c ? null : c) },
-          icon(CAT.categories[c].id), short(CAT.categories[c].label), h("span", { class: "n" }, fmt(counts.types[c]))))));
-    }
-    if (state.type != null) {
-      const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0);
-      if (subs.length > 1 || state.sub != null) box.append(row("subs", state.sub == null, `All ${short(CAT.categories[state.type].label).toLowerCase()}`,
-        subs.reduce((a, u) => a + counts.subs[u], 0), () => selectSub(null),
-        subs.map((u) => h("button", { class: "facet" + (state.sub === u ? " on" : ""), onclick: () => selectSub(state.sub === u ? null : u) },
-          CAT.subs[u].label, h("span", { class: "n" }, fmt(counts.subs[u]))))));
-    }
   }
 
   // ---------- sidebar: small diagram + icon grid (like the Sims catalog panel) ----------
@@ -334,13 +322,17 @@
     host.addEventListener("keydown", (e) => {
       if ((e.key === "Enter" || e.key === " ") && e.target.closest(`[${attr}]`)) { e.preventDefault(); pick(e.target.closest(`[${attr}]`)); }
     });
+    // a part can be drawn in several pieces (paving front and back): light them all up together
+    const light = (id) => host.querySelectorAll(".part").forEach((p) => p.classList.toggle("hl", id != null && p.getAttribute(attr) === id));
     const show = (e) => {
       const el = e.target.closest(`[${attr}]`);
-      hint.textContent = el ? describe(el.getAttribute(attr)) : hint.dataset.idle;
+      const id = el ? el.getAttribute(attr) : null;
+      hint.textContent = id ? describe(id) : hint.dataset.idle;
+      light(id);
     };
     host.addEventListener("mouseover", show);
     host.addEventListener("focusin", show);
-    host.addEventListener("mouseleave", () => (hint.textContent = hint.dataset.idle));
+    host.addEventListener("mouseleave", () => { hint.textContent = hint.dataset.idle; light(null); });
   }
 
   function renderSidebar(counts) {
@@ -349,9 +341,14 @@
     const scroll = body.scrollTop;
     body.textContent = "";
     const ibtn = (on, iconId, label, n, onclick) => h("button", { class: "ibtn" + (on ? " on" : ""), title: `${label} · ${fmt(n)} tiles`, onclick },
-      icon(iconId), h("span", { class: "il" }, short(label)), h("span", { class: "in" }, fmt(n)));
+      h("span", { class: "orb" }, icon(iconId)), h("span", { class: "il" }, short(label)), h("span", { class: "in" }, fmt(n)));
     const host = h("div", { class: "diagram-host" });
     const hint = (idle, pickedLabel) => h("p", { class: "diagram-hint", "data-idle": idle }, pickedLabel || idle);
+
+    const typeGrid = (ids) => h("div", { class: "igrid" }, ids.map((c) =>
+      ibtn(state.type === c, CAT.categories[c].id, CAT.categories[c].label, counts.types[c], () => selectType(state.type === c ? null : c))));
+    const present = (order) => order.map((id) => TYPE_IDX[id]).filter((c) => c != null && counts.types[c]);
+    const sum = (ids) => ids.reduce((a, c) => a + counts.types[c], 0);
 
     if (state.view === "build") {
       const parts = {};
@@ -360,11 +357,11 @@
       const idle = "Click part of the house";
       body.append(h("div", { class: "mini-diagram" }, host, hint(idle, state.type != null ? CAT.categories[state.type].label : null)));
       wireDiagram(host, "data-type", (id) => selectType(TYPE_IDX[id] === state.type ? null : TYPE_IDX[id]), (id) => `${parts[id].label} · ${fmt(parts[id].count)}`);
-      const ids = BUILD_ORDER.map((id) => TYPE_IDX[id]).filter((c) => c != null && counts.types[c]);
-      body.append(h("div", { class: "igrid" },
-        ibtn(state.type == null, "build", "All pieces", ids.reduce((a, c) => a + counts.types[c], 0), () => selectType(null)),
-        ids.map((c) => ibtn(state.type === c, CAT.categories[c].id, CAT.categories[c].label, counts.types[c], () => selectType(state.type === c ? null : c)))));
-      if (state.type != null) host.querySelector(`[data-type="${CAT.categories[state.type].id}"]`)?.classList.add("on");
+      const build = present(BUILD_ORDER), buy = present([...BUY_ORDER, "other"]);
+      body.append(h("div", { class: "igrid all" }, ibtn(state.type == null, "build", "Everything", sum([...build, ...buy]), () => selectType(null))));
+      body.append(h("div", { class: "igroup" }, "Build"), typeGrid(build));
+      body.append(h("div", { class: "igroup" }, "Furnishings"), typeGrid(buy));
+      if (state.type != null) host.querySelectorAll(`[data-type="${CAT.categories[state.type].id}"]`).forEach((p) => p.classList.add("on"));
     } else {
       const rooms = {};
       CAT.rooms.forEach((r, k) => { if (counts.rooms[k]) rooms[r.id] = { label: r.label, count: counts.rooms[k] }; });
@@ -378,9 +375,27 @@
         body.append(h("div", { class: "igroup" }, group === "home" ? "Home" : "Community lots"));
         body.append(h("div", { class: "igrid" }, rows.map(({ r, k }) => ibtn(state.room === k, r.id, r.label, counts.rooms[k], () => selectRoom(state.room === k ? null : k)))));
       }
-      if (state.room != null) host.querySelector(`[data-room="${CAT.rooms[state.room].id}"]`)?.classList.add("on");
+      if (state.room != null) host.querySelectorAll(`[data-room="${CAT.rooms[state.room].id}"]`).forEach((p) => p.classList.add("on"));
+      // what's in the room, by function (Sims 3: pick a room, then a function along the bottom)
+      const types = present(ROOMS_ORDER);
+      if (types.length) {
+        body.append(h("div", { class: "igroup" }, state.room != null ? `In the ${short(CAT.rooms[state.room].label).toLowerCase()}` : "Everything, by function"));
+        body.append(h("div", { class: "igrid all" }, ibtn(state.type == null, "rooms", "All", sum(types), () => selectType(null))), typeGrid(types));
+      }
+    }
+    // subcategories of the picked type, at the bottom of the panel
+    if (state.type != null) {
+      const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0 || state.sub === u);
+      if (subs.length > 1 || state.sub != null) {
+        body.append(h("div", { class: "igroup" }, icon(CAT.categories[state.type].id), `${short(CAT.categories[state.type].label)} · kinds`));
+        body.append(h("div", { class: "slist" },
+          h("button", { class: "sbtn" + (state.sub == null ? " on" : ""), onclick: () => selectSub(null) }, "All", h("span", { class: "n" }, fmt(subs.reduce((a, u) => a + counts.subs[u], 0)))),
+          subs.map((u) => h("button", { class: "sbtn" + (state.sub === u ? " on" : ""), onclick: () => selectSub(state.sub === u ? null : u) },
+            CAT.subs[u].label, h("span", { class: "n" }, fmt(counts.subs[u]))))));
+      }
     }
     body.scrollTop = scroll;
+    if (revealSubs) { $(".slist", body)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); revealSubs = false; }
   }
 
   // ---------- navigation ----------
@@ -388,28 +403,21 @@
     if (state.view === v) return;
     state.view = v;
     store.set("view", v);
-    // furnishings don't exist in Build; rooms don't either
-    if (v === "build") {
-      state.room = null;
-      if (state.type != null && !isBuild(state.type)) { state.type = null; state.sub = null; }
-    }
+    if (v === "build") state.room = null; // Build has no rooms; the type picks carry over
     state.sheet = null;
     renderMain();
   }
   function selectType(c) {
     state.type = c;
+    revealSubs = c != null;
     state.sub = null;
     state.sheet = null;
-    if (c != null && !isBuild(c) && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
     renderMain();
   }
   function selectSub(u) {
     state.sub = u;
     state.sheet = null;
-    if (u != null) {
-      state.type = CAT.subs[u].type;
-      if (!isBuild(state.type) && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
-    }
+    if (u != null) state.type = CAT.subs[u].type;
     renderMain();
   }
   function selectColor(j) {
