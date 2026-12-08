@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import assemble  # noqa: E402  (kind_of: full wall faces and floors, which assemble.py handles)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOG = os.path.join(ROOT, "data", "catalog.json")
+CATALOG = os.environ.get("BT_CATALOG") or os.path.join(ROOT, "data", "catalog.json")
 ATLAS_DIR = os.path.join(ROOT, "data", "atlas")
 CW, CH, COLS = 96, 192, 8
 
@@ -150,7 +150,9 @@ def touches(ba, bb, o):
 def sheet_links(job):
     """The pieced-together things of one sheet: [{pos: [dx, dy, level]}]. job: (atlas file, [(pos, bbox, g)], {pos to
     complete})."""
-    file, cand, grow = job
+    file, cand, grow, names = job
+    # parts of one thing share its name: two tiles with different names are different things
+    other = lambda x, y: names[x] and names[y] and names[x] != names[y]
     if len(cand) < 2:
         return []
     with Image.open(os.path.join(ATLAS_DIR, file)) as im:
@@ -188,9 +190,9 @@ def sheet_links(job):
     for a, b in pairs:
         for x, y in ((a, b), (b, a)):
             for step, o in STEPS.items():
-                if not touches(box[x], box[y], o) or not along_wall(box[x], box[y], step):
+                if not touches(box[x], box[y], o) or not along_wall(box[x], box[y], step) or other(x, y):
                     continue
-                row = abs(x - y) == 1 and x // COLS == y // COLS
+                row = abs(x - y) == 1 and x // COLS == y // COLS or names[x] and names[x] == names[y]
                 f = fit(pieces[x], pieces[y], o, loose=row)
                 if not f or f[1] > (MAX_DIFF_ROW if row else MAX_DIFF):
                     continue
@@ -216,11 +218,11 @@ def sheet_links(job):
         out.append((x, y, step))
     comps = layout(out)
     if grow:
-        comps = complete(comps, grow, pieces, box)
+        comps = complete(comps, grow, pieces, box, other)
     return comps
 
 
-def complete(comps, grow, pieces, box):
+def complete(comps, grow, pieces, box, other=lambda x, y: False):
     """Find the missing pieces of a sign or object that was looked at and found incomplete (assembly_fixes.txt,
     "grow"): over and over, the best-fitting loose tile or smaller piece of the sheet goes next to it, wherever it
     meets every piece it touches there along a clean seam."""
@@ -252,6 +254,8 @@ def complete(comps, grow, pieces, box):
                                 n = occ.get((v[0] + s[0], v[1] + s[1], v[2] + s[2]))
                                 if n is None:
                                     continue
+                                if other(p, n):
+                                    bad = True
                                 near_by = touches(box[p], box[n], o)
                                 if near_by and not along_wall(box[p], box[n], s):
                                     bad = True
@@ -320,7 +324,8 @@ def main():
     for sh in sheets:
         cand = [(pos, t["b"], t.get("g")) for pos, t in enumerate(sh["tiles"]) if eligible(t, cats)]
         grow = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["grow"]}
-        jobs.append((sh["file"], cand, grow))
+        names = {pos: assemble.name_of(sh["tiles"][pos]) for pos, _, _ in cand}
+        jobs.append((sh["file"], cand, grow, names))
     with Pool() as pool:
         results = pool.map(sheet_links, jobs, chunksize=4)
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])

@@ -469,6 +469,9 @@ body.designing .main .tile { cursor: copy; }
 .grid { container-type: inline-size; }
 .tile.comp.big { --tile: min(460px, 100cqw); grid-column: 1 / -1; }
 .tile.comp.big .lbl { display: block; }
+/* ...and in an item's details: a piece of something pieced together shows the whole thing */
+.bigwhole { container-type: inline-size; margin: 8px 0 14px; }
+.bigwhole .tile.comp.big { --tile: min(384px, 100cqw); display: block; margin: 0 auto; }
 /* a stack of cards behind it says "there's more inside" */
 .tile.stack { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53; }
 .tile.stack:hover { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #7a8088, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #61666d, 0 0 0 1px #6a7078; }

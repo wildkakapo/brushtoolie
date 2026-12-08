@@ -492,8 +492,8 @@
     if (state.sheet != null) {
       const sh = SHEETS[state.sheet], mod = CAT.mods[sh.m];
       c.append(sep(), chip("walls", `Sheet ${sh.name}`, () => { state.sheet = null; renderMain(); }),
-        h("span", {}, mod.title),
-        modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗") : null);
+        h("span", {}, mod.title));
+      if (modUrl(mod)) c.append(h("a", { href: modUrl(mod), target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗"));
     }
     if (state.group != null) {
       const g = state.group, t = TILES[GROUPS.get(g)[0]], mod = CAT.mods[t.m];
@@ -695,8 +695,11 @@
     const t = TILES[idx], sh = SHEETS[t.s], mod = CAT.mods[t.m];
     const p = t.p || {};
     const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
-    const big = h("div", { class: "bigtile",
-      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");background-size:${192 * COLS}px auto;background-position:${-col * 192}px ${-row * 384}px` });
+    // a piece of something pieced together: show the whole thing (the version this piece is part of)
+    const whole = t.a && t.g ? assembledComps(GROUPS.get(t.g)).find((c) => c.parts.some((q) => q.idx === idx)) : null;
+    const big = whole ? h("div", { class: "bigwhole" }, compEl(whole, { whole: true, big: true, label: `${whole.parts.length} pieces` }))
+      : h("div", { class: "bigtile",
+        style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");background-size:${192 * COLS}px auto;background-position:${-col * 192}px ${-row * 384}px` });
     const title = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : sh.name;
     const rows = Object.entries(p).sort(([a], [b]) => a.localeCompare(b));
     const reqBtn = h("button", { class: "btn primary", onclick: () => { toggleReq(t.name); openDetail(idx, false); } },

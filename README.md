@@ -94,6 +94,10 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   room planner paints it whole.
   Rug and floor overlay pieces (which don't fill the whole square) join too, but only along edges that run on the
   square's own edge, so two rugs' borders can't chain end to end; a rug comes out as a whole rectangle.
+  A rug's squares share its name (GroupName + CustomName), so those are laid out together like a jigsaw: border
+  edges face out, cut edges meet matching cuts, every square gets used and nothing has a hole (a square none of its
+  own pieces fits may borrow another rug piece of the sheet that fits all round). In `tools/pieces.py` two tiles with
+  different names are never joined. Set `BT_CATALOG` to build into another copy of the catalog.
 - `tools/pieces.py` pieces together objects and signs cut into one sprite per square (shop signs, billboards, big
   graffiti, double doors and gates, big machines). Two tiles near each other in a sheet are neighbours when one, set
   one square over or one storey up, carries on where the other stops: their outlines meet along an unbroken straight

@@ -16,11 +16,11 @@ one group, with each tile's place in it stored as t["a"] = [dx, dy, level], read
 The W and N versions of a mural become one group. Run after group.py (extract.py does):
     .venv/bin/python -I tools/assemble.py
 """
-import json, os, collections
+import json, os, re, collections
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOG = os.path.join(ROOT, "data", "catalog.json")
+CATALOG = os.environ.get("BT_CATALOG") or os.path.join(ROOT, "data", "catalog.json")
 ATLAS_DIR = os.path.join(ROOT, "data", "atlas")
 CW, CH, COLS = 96, 192, 8
 
@@ -365,6 +365,122 @@ def complete_floor(comps, ps, prof, group, grow=frozenset()):
     return out
 
 
+def name_of(t):
+    p = t.get("p") or {}
+    return f'{p.get("GroupName", "")} {p.get("CustomName", "")}'.strip()
+
+
+def name_runs(ps, tiles):
+    """Runs of tiles in a row of the sheet (sprite numbers one after another) with the same name: a rug's parts."""
+    runs, cur = [], []
+    for p in sorted(ps, key=lambda p: tiles[p]["i"]):
+        nm = name_of(tiles[p])
+        if cur and nm and nm == name_of(tiles[cur[-1]]) and tiles[p]["i"] == tiles[cur[-1]]["i"] + 1:
+            cur.append(p)
+        else:
+            if len(cur) >= 2:
+                runs.append(cur)
+            cur = [p] if nm else []
+    if len(cur) >= 2:
+        runs.append(cur)
+    return runs
+
+
+def rug_units(ps, tiles, prof):
+    """Sets of rug squares to lay out together: every square of the sheet with the same name, or when those don't
+    make whole rugs, each run of them one after another in the sheet."""
+    by = collections.defaultdict(list)
+    for p in ps:
+        nm = name_of(tiles[p])
+        # an animal hide has a ragged outline, not a border: its cut edges can't be told from its edge that way
+        if nm and not re.search(r"\b(hide|pelt|skin|fur)\b", nm, re.I):
+            by[nm].append(p)
+    for nm, members in by.items():
+        if 2 <= len(members) <= 48 and solve_rug(members, prof, budget=20000):
+            yield members
+        else:
+            yield from (r for r in name_runs(members, tiles) if len(r) <= 48)
+
+
+def solve_rug(run, prof, extra=(), budget=60000):
+    """Lay a run of rug squares out as whole rectangles, like a jigsaw: a side that runs on the square's edge is a cut
+    and must meet another piece's cut along a matching seam, a side inside the square is the rug's border and must
+    face out. Every piece gets used and nothing is left with a hole. [{pos: (col, row)}] or None."""
+    cut = {p: {s: bool(prof[p][s]) for s in ("UL", "UR", "LL", "LR")} for p in list(run) + list(extra)}
+    extra = [p for p in extra if p not in run]
+    if not any(not cut[p]["UL"] and not cut[p]["UR"] for p in run):
+        return None  # no corner piece: not a rug with a border all round
+    best = [None, 1e18]
+    nodes = [0]
+
+    def seam(a, sa, b, sb):  # the two edges can cover a little more or less of the line: slide to the best overlap
+        x, y = prof[a][sa], prof[b][sb]
+        best_d = 1e9
+        for sh in range(-8, 9):
+            pairs = [(x[i], y[i + sh]) for i in range(len(x)) if 0 <= i + sh < len(y)]
+            if len(pairs) >= min(len(x), len(y)) - 8 and len(pairs) >= MIN_LEN:
+                d = sum(sum((u[k] - v[k]) ** 2 for k in range(3)) ** .5 for u, v in pairs) / len(pairs)
+                best_d = min(best_d, d)
+        return best_d
+
+    def place(left, rects, cur, c, r, width, last, cost, borrowed=frozenset()):
+        nodes[0] += 1
+        if nodes[0] > budget or cost >= best[1]:
+            return
+        if not cur and not left:
+            best[0], best[1] = [dict(x) for x in rects], cost
+            return
+        if not cur and not any(not cut[p]["UL"] and not cut[p]["UR"] for p in left):
+            return
+        if not cur:  # a new rug starts at its top corner
+            for p in sorted(left):
+                if not cut[p]["UL"] and not cut[p]["UR"]:
+                    place(left - {p}, rects + [{p: (0, 0)}], {(0, 0): p}, 1, 0,
+                          None if cut[p]["LR"] else 1, not cut[p]["LL"], cost, borrowed)
+                    if best[0] and nodes[0] > budget:
+                        return
+            return
+        if width is not None and c == width:  # row done
+            if last:
+                place(left, rects, {}, 0, 0, None, None, cost, borrowed)
+                return
+            c, r, last = 0, r + 1, None
+        opts = []
+        # a square none of its own pieces fits: another rug piece of the sheet that fits every neighbour there
+        spare = [q for q in extra if q not in borrowed] if len(borrowed) < 2 and (c > 0 and r > 0) else []
+        for p in list(left) + spare:
+            k = cut[p]
+            if (c > 0) != k["UL"] or (r > 0) != k["UR"]:
+                continue
+            if width is not None and (c < width - 1) != k["LR"]:
+                continue
+            if last is not None and k["LL"] == last:  # every piece of the last row has its border below
+                continue
+            d = 0
+            if c > 0:
+                x = seam(cur[(c - 1, r)], "LR", p, "UL")
+                if x > LOOSE_ABS:
+                    continue
+                d += x
+            if r > 0:
+                x = seam(cur[(c, r - 1)], "LL", p, "UR")
+                if x > LOOSE_ABS:
+                    continue
+                d += x
+            opts.append((d + (40 if p not in left else 0), p))
+        for d, p in sorted(opts):
+            w = width if width is not None else (c + 1 if not cut[p]["LR"] else None)
+            ls = last if last is not None else (not cut[p]["LL"])
+            cur2 = dict(cur); cur2[(c, r)] = p
+            rects2 = rects[:-1] + [{**rects[-1], p: (c, r)}]
+            place(left - {p}, rects2, cur2, c + 1, r, w, ls, cost + d, borrowed | ({p} - left))
+
+    place(frozenset(run), [], {}, 0, 0, None, None, 0)
+    if best[0] is None:
+        return None
+    return [x for x in best[0] if len(x) >= 2]
+
+
 def rectangle(comp):
     """The biggest filled rectangle of a laid-out piece (tile -> (col, row)), moved to 0, 0."""
     at = {v: k for k, v in comp.items()}
@@ -410,7 +526,7 @@ def main():
                     for pos in ps:
                         cell = im.crop(((pos % COLS) * CW, (pos // COLS) * CH, (pos % COLS) * CW + CW, (pos // COLS) * CH + CH))
                         prof[pos] = profiles(cell, k)
-            found, grow = {}, set()
+            found, grow, named, done = {}, set(), set(), set()
             for k, ps in by_kind.items():
                 ps = [p for p in ps if prof.get(p)]
                 if len(ps) >= 2:
@@ -419,6 +535,16 @@ def main():
                     if k == "F":
                         grow = {p for p in ps if f'{sh["name"]}_{tiles[p]["i"]}' in FIXES["grow"]}
                         found[k] = complete_floor(found[k], ps, prof, {p: tiles[p].get("g") for p in ps}, grow)
+                        # a rug's parts share a name and come one after another in the sheet: those fit together
+                        rps = [p for p in ps if cats[tiles[p]["c"]] == "rugs"]
+                        for run in rug_units(rps, tiles, prof):
+                            rugs = solve_rug(run, prof, [q for q in rps if q not in run and q not in done])
+                            taken = {p for r in rugs for p in r} if rugs else set()
+                            before = max((len(f) for f in found[k] if taken & set(f)), default=0)
+                            if rugs and max(map(len, rugs)) >= before:  # never breaks a bigger piecing up
+                                done.update(taken)
+                                found[k] = [f for f in found[k] if not taken & set(f)] + rugs
+                                named.update(id(r) for r in rugs)
             # a mural's W and N versions: about the same size, nearest in color
             def look(comp):
                 cs = [c for p in comp for side in ("L", "R", "T", "B") for c in prof[p][side]]
@@ -450,13 +576,16 @@ def main():
                     g += [(p, [c, 0, rmax - r]) for p, (c, r) in n.items()]     # N wall: screen-right is dx + 1
                 groups.append((g, "wall"))
             for f in found.get("F", []):
+                if id(f) in named:
+                    groups.append(([(p, [c, r, 0]) for p, (c, r) in f.items()], "named"))
+                    continue
                 if all(cats[tiles[p]["c"]] == "rugs" for p in f) and not grow & set(f):
                     f = rectangle(f)  # a rug is a rectangle; border pieces can also fit together in L and Z shapes
                     if len(f) < 2:
                         continue
                 groups.append(([(p, [c, r, 0]) for p, (c, r) in f.items()], "floor"))
-            groups = [(g, what) for g, what in groups
-                      if not any(f'{sh["name"]}_{tiles[p]["i"]}' in FIXES["reject"] for p, _ in g)]
+            groups = [(g, what) for g, what in groups if what == "named"
+                      or not any(f'{sh["name"]}_{tiles[p]["i"]}' in FIXES["reject"] for p, _ in g)]
             for g, what in groups:
                 for p, a in g:
                     t = tiles[p]

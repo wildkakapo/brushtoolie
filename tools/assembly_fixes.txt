@@ -1242,3 +1242,4 @@ reject rugs_animals_foal_76  # grow3
 reject signs_one-off_06_99  # grow3
 reject signs_one-off_09_96  # grow3
 reject theme_park_ghost_ride_01_Simon_MD_93  # grow3
+reject rugs_animals_horse_183  # two hides mixed

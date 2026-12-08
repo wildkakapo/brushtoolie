@@ -14,7 +14,7 @@ To change the collection, add or remove sprite names in tools/cyberpunk.txt and 
 import json, os, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOG = os.path.join(ROOT, "data", "catalog.json")
+CATALOG = os.environ.get("BT_CATALOG") or os.path.join(ROOT, "data", "catalog.json")
 PICKS = os.path.join(ROOT, "tools", "cyberpunk.txt")
 STYLE = ("cyberpunk", "Cyberpunk", "style")
 SHEETS = ("subzero_",)
