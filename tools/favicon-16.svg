@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <!-- favicon.svg redrawn for 16px (the .ico's smallest size): a filled head, so it doesn't blur into a blob -->
-  <rect width="64" height="64" rx="12" fill="#2a251c"/>
-  <path d="M10 37L8 14l13 10h22l13-10-2 23c1.5 2.5 2 5 2 7.5C56 53 46 60 32 60S8 53 8 43.5c0-2.5.5-5 2-7.5z" fill="#e0bd63"/>
-  <path d="M17 43c2.4-3.4 6.6-3.4 9 0M38 43c2.4-3.4 6.6-3.4 9 0" fill="none" stroke="#2a251c" stroke-width="6" stroke-linecap="round"/>
-  <path d="M20 13l3.5-10 21 4.5-3 9z" fill="#e0bd63"/>
-  <path d="M43.5 8.5l13.5-6.5" stroke="#e0bd63" stroke-width="6" stroke-linecap="round"/>
+  <rect width="64" height="64" fill="#e0bd63"/>
+  <path d="M10 37L8 14l13 10h22l13-10-2 23c1.5 2.5 2 5 2 7.5C56 53 46 60 32 60S8 53 8 43.5c0-2.5.5-5 2-7.5z" fill="#2a251c"/>
+  <path d="M17 43c2.4-3.4 6.6-3.4 9 0M38 43c2.4-3.4 6.6-3.4 9 0" fill="none" stroke="#e0bd63" stroke-width="6" stroke-linecap="round"/>
+  <path d="M20 13l3.5-10 21 4.5-3 9z" fill="#2a251c"/>
+  <path d="M43.5 8.5l13.5-6.5" stroke="#2a251c" stroke-width="6" stroke-linecap="round"/>
 </svg>
