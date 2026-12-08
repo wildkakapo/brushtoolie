@@ -69,11 +69,11 @@ window.Planner = (() => {
     function partsOf(idx) {
       const t = TILES[idx], p = t.p || {};
       if (!p.SpriteGridPos) return [{ idx, dx: 0, dy: 0, l: 0 }];
-      const best = new Map(); // grid pos -> nearest matching tile in the sheet (a sheet can hold colour variants)
+      const best = new Map(); // grid pos -> nearest matching tile in the sheet (a sheet can hold color variants)
       for (const j of SHEETS[t.s].tiles) {
         const q = TILES[j].p;
         if (!q || !q.SpriteGridPos || q.CustomName !== p.CustomName || q.GroupName !== p.GroupName || q.Facing !== p.Facing) continue;
-        if (t.g && TILES[j].g !== t.g) continue; // another colour of the same thing
+        if (t.g && TILES[j].g !== t.g) continue; // another color of the same thing
         const cur = best.get(q.SpriteGridPos);
         if (cur == null || Math.abs(j - idx) < Math.abs(cur - idx)) best.set(q.SpriteGridPos, j);
       }
@@ -94,7 +94,7 @@ window.Planner = (() => {
             const q = TILES[j].p;
             if (!q || q.Facing !== want || q.CustomName !== p.CustomName || q.GroupName !== p.GroupName) continue;
             if (t.g && TILES[j].g !== t.g) continue;
-            // for a big object prefer its first part, then the closest tile (keeps the colour variant)
+            // for a big object prefer its first part, then the closest tile (keeps the color variant)
             const score = Math.abs(j - idx) + (p.SpriteGridPos && q.SpriteGridPos !== "0,0" ? 1000 : 0);
             if (score < bestScore) { best = j; bestScore = score; }
           }
@@ -230,7 +230,7 @@ window.Planner = (() => {
         <button class="x pl-close" data-act="close" aria-label="Close the planner" title="Close the planner">×</button>
       </div>
       <div class="pl-stage"><canvas></canvas>
-        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> next piece · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
+        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> toggles pieces · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
       </div>
 `;
     const stage = root.querySelector(".pl-stage");

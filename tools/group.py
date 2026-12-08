@@ -4,19 +4,19 @@ Two kinds of group, stored as a group number t["g"] on each member tile in data/
 
 - Objects: the tiles of a sheet with the same in-game name (GroupName + CustomName), e.g. both halves of a
   couch in all four rotations (Facing / SpriteGridPos). Names with no facings are grouped when small. A sheet can hold
-  the same name in several colours, so a name is split into variants: walking the tiles in order, a variant
+  the same name in several colors, so a name is split into variants: walking the tiles in order, a variant
   ends when a facing/part repeats.
 - Wall patterns: the walls, corners, pillars, window frames and door frames of a sheet that share a texture.
   A wall sheet often holds several textures (vanilla puts two per atlas row), so the pieces are clustered by
-  the average colour of their visible pixels; clusters with no whole wall of their own (frames, odd pieces)
+  the average color of their visible pixels; clusters with no whole wall of their own (frames, odd pieces)
   join the nearest cluster that has one. The W and N faces are shaded differently, so a piece is first paired with
   its other face (W then N next to it in the sheet; a corner joins the pair before it) and pairs are compared
   by their average.
 
-Colours are compared in CIELAB with lightness counted at half weight: the game shades a wall's W and N faces
-differently, but a red brick and a blue brick of the same pattern must never be one item. Those colour variants
-are linked instead: groups of a mod with the same set of silhouettes (the same pattern or object, recoloured)
-share a family number t["v"], so the gallery can offer the other colours of what's open.
+Colors are compared in CIELAB with lightness counted at half weight: the game shades a wall's W and N faces
+differently, but a red brick and a blue brick of the same pattern must never be one item. Those color variants
+are linked instead: groups of a mod with the same set of silhouettes (the same pattern or object, recolored)
+share a family number t["v"], so the gallery can offer the other colors of what's open.
 
 Needs the tile bounds from bounds.py. extract.py runs it; run by hand after re-making the atlases:
     .venv/bin/python -I tools/group.py
@@ -38,11 +38,11 @@ SHAPE = (8, 16)
 # --- leftovers (no name, no wall pattern)
 MIRROR_WINDOW = 8     # look this many tiles ahead in the sheet for a piece's mirror image (its W/N twin)
 MIRROR_SHAPE = 0.8    # silhouettes must overlap this much once one is flipped
-MIRROR_COLOR = 10     # and their colours be this close (cdist)
+MIRROR_COLOR = 10     # and their colors be this close (cdist)
 # categories made of materials or of multi-piece things: pieces of the same texture anywhere in the sheet join
 # up, then neighbouring pieces that look alike run together into one item (not floors: there neighbours are
 # usually different woods / tiles, and a sheet is laid out shape by shape)
-TEXTURE = 5           # pieces whose colours are this close are the same texture cut to other shapes (cdist)
+TEXTURE = 5           # pieces whose colors are this close are the same texture cut to other shapes (cdist)
 RUN = 9               # neighbouring look-alike pieces (cdist)
 RUN_CATS = {"floors": False, "roofs": True, "overlays": True, "walls": True, "fences": True, "stairs": True,
             "street": True, "signs": True, "windows": True, "doors": True, "lighting": True, "industrial": True,
@@ -50,9 +50,9 @@ RUN_CATS = {"floors": False, "roofs": True, "overlays": True, "walls": True, "fe
 RUN_GAP = 2           # pieces at most this far apart in the sheet
 BANDS = {"signs", "lighting"}  # a sign cut into pieces keeps its height: a new height is a new sign
 MAX_PLAIN = 16      # most tiles in a group of same-named objects that have no facings
-SAME_TEXTURE = 9    # max colour distance (cdist) between the pieces of one wall pattern
-ORPHAN_JOIN = 12    # frames / odd pieces join the nearest wall pattern only when this close in colour
-SAME_NAME = 10      # same-named pieces with no facings split where colours differ more than this
+SAME_TEXTURE = 9    # max color distance (cdist) between the pieces of one wall pattern
+ORPHAN_JOIN = 12    # frames / odd pieces join the nearest wall pattern only when this close in color
+SAME_NAME = 10      # same-named pieces with no facings split where colors differ more than this
 ROUGH_DIFF = 7      # textures this much busier/plainer are different patterns
 FAMILY_MAX = 64     # a family bigger than this is a generic shape (a plain floor square), not one pattern
 
@@ -73,7 +73,7 @@ def lab(rgb):
 
 
 def cdist(a, b):
-    """Colour difference of two average colours: hue and saturation count fully, lightness at half (shading)."""
+    """Color difference of two average colors: hue and saturation count fully, lightness at half (shading)."""
     la, lb = lab(a), lab(b)
     return math.sqrt(((la[0] - lb[0]) * 0.5) ** 2 + (la[1] - lb[1]) ** 2 + (la[2] - lb[2]) ** 2)
 
@@ -83,7 +83,7 @@ def mean(cols):
 
 
 def color_split(members, col, limit):
-    """Split positions into runs of one colour: each joins the first cluster whose mean is within `limit`."""
+    """Split positions into runs of one color: each joins the first cluster whose mean is within `limit`."""
     clusters = []
     for q in members:
         if q not in col:
@@ -123,7 +123,7 @@ def tile_colors(sh, tiles, cw, ch, cols, shapes=None):
     return out
 
 
-ROUGH = {}  # (id(colour dict), pos) -> how busy the texture is: stddev of its pixels
+ROUGH = {}  # (id(color dict), pos) -> how busy the texture is: stddev of its pixels
 
 
 def rough(col, q):
@@ -131,7 +131,7 @@ def rough(col, q):
 
 
 def same_look(col, a, b, limit):
-    """Same colour (cdist under `limit`) and about as busy a texture (plain teal vs patterned teal differ)."""
+    """Same color (cdist under `limit`) and about as busy a texture (plain teal vs patterned teal differ)."""
     return cdist(col[a] if isinstance(a, int) else a[0], col[b] if isinstance(b, int) else b[0]) < limit and \
         abs((rough(col, a) if isinstance(a, int) else a[1]) - (rough(col, b) if isinstance(b, int) else b[1])) < ROUGH_DIFF
 
@@ -195,7 +195,7 @@ def group_rest(tiles, col, shapes, cat_ids):
         units.append(unit)
     ucol = lambda u: [sum(col[q][j] for q in u) / len(u) for j in range(3)]
     urough = lambda u: sum(rough(col, q) for q in u) / len(u)
-    # 2. same texture, other shape: in material categories, units of (near) identical colour anywhere in the sheet
+    # 2. same texture, other shape: in material categories, units of (near) identical color anywhere in the sheet
     merged = []
     for u in units:
         cid = cat_ids[tiles[u[0]].get("c", 0)]
@@ -368,7 +368,7 @@ def main():
                 next_g += 1
                 n_rest += 1
                 tiles_rest += len(members)
-            # --- this sheet's groups by silhouette set, for linking colour variants across the mod
+            # --- this sheet's groups by silhouette set, for linking color variants across the mod
             by_g = {}
             for q, t in enumerate(tiles):
                 if "g" in t:
@@ -376,16 +376,16 @@ def main():
             for g, qs in by_g.items():
                 named = {(tiles[q].get("p") or {}).get("CustomName") for q in qs} - {None}
                 if len(qs) < 3 and not named:
-                    continue  # a pair of plain twins: same-sized pictures are different pictures, not colours
+                    continue  # a pair of plain twins: same-sized pictures are different pictures, not colors
                 if any(q not in shapes for q in qs):
                     continue
                 key = (tuple(sorted(named)), tuple(sorted((shapes[q][0], shapes[q][1], shapes[q][2]) for q in qs)))
                 sigs.setdefault(key, []).append(qs and (sh, g, col_of(qs, col)))
-        # families: same silhouettes, different colours
+        # families: same silhouettes, different colors
         for fam in sigs.values():
             if len(fam) < 2 or len(fam) > FAMILY_MAX:
                 continue
-            # recolours only: drop groups that are the same colour as one already in (duplicates)
+            # recolors only: drop groups that are the same color as one already in (duplicates)
             keep = []
             for sh, g, c in fam:
                 if all(cdist(c, k[2]) >= TEXTURE for k in keep):
@@ -401,7 +401,7 @@ def main():
     with open(CATALOG, "w") as f:
         json.dump(cat, f, separators=(",", ":"))
     print(f"GROUPS {n_obj} objects ({tiles_obj} tiles), {n_wall} wall patterns ({tiles_wall} tiles), "
-          f"{n_rest} pairs/runs ({tiles_rest} tiles); {n_fam} colour families")
+          f"{n_rest} pairs/runs ({tiles_rest} tiles); {n_fam} color families")
 
 
 if __name__ == "__main__":

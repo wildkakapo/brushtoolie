@@ -43,7 +43,7 @@
   const BY_NAME = new Map(); // sprite name -> tile index
   const SHEETS = [];         // flat: {m, name, file, rows, tiles:[tileIdx]}
   const GROUPS = new Map();  // group number -> tile indexes: one object (all its parts and facings) or one wall pattern
-  const FAMILIES = new Map(); // family number -> group numbers: the same pattern / object in other colours
+  const FAMILIES = new Map(); // family number -> group numbers: the same pattern / object in other colors
   const FAMILY_OF = new Map(); // group number -> family number
 
   // ---------- state ----------
@@ -262,15 +262,15 @@
   }
   function colorsNote(g) {
     const f = FAMILY_OF.get(g);
-    return f ? `${FAMILIES.get(f).length} colours` : null;
+    return f ? `${FAMILIES.get(f).length} colors` : null;
   }
   // Every piece of one group: the whole thing in each facing first, then the pieces sorted by what they are.
   function groupView(g) {
     const ms = GROUPS.get(g), s = TILES[ms[0]].s, out = [];
     const sec = (title, tiles) => { if (tiles.length) out.push({ s, title, tiles, n: tiles.length }); };
-    // the same pattern / object in its other colours: each its own item, one click away
+    // the same pattern / object in its other colors: each its own item, one click away
     const fam = FAMILY_OF.get(g);
-    if (fam) sec("Colours", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
+    if (fam) sec("Colors", FAMILIES.get(fam).map((o) => ({ g: o, members: GROUPS.get(o), cur: o === g })));
     if (isWallGroup(g)) {
       const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
         : has(i, "WindowW") || has(i, "WindowN") ? 1 : has(i, "DoorWallW") || has(i, "DoorWallN") ? 2 : 3;
@@ -360,6 +360,7 @@
     const counts = facetCounts();
     renderSidebar(counts);
     if (state.sheet == null && state.group == null) renderFacets(counts);
+    keyRow();
     const { groups, total, sheets } = currentGroups();
     const items = groups.reduce((a, g) => a + (g.tiles ? g.tiles.length : 0), 0);
     renderCrumbs(total, sheets, items);
@@ -491,6 +492,19 @@
         disabled: !counts.colors[j] && state.color !== j, onclick: () => selectColor(state.color === j ? null : j),
       })),
       state.color != null ? h("button", { class: "btn small ghost", onclick: () => selectColor(null) }, `${CAT.colors[state.color].label} only · clear`) : null));
+  }
+
+  // While designing a room: the planner's brush keys, spelled out under the color row (also when an item is open).
+  function keyRow() {
+    const box = $("#facets");
+    $(".facet-row.keys", box)?.remove();
+    if (!designing()) return;
+    const k = (key) => h("kbd", {}, key);
+    box.append(h("div", { class: "facet-row keys" },
+      h("span", { class: "rowlbl" }, "Keys"),
+      h("span", { title: "Turn the brush to its other facing" }, k("R"), " rotates"),
+      h("span", { title: "Step through the item's other pieces that aren't turns of it: wall, corner, window frame, door frame…" }, k("T"), " toggles pieces"),
+      h("span", { class: "muted", title: "Shift+R / Shift+T go the other way" }, k("Shift"), " reverses")));
   }
 
   // ---------- sidebar: small diagram + icon grid (like the Sims catalog panel) ----------
@@ -834,6 +848,7 @@
     $("#openPlanner").classList.toggle("on", on);
     store.set("planner", on);
     relayoutPlaceholders();
+    keyRow();
     if (!on) return;
     if (!planner) {
       planner = Planner.create({
