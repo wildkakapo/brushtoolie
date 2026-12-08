@@ -1,0 +1,623 @@
+/* Brushtoolie — browse Project Zomboid mod tiles Sims-style (Build / Rooms) and build brushtool requests. */
+(() => {
+  "use strict";
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const h = (tag, attrs = {}, ...kids) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k === "style") el.style.cssText = v;
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : String(kid));
+    return el;
+  };
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("btl:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("btl:" + k, JSON.stringify(v)); } catch { /* private mode */ } },
+  };
+  const Art = window.CatalogArt;
+  const icon = Art.icon;
+  const fmt = (n) => n.toLocaleString();
+
+  // Display order of types: Build pieces; in Rooms, walls & floors first, then furnishings by function (Sims-ish).
+  const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "overlays"];
+  const BUY_ORDER = ["seating", "tables", "beds", "storage", "kitchen", "bathroom", "electronics", "lighting", "curtains",
+    "rugs", "paintings", "decor", "signs", "fun", "industrial", "animals"];
+  const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "street", "other"];
+  const VIEWS = { build: "Build", rooms: "Rooms" };
+  const orderFor = (view) => (view === "build" ? BUILD_ORDER : ROOMS_ORDER);
+  // "Police, Military & Bunker" -> "Police": short names for the icon grid (full name in the tooltip)
+  const short = (label) => label.split(/ & |, /)[0].replace(/ Room$/, "");
+
+  // ---------- data ----------
+  let CAT, COLS, TYPE_IDX, ROOM_IDX, SUBS_OF;
+  const TILES = [];          // flat: {name, m, s, pos, p, c, u, r, hay}
+  const BY_NAME = new Map(); // sprite name -> tile index
+  const SHEETS = [];         // flat: {m, name, file, rows, tiles:[tileIdx]}
+
+  // ---------- state ----------
+  const state = {
+    view: store.get("view", "build"), // build | rooms
+    room: null,      // room index           } a room holds types,
+    type: null,      // type (category) index } a type holds subcategories
+    sub: null,       // subcategory index     }
+    sheet: null,     // sheet index: "show whole sheet" (ignores the other filters)
+    hidden: new Set(store.get("hiddenMods", [])), // mod keys unticked in the Mods checklist
+    query: "",
+    selected: null,
+    req: store.get("req", []),
+    who: store.get("who", ""),
+  };
+  if (!VIEWS[state.view]) state.view = "build";  // e.g. the old "mods" view
+
+  const main = $("#main"), sectionsEl = $("#sections");
+  let observer;
+
+  async function load() {
+    const res = await fetch("data/catalog.json");
+    if (!res.ok) throw new Error("data/catalog.json not found — run tools/extract.py first");
+    CAT = await res.json();
+    COLS = CAT.cols;
+    if (!CAT.categories || !CAT.rooms || !CAT.subs) throw new Error("catalog has no categories — run tools/categorize.py");
+    CAT.mods.sort((a, b) => b.count - a.count); // big tile packs first
+    CAT.mods.forEach((mod) => (mod.key = `${mod.id}/${mod.modDir}`));
+    TYPE_IDX = Object.fromEntries(CAT.categories.map((c, i) => [c.id, i]));
+    ROOM_IDX = Object.fromEntries(CAT.rooms.map((r, i) => [r.id, i]));
+    SUBS_OF = CAT.categories.map(() => []);
+    CAT.subs.forEach((s, k) => SUBS_OF[s.type].push(k));
+    CAT.mods.forEach((mod, m) => {
+      mod.sheetIdx = [];
+      mod.sheets.forEach((sh) => {
+        const sIdx = SHEETS.length;
+        const entry = { m, name: sh.name, file: sh.file, rows: sh.rows, tiles: [] };
+        sh.tiles.forEach((t, pos) => {
+          const name = sh.name === "" ? String(t.i) : `${sh.name}_${t.i}`;
+          const p = t.p || null;
+          const c = t.c || 0, r = t.r || 0, u = t.u == null ? SUBS_OF[c][SUBS_OF[c].length - 1] : t.u;
+          const roomLabels = CAT.rooms.filter((_, k) => r & (1 << k)).map((x) => x.label);
+          const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels]
+            .filter(Boolean).join(" ").toLowerCase();
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, hay }) - 1;
+          entry.tiles.push(idx);
+          BY_NAME.set(name, idx);
+        });
+        SHEETS.push(entry);
+        mod.sheetIdx.push(sIdx);
+      });
+    });
+    $("#stats").textContent = `${fmt(TILES.length)} tiles · ${fmt(SHEETS.length)} sheets · ${CAT.mods.length} mods`;
+  }
+
+  const isBuild = (c) => CAT.categories[c].view === "build";
+  const hasRoom = (t, room) => (t.r & (1 << room)) !== 0;
+  const typeRank = (c) => { const i = orderFor(state.view).indexOf(CAT.categories[c].id); return i < 0 ? 999 : i; };
+
+  // ---------- filtering ----------
+  // Does tile t pass the current filters? The levels nest room > type > sub; ignore = "room" | "type" | "sub"
+  // drops that level and the ones under it (for the counts shown on that level's buttons).
+  function makeFilter(ignore) {
+    const terms = state.query.toLowerCase().split(/\s+/).filter(Boolean);
+    const { view, sheet } = state;
+    if (sheet != null) return (t) => t.s === sheet;
+    const room = ignore === "room" ? null : state.room;
+    const type = ignore === "room" || ignore === "type" ? null : state.type;
+    const sub = ignore ? null : state.sub;
+    const shown = CAT.mods.map((m) => !state.hidden.has(m.key));
+    return (t) => {
+      if (!shown[t.m]) return false;
+      if (view === "build" && !isBuild(t.c)) return false;
+      if (view === "rooms" && !t.r) return false;
+      if (room != null && !hasRoom(t, room)) return false;
+      if (type != null && t.c !== type) return false;
+      if (sub != null && t.u !== sub) return false;
+      for (const w of terms) if (!t.hay.includes(w)) return false;
+      return true;
+    };
+  }
+
+  // Counts per room / type / subcategory (for the sidebar grid and the chip rows).
+  function facetCounts() {
+    const fr = makeFilter("room"), ft = makeFilter("type"), fu = makeFilter("sub");
+    const types = new Array(CAT.categories.length).fill(0);
+    const rooms = new Array(CAT.rooms.length).fill(0);
+    const subs = new Array(CAT.subs.length).fill(0);
+    for (const t of TILES) {
+      if (ft(t)) types[t.c]++;
+      if (fu(t)) subs[t.u]++;
+      if (fr(t)) for (let k = 0; k < rooms.length; k++) if (t.r & (1 << k)) rooms[k]++;
+    }
+    return { types, rooms, subs };
+  }
+
+  // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub),
+  // otherwise just sheet by sheet.
+  function currentGroups() {
+    const pass = makeFilter();
+    const headBy = state.sheet != null ? null : state.type == null ? "type" : state.sub == null ? "sub" : null;
+    const buckets = new Map(); // key -> {s, hk, tiles}
+    let total = 0;
+    const sheetIdxs = state.sheet == null ? SHEETS.map((_, i) => i) : [state.sheet];
+    for (const s of sheetIdxs) {
+      for (const i of SHEETS[s].tiles) {
+        const t = TILES[i];
+        if (!pass(t)) continue;
+        const hk = headBy === "type" ? t.c : headBy === "sub" ? t.u : null;
+        const key = `${hk}:${s}`;
+        let b = buckets.get(key);
+        if (!b) buckets.set(key, (b = { s, hk, tiles: [] }));
+        b.tiles.push(i);
+        total++;
+      }
+    }
+    let groups = [...buckets.values()];
+    if (headBy) {
+      const rank = headBy === "type" ? typeRank : (u) => u;
+      groups.sort((a, b) => rank(a.hk) - rank(b.hk)); // stable: keeps mod/sheet order within a heading
+      const per = {};
+      for (const g of groups) per[g.hk] = (per[g.hk] || 0) + g.tiles.length;
+      const out = [];
+      let last = null;
+      for (const g of groups) {
+        if (g.hk !== last) { out.push({ heading: g.hk, kind: headBy, count: per[g.hk] }); last = g.hk; }
+        out.push(g);
+      }
+      groups = out;
+    }
+    return { groups, total, sheets: buckets.size };
+  }
+
+  // ---------- tile element ----------
+  function tileEl(idx, opts = {}) {
+    const t = TILES[idx];
+    const sh = SHEETS[t.s];
+    const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
+    const label = t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "";
+    return h("button", {
+      class: "tile" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : ""),
+      "data-i": idx,
+      title: label ? `${t.name}\n${label}` : t.name,
+      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");--c:${col};--r:${row}`,
+    }, opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
+  }
+
+  // ---------- main ----------
+  function renderMain() {
+    if (observer) observer.disconnect();
+    sectionsEl.textContent = "";
+    $("#facets").textContent = "";
+    const counts = facetCounts();
+    renderSidebar(counts);
+    if (state.sheet == null) renderFacets(counts);
+    const { groups, total, sheets } = currentGroups();
+    renderCrumbs(total, sheets);
+    $("#empty").hidden = total > 0;
+    $("#empty").textContent = state.hidden.size >= CAT.mods.length ? "Every mod is unticked in the Mods list." : "No tiles match that search.";
+
+    observer = new IntersectionObserver((entries) => {
+      for (const e of entries) e.isIntersecting ? fillSection(e.target) : emptySection(e.target);
+    }, { root: main, rootMargin: "1200px 0px" });
+
+    const frag = document.createDocumentFragment();
+    for (const g of groups) {
+      if (g.heading != null) {
+        const isSub = g.kind === "sub";
+        const c = CAT.categories[isSub ? CAT.subs[g.heading].type : g.heading];
+        frag.append(h("h2", { class: "type-head" + (isSub ? " sub" : "") }, icon(c.id), isSub ? CAT.subs[g.heading].label : c.label,
+          h("span", { class: "n" }, `${fmt(g.count)} tiles`),
+          h("button", { class: "btn small ghost", onclick: () => (isSub ? selectSub(g.heading) : selectType(g.heading)) }, "Only these")));
+        continue;
+      }
+      const sh = SHEETS[g.s];
+      const sec = h("section", { class: "section", "data-sheet": g.s },
+        h("div", { class: "section-head" },
+          h("h3", {}, sh.name || "(unnamed)"),
+          h("span", { class: "meta" }, `${g.tiles.length} tile${g.tiles.length === 1 ? "" : "s"} · ${CAT.mods[sh.m].title}`)),
+        h("div", { class: "grid", style: `height:${estimateHeight(g.tiles.length)}px` }));
+      sec._tiles = g.tiles;
+      frag.append(sec);
+    }
+    sectionsEl.append(frag);
+    for (const sec of sectionsEl.querySelectorAll("section")) observer.observe(sec);
+    main.scrollTop = 0;
+  }
+
+  function tileSize() { return parseInt(getComputedStyle(document.body).getPropertyValue("--tile")) || 80; }
+  function estimateHeight(n) {
+    const size = tileSize(), gap = 6;
+    const cols = Math.max(1, Math.floor(((sectionsEl.clientWidth || 800) + gap) / (size + gap)));
+    return Math.ceil(n / cols) * (size * 2 + gap) - gap;
+  }
+  function fillSection(sec) {
+    if (sec._filled) return;
+    const grid = sec.querySelector(".grid");
+    const frag = document.createDocumentFragment();
+    for (const i of sec._tiles) frag.append(tileEl(i));
+    grid.textContent = "";
+    grid.append(frag);
+    grid.style.height = "";
+    sec._filled = true;
+  }
+  function emptySection(sec) {
+    if (!sec._filled) return;
+    const grid = sec.querySelector(".grid");
+    grid.style.height = grid.offsetHeight + "px";
+    grid.textContent = "";
+    sec._filled = false;
+  }
+  function relayoutPlaceholders() {
+    for (const sec of sectionsEl.querySelectorAll("section")) {
+      if (!sec._filled) sec.querySelector(".grid").style.height = estimateHeight(sec._tiles.length) + "px";
+    }
+  }
+
+  // ---------- crumbs + chip rows ----------
+  function renderCrumbs(total, nSheets) {
+    const c = $("#crumbs");
+    c.textContent = "";
+    c.append(h("button", { class: "crumb-home", onclick: goHome, title: "Clear the picks" }, icon(state.view), VIEWS[state.view]));
+    const chip = (iconId, label, onclear) => h("span", { class: "chip" }, iconId ? icon(iconId) : null, label,
+      h("button", { class: "chipx", "aria-label": "Clear " + label, onclick: onclear }, "×"));
+    const sep = () => h("span", { class: "sep" }, "›");
+    if (state.room != null) c.append(sep(), chip(CAT.rooms[state.room].id, CAT.rooms[state.room].label, () => selectRoom(null)));
+    if (state.type != null) c.append(sep(), chip(CAT.categories[state.type].id, CAT.categories[state.type].label, () => selectType(null)));
+    if (state.sub != null) c.append(sep(), chip(null, CAT.subs[state.sub].label, () => selectSub(null)));
+    if (state.sheet != null) {
+      const sh = SHEETS[state.sheet], mod = CAT.mods[sh.m];
+      c.append(sep(), chip("walls", `Sheet ${sh.name}`, () => { state.sheet = null; renderMain(); }),
+        h("span", {}, mod.title),
+        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗"));
+    }
+    c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
+  }
+
+  // Sims-style sub-tabs above the tiles: what's in the picked room, then the picked type's subcategories.
+  function renderFacets(counts) {
+    const box = $("#facets");
+    const row = (cls, allOn, allLabel, allN, onAll, items) => h("div", { class: "facet-row " + cls },
+      h("button", { class: "facet" + (allOn ? " on" : ""), onclick: onAll }, allLabel, h("span", { class: "n" }, fmt(allN))), items);
+    if (state.view === "rooms") {
+      const types = ROOMS_ORDER.map((id) => TYPE_IDX[id]).filter((c) => c != null && counts.types[c] > 0);
+      if (types.length) box.append(row("types", state.type == null, "All", types.reduce((a, c) => a + counts.types[c], 0), () => selectType(null),
+        types.map((c) => h("button", { class: "facet" + (state.type === c ? " on" : ""), onclick: () => selectType(state.type === c ? null : c) },
+          icon(CAT.categories[c].id), short(CAT.categories[c].label), h("span", { class: "n" }, fmt(counts.types[c]))))));
+    }
+    if (state.type != null) {
+      const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0);
+      if (subs.length > 1 || state.sub != null) box.append(row("subs", state.sub == null, `All ${short(CAT.categories[state.type].label).toLowerCase()}`,
+        subs.reduce((a, u) => a + counts.subs[u], 0), () => selectSub(null),
+        subs.map((u) => h("button", { class: "facet" + (state.sub === u ? " on" : ""), onclick: () => selectSub(state.sub === u ? null : u) },
+          CAT.subs[u].label, h("span", { class: "n" }, fmt(counts.subs[u]))))));
+    }
+  }
+
+  // ---------- sidebar: small diagram + icon grid (like the Sims catalog panel) ----------
+  function wireDiagram(host, attr, onpick, describe) {
+    const hint = $(".diagram-hint", host.parentNode);
+    const pick = (el) => el && onpick(el.getAttribute(attr));
+    host.addEventListener("click", (e) => pick(e.target.closest(`[${attr}]`)));
+    host.addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && e.target.closest(`[${attr}]`)) { e.preventDefault(); pick(e.target.closest(`[${attr}]`)); }
+    });
+    const show = (e) => {
+      const el = e.target.closest(`[${attr}]`);
+      hint.textContent = el ? describe(el.getAttribute(attr)) : hint.dataset.idle;
+    };
+    host.addEventListener("mouseover", show);
+    host.addEventListener("focusin", show);
+    host.addEventListener("mouseleave", () => (hint.textContent = hint.dataset.idle));
+  }
+
+  function renderSidebar(counts) {
+    document.querySelectorAll(".tab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === state.view)));
+    const body = $("#sideBody");
+    const scroll = body.scrollTop;
+    body.textContent = "";
+    const ibtn = (on, iconId, label, n, onclick) => h("button", { class: "ibtn" + (on ? " on" : ""), title: `${label} · ${fmt(n)} tiles`, onclick },
+      icon(iconId), h("span", { class: "il" }, short(label)), h("span", { class: "in" }, fmt(n)));
+    const host = h("div", { class: "diagram-host" });
+    const hint = (idle, pickedLabel) => h("p", { class: "diagram-hint", "data-idle": idle }, pickedLabel || idle);
+
+    if (state.view === "build") {
+      const parts = {};
+      for (const id of BUILD_ORDER) { const c = TYPE_IDX[id]; if (c != null && counts.types[c]) parts[id] = { label: CAT.categories[c].label, count: counts.types[c] }; }
+      host.innerHTML = Art.house(parts);
+      const idle = "Click part of the house";
+      body.append(h("div", { class: "mini-diagram" }, host, hint(idle, state.type != null ? CAT.categories[state.type].label : null)));
+      wireDiagram(host, "data-type", (id) => selectType(TYPE_IDX[id] === state.type ? null : TYPE_IDX[id]), (id) => `${parts[id].label} · ${fmt(parts[id].count)}`);
+      const ids = BUILD_ORDER.map((id) => TYPE_IDX[id]).filter((c) => c != null && counts.types[c]);
+      body.append(h("div", { class: "igrid" },
+        ibtn(state.type == null, "build", "All pieces", ids.reduce((a, c) => a + counts.types[c], 0), () => selectType(null)),
+        ids.map((c) => ibtn(state.type === c, CAT.categories[c].id, CAT.categories[c].label, counts.types[c], () => selectType(state.type === c ? null : c)))));
+      if (state.type != null) host.querySelector(`[data-type="${CAT.categories[state.type].id}"]`)?.classList.add("on");
+    } else {
+      const rooms = {};
+      CAT.rooms.forEach((r, k) => { if (counts.rooms[k]) rooms[r.id] = { label: r.label, count: counts.rooms[k] }; });
+      host.innerHTML = Art.floorplan(rooms, true);
+      const idle = "Click a room";
+      body.append(h("div", { class: "mini-diagram" }, host, hint(idle, state.room != null ? CAT.rooms[state.room].label : null)));
+      wireDiagram(host, "data-room", (id) => selectRoom(ROOM_IDX[id] === state.room ? null : ROOM_IDX[id]), (id) => `${rooms[id].label} · ${fmt(rooms[id].count)}`);
+      for (const group of ["home", "lot"]) {
+        const rows = CAT.rooms.map((r, k) => ({ r, k })).filter(({ r, k }) => r.group === group && counts.rooms[k]);
+        if (!rows.length) continue;
+        body.append(h("div", { class: "igroup" }, group === "home" ? "Home" : "Community lots"));
+        body.append(h("div", { class: "igrid" }, rows.map(({ r, k }) => ibtn(state.room === k, r.id, r.label, counts.rooms[k], () => selectRoom(state.room === k ? null : k)))));
+      }
+      if (state.room != null) host.querySelector(`[data-room="${CAT.rooms[state.room].id}"]`)?.classList.add("on");
+    }
+    body.scrollTop = scroll;
+  }
+
+  // ---------- navigation ----------
+  function setView(v) {
+    if (state.view === v) return;
+    state.view = v;
+    store.set("view", v);
+    // furnishings don't exist in Build; rooms don't either
+    if (v === "build") {
+      state.room = null;
+      if (state.type != null && !isBuild(state.type)) { state.type = null; state.sub = null; }
+    }
+    state.sheet = null;
+    renderMain();
+  }
+  function selectType(c) {
+    state.type = c;
+    state.sub = null;
+    state.sheet = null;
+    if (c != null && !isBuild(c) && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
+    renderMain();
+  }
+  function selectSub(u) {
+    state.sub = u;
+    state.sheet = null;
+    if (u != null) {
+      state.type = CAT.subs[u].type;
+      if (!isBuild(state.type) && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
+    }
+    renderMain();
+  }
+  function selectRoom(k) {
+    state.room = k;
+    state.sheet = null;
+    if (k != null && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
+    renderMain();
+  }
+  function goHome() {
+    Object.assign(state, { type: null, sub: null, room: null, sheet: null, query: "" });
+    $("#q").value = "";
+    renderMain();
+  }
+
+  // Show every tile of one sheet (whatever the other filters or the Mods checklist say).
+  function showSheet(s) {
+    state.sheet = s;
+    renderMain();
+  }
+
+  // ---------- mods checklist ----------
+  function renderModPicker() {
+    const shown = CAT.mods.length - state.hidden.size;
+    $("#modsCount").textContent = shown === CAT.mods.length ? "all" : `${shown}/${CAT.mods.length}`;
+    $("#openMods").classList.toggle("filtered", shown !== CAT.mods.length);
+    const ul = $("#modChecks");
+    ul.textContent = "";
+    for (const mod of CAT.mods) {
+      const id = "mod-" + mod.key.replace(/[^\w-]/g, "_");
+      ul.append(h("li", {},
+        h("input", { type: "checkbox", id, checked: !state.hidden.has(mod.key), onchange: (e) => setModShown(mod.key, e.target.checked) }),
+        h("label", { for: id }, h("span", { class: "nm" }, mod.title), h("span", { class: "n" }, fmt(mod.count))),
+        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener", title: "Workshop page" }, "↗")));
+    }
+  }
+  function saveHidden() { store.set("hiddenMods", [...state.hidden]); renderModPicker(); renderMain(); }
+  function setModShown(key, on) { on ? state.hidden.delete(key) : state.hidden.add(key); saveHidden(); }
+
+  // ---------- detail ----------
+  function openDetail(idx, push = true) {
+    const prev = state.selected;
+    state.selected = idx;
+    document.querySelectorAll(".tile.sel").forEach((el) => el.classList.remove("sel"));
+    document.querySelectorAll(`.tile[data-i="${idx}"]`).forEach((el) => el.classList.add("sel"));
+    const t = TILES[idx], sh = SHEETS[t.s], mod = CAT.mods[t.m];
+    const p = t.p || {};
+    const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
+    const big = h("div", { class: "bigtile",
+      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");background-size:${192 * COLS}px auto;background-position:${-col * 192}px ${-row * 384}px` });
+    const title = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : sh.name;
+    const rows = Object.entries(p).sort(([a], [b]) => a.localeCompare(b));
+    const reqBtn = h("button", { class: "btn primary", onclick: () => { toggleReq(t.name); openDetail(idx, false); } },
+      inReq(t.name) ? "✓ In request list" : "+ Add to request");
+
+    let related = [];
+    if (p.CustomName) related = sh.tiles.filter((i) => i !== idx && TILES[i].p && TILES[i].p.CustomName === p.CustomName && TILES[i].p.GroupName === p.GroupName);
+    let relTitle = "Same object (other facings / parts)";
+    if (!related.length) {
+      const k = sh.tiles.indexOf(idx);
+      related = sh.tiles.slice(Math.max(0, k - 8), k + 9).filter((i) => i !== idx);
+      relTitle = "Nearby in this sheet";
+    }
+    const cat = CAT.categories[t.c];
+    const tags = [h("button", { class: "tag", onclick: () => { state.room = null; state.query = ""; $("#q").value = ""; selectType(t.c); } }, icon(cat.id), cat.label),
+      h("button", { class: "tag", onclick: () => { state.room = null; state.query = ""; $("#q").value = ""; selectSub(t.u); } }, CAT.subs[t.u].label)];
+    CAT.rooms.forEach((r, k) => {
+      if (hasRoom(t, k)) tags.push(h("button", { class: "tag", onclick: () => { state.type = null; state.sub = null; state.query = ""; $("#q").value = ""; selectRoom(k); } }, icon(r.id), r.label));
+    });
+
+    $("#detailBody").replaceChildren(
+      big,
+      h("div", { class: "spritename" }, h("span", {}, t.name),
+        h("button", { class: "btn small", onclick: () => copy(t.name, "Copied tile name") }, "Copy")),
+      h("h2", { class: "dtitle" }, title),
+      h("p", { class: "dsub" }, "From ",
+        h("a", { href: `https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.id}`, target: "_blank", rel: "noopener" }, mod.title),
+        ` · sheet ${sh.name}`),
+      h("div", { class: "tags" }, tags),
+      h("div", { class: "actions" }, reqBtn,
+        h("button", { class: "btn", onclick: () => showSheet(t.s) }, "Show whole sheet")),
+      rows.length ? h("table", { class: "props" }, h("tbody", {}, rows.map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", {}, v || "✓"))))) :
+        h("p", { class: "muted", style: "font-size:12px" }, "No tile properties defined for this sprite."),
+      related.length ? h("div", { class: "related" }, h("h4", {}, relTitle),
+        h("div", { class: "grid" }, related.slice(0, 40).map((i) => tileEl(i, { noLabel: true })))) : null,
+    );
+    $("#detail").hidden = false;
+    if (push) history.replaceState(null, "", "#t=" + encodeURIComponent(t.name));
+    if (prev !== idx) $("#detail").scrollTop = 0;
+  }
+
+  function closeDetail() {
+    $("#detail").hidden = true;
+    state.selected = null;
+    document.querySelectorAll(".tile.sel").forEach((el) => el.classList.remove("sel"));
+    history.replaceState(null, "", location.pathname);
+  }
+
+  // ---------- request list ----------
+  function inReq(name) { return state.req.some((r) => r.name === name); }
+  function saveReq() {
+    store.set("req", state.req);
+    $("#reqCount").textContent = state.req.length;
+  }
+  function toggleReq(name) {
+    if (inReq(name)) state.req = state.req.filter((r) => r.name !== name);
+    else state.req.push({ name, note: "" });
+    saveReq();
+    const idx = BY_NAME.get(name);
+    document.querySelectorAll(`.tile[data-i="${idx}"]`).forEach((el) => el.classList.toggle("inreq", inReq(name)));
+    toast(inReq(name) ? `Added ${name}` : `Removed ${name}`);
+  }
+  function describe(name) {
+    const idx = BY_NAME.get(name);
+    if (idx == null) return { label: "", mod: "" };
+    const t = TILES[idx], p = t.p || {};
+    return { label: [p.GroupName, p.CustomName].filter(Boolean).join(" "), mod: CAT.mods[t.m].title };
+  }
+  function renderReq() {
+    const ul = $("#reqItems");
+    ul.textContent = "";
+    if (!state.req.length) {
+      ul.append(h("li", { class: "reqempty" }, "Nothing here yet. Click a tile, then “Add to request”."));
+      return;
+    }
+    state.req.forEach((r, k) => {
+      const idx = BY_NAME.get(r.name);
+      const d = describe(r.name);
+      ul.append(h("li", { class: "reqitem" },
+        idx != null ? tileEl(idx, { noLabel: true }) : h("div"),
+        h("div", {},
+          h("div", { class: "nm" }, r.name),
+          h("div", { class: "sub" }, [d.label, d.mod].filter(Boolean).join(" · ")),
+          h("input", { type: "text", value: r.note, placeholder: "Note: how many, where it goes…",
+            oninput: (e) => { state.req[k].note = e.target.value; store.set("req", state.req); } })),
+        h("button", { class: "btn small ghost danger", title: "Remove", onclick: () => { toggleReq(r.name); renderReq(); } }, "Remove")));
+    });
+  }
+  function requestText() {
+    const lines = [];
+    const who = $("#reqWho").value.trim();
+    lines.push(`**Brushtool request${who ? ` — ${who}` : ""}** (${state.req.length} tile${state.req.length === 1 ? "" : "s"})`);
+    state.req.forEach((r, k) => {
+      const d = describe(r.name);
+      const bits = [d.label, d.mod].filter(Boolean).join(", ");
+      lines.push(`${k + 1}. \`${r.name}\`${bits ? ` — ${bits}` : ""}${r.note ? ` — ${r.note}` : ""}`);
+    });
+    return lines.join("\n");
+  }
+
+  // ---------- misc ----------
+  let toastTimer;
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => (t.hidden = true), 1600);
+  }
+  async function copy(text, msg) {
+    try { await navigator.clipboard.writeText(text); }
+    catch {
+      const ta = h("textarea", { style: "position:fixed;opacity:0" }, text);
+      document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove();
+    }
+    toast(msg || "Copied");
+  }
+  function setBg(bg) {
+    document.body.dataset.bg = bg;
+    document.querySelectorAll(".sw").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.bg === bg)));
+    store.set("bg", bg);
+  }
+  function setSize(px) {
+    document.body.style.setProperty("--tile", px + "px");
+    store.set("size", px);
+  }
+
+  function wire() {
+    let qt;
+    $("#q").addEventListener("input", (e) => {
+      clearTimeout(qt);
+      qt = setTimeout(() => { state.query = e.target.value.trim(); renderMain(); }, 200);
+    });
+    document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => setView(b.dataset.tab)));
+    $("#size").addEventListener("input", (e) => { setSize(+e.target.value); relayoutPlaceholders(); });
+    $("#names").addEventListener("change", (e) => { document.body.classList.toggle("show-names", e.target.checked); store.set("names", e.target.checked); });
+    document.querySelectorAll(".sw").forEach((b) => b.addEventListener("click", () => setBg(b.dataset.bg)));
+
+    document.addEventListener("click", (e) => {
+      const tile = e.target.closest(".tile[data-i]");
+      if (tile && !tile.closest(".reqitem")) openDetail(+tile.dataset.i);
+    });
+    $("#closeDetail").addEventListener("click", closeDetail);
+
+    const pop = $("#modsPop");
+    $("#openMods").addEventListener("click", (e) => { e.stopPropagation(); pop.hidden = !pop.hidden; });
+    document.addEventListener("click", (e) => { if (!pop.hidden && !e.target.closest("#modsPop, #openMods")) pop.hidden = true; });
+    $("#modsAll").addEventListener("click", () => { state.hidden.clear(); saveHidden(); });
+    $("#modsNone").addEventListener("click", () => { CAT.mods.forEach((m) => state.hidden.add(m.key)); saveHidden(); });
+
+    $("#openReq").addEventListener("click", () => { renderReq(); $("#reqPanel").hidden = false; });
+    $("#closeReq").addEventListener("click", () => ($("#reqPanel").hidden = true));
+    $("#reqPanel").addEventListener("click", (e) => { if (e.target.id === "reqPanel") $("#reqPanel").hidden = true; });
+    $("#reqWho").value = state.who;
+    $("#reqWho").addEventListener("input", (e) => store.set("who", e.target.value));
+    $("#copyReq").addEventListener("click", () => state.req.length ? copy(requestText(), "Request copied — paste it to an admin") : toast("Request list is empty"));
+    $("#copyNames").addEventListener("click", () => state.req.length ? copy(state.req.map((r) => r.name).join("\n"), "Tile names copied") : toast("Request list is empty"));
+    $("#clearReq").addEventListener("click", () => {
+      if (!state.req.length || !confirm("Remove all tiles from the request list?")) return;
+      state.req = []; saveReq(); renderReq();
+      document.querySelectorAll(".tile.inreq").forEach((el) => el.classList.remove("inreq"));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("#q").focus(); }
+      if (e.key === "Escape") {
+        if (!$("#modsPop").hidden) $("#modsPop").hidden = true;
+        else if (!$("#reqPanel").hidden) $("#reqPanel").hidden = true;
+        else if (!$("#detail").hidden) closeDetail();
+      }
+    });
+    let rt;
+    window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(relayoutPlaceholders, 150); });
+  }
+
+  async function start() {
+    document.body.insertAdjacentHTML("afterbegin", Art.sprite());
+    setBg(store.get("bg", "dark"));
+    const size = store.get("size", 80);
+    setSize(size); $("#size").value = size;
+    const names = store.get("names", false);
+    $("#names").checked = names; document.body.classList.toggle("show-names", names);
+    saveReq();
+    wire();
+    try { await load(); }
+    catch (err) { $("#stats").textContent = String(err.message || err); return; }
+    renderModPicker();
+    const m = location.hash.match(/^#t=(.+)$/);
+    const idx = m ? BY_NAME.get(decodeURIComponent(m[1])) : null;
+    if (idx != null) { state.sheet = TILES[idx].s; openDetail(idx, false); }
+    renderMain();
+  }
+  start();
+})();

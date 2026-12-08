@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brushtoolie</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Brushtoolie</h1>
+        <p id="stats" class="muted">Loading tiles…</p>
+      </div>
+    </div>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search tiles: name, sheet, “couch”, “fridge”, “sign”…  ( / )" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="controls">
+      <label class="ctl" title="Tile size">
+        <span>Size</span>
+        <input id="size" type="range" min="48" max="160" step="8" value="80">
+      </label>
+      <div class="bgpick" role="group" aria-label="Tile background">
+        <button data-bg="dark" class="sw sw-dark" title="Dark background"></button>
+        <button data-bg="grass" class="sw sw-grass" title="Grass background"></button>
+        <button data-bg="light" class="sw sw-light" title="Light background"></button>
+        <button data-bg="check" class="sw sw-check" title="Checkerboard"></button>
+      </div>
+      <label class="ctl chk"><input id="names" type="checkbox"> Names</label>
+      <div class="modsbox">
+        <button id="openMods" class="btn" aria-haspopup="true" title="Choose which mods' tiles to show">Mods <span id="modsCount" class="pill">all</span></button>
+        <div id="modsPop" class="pop" hidden>
+          <div class="pop-head">
+            <b>Show tiles from</b>
+            <span class="spacer"></span>
+            <button id="modsAll" class="btn small">All</button>
+            <button id="modsNone" class="btn small">None</button>
+          </div>
+          <ul id="modChecks" class="modchecks"></ul>
+        </div>
+      </div>
+      <button id="openReq" class="btn primary">Request list <span id="reqCount" class="pill">0</span></button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" data-tab="build">Build</button>
+          <button class="tab" role="tab" data-tab="rooms">Rooms</button>
+        </div>
+      </div>
+      <div id="sideBody" class="side-body"></div>
+    </nav>
+
+    <main id="main" class="main">
+      <div class="sticky">
+        <div id="crumbs" class="crumbs"></div>
+        <div id="facets" class="facets"></div>
+      </div>
+      <div id="sections"></div>
+      <div id="empty" class="empty" hidden>No tiles match that search.</div>
+    </main>
+
+    <aside id="detail" class="detail" hidden>
+      <button class="x" id="closeDetail" aria-label="Close">×</button>
+      <div id="detailBody"></div>
+    </aside>
+  </div>
+
+  <div id="reqPanel" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>Brushtool request</h2>
+        <button class="x" id="closeReq" aria-label="Close">×</button>
+      </div>
+      <p class="muted">Tiles you've picked to ask an admin for. Add a note per tile (where it goes, how many). Saved in this browser.</p>
+      <label class="field">Your in-game name / safehouse (optional)
+        <input id="reqWho" type="text" placeholder="e.g. Bob — safehouse at Rosewood fire station">
+      </label>
+      <ul id="reqItems" class="reqitems"></ul>
+      <div class="modal-foot">
+        <button id="clearReq" class="btn ghost danger">Clear all</button>
+        <span class="spacer"></span>
+        <button id="copyNames" class="btn">Copy tile names</button>
+        <button id="copyReq" class="btn primary">Copy request message</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="catalog-art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

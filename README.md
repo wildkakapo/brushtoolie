@@ -1,0 +1,57 @@
+# Brushtoolie
+
+A local tile gallery for the Project Zomboid (Build 42) mods in the server's Workshop collection
+([3476386799](https://steamcommunity.com/sharedfiles/filedetails/?id=3476386799)). Browse and search every
+modded tile, then build a list of tiles to ask an admin to place with the brush tool.
+
+## Use it
+
+```sh
+./start.sh
+```
+
+Opens http://127.0.0.1:8642.
+
+The left sidebar is the catalog panel, like the Sims' build/buy panel: a small house or floor plan to click, and a grid of icons under it. The tiles fill the rest of the screen.
+
+- **Build tab** (like The Sims' Build mode): pick a piece type from the house or the icons: walls, floors, doors, windows, roofs, stairs, fences, plants, street, grime.
+- **Rooms tab** (like Buy mode by room): pick a room from the floor plan or the icons. Home rooms are living, bedroom, kids, kitchen, dining, bathroom, office, garage and garden. Community lots are shops, bars, medical, public, fun, industrial and police/military. Inside a room, chips across the top filter by function: Walls, Floors, Seating, Tables, Beds, Storage, Kitchen, Lighting, Decor and so on. Rooms include the walls and floors that suit them: tiled ones in the bathroom and kitchen, wallpaper and wood in bedrooms and living rooms, concrete in the garage, paving and grass in the garden.
+- **Subcategories**: once a type is picked, a second row of chips splits it further, e.g. Floors → Wood, Marble & Stone, Tiles & Linoleum, Concrete, Paving & Roads, Dirt/Grass/Water…; Walls → Trim & Moulding, Tiled, Wallpaper & Painted, Wood, Brick & Stone, Concrete & Metal, Ruins…; Seating → Sofas, Armchairs, Chairs, Stools…
+- **Mods** button (top bar): a checklist of the collection's tile mods. Untick a mod to hide its tiles everywhere, e.g. if the server doesn't run it. Remembered in your browser.
+- **Show whole sheet** (in a tile's details) shows every tile from that sheet; clear it with the × on its chip.
+- **Search** matches sprite name, sheet name, the tile's in-game name (`CustomName`/`GroupName`) and mod title. Every word must match, e.g. `blue couch`. Press `/` to jump to search.
+- **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
+- **Request list**: add tiles, write a note on each (how many, where), then **Copy request message** and paste it to an admin on Discord. The list is saved in your browser.
+- Links like `http://127.0.0.1:8642/#t=d_furniture_couches_01_1` open a specific tile.
+
+## Update after mods change
+
+Steam has to have the mods downloaded (it does once you've joined the server). Then:
+
+```sh
+tools/fetch_collection.sh            # refresh the collection's mod list from Steam
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~5 min)
+```
+
+Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
+`.venv/bin/python -I tools/categorize.py --report` and reload the page. `--report` lists which sheets landed in each category.
+
+First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip install pillow`.
+
+## How it works
+
+- `tools/modfiles.py` finds each mod's Build 42 files (`common/` + the highest `42.x` folder) in
+  `~/Library/Application Support/Steam/steamapps/workshop/content/108600/`.
+- `tools/pzformats.py` reads the game's `.pack` texture packs and `.tiles` tile definitions.
+- `tools/extract.py` cuts every sprite out, packs each tile sheet into one WebP thumbnail atlas
+  (96×192 cells), and writes `data/catalog.json` with sprite names and their useful properties.
+  A sprite that appears in several mods (e.g. Diederik's Tile Palooza, which is also bundled in
+  Community Tile Pack and Project Arcade) is listed once, under the first mod in the collection that has it.
+- `tools/categorize.py` gives each tile a type (Build piece or furnishing function) from its in-game name, its
+  properties (door, window, wall, floor, bed, container…) and its sheet name. It also gives a subcategory within
+  that type (`SUBS`) and the rooms the tile fits in. A room comes from the tile or sheet name ("bathroom",
+  "restaurant"), otherwise from a default per type (sofa → Living Room, desk → Office). Walls and floors get
+  rooms from their material (`SUB_ROOMS`). A tile can be in several rooms. These are keyword rules, so a few
+  tiles will land in odd places. `--subs` lists which sheets landed in each subcategory.
+- `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
+- `index.html` / `app.js` / `styles.css` are a plain static site, no build step.
