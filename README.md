@@ -37,6 +37,10 @@ tools/fetch_collection.sh            # refresh the collection's mod list from St
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
 `.venv/bin/python -I tools/categorize.py --report` and reload the page. `--report` lists which sheets landed in each category.
 
+Before committing a change to `app.js`, `catalog-art.js` or `styles.css`, run `.venv/bin/python -I tools/stamp.py`.
+It stamps their links in `index.html` with a version, so people get the new code right away instead of a cached copy
+(GitHub Pages lets browsers keep files for 10 minutes; the tile catalog is always re-checked).
+
 First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip install pillow`.
 
 ## How it works
@@ -59,6 +63,9 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
 - `tools/bounds.py` measures the visible pixels of every tile, so the gallery can show square thumbnails cropped to
   the sprite (game sprites sit on a tall 1:2 canvas that is mostly empty). The tile's detail panel still shows the
   full canvas.
+- `tools/categorize.py` also has two catch-up rules for tiles with no in-game name: unnamed wall-mounted or flat
+  pieces of storefront/venue sheets count as Signs, and new types Medical and Crafting & Workstations take the
+  hospital gear and player-crafted stations. What's still left (about 2,600 unnamed props from mixed sheets) is Misc.
 - `tools/colors.py` sorts every tile's visible pixels into 12 color buckets and tags the tile with each color that
   covers at least a fifth of it (plus its main one), for the color filter.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).

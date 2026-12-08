@@ -28,7 +28,7 @@
   // Display order of types: Build pieces; in Rooms, walls & floors first, then furnishings by function (Sims-ish).
   const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "overlays"];
   const BUY_ORDER = ["seating", "tables", "beds", "storage", "kitchen", "bathroom", "electronics", "lighting", "curtains",
-    "rugs", "paintings", "decor", "signs", "fun", "industrial", "animals"];
+    "rugs", "paintings", "decor", "signs", "fun", "medical", "crafting", "industrial", "animals"];
   const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "street", "other"];
   const VIEWS = { build: "Build", rooms: "Rooms" };
   const orderFor = (view) => (view === "build" ? BUILD_ORDER : ROOMS_ORDER);
@@ -61,7 +61,7 @@
   let observer;
 
   async function load() {
-    const res = await fetch("data/catalog.json");
+    const res = await fetch("data/catalog.json", { cache: "no-cache" }); // revalidate: GitHub Pages caches 10 min
     if (!res.ok) throw new Error("data/catalog.json not found — run tools/extract.py first");
     CAT = await res.json();
     COLS = CAT.cols;

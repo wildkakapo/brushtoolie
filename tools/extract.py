@@ -143,10 +143,10 @@ def main():
         json.dump(catalog, f, separators=(",", ":"))
     total = sum(m["count"] for m in catalog["mods"])
     print("TOTAL", total)
+    import bounds  # visible area of every tile, for the square cropped thumbnails (categorize uses it too)
+    bounds.main()
     import categorize  # tag every tile with a browsing category
     categorize.main()
-    import bounds  # visible area of every tile, for the square cropped thumbnails
-    bounds.main()
     import colors  # main colors of every tile, for the color filter (needs the bounds)
     colors.main()
 

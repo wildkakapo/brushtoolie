@@ -15,7 +15,8 @@ Type of a tile (first hit wins):
   4. structural words in the sheet name (walls, roofs…) -> that type
   5. other telling properties (wall, floor, bed, table…)
   6. any type matching the sheet name
-  7. Misc
+  7. unnamed wall-mounted/flat pieces of storefront sheets   -> Signs
+  8. Misc
 Subcategory of a tile: SUBS[type], first regex hitting the tile's name, then the sheet name; else the catch-all.
 Rooms of a tile: a room named by the tile or its sheet ("bathroom", "restaurant"...), otherwise a sensible
 default for its type ("sofa" -> Living Room, "desk" -> Office...). Walls and floors get rooms from their
@@ -32,32 +33,34 @@ CATALOG = os.path.join(ROOT, "data", "catalog.json")
 
 # id, label, view ("build" or "buy"), regex on lower-cased words. Order matters for steps 2 and 6.
 TYPES = [
-    ("fun", "Fun & Games", "buy", r"\b(roller ?coaster|ferris|carousel|rides?|bouncy|arcades?|casino|slot ?machines?|pinballs?|theme ?park|swing ?sets?|swingset|playground|slides?|mini ?golf|bowling|goals?|sports?|gym|recreational|jukebox)\b"),
+    ("fun", "Fun & Games", "buy", r"\b(auto ?scooters?|scooter|bumper ?cars?|exercise ?balls?|change ?booths?|skateboards?|disco ?ball|roller ?coaster|ferris|carousel|rides?|bouncy|arcades?|casino|slot ?machines?|pinballs?|theme ?park|swing ?sets?|swingset|playground|slides?|mini ?golf|bowling|goals?|sports?|gym|recreational|jukebox)\b"),
     ("doors", "Doors & Gates", "build", r"\b(doors?|doorframes?|door ?frames?|door ?ways?|gates?)\b(?! ?mats?)"),
     ("curtains", "Curtains & Blinds", "buy", r"\b(curtains?|blinds?|drapes?)\b"),
     ("windows", "Windows", "build", r"\b(windows?|shutters?)\b"),
     ("stairs", "Stairs & Railings", "build", r"\b(stairs?|staircases?|escalators?|ladders?|railings?|railing ?posts?|balustrades?|banisters?|ramps?)\b"),
     ("roofs", "Roofs & Chimneys", "build", r"\b(roofs?|roofcaps?|roof ?edges?|chimneys?|gables?|pediments?|gutters?)\b"),
-    ("fences", "Fences & Barriers", "build", r"\b(fences?|fencing|lattice|barricades?|barriers?|blockades?|bollards?|picket)\b"),
+    ("fences", "Fences & Barriers", "build", r"\b(fences?|fencing|fencecover|barbedwire|lattice|barricades?|barriers?|blockades?|bollards?|picket)\b"),
     ("signs", "Signs & Posters", "buy", r"\b(signs?|signage|posters?|graffiti|street ?art|streetart|ads|advertising|adverts?|advertisement|billboards?|logos?|flags?|banners?|apartment ?symbols?|apartment ?numbers?|name ?plates?|nameplate|menus?|letters?|murals?|placards?|notices|papernotices)\b"),
-    ("paintings", "Paintings & Frames", "buy", r"\b(paintings?|portraits?|frames?|photos?|photoframes?|pictures?|canvas(es)?|artworks?)\b"),
+    ("paintings", "Paintings & Frames", "buy", r"\b(paintings?|portraits?|frames?|photos?|photoframes?|pictures?|canvas(es)?|artworks?|drawings?|art ?pieces?|maps?|easels?)\b"),
     ("lighting", "Lighting", "buy", r"\b(lamps?|lighting|lanterns?|chandeliers?|neon|candelabras?|torches?|sconces?|streetlights?|(ceiling|wall|floor|street|flood|spot|string|fairy|hanging|desk|porch|tube|strip|garden|stage|light) ?lights?|light ?(fixtures?|bulbs?|poles?))\b"),
     ("bathroom", "Plumbing & Bath", "buy", r"\b(toilets?|bathtubs?|bath|baths|showers?|towels?|bathroom|urinals?|bidets?|toilet ?paper)\b"),
-    ("kitchen", "Kitchen & Counters", "buy", r"\b(ovens?|stoves?|fridges?|refrigerators?|refrigeration|freezers?|dishwashers?|microwaves?|counters?|kitchen|kitchenware|kitchen ?tools?|sinks?|buffets?|coffee|cooking|grills?|bbq|toasters?|kettles?|pantry|cutlery|plates|pots|pans|food)\b"),
-    ("electronics", "Appliances & Electronics", "buy", r"\b(appliances?|washers?|washing|dryers?|vending|machines?|tvs?|televisions?|radios?|computers?|monitors?|electronics|fuse ?box|fuses?|electric|gas ?counter|generators?|heaters?|furnaces?|fireplaces?|air ?con|ac ?units?|small ?air|large ?air|speakers?|phones?|consoles?|servers?|terminals?)\b"),
-    ("beds", "Beds", "buy", r"\b(beds?|bedding|bunk ?beds?|cots?|cribs?|mattress(es)?|hammocks?|sleeping ?bags?)\b"),
+    ("medical", "Medical", "buy", r"\b(medical|hospital|oxygen|iv ?stands?|blood ?bags?|bloodbag|dentist|stretchers?|wheelchairs?|morgue|surgery|surgical|x ?ray|defibrillators?|clinic|pharmacy|gurney)\b"),
+    ("kitchen", "Kitchen & Counters", "buy", r"\b(ovens?|stoves?|fridges?|refrigerators?|refrigeration|freezers?|dishwashers?|microwaves?|counters?|kitchen|kitchenware|kitchen ?tools?|sinks?|buffets?|coffee|cooking|grills?|bbq|toasters?|kettles?|pantry|cutlery|plates|pots|pans|food|dispensers?)\b"),
+    ("electronics", "Appliances & Electronics", "buy", r"\b(appliances?|washers?|washing|dryers?|vending|machines?|tvs?|televisions?|radios?|computers?|monitors?|electronics|fuse ?box|fuses?|electric|gas ?counter|generators?|heaters?|furnaces?|fireplaces?|air ?con|ac ?units?|small ?air|large ?air|speakers?|phones?|consoles?|servers?|terminals?|conditioners?|photocopiers?|copiers?|screens?|recorders?|electronic|rooftop|economy)\b"),
+    ("beds", "Beds", "buy", r"\b(beds?|bedding|bunk ?beds?|cots?|cribs?|cradles?|mattress(es)?|hammocks?|sleeping ?bags?)\b"),
     ("seating", "Seating", "buy", r"\b(chairs?|couch(es)?|sofas?|benches?|seats?|seating|stools?|armchairs?|recliners?|loveseats?|pews?|ottomans?|bean ?bags?|thrones?)\b"),
-    ("tables", "Tables & Desks", "buy", r"\b(tables?|desks?|workbench(es)?|work ?benches?|sidetables?|nightstands?|counter ?tops?|picknic|picnic|bar|bars)\b"),
-    ("storage", "Storage", "buy", r"\b(shelves|shelve|shelf|shelving|cabinets?|wardrobes?|dressers?|drawers?|lockers?|crates?|boxes|box|racks?|chests?|bins?|dumpsters?|containers?|storage|trunks?|safes?|cupboards?|closets?|baskets?|luggage|suitcases?|barrels?|bags?|filing|mailbox(es)?|pallets?|bookcases?)\b"),
-    ("decor", "Decor", "buy", r"\b(sculptures?|statues?|mirrors?|clocks?|exhibits?|diorama|collectibles?|waxworks?|plushies?|plush|trophies|trophy|vases?|figurines?|ornaments?|decorations?|deco|decor|christmas|xmas|candles?|skeletons?|dippy|globes?|museum|antiques?|books?|trinkets?|toys?|dolls?|instruments?|pianos?|guitars?|clutter|clothing|weapons)\b"),
+    ("tables", "Tables & Desks", "buy", r"\b(tables?|desks?|workbench(es)?|work ?benches?|sidetables?|nightstands?|counter ?tops?|picknic|picnic|bar|bars|cubicles?)\b"),
+    ("storage", "Storage", "buy", r"\b(bookshelf|bookshelves|shelves|shelve|shelf|shelving|cabinets?|wardrobes?|dressers?|drawers?|lockers?|crates?|boxes|box|racks?|chests?|bins?|dumpsters?|containers?|storage|trunks?|safes?|cupboards?|closets?|baskets?|luggage|suitcases?|barrels?|bags?|filing|mailbox(es)?|pallets?|bookcases?|vaults?)\b"),
+    ("decor", "Decor", "buy", r"\b(sculptures?|statues?|mirrors?|clocks?|exhibits?|diorama|collectibles?|waxworks?|plushies?|plush|trophies|trophy|vases?|figurines?|ornaments?|decorations?|deco|decor|christmas|xmas|candles?|skeletons?|dippy|globes?|museum|antiques?|books?|trinkets?|toys?|dolls?|instruments?|pianos?|guitars?|clutter|clothing|weapons|whiteboards?|chalk|chalk ?boards?|noteboards?|noticeboards?|cork|taxidermy|telescopes?|tel|gnomes?|paper ?chains?|comics|video ?tapes?|organ|lecterns?|pulpit|altar|crosses|cross|bells?|pedest(r)?als?|showcase|cutout|display ?character|moulage|busts?|obelisks?)\b"),
     ("plants", "Plants & Landscaping", "build", r"\b(plants?|planters?|plant ?pots?|trees?|bush(es)?|shrubs?|flowers?|grass|vines?|grapevines?|ivy|moss|hedges?|vegetation|natural|nature|forest|rocks?|boulders?|cliffs?|rockycliff|stones?|logs?|stumps?|garden|gardencenter|crops?|farming|farm|hay|mushrooms?|cactus|leaves|weeds?|ponds?|cave|lake|newgrass|wallvines|foraging|americanlinden|carolinasilverbell|cockspurhawthorn|dogwood|easternredbud|redmaple|riverbirch|yellowwood)\b"),
     ("rugs", "Rugs & Mats", "buy", r"\b(rugs?|carpets?|mats?|door ?mats?|hides?)\b"),
     ("animals", "Animals", "buy", r"\b(horses?|foals?|animals?|cows?|pigs?|sheep|chickens?|deer|dogs?|cats?|rabbits?|skins?)\b"),
+    ("crafting", "Crafting & Workstations", "buy", r"\b(crafted|crafting|carpentry|constructedobjects|forges?|anvils?|looms?|pottery ?wheels?|spinning ?wheels?|kilns?|charcoal ?burners?|quench|heckle|ripple|hand ?press|workstations?|inventions?|stationwork|ores?|ironore\w*|copperore\w*|smelt\w*|stashes)\b"),
     ("overlays", "Grime & Damage", "build", r"\b(overlays?|grime|blood|stains?|cracks?|debris|rubble|trash|litter|garbage|corpses?|body ?parts?|burnt|scorch|dirt)\b"),
     ("walls", "Walls & Trim", "build", r"\b(walls?|wallpapers?|plaster|bricks?|trims?|mouldings?|moldings?|wall ?pieces?|framing|beams?|pillars?|columns?|posts?|panels?|siding|timber|wainscot|arch(es)?)\b"),
     ("floors", "Floors & Paving", "build", r"\b(floors?|flooring|floor ?tiles?|tiled|hardwood|marble|blends?|asphalt|concrete|pavement|paving|curbs?|roads?|sidewalks?|parking|tarmac|trafficlines)\b"),
-    ("street", "Street & Outdoor", "build", r"\b(street|streets|outdoor|exterior|park|umbrellas?|tents?|canopy|canopies|awnings?|railroad|rails|tracks|bridges?|piers?|docks?|boats?|ships?|hull|vehicles?|cars?|bicycles?|bikes?|oldtimer|vans?|planes?|airplane|airport|water ?towers?|watertower|windmills?|towers?|poles?|hydrants?|phone ?booths?|bus ?stops?|traffic|cones?|camp|campfire|graves?|tombstones?|cemetery|wells?|porch|subway|resort|pools?|pylons?|steamboat|camping)\b"),
-    ("industrial", "Industrial & Junk", "buy", r"\b(industry|industrial|machinery|junk|junkpiles?|junk ?stacks?|junkstacks|junkyard|scrap|drums?|tanks?|pipes?|vents?|ducts?|construction|cranes?|tarpaulins?|tarps?|scaffold(ing)?|tools?|pumps?|wires?|cables?|quarry|mining|factory|warehouse|garage|workshop|military|bunker|ammo|sandbags?|hazmat|quarantine|power ?station|production)\b"),
+    ("street", "Street & Outdoor", "build", r"\b(street|streets|outdoor|exterior|park|umbrellas?|tents?|canopy|canopies|awnings?|railroad|rails|tracks|bridges?|piers?|docks?|boats?|ships?|hull|vehicles?|cars?|bicycles?|bikes?|oldtimer|vans?|planes?|airplane|airport|water ?towers?|watertower|windmills?|towers?|poles?|hydrants?|phone ?booths?|bus ?stops?|traffic|cones?|camp|campfire|graves?|tombstones?|cemetery|wells?|porch|subway|resort|pools?|pylons?|steamboat|camping|motorcylce|motorcycles?|mopeds?|forklifts?|aeroplanes?|carrera|gravestones?|coffins?|monuments?|cemetary)\b"),
+    ("industrial", "Industrial & Junk", "buy", r"\b(industry|industrial|machinery|junk|junkpiles?|junk ?stacks?|junkstacks|junkyard|scrap|drums?|tanks?|pipes?|vents?|ducts?|construction|cranes?|tarpaulins?|tarps?|scaffold(ing)?|tools?|pumps?|wires?|cables?|quarry|mining|factory|warehouse|garage|workshop|military|bunker|ammo|sandbags?|hazmat|quarantine|power ?station|production|toppled ?furniture|overgrown ?objects?|dylans overgrown)\b"),
 ]
 OTHER = ("other", "Misc", "buy")
 
@@ -120,7 +123,7 @@ ROOM_CONTEXT = [(rid, re.compile(rx)) for rid, rx in [
     ("restaurant", r"\b(restaurant|bars?|diner|cafe|coffee ?shop|pub|nightclub|club|buffet|pizza|burger|fast ?food|bakery|black ?coffee ?co|honeywood|bartender)\b"),
     ("fun", r"\b(arcades?|casino|cinema|theat(er|re)|bowling|gym|sports?|theme ?park|carousel|ferris|roller ?coaster|ride|pinballs?|recreational|resort|bouncy|ghost ?ride)\b"),
     ("shop", r"\b(shops?|stores?|mall|commercial|grocery|market|gas ?station|gas go|fossoil|pit ?stop|retail|bookies|sofa ?king|arcadian|gun ?store|business|shop ?signs?|economy|vending|checkout|cash ?register)\b"),
-    ("public", r"\b(church|school|museum|community|library|town ?hall|fire ?station|fire ?tower|post ?office|courthouse|cemetery|graves?|chapel|exhibits?|waxworks?)\b"),
+    ("public", r"\b(church|school|museum|community|library|town ?hall|fire ?station|fire ?tower|post ?office|courthouse|cemetery|cemetary|theatre|gallery|graves?|chapel|exhibits?|waxworks?)\b"),
     ("industrial", r"\b(industry|industrial|factory|warehouse|machinery|power ?station|quarry|construction|cranes?|railroad|junkyard|production|furnace|mining|refinery|airport|ship ?hull)\b"),
     ("garage", r"\b(garage|workshop|workbench(es)?|work ?bench(es)?|tools?|mechanic|car ?parts|junk)\b"),
     ("garden", r"\b(outdoor|garden|gardencenter|yard|patio|porch|park|pool|exterior|picnic|picknic|camp|campfire|lawn|bbq|grill|mailbox|hedge|planter|swing ?set|swingset|playground)\b"),
@@ -183,6 +186,8 @@ ROOM_DEFAULTS = {
     "plants": [(r"\b(indoor|pots?|plant ?pots?|vases?)\b", ["living"]), ("", ["garden"])],
     "street": [("", [])],  # build piece: only in a room when its sheet names one
     "industrial": [(r"\b(junk|tools?|scrap|tarps?|tarpaulins?)\b", ["garage"]), ("", ["industrial"])],
+    "medical": [("", ["medical"])],
+    "crafting": [("", ["garage"])],
     "animals": [("", ["garden"])],
     "other": [("", ["unsorted"])],
 }
@@ -274,13 +279,13 @@ SUBS = {
         ("other", "Plants", None),
     ],
     "street": [
-        ("vehicles", "Vehicles", r"\b(vehicles?|cars?|trucks?|pickup|bus|vans?|oldtimer|bicycles?|bikes?|boats?|ships?|planes?|airplane|dodge|taunus|volkswagen|beetle|flipped)\b"),
+        ("vehicles", "Vehicles", r"\b(motorcylce|motorcycles?|mopeds?|forklifts?|aeroplanes?|carrera|vehicles?|cars?|trucks?|pickup|bus|vans?|oldtimer|bicycles?|bikes?|boats?|ships?|planes?|airplane|dodge|taunus|volkswagen|beetle|flipped)\b"),
         ("park", "Park & Benches", r"\b(park|bench(es)?|picnic|picknic)\b"),
         ("canopies", "Tents & Awnings", r"\b(tents?|canopy|canopies|awnings?|umbrellas?)\b"),
         ("towers", "Towers & Windmills", r"\b(towers?|watertower|windmills?)\b"),
         ("traffic", "Poles & Traffic", r"\b(poles?|hydrants?|traffic|cones?|bus ?stops?|phone ?booths?)\b"),
         ("pools", "Pools", r"\b(pools?)\b"),
-        ("graves", "Graves", r"\b(graves?|tombstones?|cemetery)\b"),
+        ("graves", "Graves & Memorials", r"\b(graves?|gravestones?|tombstones?|cemetery|cemetary|coffins?|monuments?|cross(es)?)\b"),
         ("rail", "Rails, Bridges & Docks", r"\b(rails?|railroad|tracks|bridges?|piers?|docks?|subway)\b"),
         ("camp", "Camping", r"\b(camp|campfire|camping)\b"),
         ("other", "Outdoor Misc", None),
@@ -304,7 +309,7 @@ SUBS = {
         ("other", "Other Seating", None),
     ],
     "tables": [
-        ("desks", "Desks", r"\b(desks?)\b"),
+        ("desks", "Desks & Cubicles", r"\b(desks?|cubicles?)\b"),
         ("workbenches", "Workbenches", r"\b(workbench(es)?|work ?bench(es)?)\b"),
         ("games", "Game Tables", r"\b(pool|tennis|ping ?pong|poker|cards|billiards?|foosball)\b"),
         ("bar", "Bars", r"\b(bars?)\b"),
@@ -346,12 +351,12 @@ SUBS = {
         ("other", "Bathroom Misc", None),
     ],
     "electronics": [
-        ("tvs", "TVs & Monitors", r"\b(tvs?|televisions?|monitors?)\b"),
-        ("computers", "Computers & Phones", r"\b(computers?|laptops?|printers?|servers?|terminals?|consoles?|phones?)\b"),
+        ("tvs", "TVs & Monitors", r"\b(tvs?|televisions?|monitors?|screens?)\b"),
+        ("computers", "Computers & Phones", r"\b(photocopiers?|copiers?|recorders?|electronic|computers?|laptops?|printers?|servers?|terminals?|consoles?|phones?)\b"),
         ("audio", "Radios & Audio", r"\b(radios?|speakers?|stereo|amps?|jukebox|gramophone|hifi)\b"),
         ("laundry", "Laundry & Cleaning", r"\b(washing|washers?|dryers?|vacuum|sewing)\b"),
         ("fireplaces", "Fireplaces & Heaters", r"\b(fireplaces?|heaters?|furnaces?|stoves?)\b"),
-        ("utility", "Fuse Boxes & Vents", r"\b(fuse|electric|vents?|air|generators?|boilers?|gas ?counter|ac|power)\b"),
+        ("utility", "Fuse Boxes & Vents", r"\b(conditioners?|rooftop|fuse|electric|vents?|air|generators?|boilers?|gas ?counter|ac|power)\b"),
         ("vending", "Vending & Machines", r"\b(vending|machines?|arcadian)\b"),
         ("other", "Other Appliances", None),
     ],
@@ -388,14 +393,16 @@ SUBS = {
         ("other", "Paintings", None),
     ],
     "decor": [
-        ("museum", "Museum & Exhibits", r"\b(museum|exhibits?|skeletons?|dippy|diorama|waxworks?|dinosaur|rex|triceratops|models?)\b"),
+        ("church", "Church", r"\b(church|organ|lecterns?|pulpit|altar|crosses|cross|bells?)\b"),
+        ("boards", "Boards & Notices", r"\b(chalk|whiteboards?|chalk ?boards?|noteboards?|noticeboards?|cork|notices)\b"),
+        ("museum", "Museum & Exhibits", r"\b(taxidermy|telescopes?|tel|showcase|pedest(r)?als?|museum|exhibits?|skeletons?|dippy|diorama|waxworks?|dinosaur|rex|triceratops|models?)\b"),
         ("statues", "Statues", r"\b(statues?|sculptures?|busts?)\b"),
-        ("holiday", "Holiday & Spooky", r"\b(christmas|xmas|halloween|easter|candycane|pumpkins?|ghosts?|spiders?)\b"),
+        ("holiday", "Holiday & Spooky", r"\b(paper ?chains?|christmas|xmas|halloween|easter|candycane|pumpkins?|ghosts?|spiders?)\b"),
         ("toys", "Toys & Plushies", r"\b(toys?|plush(ies)?|dolls?|teddy)\b"),
         ("instruments", "Instruments", r"\b(instruments?|pianos?|guitars?|amps?)\b"),
         ("clocks", "Clocks & Mirrors", r"\b(clocks?|mirrors?)\b"),
         ("books", "Books", r"\b(books?)\b"),
-        ("ornaments", "Vases & Ornaments", r"\b(vases?|ornaments?|figurines?|trophy|trophies|candles?|globes?)\b"),
+        ("ornaments", "Vases & Ornaments", r"\b(gnomes?|vases?|ornaments?|figurines?|trophy|trophies|candles?|globes?)\b"),
         ("wall", "Wall Deco", r"\b(wall|walldeco|art)\b"),
         ("other", "Clutter & Other", None),
     ],
@@ -425,7 +432,7 @@ SUBS = {
         ("tanks", "Tanks, Drums & Pumps", r"\b(tanks?|drums?|bottles?|barrels?|fuel|gas|gasoline|pumps?)\b"),
         ("construction", "Construction", r"\b(construction|scaffold(ing)?|sawhorse|cones?|tarps?|tarpaulins?|cranes?)\b"),
         ("tools", "Tools & Workshop", r"\b(tools?|pegboard|welding|tool ?station|workshop)\b"),
-        ("junk", "Junk & Scrap", r"\b(junk|junkpiles?|scrap|broken|trash|tyres?|tires?)\b"),
+        ("junk", "Junk & Scrap", r"\b(toppled|overgrown|junk|junkpiles?|scrap|broken|trash|tyres?|tires?)\b"),
         ("machinery", "Machinery", r"\b(machinery|power ?station|generators?|factory|industrial|industry|production)\b"),
         ("other", "Other Industrial", None),
     ],
@@ -434,6 +441,20 @@ SUBS = {
         ("farm", "Farm Animals", r"\b(cows?|pigs?|sheep|chickens?|goats?)\b"),
         ("pets", "Pets", r"\b(dogs?|cats?|rabbits?)\b"),
         ("other", "Other Animals", None),
+    ],
+    "medical": [
+        ("beds", "Beds & Stretchers", r"\b(beds?|stretchers?|gurney|wheelchairs?)\b"),
+        ("stands", "IV Stands & Blood Bags", r"\b(iv|stands?|blood ?bags?|bloodbag|drip)\b"),
+        ("equipment", "Equipment & Workstations", r"\b(dentist|workstations?|x ?ray|monitors?|machines?|defibrillators?|scanners?)\b"),
+        ("other", "Medical Misc", None),
+    ],
+    "crafting": [
+        ("metal", "Forges, Anvils & Ore", r"\b(forges?|anvils?|quench|smelt\w*|ores?|ironore\w*|copperore\w*|charcoal|kilns?|furnace)\b"),
+        ("textile", "Looms & Spinning", r"\b(looms?|spinning|heckle|ripple|combs?|flax)\b"),
+        ("pottery", "Pottery", r"\b(pottery|clay)\b"),
+        ("carpentry", "Carpentry & Built Pieces", r"\b(carpentry|constructedobjects|crafted|logs?|planks?)\b"),
+        ("inventions", "Inventions & Stations", r"\b(inventions?|stations?|stationwork|press)\b"),
+        ("other", "Crafting Misc", None),
     ],
     "other": [("other", "Misc", None)],
 }
@@ -491,7 +512,11 @@ def first_rule(text):
     return None
 
 
-def classify(sheet, tile, props):
+STOREFRONT = re.compile(r"\b(location|theatre|phoenix|gas2go|fossoil|spiffos|pizzawhirled|zippee|greenes|pileocrepe|seahorse|"
+                        r"bargnclothes|genericsigns|sunstarmotel|motel|mall|bank|diner|pitstop|bookies|honeywood|puk|store|shop)\b")
+
+
+def classify(sheet, tile, props, bbox=None):
     """sheet, tile: lower-cased word strings. Returns a type id."""
     if SHEET_STRUCTURAL[0][1].search(sheet):
         return "overlays"
@@ -510,7 +535,15 @@ def classify(sheet, tile, props):
     for cid, ps in PROPS_LATER:
         if any(p in props for p in ps):
             return cid
-    return first_rule(sheet) or OTHER[0]
+    cid = first_rule(sheet)
+    if cid:
+        return cid
+    # Unnamed pieces of storefront / venue sheets: wall-mounted or flat ones are their signs and lettering.
+    if bbox and STOREFRONT.search(sheet):
+        _x, y, _w, hgt = bbox
+        if y + hgt < 176 or hgt <= 40:
+            return "signs"
+    return OTHER[0]
 
 
 def context_room(sheet, tile):
@@ -570,7 +603,7 @@ def main():
             for t in sh["tiles"]:
                 props = t.get("p") or {}
                 tile = words(" ".join(filter(None, [props.get("CustomName"), props.get("GroupName")])))
-                cid = classify(sheet, tile, props)
+                cid = classify(sheet, tile, props, t.get("b"))
                 sub = sub_for(cid, sheet, tile)
                 rmask = rooms_for(cid, sheet, tile, sub)
                 t["c"] = ids.index(cid)
