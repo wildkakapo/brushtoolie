@@ -129,12 +129,13 @@ input { font: inherit; color: inherit; }
   gap: 6px;
 }
 .tile {
-  width: var(--tile); height: calc(var(--tile) * 2);
+  width: var(--tile); height: var(--tile);
   border-radius: 6px; border: 0;
   background-color: var(--tile-bg);
   background-repeat: no-repeat;
-  background-size: calc(var(--tile) * 8) auto;
-  background-position: calc(var(--c) * var(--tile) * -1) calc(var(--r) * var(--tile) * -2);
+  /* square, cropped to the sprite: see thumbVars() in app.js */
+  background-size: calc(var(--tile) * var(--aw) / var(--m)) auto;
+  background-position: calc(var(--tile) * var(--x) / var(--m)) calc(var(--tile) * var(--y) / var(--m));
   position: relative; cursor: pointer; padding: 0;
 }
 .tile:hover { box-shadow: 0 0 0 1px #6a7078; }

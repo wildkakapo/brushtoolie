@@ -30,7 +30,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~5 min)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~5 min, includes categorize + bounds)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -53,5 +53,8 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   "restaurant"), otherwise from a default per type (sofa → Living Room, desk → Office). Walls and floors get
   rooms from their material (`SUB_ROOMS`). A tile can be in several rooms. These are keyword rules, so a few
   tiles will land in odd places. `--subs` lists which sheets landed in each subcategory.
+- `tools/bounds.py` measures the visible pixels of every tile, so the gallery can show square thumbnails cropped to
+  the sprite (game sprites sit on a tall 1:2 canvas that is mostly empty). The tile's detail panel still shows the
+  full canvas.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.

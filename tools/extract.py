@@ -142,6 +142,8 @@ def main():
     print("TOTAL", total)
     import categorize  # tag every tile with a browsing category
     categorize.main()
+    import bounds  # visible area of every tile, for the square cropped thumbnails
+    bounds.main()
 
 
 if __name__ == "__main__":

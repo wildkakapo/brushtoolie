@@ -81,7 +81,7 @@
           const roomLabels = CAT.rooms.filter((_, k) => r & (1 << k)).map((x) => x.label);
           const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels]
             .filter(Boolean).join(" ").toLowerCase();
-          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, hay }) - 1;
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, b: t.b, hay }) - 1;
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
         });
@@ -171,16 +171,26 @@
   }
 
   // ---------- tile element ----------
+  // Square thumbnail cropped to the sprite's visible pixels (t.b) and scaled to fit, like a Sims catalog icon.
+  // --m is the side of the square in atlas pixels; --x/--y shift the atlas so the sprite sits centred in it.
+  // CSS turns these into pixels with the --tile size, so the Size slider keeps working.
+  function thumbVars(t) {
+    const [cw, ch] = CAT.cell;
+    const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
+    const m = Math.max(bw + 6, bh + 6, 40); // a little margin; don't blow tiny props up past ~2.4x
+    const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
+    const x = -(col * cw + bx) + (m - bw) / 2, y = -(row * ch + by) + (m - bh) / 2;
+    return `--m:${m};--x:${x};--y:${y};--aw:${COLS * cw}`;
+  }
   function tileEl(idx, opts = {}) {
     const t = TILES[idx];
     const sh = SHEETS[t.s];
-    const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
     const label = t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "";
     return h("button", {
       class: "tile" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : ""),
       "data-i": idx,
       title: label ? `${t.name}\n${label}` : t.name,
-      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");--c:${col};--r:${row}`,
+      style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");${thumbVars(t)}`,
     }, opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
   }
 
@@ -229,7 +239,7 @@
   function estimateHeight(n) {
     const size = tileSize(), gap = 6;
     const cols = Math.max(1, Math.floor(((sectionsEl.clientWidth || 800) + gap) / (size + gap)));
-    return Math.ceil(n / cols) * (size * 2 + gap) - gap;
+    return Math.ceil(n / cols) * (size + gap) - gap;
   }
   function fillSection(sec) {
     if (sec._filled) return;
