@@ -300,9 +300,20 @@
     c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
   }
 
-  // Above the tiles: the picked type's subcategories as tabs (Sims 3 style), then color swatches.
+  // Above the tiles, Sims 3 style: in Rooms, what's in the room as tabs; then the picked type's subcategories;
+  // then color swatches.
   function renderFacets(counts) {
     const box = $("#facets");
+    if (state.view === "rooms") {
+      const types = ROOMS_ORDER.map((id) => TYPE_IDX[id]).filter((c) => c != null && (counts.types[c] > 0 || state.type === c));
+      const tab = (on, iconId, label, n, onclick) => h("button", { class: "stab big" + (on ? " on" : ""), title: label, onclick },
+        icon(iconId), short(label), h("span", { class: "n" }, fmt(n)));
+      if (types.length) box.append(h("div", { class: "subtabs types" },
+        tab(state.type == null, state.room != null ? CAT.rooms[state.room].id : "rooms",
+          state.room != null ? `All ${short(CAT.rooms[state.room].label).toLowerCase()}` : "Everything",
+          types.reduce((a, c) => a + counts.types[c], 0), () => selectType(null)),
+        types.map((c) => tab(state.type === c, CAT.categories[c].id, CAT.categories[c].label, counts.types[c], () => selectType(state.type === c ? null : c)))));
+    }
     if (state.type != null) {
       const subs = SUBS_OF[state.type].filter((u) => counts.subs[u] > 0 || state.sub === u);
       if (subs.length > 1 || state.sub != null) {
@@ -384,12 +395,6 @@
         body.append(h("div", { class: "igrid" }, rows.map(({ r, k }) => ibtn(state.room === k, r.id, r.label, counts.rooms[k], () => selectRoom(state.room === k ? null : k)))));
       }
       if (state.room != null) host.querySelectorAll(`[data-room="${CAT.rooms[state.room].id}"]`).forEach((p) => p.classList.add("on"));
-      // what's in the room, by function (Sims 3: pick a room, then a function along the bottom)
-      const types = present(ROOMS_ORDER);
-      if (types.length) {
-        body.append(h("div", { class: "igroup" }, state.room != null ? `In the ${short(CAT.rooms[state.room].label).toLowerCase()}` : "Everything, by function"));
-        body.append(h("div", { class: "igrid all" }, ibtn(state.type == null, "rooms", "All", sum(types), () => selectType(null))), typeGrid(types));
-      }
     }
     body.scrollTop = scroll;
   }
