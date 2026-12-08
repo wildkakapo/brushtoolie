@@ -23,7 +23,8 @@ The left sidebar is the catalog panel, like the Sims' build/buy panel: a small h
 - **Search** matches sprite name, sheet name, the tile's in-game name (`CustomName`/`GroupName`) and mod title. Every word must match, e.g. `blue couch`. Press `/` to jump to search.
 - **Click a tile** to see it large, copy its sprite name (what admins type into the brush tool), see its properties, and see the other facings/parts of the same object.
 - **Favorites** (★ button, top right): click a tile, then **Add to favorites**. Starred tiles get a ★ in the gallery. In the Favorites panel you can add a note to each one, then **Copy list** or **Copy tile names** to paste them anywhere, e.g. to an admin on Discord. Saved in your browser.
-- **Design a room** (top bar): an isometric room planner above the catalog, drawn the way the game draws tiles. Click a tile in the catalog to pick it as your brush (Shift-click still opens its details, and a tile's details have **Place in a room**), then click the grid to place it. Dragging paints floors and walls, big objects (beds, cars, counters) go down with all their squares, **R** rotates to the object's other facings (and swaps a wall between its two sides), right-click or **E** erases (a big object goes as a whole), **Alt**-click picks up what's under the mouse, **Ctrl/⌘+Z** undoes. Scroll to zoom, Space- or middle-drag to pan, drag the bottom edge to resize. **Copy tile names** lists every tile in the room; **Save picture** downloads it as a PNG. The room is saved in your browser.
+- **One item per object**: the parts and rotations of one thing show as a single catalog item, drawn whole (both halves of a couch, the corner of a wall) with a stack behind it and its piece count. Click it to open it up: an object shows each of its facings and then every piece; a wall pattern shows the full wall, then its walls & corners, window frames, door frames and other pieces in that texture. **‹ Back** (or Esc) returns to the list. **Show whole sheet** still lists every tile one by one.
+- **Design a room** (top bar): an isometric room planner in the middle, with the catalog in a panel on its right, drawn the way the game draws tiles. Drag the bars between the sidebar, the room and the catalog to resize them (double-click a bar to reset). Click a tile in the catalog to pick it as your brush (clicking a grouped item also opens it up to show its rotations) (Shift-click still opens its details, and a tile's details have **Place in a room**), then click the grid to place it. Dragging paints floors and walls, big objects (beds, cars, counters) go down with all their squares, **R** rotates to the object's other facings (and swaps a wall between its two sides), right-click or **E** erases (a big object goes as a whole), **Alt**-click picks up what's under the mouse, **Ctrl/⌘+Z** undoes. Scroll to zoom, Space- or middle-drag to pan. **Copy tile names** lists every tile in the room; **Save picture** downloads it as a PNG. The room is saved in your browser.
 - Links like `http://127.0.0.1:8642/#t=d_furniture_couches_01_1` open a specific tile.
 
 ## Update after mods change
@@ -32,7 +33,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~10 min, includes categorize, bounds and colors)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~10 min, includes categorize, bounds, colors and group)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -69,5 +70,9 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   hospital gear and player-crafted stations. What's still left (about 2,600 unnamed props from mixed sheets) is Misc.
 - `tools/colors.py` sorts every tile's visible pixels into 12 color buckets and tags the tile with each color that
   covers at least a fifth of it (plus its main one), for the color filter.
+- `tools/group.py` gives the tiles that are one thing a shared group number: the same in-game name in a sheet
+  (split into colour variants where a facing/part repeats), and the walls, corners and window/door frames of a wall
+  sheet that share a texture (W/N faces paired up, then clustered by average colour). The gallery shows each group as
+  one item.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.

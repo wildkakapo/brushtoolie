@@ -149,6 +149,8 @@ def main():
     categorize.main()
     import colors  # main colors of every tile, for the color filter (needs the bounds)
     colors.main()
+    import group  # one catalog item per object (parts + facings) and per wall pattern (needs the bounds)
+    group.main()
 
 
 if __name__ == "__main__":

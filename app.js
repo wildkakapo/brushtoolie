@@ -42,6 +42,7 @@
   const TILES = [];          // flat: {name, m, s, pos, p, c, u, r, hay}
   const BY_NAME = new Map(); // sprite name -> tile index
   const SHEETS = [];         // flat: {m, name, file, rows, tiles:[tileIdx]}
+  const GROUPS = new Map();  // group number -> tile indexes: one object (all its parts and facings) or one wall pattern
 
   // ---------- state ----------
   const state = {
@@ -51,6 +52,7 @@
     sub: null,       // subcategory index     }
     color: null,     // color index (cuts across the rest)
     sheet: null,     // sheet index: "show whole sheet" (ignores the other filters)
+    group: null,     // group number: one object / wall pattern opened up to show every piece
     hidden: new Set(store.get("hiddenMods", [])), // mod keys unticked in the Mods checklist
     query: "",
     selected: null,
@@ -94,9 +96,10 @@
           const colorLabels = CAT.colors.filter((_, j) => k & (1 << j)).map((x) => x.label);
           const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...colorLabels]
             .filter(Boolean).join(" ").toLowerCase();
-          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, hay }) - 1;
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, g: t.g || 0, hay }) - 1;
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
+          if (t.g) { const gm = GROUPS.get(t.g); gm ? gm.push(idx) : GROUPS.set(t.g, [idx]); }
         });
         SHEETS.push(entry);
         mod.sheetIdx.push(sIdx);
@@ -151,6 +154,7 @@
   // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub),
   // otherwise just sheet by sheet.
   function currentGroups() {
+    if (state.group != null) return groupView(state.group);
     const pass = makeFilter();
     const headBy = state.sheet != null ? null : state.type == null ? "type" : state.sub == null ? "sub" : null;
     const buckets = new Map(); // key -> {s, hk, tiles}
@@ -163,9 +167,17 @@
         const hk = headBy === "type" ? t.c : headBy === "sub" ? t.u : null;
         const key = `${hk}:${s}`;
         let b = buckets.get(key);
-        if (!b) buckets.set(key, (b = { s, hk, tiles: [] }));
-        b.tiles.push(i);
+        if (!b) buckets.set(key, (b = { s, hk, tiles: [], n: 0, open: new Map() }));
+        b.n++;
         total++;
+        // one item per object / wall pattern (unless showing a whole sheet piece by piece)
+        if (t.g && state.sheet == null && GROUPS.get(t.g).length > 1) {
+          const e = b.open.get(t.g);
+          if (e) { e.members.push(i); continue; }
+          const ne = { g: t.g, members: [i] };
+          b.open.set(t.g, ne);
+          b.tiles.push(ne);
+        } else b.tiles.push(i);
       }
     }
     let groups = [...buckets.values()];
@@ -173,7 +185,7 @@
       const rank = headBy === "type" ? typeRank : (u) => u;
       groups.sort((a, b) => rank(a.hk) - rank(b.hk)); // stable: keeps mod/sheet order within a heading
       const per = {};
-      for (const g of groups) per[g.hk] = (per[g.hk] || 0) + g.tiles.length;
+      for (const g of groups) per[g.hk] = (per[g.hk] || 0) + g.n;
       const out = [];
       let last = null;
       for (const g of groups) {
@@ -183,6 +195,82 @@
       groups = out;
     }
     return { groups, total, sheets: buckets.size };
+  }
+
+  // ---------- groups: one object in all its facings, or one wall pattern ----------
+  const FACES = ["N", "E", "S", "W"], FACE_PREF = ["S", "E", "W", "N"];
+  const has = (i, k) => !!TILES[i].p && k in TILES[i].p;
+  const isWallGroup = (g) => GROUPS.get(g).some((i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW"));
+  function partsOfFacing(members, face) {
+    const byPos = new Map();
+    for (const i of members) {
+      const p = TILES[i].p || {};
+      if ((p.Facing || null) !== face) continue;
+      const pos = p.SpriteGridPos || "0,0";
+      if (!byPos.has(pos)) byPos.set(pos, i);
+      if (!p.SpriteGridPos) break;
+    }
+    return [...byPos].map(([pos, idx]) => { const [dx, dy, l = 0] = pos.split(",").map(Number); return { idx, dx, dy, l }; });
+  }
+  // What to draw for a group's catalog item, from `members`: {parts: [{idx, dx, dy, l}], rep: tile to brush / open}.
+  // Walls: an inside corner (corner piece, a wall each way); objects: every part of their front-most facing.
+  function composite(members) {
+    const W = members.find((i) => has(i, "WallW")), N = members.find((i) => has(i, "WallN")), C = members.find((i) => has(i, "WallNW"));
+    if (W != null && N != null) {
+      const parts = C != null ? [{ idx: C, dx: 0, dy: 0 }, { idx: W, dx: 0, dy: 1 }, { idx: N, dx: 1, dy: 0 }]
+        : [{ idx: W, dx: 0, dy: 0 }, { idx: N, dx: 0, dy: 0 }, { idx: W, dx: 0, dy: 1 }, { idx: N, dx: 1, dy: 0 }];
+      return { parts, rep: W };
+    }
+    const one = W ?? N ?? C;
+    if (one != null) return { parts: [{ idx: one, dx: 0, dy: 0 }], rep: one };
+    const faces = new Set(members.map((i) => (TILES[i].p || {}).Facing).filter(Boolean));
+    const face = FACE_PREF.find((f) => faces.has(f));
+    if (face) {
+      const parts = partsOfFacing(members, face);
+      const rep = (parts.find((p) => !p.dx && !p.dy && !p.l) || parts[0]).idx;
+      return { parts, rep };
+    }
+    return { parts: [{ idx: members[0], dx: 0, dy: 0 }], rep: members[0] };
+  }
+  function groupLabel(g) {
+    const ms = GROUPS.get(g), t = TILES[ms[0]], p = t.p || {};
+    const named = ms.map((i) => TILES[i].p).find((q) => q && q.CustomName);
+    if (named && !isWallGroup(g)) return [named.GroupName, named.CustomName].filter(Boolean).join(" ");
+    return `${SHEETS[t.s].name} wall`;
+  }
+  function groupSummary(g) {
+    const ms = GROUPS.get(g);
+    if (isWallGroup(g)) return `${ms.length} pieces`;
+    const faces = new Set(ms.map((i) => (TILES[i].p || {}).Facing).filter(Boolean)).size;
+    const parts = Math.max(...FACES.map((f) => partsOfFacing(ms, f).length));
+    return [faces > 1 ? `${faces} facings` : null, parts > 1 ? `${parts} squares` : null, `${ms.length} pieces`].filter(Boolean).join(" · ");
+  }
+  // Every piece of one group: the whole thing in each facing first, then the pieces sorted by what they are.
+  function groupView(g) {
+    const ms = GROUPS.get(g), s = TILES[ms[0]].s, out = [];
+    const sec = (title, tiles) => { if (tiles.length) out.push({ s, title, tiles, n: tiles.length }); };
+    if (isWallGroup(g)) {
+      const kind = (i) => has(i, "WallW") || has(i, "WallN") || has(i, "WallNW") ? 0
+        : has(i, "WindowW") || has(i, "WindowN") ? 1 : has(i, "DoorWallW") || has(i, "DoorWallN") ? 2 : 3;
+      sec("Full wall", [{ comp: composite(ms) }]);
+      ["Walls & corners", "Window frames", "Door frames", "Other pieces"].forEach((title, k) => sec(title, ms.filter((i) => kind(i) === k)));
+    } else {
+      const faces = FACES.filter((f) => ms.some((i) => (TILES[i].p || {}).Facing === f));
+      const comps = faces.map((f) => { const parts = partsOfFacing(ms, f); return { comp: { parts, rep: (parts.find((p) => !p.dx && !p.dy && !p.l) || parts[0]).idx }, label: `Facing ${f}` }; });
+      if (comps.length) sec(comps.length > 1 ? "Rotations" : "Whole object", comps);
+      sec("Every piece", ms);
+    }
+    return { groups: out, total: ms.length, sheets: 1 };
+  }
+  function openGroup(g) {
+    if (state.group == null) state.groupScroll = main.scrollTop;
+    state.group = g;
+    renderMain();
+  }
+  function closeGroup() {
+    state.group = null;
+    renderMain();
+    if (state.groupScroll != null) { main.scrollTop = state.groupScroll; state.groupScroll = null; }
   }
 
   // ---------- tile element ----------
@@ -209,6 +297,39 @@
     }, opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
   }
 
+  // A whole object or wall drawn from several sprites, each cut from its atlas cell and put where the game would
+  // put it: square (dx, dy) is (dx - dy) * 48 across and (dx + dy) * 24 down, a storey is 144 up. Cropped to what's
+  // visible and scaled to the tile like thumbVars().
+  function compEl({ parts, rep }, opts = {}) {
+    const [cw, ch] = CAT.cell;
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    const cells = parts.slice().sort((a, b) => a.dx + a.dy - (b.dx + b.dy) || a.dx - b.dx || (a.l || 0) - (b.l || 0)).map((p) => {
+      const t = TILES[p.idx], ox = ((p.dx - p.dy) * cw) / 2, oy = ((p.dx + p.dy) * cw) / 4 - (p.l || 0) * (ch - cw / 2);
+      const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
+      x0 = Math.min(x0, ox + bx); y0 = Math.min(y0, oy + by); x1 = Math.max(x1, ox + bx + bw); y1 = Math.max(y1, oy + by + bh);
+      return { t, ox, oy };
+    });
+    const w = x1 - x0, hgt = y1 - y0, m = Math.max(w + 6, hgt + 6, 40);
+    const sx = (m - w) / 2 - x0, sy = (m - hgt) / 2 - y0;
+    const t = TILES[rep];
+    const n = opts.g ? GROUPS.get(opts.g).length : 0;
+    const label = opts.label || (opts.g ? groupLabel(opts.g) : t.name);
+    return h("button", {
+      class: "tile comp" + (opts.g ? " stack" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
+      "data-i": rep, "data-g": opts.g || null,
+      title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all` : `${label}\n${t.name}`,
+      style: `--m:${m};--aw:${COLS * cw}`,
+    }, cells.map(({ t: ct, ox, oy }) => h("i", {
+      style: `background-image:url("data/atlas/${encodeURIComponent(SHEETS[ct.s].file)}");--px:${ox + sx};--py:${oy + sy};--bx:${-(ct.pos % COLS) * cw};--by:${-Math.floor(ct.pos / COLS) * ch}`,
+    })), n ? h("span", { class: "gn" }, fmt(n)) : null, h("span", { class: "lbl" }, label));
+  }
+  // an entry of a section: a tile index, a collapsed group {g, members}, or a drawing {comp, label}
+  function entryEl(e) {
+    if (typeof e === "number") return tileEl(e);
+    if (e.comp) return compEl(e.comp, { label: e.label });
+    return compEl(composite(e.members), { g: e.g });
+  }
+
   // ---------- main ----------
   function renderMain() {
     if (observer) observer.disconnect();
@@ -216,9 +337,10 @@
     $("#facets").textContent = "";
     const counts = facetCounts();
     renderSidebar(counts);
-    if (state.sheet == null) renderFacets(counts);
+    if (state.sheet == null && state.group == null) renderFacets(counts);
     const { groups, total, sheets } = currentGroups();
-    renderCrumbs(total, sheets);
+    const items = groups.reduce((a, g) => a + (g.tiles ? g.tiles.length : 0), 0);
+    renderCrumbs(total, sheets, items);
     $("#empty").hidden = total > 0;
     $("#empty").textContent = state.hidden.size >= CAT.mods.length ? "Every mod is unticked in the Mods list." : "No tiles match that search.";
 
@@ -237,10 +359,12 @@
         continue;
       }
       const sh = SHEETS[g.s];
+      const n = g.n == null ? g.tiles.length : g.n;
+      const meta = g.title ? `${n}` : `${g.tiles.length !== n ? `${fmt(g.tiles.length)} item${g.tiles.length === 1 ? "" : "s"} · ` : ""}${fmt(n)} tile${n === 1 ? "" : "s"} · ${CAT.mods[sh.m].title}`;
       const sec = h("section", { class: "section", "data-sheet": g.s },
         h("div", { class: "section-head" },
-          h("h3", {}, sh.name || "(unnamed)"),
-          h("span", { class: "meta" }, `${g.tiles.length} tile${g.tiles.length === 1 ? "" : "s"} · ${CAT.mods[sh.m].title}`)),
+          h("h3", { class: g.title ? "plain" : null }, g.title || sh.name || "(unnamed)"),
+          h("span", { class: "meta" }, meta)),
         h("div", { class: "grid", style: `height:${estimateHeight(g.tiles.length)}px` }));
       sec._tiles = g.tiles;
       frag.append(sec);
@@ -260,7 +384,7 @@
     if (sec._filled) return;
     const grid = sec.querySelector(".grid");
     const frag = document.createDocumentFragment();
-    for (const i of sec._tiles) frag.append(tileEl(i));
+    for (const e of sec._tiles) frag.append(entryEl(e));
     grid.textContent = "";
     grid.append(frag);
     grid.style.height = "";
@@ -280,7 +404,7 @@
   }
 
   // ---------- crumbs + chip rows ----------
-  function renderCrumbs(total, nSheets) {
+  function renderCrumbs(total, nSheets, items) {
     const c = $("#crumbs");
     c.textContent = "";
     c.append(h("button", { class: "crumb-home", onclick: goHome, title: "Clear the picks" }, icon(state.view), VIEWS[state.view]));
@@ -298,7 +422,14 @@
         h("span", {}, mod.title),
         modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener", class: "wslink" }, "Workshop ↗") : null);
     }
-    c.append(h("span", { class: "count" }, `${fmt(total)} tiles in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
+    if (state.group != null) {
+      const g = state.group, t = TILES[GROUPS.get(g)[0]], mod = CAT.mods[t.m];
+      c.append(sep(), chip(CAT.categories[t.c].id, groupLabel(g), closeGroup), h("span", {}, `${groupSummary(g)} · ${SHEETS[t.s].name} · ${mod.title}`),
+        h("button", { class: "btn small", onclick: closeGroup }, "‹ Back"));
+      return;
+    }
+    const what = items != null && items !== total ? `${fmt(items)} items (${fmt(total)} tiles)` : `${fmt(total)} tiles`;
+    c.append(h("span", { class: "count" }, `${what} in ${fmt(nSheets)} sheets${state.query ? ` matching “${state.query}”` : ""}`));
   }
 
   // Above the tiles, Sims 3 style: in Rooms, what's in the room as tabs; then the picked type's subcategories;
@@ -404,42 +535,48 @@
   function setView(v) {
     if (state.view === v) return;
     state.view = v;
+    state.group = null;
     store.set("view", v);
     if (v === "build") state.room = null; // Build has no rooms; the type picks carry over
     state.sheet = null;
     renderMain();
   }
   function selectType(c) {
+    state.group = null;
     state.type = c;
     state.sub = null;
     state.sheet = null;
     renderMain();
   }
   function selectSub(u) {
+    state.group = null;
     state.sub = u;
     state.sheet = null;
     if (u != null) state.type = CAT.subs[u].type;
     renderMain();
   }
   function selectColor(j) {
+    state.group = null;
     state.color = j;
     state.sheet = null;
     renderMain();
   }
   function selectRoom(k) {
+    state.group = null;
     state.room = k;
     state.sheet = null;
     if (k != null && state.view !== "rooms") { state.view = "rooms"; store.set("view", "rooms"); }
     renderMain();
   }
   function goHome() {
-    Object.assign(state, { type: null, sub: null, room: null, color: null, sheet: null, query: "" });
+    Object.assign(state, { type: null, sub: null, room: null, color: null, sheet: null, group: null, query: "" });
     $("#q").value = "";
     renderMain();
   }
 
   // Show every tile of one sheet (whatever the other filters or the Mods checklist say).
   function showSheet(s) {
+    state.group = null;
     state.sheet = s;
     renderMain();
   }
@@ -479,8 +616,9 @@
       inReq(t.name) ? "★ In favorites" : "☆ Add to favorites");
 
     let related = [];
-    if (p.CustomName) related = sh.tiles.filter((i) => i !== idx && TILES[i].p && TILES[i].p.CustomName === p.CustomName && TILES[i].p.GroupName === p.GroupName);
-    let relTitle = "Same object (other facings / parts)";
+    if (t.g && GROUPS.get(t.g).length > 1) related = GROUPS.get(t.g).filter((i) => i !== idx);
+    else if (p.CustomName) related = sh.tiles.filter((i) => i !== idx && TILES[i].p && TILES[i].p.CustomName === p.CustomName && TILES[i].p.GroupName === p.GroupName);
+    let relTitle = t.g && isWallGroup(t.g) ? "Same wall pattern" : "Same object (other facings / parts)";
     if (!related.length) {
       const k = sh.tiles.indexOf(idx);
       related = sh.tiles.slice(Math.max(0, k - 8), k + 9).filter((i) => i !== idx);
@@ -504,11 +642,12 @@
       h("div", { class: "tags" }, tags),
       h("div", { class: "actions" }, reqBtn,
         h("button", { class: "btn", onclick: () => { openPlanner(true); useBrush(idx); } }, "▦ Place in a room"),
+        t.g && GROUPS.get(t.g).length > 1 ? h("button", { class: "btn", onclick: () => openGroup(t.g) }, isWallGroup(t.g) ? "Whole wall pattern" : "Every facing") : null,
         h("button", { class: "btn", onclick: () => showSheet(t.s) }, "Show whole sheet")),
       rows.length ? h("table", { class: "props" }, h("tbody", {}, rows.map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", {}, v || "✓"))))) :
         h("p", { class: "muted", style: "font-size:12px" }, "No tile properties defined for this sprite."),
       related.length ? h("div", { class: "related" }, h("h4", {}, relTitle),
-        h("div", { class: "grid" }, related.slice(0, 40).map((i) => tileEl(i, { noLabel: true })))) : null,
+        h("div", { class: "grid" }, related.slice(0, 60).map((i) => tileEl(i, { noLabel: true })))) : null,
     );
     $("#detail").hidden = false;
     if (push) history.replaceState(null, "", "#t=" + encodeURIComponent(t.name));
@@ -605,7 +744,7 @@
     let qt;
     $("#q").addEventListener("input", (e) => {
       clearTimeout(qt);
-      qt = setTimeout(() => { state.query = e.target.value.trim(); renderMain(); }, 200);
+      qt = setTimeout(() => { state.query = e.target.value.trim(); state.group = null; renderMain(); }, 200);
     });
     document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => setView(b.dataset.tab)));
     $("#size").addEventListener("input", (e) => { setSize(+e.target.value); relayoutPlaceholders(); });
@@ -615,9 +754,12 @@
     document.addEventListener("click", (e) => {
       const tile = e.target.closest(".tile[data-i]");
       if (!tile || tile.closest(".reqitem, #planner")) return;
+      const idx = +tile.dataset.i;
+      // a stacked item (one object / wall pattern) opens up to show every piece; while designing it's also the brush
+      if (tile.dataset.g && !e.shiftKey) { if (designing()) useBrush(idx); openGroup(+tile.dataset.g); return; }
       // while designing, a click picks the brush (Shift-click still opens the details)
-      if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(+tile.dataset.i);
-      else openDetail(+tile.dataset.i);
+      if (designing() && !e.shiftKey && !tile.closest("#detail")) useBrush(idx);
+      else openDetail(idx);
     });
     $("#closeDetail").addEventListener("click", closeDetail);
 
@@ -647,6 +789,7 @@
         if (!$("#modsPop").hidden) $("#modsPop").hidden = true;
         else if (!$("#reqPanel").hidden) $("#reqPanel").hidden = true;
         else if (!$("#detail").hidden) closeDetail();
+        else if (state.group != null && !designing()) closeGroup();
       }
     });
     let rt;
@@ -662,24 +805,53 @@
     document.body.classList.toggle("designing", on);
     $("#openPlanner").classList.toggle("on", on);
     store.set("planner", on);
+    relayoutPlaceholders();
     if (!on) return;
-    const hgt = store.get("plannerH", null);
-    if (hgt) el.style.height = hgt;
     if (!planner) {
       planner = Planner.create({
         TILES, SHEETS, CAT, COLS, BY_NAME, toast, copy,
         thumb: (i) => tileEl(i, { noLabel: true }),
         close: () => openPlanner(false),
-        saveHeight: (v) => store.set("plannerH", v),
+        brushed: markBrush,
       });
     }
     planner.shown();
   }
   function useBrush(idx) {
+    planner.setBrush(idx); // calls markBrush back
+  }
+  // light up the catalog tile(s) of the current brush (also when it changes in the planner: R, Alt-click)
+  function markBrush(idx) {
     state.brush = idx;
     document.querySelectorAll(".tile.isbrush").forEach((el) => el.classList.remove("isbrush"));
-    document.querySelectorAll(`#sections .tile[data-i="${idx}"]`).forEach((el) => el.classList.add("isbrush"));
-    planner.setBrush(idx);
+    document.querySelectorAll(`#sections .tile[data-i="${idx}"]:not(.stack)`).forEach((el) => el.classList.add("isbrush"));
+  }
+
+  // ---------- resizable panels ----------
+  // Drag a bar to resize the panel next to it: the sidebar (left of its bar) or, while designing, the catalog
+  // (right of its bar, with the room in the middle taking the rest). Widths are kept in this browser.
+  function splitter(bar, panel, key, dir, min, maxOf) {
+    const apply = (w) => { panel.style.width = Math.round(Math.max(min, Math.min(maxOf(), w))) + "px"; };
+    const saved = store.get(key, null);
+    if (saved) apply(saved);
+    bar.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      try { bar.setPointerCapture(e.pointerId); } catch { /* synthetic pointer */ }
+      const x0 = e.clientX, w0 = panel.getBoundingClientRect().width;
+      bar.classList.add("drag");
+      document.body.classList.add("resizing");
+      const move = (ev) => apply(w0 + dir * (ev.clientX - x0));
+      const up = () => {
+        bar.removeEventListener("pointermove", move); bar.removeEventListener("pointerup", up); bar.removeEventListener("pointercancel", up);
+        bar.classList.remove("drag"); document.body.classList.remove("resizing");
+        store.set(key, panel.getBoundingClientRect().width);
+        relayoutPlaceholders();
+      };
+      bar.addEventListener("pointermove", move);
+      bar.addEventListener("pointerup", up);
+      bar.addEventListener("pointercancel", up);
+    });
+    bar.addEventListener("dblclick", () => { panel.style.width = ""; store.set(key, null); relayoutPlaceholders(); });
   }
 
   async function start() {
@@ -691,6 +863,8 @@
     $("#names").checked = names; document.body.classList.toggle("show-names", names);
     saveReq();
     wire();
+    splitter($("#sideSplit"), $("#sidebar"), "sideW", 1, 200, () => Math.min(520, window.innerWidth * 0.4));
+    splitter($("#catSplit"), main, "catW", -1, 260, () => Math.max(260, $(".center").clientWidth - 320));
     try { await load(); }
     catch (err) { $("#stats").textContent = String(err.message || err); return; }
     renderModPicker();

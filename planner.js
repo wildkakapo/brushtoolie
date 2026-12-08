@@ -47,6 +47,7 @@ window.Planner = (() => {
       for (const j of SHEETS[t.s].tiles) {
         const q = TILES[j].p;
         if (!q || !q.SpriteGridPos || q.CustomName !== p.CustomName || q.GroupName !== p.GroupName || q.Facing !== p.Facing) continue;
+        if (t.g && TILES[j].g !== t.g) continue; // another colour of the same thing
         const cur = best.get(q.SpriteGridPos);
         if (cur == null || Math.abs(j - idx) < Math.abs(cur - idx)) best.set(q.SpriteGridPos, j);
       }
@@ -66,6 +67,7 @@ window.Planner = (() => {
           for (const j of sheet) {
             const q = TILES[j].p;
             if (!q || q.Facing !== want || q.CustomName !== p.CustomName || q.GroupName !== p.GroupName) continue;
+            if (t.g && TILES[j].g !== t.g) continue;
             // for a big object prefer its first part, then the closest tile (keeps the colour variant)
             const score = Math.abs(j - idx) + (p.SpriteGridPos && q.SpriteGridPos !== "0,0" ? 1000 : 0);
             if (score < bestScore) { best = j; bestScore = score; }
@@ -170,7 +172,7 @@ window.Planner = (() => {
     const root = document.getElementById("planner");
     root.innerHTML = `
       <div class="pl-bar">
-        <div class="pl-brush" title="Current brush: click a tile in the catalog below to change it"><div class="pl-thumb"></div><div class="pl-bname"></div></div>
+        <div class="pl-brush" title="Current brush: click a tile in the catalog to change it"><div class="pl-thumb"></div><div class="pl-bname"></div></div>
         <div class="pl-tools">
           <button class="btn small" data-act="rotate" title="Rotate the brush (R, Shift+R the other way)">⟳ Rotate</button>
           <button class="btn small" data-act="erase" title="Eraser (E). Right-click always erases">⌫ Erase</button>
@@ -189,9 +191,9 @@ window.Planner = (() => {
         <button class="x pl-close" data-act="close" aria-label="Close the planner" title="Close the planner">×</button>
       </div>
       <div class="pl-stage"><canvas></canvas>
-        <div class="pl-help">Pick a tile in the catalog below · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
+        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
       </div>
-      <div class="pl-split" title="Drag to resize"></div>`;
+`;
     const stage = root.querySelector(".pl-stage");
     const canvas = root.querySelector("canvas");
     const ctx = canvas.getContext("2d");
@@ -319,7 +321,7 @@ window.Planner = (() => {
       const [x, y] = squareAt(mx, my);
       if (e.button === 0 && e.altKey) { const t = topTile(x, y); if (t != null) setBrush(t); return; }
       const mode = e.button === 2 || tool === "erase" ? "erase" : "brush";
-      if (mode === "brush" && brush.idx == null) { api.toast("Pick a tile in the catalog below first"); return; }
+      if (mode === "brush" && brush.idx == null) { api.toast("Pick a tile in the catalog first"); return; }
       checkpoint();
       stroke = { mode, last: null, any: false, single: brush.parts.length === 1 };
       strokeAt(x, y);
@@ -401,6 +403,7 @@ window.Planner = (() => {
         Object.assign(document.createElement("span"), { textContent: extra ? `${t.name} · ${extra}` : t.name }));
       if (tool !== "brush") setTool("brush");
       dirty();
+      api.brushed(idx);
     }
     function rotateBrush(dir) {
       if (brush.idx == null) return;
@@ -455,22 +458,11 @@ window.Planner = (() => {
       else if (act === "close") api.close();
     });
 
-    // drag the bottom edge to give the room more or less of the screen
-    const split = root.querySelector(".pl-split");
-    split.addEventListener("pointerdown", (e) => {
-      split.setPointerCapture(e.pointerId);
-      const startY = e.clientY, startH = root.offsetHeight;
-      const move = (ev) => { root.style.height = Math.max(200, Math.min(window.innerHeight - 220, startH + ev.clientY - startY)) + "px"; };
-      const up = () => { split.removeEventListener("pointermove", move); split.removeEventListener("pointerup", up); api.saveHeight(root.style.height); };
-      split.addEventListener("pointermove", move);
-      split.addEventListener("pointerup", up);
-    });
-
     // ---------- start ----------
     deserialize(localStorage.getItem(SAVE_KEY) || "{}");
     syncButtons();
     updateCount();
-    root.querySelector(".pl-bname").innerHTML = "<b>No brush yet</b><span>Click any tile in the catalog below</span>";
+    root.querySelector(".pl-bname").innerHTML = "<b>No brush yet</b><span>Click any tile in the catalog</span>";
 
     return {
       setBrush,

@@ -390,13 +390,24 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
 .modchecks a:hover { color: var(--accent-2); }
 
 /* ---------- room planner ---------- */
-.center { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.center > .main { min-height: 0; }
+.center { flex: 1; min-width: 0; display: flex; }
+.center > .main { min-height: 0; min-width: 0; }
+/* designing: the room in the middle, the catalog in a panel on the right */
+body.designing .center > .main { flex: none; width: 42%; border-left: 1px solid var(--line); padding: 0 14px 60px; }
+body.designing .center > .main .sticky { margin: 0 -14px 8px; padding: 0 14px; }
+body.designing .subtabs { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+/* drag bars between the panels */
+.vsplit { flex: none; width: 6px; margin: 0 -3px; position: relative; z-index: 5; cursor: col-resize; touch-action: none; }
+.vsplit::after { content: ""; position: absolute; top: 0; bottom: 0; left: 2px; width: 2px; background: transparent; transition: background .12s; }
+.vsplit:hover::after, .vsplit.drag::after { background: var(--accent); }
+.vsplit.cat { display: none; }
+body.designing .vsplit.cat { display: block; }
+body.resizing { cursor: col-resize; user-select: none; }
+body.resizing canvas, body.resizing .main { pointer-events: none; }
 #openPlanner.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; font-weight: 600; }
 .planner {
-  position: relative; flex: none; height: 58%; min-height: 200px; display: flex; flex-direction: column;
+  position: relative; flex: 1; min-width: 300px; min-height: 0; display: flex; flex-direction: column;
   background: radial-gradient(ellipse at 50% 35%, #26313a 0%, #171b20 75%);
-  border-bottom: 1px solid var(--line);
 }
 .planner[hidden] { display: none; }
 .pl-bar {
@@ -424,10 +435,36 @@ body[data-bg=check] .tile, body[data-bg=check] .bigtile { isolation: isolate; }
   font-size: 11.5px; color: rgba(230, 227, 220, .6); text-shadow: 0 1px 2px #000;
 }
 .pl-help b { color: var(--accent-2); font-weight: 600; }
-.pl-split { position: absolute; left: 0; right: 0; bottom: -4px; height: 8px; cursor: ns-resize; z-index: 4; }
-.pl-split::after { content: ""; position: absolute; left: 50%; top: 3px; width: 44px; height: 3px; margin-left: -22px; border-radius: 2px; background: #4a5058; }
 .tile.isbrush { box-shadow: 0 0 0 2px var(--accent-2), 0 0 10px rgba(224, 189, 99, .5); }
 body.designing .main .tile { cursor: copy; }
-@media (max-width: 900px) { .planner { height: 60vh; } }
+@media (max-width: 900px) {
+  .center { flex-direction: column; }
+  .planner { flex: none; height: 60vh; }
+  body.designing .center > .main { width: auto !important; border-left: 0; }
+  .vsplit { display: none !important; }
+  .sidebar { width: 100% !important; }
+}
 .pl-close { width: 28px; height: 28px; border-radius: 7px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); font-size: 18px; line-height: 1; cursor: pointer; }
 .pl-close:hover { border-color: var(--accent); color: var(--accent-2); }
+
+/* ---------- grouped items: one object / wall pattern drawn whole ---------- */
+.tile.comp { overflow: hidden; }
+.tile.comp > i {
+  position: absolute; pointer-events: none; background-repeat: no-repeat;
+  left: calc(var(--tile) * var(--px) / var(--m)); top: calc(var(--tile) * var(--py) / var(--m));
+  width: calc(var(--tile) * 96 / var(--m)); height: calc(var(--tile) * 192 / var(--m));
+  background-size: calc(var(--tile) * var(--aw) / var(--m)) auto;
+  background-position: calc(var(--tile) * var(--bx) / var(--m)) calc(var(--tile) * var(--by) / var(--m));
+}
+.tile.comp .lbl { z-index: 1; }
+/* a stack of cards behind it says "there's more inside" */
+.tile.stack { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53; }
+.tile.stack:hover { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #7a8088, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #61666d, 0 0 0 1px #6a7078; }
+.tile.stack.sel { box-shadow: 3px -3px 0 -1px var(--bg), 3px -3px 0 0 #565c64, 5px -5px 0 -2px var(--bg), 5px -5px 0 -1px #474c53, 0 0 0 2px var(--accent); }
+.tile.stack .gn {
+  position: absolute; right: 3px; bottom: 3px; z-index: 1; pointer-events: none;
+  background: rgba(16, 18, 21, .82); color: var(--accent-2); border-radius: 99px;
+  font: 600 10px/1 ui-sans-serif, -apple-system, sans-serif; padding: 3px 6px; font-variant-numeric: tabular-nums;
+}
+body.show-names .tile.stack .gn { bottom: 18px; }
+.section-head h3.plain { font: 600 14px ui-sans-serif, -apple-system, sans-serif; }
