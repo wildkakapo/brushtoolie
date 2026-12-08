@@ -453,8 +453,8 @@
     }
     if (state.group != null) {
       const g = state.group, t = TILES[GROUPS.get(g)[0]], mod = CAT.mods[t.m];
-      c.append(sep(), chip(CAT.categories[t.c].id, groupLabel(g), closeGroup), h("span", {}, `${groupSummary(g)} · ${SHEETS[t.s].name} · ${mod.title}`),
-        h("button", { class: "btn small", onclick: closeGroup }, "‹ Back"));
+      c.prepend(h("button", { class: "btn small back", onclick: closeGroup, title: "Back to the list (Esc)" }, "‹ Back"));
+      c.append(sep(), chip(CAT.categories[t.c].id, groupLabel(g), closeGroup), h("span", {}, `${groupSummary(g)} · ${SHEETS[t.s].name} · ${mod.title}`));
       return;
     }
     const what = items != null && items !== total ? `${fmt(items)} items (${fmt(total)} tiles)` : `${fmt(total)} tiles`;

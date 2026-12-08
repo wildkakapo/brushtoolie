@@ -113,7 +113,7 @@ input { font: inherit; color: inherit; }
   display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
 }
 .crumbs b { color: var(--text); font-weight: 600; }
-.crumbs .btn { margin-left: auto; }
+.crumbs .back { flex: none; }
 
 .section { margin: 6px 0 22px; }
 .section.chunk { margin: 0 0 6px; }  /* a heading's items run on as one grid, in chunks */
