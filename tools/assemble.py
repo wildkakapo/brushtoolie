@@ -211,7 +211,7 @@ def layout(items, lk):
             a = q.pop()
             ca, ra = place[a]
             for b, dc, dr in adj[a]:
-                if b in place:
+                if b in place or b in seen:  # placed here, or already part of another picture
                     continue
                 p = (ca + dc, ra + dr)
                 if p in taken:  # two tiles want one square: leave it to the first
