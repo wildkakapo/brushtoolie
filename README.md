@@ -78,5 +78,7 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   same texture anywhere in the sheet join up, as do look-alike neighbours (not for floors, where neighbours are
   usually different woods or tiles). The gallery shows each group as one item, drawn from its biggest piece. Groups never mix colours; groups in a mod
   with the same shapes in different colours get a shared colour family number (`v`), which links them.
+- `favicon.svg` is the tab icon (the logo with bolder lines); `sh tools/favicons.sh` renders `favicon.ico` (with a filled
+  16px version from `tools/favicon-16.svg`) and `apple-touch-icon.png` from it using headless Chrome.
 - `catalog-art.js` has the icons and the house / floor-plan pickers (inline SVG; the floor plan has a compact sidebar mode).
 - `index.html` / `app.js` / `styles.css` are a plain static site, no build step.
