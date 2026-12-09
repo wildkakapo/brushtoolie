@@ -629,6 +629,11 @@
         disabled: !counts.colors[j] && state.color !== j, onclick: () => selectColor(state.color === j ? null : j),
       })),
       state.color != null ? h("button", { class: "btn small ghost", onclick: () => selectColor(null) }, `${CAT.colors[state.color].label} only · clear`) : null));
+    // on a phone each row scrolls sideways: bring the picked tab into view
+    box.querySelectorAll(".subtabs").forEach((row) => {
+      const on = row.querySelector(".stab.on");
+      if (on && row.scrollWidth > row.clientWidth) row.scrollLeft = on.offsetLeft - row.offsetLeft - 24;
+    });
   }
 
   // While designing a room: the planner's brush keys, spelled out under the color row (also when an item is open).
