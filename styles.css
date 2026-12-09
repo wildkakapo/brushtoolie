@@ -497,3 +497,72 @@ body.show-names .tile.stack .gn { bottom: 18px; }
   .controls { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
   .layout { flex: 1; min-height: 0; height: auto; }
 }
+
+/* ---------- phones and small tablets ---------- */
+@media (max-width: 900px) {
+  .topbar { gap: 8px 12px; padding: 8px 12px; }
+  .brand { min-width: 0; flex: 1 1 auto; }
+  .brand p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .search { flex: 1 1 100%; order: 3; min-width: 0; }
+  .controls { order: 4; flex: 1 1 100%; flex-wrap: wrap; gap: 8px 10px; justify-content: flex-start; }
+  .controls .ctl input[type=range] { width: 90px; }
+  .sw { width: 28px; height: 28px; }
+  .bgpick { gap: 6px; }
+  /* iOS zooms the page into any input under 16px */
+  .search input, .side-head input, .field input, .reqitem input, textarea { font-size: 16px; }
+  .btn { min-height: 36px; }
+  .main { padding: 0 12px 60px; }
+  .sticky { margin: 0 -12px 8px; padding: 0 12px; }
+  .sidebar { max-height: 34vh; }
+  /* the mods list drops down across the screen */
+  .pop { position: fixed; left: 8px; right: 8px; top: 64px; width: auto; max-height: 75vh; }
+  .modchecks label { padding: 10px 0; }
+  /* a tile's details slide up from the bottom instead of opening far down the page */
+  .detail {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 15; width: auto !important;
+    max-height: 82vh; border-left: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0;
+    box-shadow: 0 -12px 30px rgba(0, 0, 0, .55); padding: 18px 14px calc(18px + env(safe-area-inset-bottom));
+  }
+  .detail .x { position: sticky; top: 0; float: right; z-index: 2; width: 36px; height: 36px; }
+  .modal { padding: 8px; }
+  .modal-card { padding: 16px; max-height: 92vh; }
+  .planner { height: 62vh; min-width: 0; }
+  .pl-brush { min-width: 0; flex: 1 1 100%; max-width: none; }
+  .pl-tools .btn { min-width: 36px; }
+  .toast { bottom: calc(20px + env(safe-area-inset-bottom)); max-width: calc(100vw - 32px); }
+}
+@media (max-width: 480px) {
+  .brand h1 { font-size: 15px; }
+  .controls .ctl.chk { order: 5; }
+  #openPlanner, #openReq { flex: 1 1 auto; justify-content: center; }
+}
+.pl-help-touch { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .pl-help-mouse { display: none; }
+  .pl-help-touch { display: inline; }
+}
+@media (max-width: 900px) {
+  /* designing on a phone: the room stays pinned at the top while the catalog scrolls under it */
+  body.designing .planner { position: sticky; top: 0; z-index: 6; height: 52vh; box-shadow: 0 8px 14px -8px rgba(0, 0, 0, .8); }
+  body.designing .center > .main .sticky { top: 52vh; }
+  .pl-bar { gap: 6px; padding: 6px 8px; flex-wrap: nowrap; flex-direction: column; align-items: stretch; }
+  .pl-brush { order: 0; }
+  .pl-thumb { width: 36px; height: 36px; }
+  .pl-thumb .tile { --tile: 36px; }
+  .pl-tools { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
+  .pl-tools::-webkit-scrollbar { display: none; }
+  .pl-tools .btn { flex: none; }
+  .pl-count { display: none; }
+  .pl-fav { position: absolute; top: 8px; right: 48px; }
+  .pl-close { position: absolute !important; top: 6px; right: 8px; margin: 0; }
+  .pl-brush { padding-right: 140px; }
+  .pl-help { font-size: 11px; }
+}
+@media (hover: none) and (pointer: coarse) {
+  .facet-row.keys { display: none; }
+}
+@media (max-width: 900px) {
+  /* the room already takes the top of the screen: the catalog's header scrolls away with it */
+  body.designing .center > .main .sticky { position: static; box-shadow: none; }
+  .facet-row.colors { gap: 6px; }
+}

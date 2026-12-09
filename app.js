@@ -926,6 +926,7 @@
 
   function wire() {
     let qt;
+    if (matchMedia("(max-width: 600px)").matches) $("#q").placeholder = "Search tiles: couch, fridge, sign…";
     $("#q").addEventListener("input", (e) => {
       clearTimeout(qt);
       qt = setTimeout(() => { state.query = e.target.value.trim(); state.group = null; renderMain(); }, 200);

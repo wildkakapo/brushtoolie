@@ -231,7 +231,7 @@ window.Planner = (() => {
         <button class="x pl-close" data-act="close" aria-label="Close the planner" title="Close the planner">×</button>
       </div>
       <div class="pl-stage"><canvas></canvas>
-        <div class="pl-help">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> toggles pieces · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</div>
+        <div class="pl-help"><span class="pl-help-mouse">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> toggles pieces · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</span><span class="pl-help-touch">Tap a tile in the catalog, then tap here to place it · drag paints · <b>two fingers</b> pan and zoom · <b>Erase</b> removes</span></div>
       </div>
 `;
     const stage = root.querySelector(".pl-stage");
@@ -353,10 +353,31 @@ window.Planner = (() => {
     let panning = null, stroke = null, spaceDown = false;
     const pos = (e) => { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 
+    // touch: one finger paints, two fingers pan and pinch-zoom
+    const touches = new Map();
+    let pinch = null, touchLock = false;  // touchLock: a two-finger gesture happened, ignore fingers until all lift
+    function cancelStroke() {
+      if (!stroke) return;
+      if (stroke.any) { deserialize(undoStack.pop()); changed(); } else undoStack.pop();
+      stroke = null;
+    }
+    function pinchState() {
+      const [a, b] = [...touches.values()];
+      return { cx: (a[0] + b[0]) / 2, cy: (a[1] + b[1]) / 2, d: Math.max(1, Math.hypot(a[0] - b[0], a[1] - b[1])) };
+    }
+
     canvas.addEventListener("contextmenu", (e) => e.preventDefault());
     canvas.addEventListener("pointerdown", (e) => {
       try { canvas.setPointerCapture(e.pointerId); } catch { /* synthetic pointer */ }
       const [mx, my] = pos(e);
+      if (e.pointerType === "touch") {
+        touches.set(e.pointerId, [mx, my]);
+        if (touches.size === 2) {
+          cancelStroke(); touchLock = true; hover = null;
+          const s = pinchState(); pinch = { ...s, z: cam.z, ox: cam.ox, oy: cam.oy }; dirty(); return;
+        }
+        if (touches.size > 2 || touchLock) return;
+      }
       if (e.button === 1 || (e.button === 0 && spaceDown)) { panning = { mx, my, ox: cam.ox, oy: cam.oy }; canvas.classList.add("panning"); return; }
       const [x, y] = squareAt(mx, my);
       if (e.button === 0 && e.altKey) { const t = topTile(x, y); if (t != null) setBrush(t); return; }
@@ -376,13 +397,30 @@ window.Planner = (() => {
     }
     canvas.addEventListener("pointermove", (e) => {
       const [mx, my] = pos(e);
+      if (e.pointerType === "touch" && touches.has(e.pointerId)) {
+        touches.set(e.pointerId, [mx, my]);
+        if (pinch && touches.size === 2) {
+          const s = pinchState();
+          const z = Math.min(3, Math.max(0.15, pinch.z * s.d / pinch.d));
+          // keep the spot that was under the fingers' midpoint under it
+          cam.ox = s.cx - ((pinch.cx - pinch.ox) * z) / pinch.z;
+          cam.oy = s.cy - ((pinch.cy - pinch.oy) * z) / pinch.z;
+          cam.z = z; dirty(); return;
+        }
+        if (touchLock) return;
+      }
       if (panning) { cam.ox = panning.ox + mx - panning.mx; cam.oy = panning.oy + my - panning.my; dirty(); return; }
       const sqr = squareAt(mx, my);
       if (!hover || hover[0] !== sqr[0] || hover[1] !== sqr[1]) { hover = sqr; dirty(); }
       // drag paints single tiles; big objects go down once per click
       if (stroke && (stroke.mode === "erase" || stroke.single)) strokeAt(...sqr);
     });
-    const end = () => {
+    const end = (e) => {
+      if (e && e.pointerType === "touch") {
+        touches.delete(e.pointerId);
+        if (touches.size < 2) pinch = null;
+        if (!touches.size) { touchLock = false; hover = null; dirty(); }
+      }
       if (stroke && !stroke.any) undoStack.pop(); // nothing changed: drop the snapshot
       stroke = null;
       if (panning) { panning = null; canvas.classList.remove("panning"); }
