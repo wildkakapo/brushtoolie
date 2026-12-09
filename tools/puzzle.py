@@ -298,13 +298,15 @@ def main():
     sheets = {sh["name"]: sh for m in cat["mods"] for sh in m["sheets"]}
     fixes = assemble.load_fixes()
     sprite = lambda sh, t: f'{sh["name"]}_{t["i"]}'
+    placed = set(load_places())  # laid out by hand below, so left out of the puzzle
     jobs, names = [], []
     for name in sorted(os.environ["BT_PUZZLE"].split() if os.environ.get("BT_PUZZLE") else fixes["puzzle"]):
         sh = sheets.get(name)
         if not sh:
             continue
         tiles = sh["tiles"]
-        cands = [p for p, t in enumerate(tiles) if t.get("b") and not assemble.kind_of(t) and sprite(sh, t) not in fixes["nopuz"]]
+        cands = [p for p, t in enumerate(tiles) if t.get("b") and not assemble.kind_of(t) and sprite(sh, t) not in fixes["nopuz"]
+                 and sprite(sh, t) not in placed]
         by = collections.defaultdict(dict)
         for p in range(len(tiles)):
             a = tiles[p].get("a")
