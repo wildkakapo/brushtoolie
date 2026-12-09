@@ -45,6 +45,9 @@
   const GROUPS = new Map();  // group number -> tile indexes: one object (all its parts and facings) or one wall pattern
   const FAMILIES = new Map(); // family number -> group numbers: the same pattern / object in other colors
   const FAMILY_OF = new Map(); // group number -> family number
+  const LIGHT = new Map();   // tile index -> [r, g, b, radius]: it gives off light (data/lights.json)
+  const LIT = new Map();     // tile index -> tile index of its lit version (a "_on" sheet)
+  let night = false;         // night mode: dark tiles, lights on
 
   // ---------- state ----------
   const state = {
@@ -387,7 +390,7 @@
     return cv;
   }
   function paint(cv) {
-    const { key, parts, m } = cv._job;
+    const { parts, m } = cv._job, key = cv._job.key + (night ? ":n" : "");
     const r = Math.min(640, Math.ceil(tileSize() * (window.devicePixelRatio || 1)));
     const done = thumbs.get(key);
     if (done && done.width >= r) {
@@ -411,17 +414,44 @@
     }
   }
   async function draw(cv) {
-    const { key, parts, m } = cv._job, r = cv._r, [cw, ch] = CAT.cell;
+    const { m } = cv._job, r = cv._r, [cw, ch] = CAT.cell;
+    const dark = night, key = cv._job.key + (dark ? ":n" : "");
+    // at night a tile that lights up is drawn as its lit version, and glows
+    const parts = cv._job.parts.map((p) => {
+      if (!dark) return p;
+      const i = BY_NAME.get(p.t.name), on = LIT.get(i), lt = LIGHT.get(i) || (on != null ? LIGHT.get(on) : null);
+      return on == null && !lt ? p : { ...p, t: on != null ? TILES[on] : p.t, lt: lt || [255, 236, 200, 1] };
+    });
     const files = [...new Set(parts.map((p) => SHEETS[p.t.s].file))];
     const bms = new Map(await Promise.all(files.map(async (f) => [f, await atlas(f)])));
     const k = r / m;
     cv.width = cv.height = r;
     const g = cv.getContext("2d");
     g.imageSmoothingQuality = "high";
-    for (const { t, x, y } of parts) {
+    const put = ({ t, x, y }) => {
       const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
       g.drawImage(bms.get(SHEETS[t.s].file), (t.pos % COLS) * cw + bx, Math.floor(t.pos / COLS) * ch + by, bw, bh,
         (x + bx) * k, (y + by) * k, bw * k, bh * k);
+    };
+    parts.forEach(put);
+    if (dark) {
+      g.globalCompositeOperation = "source-atop"; // night falls on what's drawn...
+      g.fillStyle = "rgba(6, 10, 28, .62)";
+      g.fillRect(0, 0, r, r);
+      g.globalCompositeOperation = "source-over"; // ...but not on the lights
+      const lights = parts.filter((p) => p.lt);
+      lights.forEach(put);
+      g.globalCompositeOperation = "destination-over"; // their glow goes behind
+      for (const { t, x, y, lt } of lights) {
+        const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
+        const cx = (x + bx + bw / 2) * k, cy = (y + by + bh * 0.45) * k;
+        const R = Math.max(bw, bh) * k * (0.75 + Math.min(lt[3], 12) * 0.04);
+        const gr = g.createRadialGradient(cx, cy, 0, cx, cy, R);
+        gr.addColorStop(0, `rgba(${lt[0]},${lt[1]},${lt[2]},.6)`);
+        gr.addColorStop(1, `rgba(${lt[0]},${lt[1]},${lt[2]},0)`);
+        g.fillStyle = gr; g.fillRect(0, 0, r, r);
+      }
+      g.globalCompositeOperation = "source-over";
     }
     const bm = await createImageBitmap(cv);
     const old = thumbs.get(key);
@@ -924,6 +954,26 @@
     document.querySelectorAll(".sw").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.bg === bg)));
     store.set("bg", bg);
   }
+  function setNight(on) {
+    night = !!on;
+    document.body.classList.toggle("night", night);
+    const b = $("#nightBtn");
+    b.setAttribute("aria-pressed", String(night));
+    b.textContent = night ? "☾ Night" : "☀ Day";
+    store.set("night", night);
+    for (const cv of sectionsEl.querySelectorAll("canvas.th")) paint(cv);
+    if (planner) planner.refresh();
+  }
+  async function loadLights() {
+    try {
+      const res = await fetch("data/lights.json", { cache: "no-cache" });
+      if (!res.ok) return;
+      const d = await res.json();
+      for (const [n, v] of Object.entries(d.light || {})) { const i = BY_NAME.get(n); if (i != null) LIGHT.set(i, v); }
+      for (const [n, v] of Object.entries(d.on || {})) { const i = BY_NAME.get(n), j = BY_NAME.get(v); if (i != null && j != null) LIT.set(i, j); }
+      if (night) setNight(true);
+    } catch { /* no lights: night mode just darkens */ }
+  }
   function setSize(px) {
     document.body.style.setProperty("--tile", px + "px");
     store.set("size", px);
@@ -944,6 +994,7 @@
     });
     $("#names").addEventListener("change", (e) => { document.body.classList.toggle("show-names", e.target.checked); store.set("names", e.target.checked); });
     document.querySelectorAll(".sw").forEach((b) => b.addEventListener("click", () => setBg(b.dataset.bg)));
+    $("#nightBtn").addEventListener("click", () => setNight(!night));
 
     document.addEventListener("click", (e) => {
       const tile = e.target.closest(".tile[data-i]");
@@ -1008,6 +1059,7 @@
     if (!planner) {
       planner = Planner.create({
         TILES, SHEETS, CAT, COLS, BY_NAME, toast, copy,
+        lights: { get night() { return night; }, light: (i) => LIGHT.get(i) || (LIT.has(i) ? LIGHT.get(LIT.get(i)) : null) || null, lit: (i) => LIT.get(i) ?? null },
         thumb: (i, parts) => (parts && parts.length > 1 ? compEl({ parts, rep: i }, { noLabel: true }) : tileEl(i, { noLabel: true })),
         close: () => openPlanner(false),
         brushed: markBrush,
@@ -1058,6 +1110,9 @@
   async function start() {
     document.body.insertAdjacentHTML("afterbegin", Art.sprite());
     setBg(store.get("bg", "dark"));
+    night = store.get("night", false);
+    document.body.classList.toggle("night", night);
+    $("#nightBtn").setAttribute("aria-pressed", String(night)); $("#nightBtn").textContent = night ? "☾ Night" : "☀ Day";
     const size = store.get("size", 80);
     setSize(size); $("#size").value = size;
     const names = store.get("names", false);
@@ -1069,6 +1124,7 @@
     try { await load(); }
     catch (err) { $("#stats").textContent = String(err.message || err); return; }
     renderModPicker();
+    loadLights();
     const m = location.hash.match(/^#t=(.+)$/);
     const idx = m ? BY_NAME.get(decodeURIComponent(m[1])) : null;
     if (idx != null) { state.sheet = TILES[idx].s; openDetail(idx, false); }

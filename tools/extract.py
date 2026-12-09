@@ -159,6 +159,8 @@ def main():
     puzzle.main()
     import themes  # style collections (Cyberpunk) for the Rooms tab (needs the rooms)
     themes.main()
+    import lights  # which tiles give off light and their lit versions, for night mode (data/lights.json)
+    lights.main()
 
 
 if __name__ == "__main__":

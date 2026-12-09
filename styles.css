@@ -579,3 +579,10 @@ body.show-names .tile.stack .gn { bottom: 18px; }
   .subtabs.types + .subtabs { margin-left: -12px; border-left: 0; padding-left: 12px; }
   .crumbs { flex-wrap: wrap; }
 }
+
+/* ---------- night mode: tiles darken, lights come on (see draw() in app.js, nightPass() in planner.js) ---------- */
+body.night[data-bg] { --tile-bg: #0e1220; }
+body.night[data-bg=grass] { --tile-bg: #1a2214; }
+body.night[data-bg=light] { --tile-bg: #3a3f4c; }
+body.night .tile > i, body.night .bigtile { filter: brightness(.5) saturate(.8) hue-rotate(8deg); }
+.daynight[aria-pressed=true] { background: #1b2340; border-color: #3d4c86; color: #cfd8ff; }

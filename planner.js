@@ -279,6 +279,7 @@ window.Planner = (() => {
       return img;
     }
     function drawTile(c, g, idx, x, y, l) {
+      if (api.lights && api.lights.night) { const on = api.lights.lit(idx); if (on != null) idx = on; } // its lit version
       const t = TILES[idx], img = atlas(SHEETS[t.s].file);
       if (!img.complete || !img.naturalWidth) return;
       const col = t.pos % COLS, row = Math.floor(t.pos / COLS);
@@ -325,6 +326,64 @@ window.Planner = (() => {
         g.globalAlpha = 1;
       }
     }
+    // ---------- night ----------
+    // A dark blue layer over the room with a pool of light cut out around every lamp (and around every lit sign),
+    // squashed to lie on the floor, then the lights' own colors added on top.
+    let darkCv = null;
+    function nightPass(g, c, onlyDrawn) {
+      const L = api.lights;
+      if (!L || !L.night) return;
+      const src = [];
+      for (const { x, y, s } of ordered()) {
+        for (const o of s.o) {
+          const idx = BY_NAME.get(o.n);
+          if (idx == null) continue;
+          const lt = L.light(idx);
+          if (lt) src.push({ x, y, l: o.l, rgb: lt, rad: lt[3] });
+          else if (L.lit(idx) != null) src.push({ x, y, l: o.l, rgb: [255, 236, 200], rad: 1.2, sign: true });
+        }
+      }
+      const W = g.canvas.width, H = g.canvas.height;
+      if (!darkCv) darkCv = document.createElement("canvas");
+      if (darkCv.width !== W || darkCv.height !== H) { darkCv.width = W; darkCv.height = H; }
+      const d = darkCv.getContext("2d");
+      d.setTransform(1, 0, 0, 1, 0, 0);
+      d.globalCompositeOperation = "source-over";
+      d.clearRect(0, 0, W, H);
+      d.fillStyle = "rgba(4, 8, 24, .74)";
+      d.fillRect(0, 0, W, H);
+      d.setTransform(g.getTransform());
+      d.globalCompositeOperation = "destination-out";
+      const pool = (ctx, cx, cy, R, squash, stops) => {
+        ctx.save(); ctx.translate(cx, cy); ctx.scale(1, squash);
+        const gr = ctx.createRadialGradient(0, 0, 0, 0, 0, R);
+        for (const [at, col] of stops) gr.addColorStop(at, col);
+        ctx.fillStyle = gr; ctx.fillRect(-R, -R, 2 * R, 2 * R); ctx.restore();
+      };
+      for (const p of src) {
+        const [fx, fy] = corner(c, p.x + 0.5, p.y + 0.5);
+        const lift = p.l * LEVEL * c.z;
+        const R = Math.max(1.2, Math.min(p.rad, 14)) * TW * 0.55 * c.z;
+        if (!p.sign) pool(d, fx, fy - lift, R, 0.5, [[0, "rgba(0,0,0,.95)"], [0.45, "rgba(0,0,0,.6)"], [1, "rgba(0,0,0,0)"]]);
+        // the lamp or sign itself shines
+        pool(d, fx, fy - lift - 70 * c.z, 80 * c.z, 1, [[0, "rgba(0,0,0,1)"], [0.6, "rgba(0,0,0,.85)"], [1, "rgba(0,0,0,0)"]]);
+      }
+      g.save();
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      g.globalCompositeOperation = onlyDrawn ? "source-atop" : "source-over";
+      g.drawImage(darkCv, 0, 0);
+      g.restore();
+      g.save();
+      g.globalCompositeOperation = onlyDrawn ? "source-atop" : "lighter";
+      for (const p of src) {
+        const [fx, fy] = corner(c, p.x + 0.5, p.y + 0.5);
+        const lift = p.l * LEVEL * c.z, [r, gg, b] = p.rgb;
+        const R = Math.max(1.2, Math.min(p.rad, 14)) * TW * 0.55 * c.z;
+        if (!p.sign) pool(g, fx, fy - lift, R, 0.5, [[0, `rgba(${r},${gg},${b},.28)`], [1, `rgba(${r},${gg},${b},0)`]]);
+        pool(g, fx, fy - lift - 70 * c.z, 90 * c.z, 1, [[0, `rgba(${r},${gg},${b},.22)`], [1, `rgba(${r},${gg},${b},0)`]]);
+      }
+      g.restore();
+    }
     function draw() {
       needsDraw = false;
       const dpr = window.devicePixelRatio || 1;
@@ -342,6 +401,7 @@ window.Planner = (() => {
         ctx.fill();
       }
       drawScene(ctx, cam, { lot: true, grid: showGrid, ghost });
+      nightPass(ctx, cam, false);
       if (hover && inLot(...hover)) {
         diamond(cam, ctx, hover[0], hover[1]);
         ctx.strokeStyle = tool === "erase" ? "#e06a5a" : "#f3d27a"; ctx.lineWidth = 1.5; ctx.stroke();
@@ -556,6 +616,7 @@ window.Planner = (() => {
       out.width = Math.ceil(x1 - x0 + pad * 2); out.height = Math.ceil(y1 - y0 + pad * 2);
       const g = out.getContext("2d");
       drawScene(g, { ox: pad - x0, oy: pad - y0, z: 1 }, { lot: false });
+      nightPass(g, { ox: pad - x0, oy: pad - y0, z: 1 }, true);
       out.toBlob((blob) => {
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
@@ -591,6 +652,7 @@ window.Planner = (() => {
       hasBrush: () => brush.idx != null,
       syncFav,
       shown: resize,
+      refresh: () => dirty(),
     };
   }
 
