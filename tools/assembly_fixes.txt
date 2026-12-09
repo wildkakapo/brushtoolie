@@ -2433,3 +2433,341 @@ place melos_tiles_walls_double_doorframes_01_50@0,0,0 melos_tiles_walls_double_d
 place melos_tiles_walls_double_doorframes_01_57@0,0,0 melos_tiles_walls_double_doorframes_01_60@0,1,0 melos_tiles_walls_double_doorframes_01_56@0,2,0
 # triple-wide door frames: two end posts and a middle lintel
 place melos_tiles_walls_double_doorframes_01_58@0,0,0 melos_tiles_walls_double_doorframes_01_61@1,0,0 melos_tiles_walls_double_doorframes_01_59@2,0,0
+
+# structures reassembled by hand (parallel pass): misc
+# large wooden chest, 2 tiles (facing 1)
+place furniture_02_Simon_MD_4@0,0,0 furniture_02_Simon_MD_5@1,0,0
+# large wooden chest, 2 tiles (facing 2)
+place furniture_02_Simon_MD_6@0,1,0 furniture_02_Simon_MD_7@0,0,0
+# large wooden chest, 2 tiles (facing 3)
+place furniture_02_Simon_MD_8@0,1,0 furniture_02_Simon_MD_9@0,0,0
+# large wooden chest, 2 tiles (facing 4)
+place furniture_02_Simon_MD_10@0,0,0 furniture_02_Simon_MD_11@1,0,0
+# orange office desk, 2 tiles (facing 1)
+place furniture_02_Simon_MD_12@0,1,0 furniture_02_Simon_MD_13@0,0,0
+# orange office desk, 2 tiles (facing 2)
+place furniture_02_Simon_MD_14@0,0,0 furniture_02_Simon_MD_15@1,0,0
+# orange office desk, 2 tiles (facing 3)
+place furniture_02_Simon_MD_16@0,1,0 furniture_02_Simon_MD_17@0,0,0
+# orange office desk, 2 tiles (facing 4)
+place furniture_02_Simon_MD_18@0,0,0 furniture_02_Simon_MD_19@1,0,0
+# chalkboard menu, 3 tiles (west wall)
+place furniture_02_Simon_MD_24@0,2,0 furniture_02_Simon_MD_25@0,1,0 furniture_02_Simon_MD_26@0,0,0
+# chalkboard menu, 3 tiles (north wall)
+place furniture_02_Simon_MD_27@0,0,0 furniture_02_Simon_MD_28@1,0,0 furniture_02_Simon_MD_29@2,0,0
+# glass-top coffee table, brown, 2 tiles
+place furniture_02_Simon_MD_30@0,1,0 furniture_02_Simon_MD_31@0,0,0
+# glass-top coffee table, brown, 2 tiles (other facing)
+place furniture_02_Simon_MD_32@0,0,0 furniture_02_Simon_MD_33@1,0,0
+# glass-top coffee table, red, 2 tiles
+place furniture_02_Simon_MD_42@0,1,0 furniture_02_Simon_MD_43@0,0,0
+# glass-top coffee table, red, 2 tiles (other facing)
+place furniture_02_Simon_MD_44@0,0,0 furniture_02_Simon_MD_45@1,0,0
+# hot dog cart, 3 tiles + wheel bit (facing 1)
+place furniture_02_Simon_MD_56@0,2,0 furniture_02_Simon_MD_57@0,1,0 furniture_02_Simon_MD_58@0,0,0 furniture_02_Simon_MD_59@1,1,0
+# hot dog cart, 3 tiles + wheel bit (facing 2)
+place furniture_02_Simon_MD_60@1,1,0 furniture_02_Simon_MD_61@0,0,0 furniture_02_Simon_MD_62@1,0,0 furniture_02_Simon_MD_63@2,0,0
+# orange octagonal parasol/canopy top, 12 tiles (facing 1)
+place furniture_02_Simon_MD_64@1,0,0 furniture_02_Simon_MD_65@2,0,0 furniture_02_Simon_MD_66@3,0,0 furniture_02_Simon_MD_67@0,1,0 furniture_02_Simon_MD_68@1,1,0 furniture_02_Simon_MD_69@2,1,0 furniture_02_Simon_MD_70@3,1,0 furniture_02_Simon_MD_71@1,2,0 furniture_02_Simon_MD_72@2,2,0 furniture_02_Simon_MD_73@3,2,0 furniture_02_Simon_MD_74@1,3,0 furniture_02_Simon_MD_75@2,3,0
+# orange octagonal parasol/canopy top, 12 tiles (facing 2)
+place furniture_02_Simon_MD_76@1,0,0 furniture_02_Simon_MD_77@0,1,0 furniture_02_Simon_MD_78@1,1,0 furniture_02_Simon_MD_79@2,1,0 furniture_02_Simon_MD_80@3,1,0 furniture_02_Simon_MD_81@0,2,0 furniture_02_Simon_MD_82@1,2,0 furniture_02_Simon_MD_83@2,2,0 furniture_02_Simon_MD_84@3,2,0 furniture_02_Simon_MD_85@0,3,0 furniture_02_Simon_MD_86@1,3,0 furniture_02_Simon_MD_87@2,3,0
+# white store display with red bands, 2 tiles (facing 1)
+place furniture_02_Simon_MD_232@0,1,0 furniture_02_Simon_MD_233@0,0,0
+# white store display with red bands, 2 tiles (facing 2)
+place furniture_02_Simon_MD_234@0,0,0 furniture_02_Simon_MD_235@1,0,0
+# small stone post split across two cells
+place vegetation_indoor_Simon_MD_58@0,1,0 vegetation_indoor_Simon_MD_59@1,0,0
+
+# wrong automatic groups found by the misc pass: fence pieces, shelf backs, pallets, planters and modular bed pieces
+reject edit_ddd_RUS_Street_01_0 edit_ddd_RUS_Street_01_1 edit_ddd_RUS_Street_01_4 edit_ddd_RUS_Street_01_5 edit_ddd_RUS_Street_01_66 edit_ddd_RUS_Street_01_67 edit_ddd_RUS_Street_01_2 edit_ddd_RUS_Street_01_3 edit_ddd_RUS_Street_01_68 edit_ddd_RUS_Street_01_69
+nopuz edit_ddd_RUS_Street_01_0 edit_ddd_RUS_Street_01_1 edit_ddd_RUS_Street_01_4 edit_ddd_RUS_Street_01_5 edit_ddd_RUS_Street_01_66 edit_ddd_RUS_Street_01_67 edit_ddd_RUS_Street_01_2 edit_ddd_RUS_Street_01_3 edit_ddd_RUS_Street_01_68 edit_ddd_RUS_Street_01_69
+reject furniture_02_Simon_MD_48 furniture_02_Simon_MD_51 furniture_02_Simon_MD_49 furniture_02_Simon_MD_50 furniture_02_Simon_MD_86 furniture_02_Simon_MD_87 furniture_02_Simon_MD_90 furniture_02_Simon_MD_91 furniture_02_Simon_MD_92 furniture_02_Simon_MD_93 furniture_02_Simon_MD_94 furniture_02_Simon_MD_95 furniture_02_Simon_MD_142 furniture_02_Simon_MD_143 furniture_02_Simon_MD_144 furniture_02_Simon_MD_145 furniture_02_Simon_MD_188 furniture_02_Simon_MD_189 furniture_02_Simon_MD_190 furniture_02_Simon_MD_191 furniture_02_Simon_MD_196 furniture_02_Simon_MD_197 furniture_02_Simon_MD_198 furniture_02_Simon_MD_199 furniture_02_Simon_MD_176 furniture_02_Simon_MD_177 furniture_02_Simon_MD_179 furniture_02_Simon_MD_180 furniture_02_Simon_MD_181 furniture_02_Simon_MD_182 furniture_02_Simon_MD_246 furniture_02_Simon_MD_247
+nopuz furniture_02_Simon_MD_48 furniture_02_Simon_MD_51 furniture_02_Simon_MD_49 furniture_02_Simon_MD_50 furniture_02_Simon_MD_86 furniture_02_Simon_MD_87 furniture_02_Simon_MD_90 furniture_02_Simon_MD_91 furniture_02_Simon_MD_92 furniture_02_Simon_MD_93 furniture_02_Simon_MD_94 furniture_02_Simon_MD_95 furniture_02_Simon_MD_142 furniture_02_Simon_MD_143 furniture_02_Simon_MD_144 furniture_02_Simon_MD_145 furniture_02_Simon_MD_188 furniture_02_Simon_MD_189 furniture_02_Simon_MD_190 furniture_02_Simon_MD_191 furniture_02_Simon_MD_196 furniture_02_Simon_MD_197 furniture_02_Simon_MD_198 furniture_02_Simon_MD_199 furniture_02_Simon_MD_176 furniture_02_Simon_MD_177 furniture_02_Simon_MD_179 furniture_02_Simon_MD_180 furniture_02_Simon_MD_181 furniture_02_Simon_MD_182 furniture_02_Simon_MD_246 furniture_02_Simon_MD_247
+reject vegetation_indoor_Simon_MD_10 vegetation_indoor_Simon_MD_20 vegetation_indoor_Simon_MD_14 vegetation_indoor_Simon_MD_17 vegetation_indoor_Simon_MD_28 vegetation_indoor_Simon_MD_29 vegetation_indoor_Simon_MD_32 vegetation_indoor_Simon_MD_35 vegetation_indoor_Simon_MD_36 vegetation_indoor_Simon_MD_66 vegetation_indoor_Simon_MD_72 vegetation_indoor_Simon_MD_82 vegetation_indoor_Simon_MD_90 vegetation_indoor_Simon_MD_94 vegetation_indoor_Simon_MD_104 vegetation_indoor_Simon_MD_107 vegetation_indoor_Simon_MD_112 vegetation_indoor_Simon_MD_120 vegetation_indoor_Simon_MD_137 vegetation_indoor_Simon_MD_144
+nopuz vegetation_indoor_Simon_MD_10 vegetation_indoor_Simon_MD_20 vegetation_indoor_Simon_MD_14 vegetation_indoor_Simon_MD_17 vegetation_indoor_Simon_MD_28 vegetation_indoor_Simon_MD_29 vegetation_indoor_Simon_MD_32 vegetation_indoor_Simon_MD_35 vegetation_indoor_Simon_MD_36 vegetation_indoor_Simon_MD_66 vegetation_indoor_Simon_MD_72 vegetation_indoor_Simon_MD_82 vegetation_indoor_Simon_MD_90 vegetation_indoor_Simon_MD_94 vegetation_indoor_Simon_MD_104 vegetation_indoor_Simon_MD_107 vegetation_indoor_Simon_MD_112 vegetation_indoor_Simon_MD_120 vegetation_indoor_Simon_MD_137 vegetation_indoor_Simon_MD_144
+
+# structures reassembled by hand (parallel pass): theatre
+# final_1: location_entertainment_theatre_01: STAREPLEX letter sign, W wall (adds the right-hand star end 47)
+place location_entertainment_theatre_01_40@0,7,0 location_entertainment_theatre_01_41@0,6,0 location_entertainment_theatre_01_42@0,5,0 location_entertainment_theatre_01_43@0,4,0 location_entertainment_theatre_01_44@0,3,0 location_entertainment_theatre_01_45@0,2,0 location_entertainment_theatre_01_46@0,1,0 location_entertainment_theatre_01_47@0,0,0
+# final_2: location_entertainment_theatre_01: FOOD letter sign, N wall
+place location_entertainment_theatre_01_58@0,0,0 location_entertainment_theatre_01_59@1,0,0
+# final_3: location_entertainment_theatre_01: TICKETS letter sign, W wall
+place location_entertainment_theatre_01_64@0,2,0 location_entertainment_theatre_01_65@0,1,0 location_entertainment_theatre_01_66@0,0,0
+# final_4: location_entertainment_theatre_01: TICKETS letter sign, N wall
+place location_entertainment_theatre_01_67@0,0,0 location_entertainment_theatre_01_68@1,0,0 location_entertainment_theatre_01_69@2,0,0
+# final_5: location_entertainment_theatre_01: Marquee board "PAWS / THE MOVIE"
+place location_entertainment_theatre_01_72@0,0,0 location_entertainment_theatre_01_73@1,0,0
+# final_6: location_entertainment_theatre_01: Marquee board "THE FORGOTTEN ELEMENT"
+place location_entertainment_theatre_01_74@0,0,0 location_entertainment_theatre_01_75@1,0,0
+# final_7: location_entertainment_theatre_01: Stage curtain, 3 floors tall (rod top, middle, hemmed bottom), runs along dx
+place location_entertainment_theatre_01_92@0,0,2 location_entertainment_theatre_01_93@0,0,0 location_entertainment_theatre_01_94@0,0,1
+# final_8: location_entertainment_theatre_01: Stage curtain, 3 floors tall (rod top, middle, hemmed bottom), runs along dy
+place location_entertainment_theatre_01_101@0,0,1 location_entertainment_theatre_01_102@0,0,0 location_entertainment_theatre_01_103@0,0,2
+# final_9: location_entertainment_theatre_01: Red theatre column, 2 floors (base 96, shaft 97)
+place location_entertainment_theatre_01_96@0,0,0 location_entertainment_theatre_01_97@0,0,1
+# final_10: location_entertainment_theatre_01: ONYX Drive-In Theater pylon sign, along dx (arrow at right)
+place location_entertainment_theatre_01_104@0,0,0 location_entertainment_theatre_01_105@1,0,0 location_entertainment_theatre_01_106@2,0,0 location_entertainment_theatre_01_107@3,0,0 location_entertainment_theatre_01_108@4,0,0 location_entertainment_theatre_01_109@5,0,0
+# final_11: location_entertainment_theatre_01: ONYX Drive-In Theater pylon sign, along dy (arrow at right)
+place location_entertainment_theatre_01_112@0,5,0 location_entertainment_theatre_01_113@0,4,0 location_entertainment_theatre_01_114@0,3,0 location_entertainment_theatre_01_115@0,2,0 location_entertainment_theatre_01_116@0,1,0 location_entertainment_theatre_01_117@0,0,0
+# final_12: location_entertainment_theatre_01: ONYX Drive-In Theater lettering only (no board), W wall
+place location_entertainment_theatre_01_98@0,5,0 location_entertainment_theatre_01_99@0,4,0 location_entertainment_theatre_01_110@0,3,0 location_entertainment_theatre_01_111@0,2,0 location_entertainment_theatre_01_118@0,1,0 location_entertainment_theatre_01_119@0,0,0
+# final_13: location_entertainment_theatre_01: Large Rental shelves, facing S (SpriteGridPos)
+place location_entertainment_theatre_01_120@0,0,0 location_entertainment_theatre_01_121@1,0,0
+# final_14: location_entertainment_theatre_01: Large Rental shelves, facing E (SpriteGridPos)
+place location_entertainment_theatre_01_122@0,1,0 location_entertainment_theatre_01_123@0,0,0
+# final_15: location_entertainment_theatre_01: Small Rental shelves, facing S (SpriteGridPos)
+place location_entertainment_theatre_01_128@0,0,0 location_entertainment_theatre_01_129@1,0,0
+# final_16: location_entertainment_theatre_01: Small Rental shelves, facing E (SpriteGridPos)
+place location_entertainment_theatre_01_130@0,1,0 location_entertainment_theatre_01_131@0,0,0
+# final_17: location_entertainment_theatre_01: Small Rental shelves, facing N (SpriteGridPos)
+place location_entertainment_theatre_01_132@0,0,0 location_entertainment_theatre_01_133@1,0,0
+# final_18: location_entertainment_theatre_01_on: Marquee board "PAWS / THE MOVIE" (lit)
+place location_entertainment_theatre_01_on_72@0,0,0 location_entertainment_theatre_01_on_73@1,0,0
+# final_19: location_entertainment_theatre_01_on: Marquee board "THE FORGOTTEN ELEMENT" (lit)
+place location_entertainment_theatre_01_on_74@0,0,0 location_entertainment_theatre_01_on_75@1,0,0
+# final_20: location_entertainment_theatre_01_on: ONYX Drive-In Theater pylon sign, along dx (lit)
+place location_entertainment_theatre_01_on_104@0,0,0 location_entertainment_theatre_01_on_105@1,0,0 location_entertainment_theatre_01_on_106@2,0,0 location_entertainment_theatre_01_on_107@3,0,0 location_entertainment_theatre_01_on_108@4,0,0 location_entertainment_theatre_01_on_109@5,0,0
+# final_21: location_entertainment_theatre_01_on: ONYX Drive-In Theater pylon sign, along dy (lit)
+place location_entertainment_theatre_01_on_112@0,5,0 location_entertainment_theatre_01_on_113@0,4,0 location_entertainment_theatre_01_on_114@0,3,0 location_entertainment_theatre_01_on_115@0,2,0 location_entertainment_theatre_01_on_116@0,1,0 location_entertainment_theatre_01_on_117@0,0,0
+# final_22: location_community_church_small_01: Church pipe organ, facing S
+place location_community_church_small_01_88@0,0,1 location_community_church_small_01_89@1,0,1 location_community_church_small_01_90@2,0,1 location_community_church_small_01_96@0,0,0 location_community_church_small_01_97@1,0,0 location_community_church_small_01_98@2,0,0
+# final_23: location_community_church_small_01: Church pipe organ, facing E
+place location_community_church_small_01_208@0,2,1 location_community_church_small_01_209@0,1,1 location_community_church_small_01_210@0,0,1 location_community_church_small_01_216@0,2,0 location_community_church_small_01_217@0,1,0 location_community_church_small_01_218@0,0,0
+# final_24: location_community_church_small_01: Church pipe organ, facing N (back)
+place location_community_church_small_01_211@0,0,1 location_community_church_small_01_212@1,0,1 location_community_church_small_01_213@2,0,1 location_community_church_small_01_219@0,0,0 location_community_church_small_01_220@1,0,0 location_community_church_small_01_221@2,0,0
+# final_25: location_community_church_small_01: Church pipe organ, facing W (back)
+place location_community_church_small_01_224@0,2,1 location_community_church_small_01_225@0,1,1 location_community_church_small_01_226@0,0,1 location_community_church_small_01_232@0,2,0 location_community_church_small_01_233@0,1,0 location_community_church_small_01_234@0,0,0
+# final_26: location_community_church_small_01: Decorated altar, facing S
+place location_community_church_small_01_40@0,0,0 location_community_church_small_01_41@1,0,0
+# final_27: location_community_church_small_01: Decorated altar, facing E
+place location_community_church_small_01_42@0,1,0 location_community_church_small_01_43@0,0,0
+# final_28: location_community_church_small_01: Pew, facing E
+place location_community_church_small_01_48@0,2,0 location_community_church_small_01_49@0,1,0 location_community_church_small_01_50@0,0,0
+# final_29: location_community_church_small_01: Pew, facing S
+place location_community_church_small_01_51@0,0,0 location_community_church_small_01_52@1,0,0 location_community_church_small_01_53@2,0,0
+# final_30: location_community_church_small_01: Pew, facing N
+place location_community_church_small_01_56@0,0,0 location_community_church_small_01_57@1,0,0 location_community_church_small_01_58@2,0,0
+# final_31: location_community_church_small_01: Pew, facing W
+place location_community_church_small_01_59@0,2,0 location_community_church_small_01_60@0,1,0 location_community_church_small_01_61@0,0,0
+# final_32: location_community_church_small_01: "GOD SAVE US" sign (Ominous), facing S
+place location_community_church_small_01_62@0,0,0 location_community_church_small_01_63@1,0,0
+# final_33: location_community_church_small_01: Golden cross with rays, 2x2 (SpriteGridPos)
+place location_community_church_small_01_74@0,0,1 location_community_church_small_01_75@1,0,1 location_community_church_small_01_82@0,0,0 location_community_church_small_01_83@1,0,0
+# final_34: location_community_church_small_01: Evangelical banner, 3 floors (lower/middle/upper), facing S
+place location_community_church_small_01_76@0,0,0 location_community_church_small_01_77@0,0,2 location_community_church_small_01_78@0,0,1
+# final_35: location_community_church_small_01: Evangelical banner, 3 floors (lower/middle/upper), facing E
+place location_community_church_small_01_84@0,0,1 location_community_church_small_01_85@0,0,2 location_community_church_small_01_86@0,0,0
+# final_36: location_community_church_small_01: "OUTREACH CENTER" wall lettering, facing E
+place location_community_church_small_01_102@0,3,0 location_community_church_small_01_103@0,2,0 location_community_church_small_01_110@0,1,0 location_community_church_small_01_111@0,0,0
+# final_37: location_community_church_small_01: "ST. VINCENT DE PAUL CHURCH" wall lettering, facing E (game Left 104-106 + Right 107-109 joined)
+place location_community_church_small_01_104@0,5,0 location_community_church_small_01_105@0,4,0 location_community_church_small_01_106@0,3,0 location_community_church_small_01_107@0,2,0 location_community_church_small_01_108@0,1,0 location_community_church_small_01_109@0,0,0
+# final_38: location_community_church_small_01: Wooden altar table, 3 tiles, along dx
+place location_community_church_small_01_93@0,0,0 location_community_church_small_01_94@1,0,0 location_community_church_small_01_95@2,0,0
+# final_39: location_community_church_small_01: Wooden altar table, 3 tiles, along dy
+place location_community_church_small_01_99@0,2,0 location_community_church_small_01_100@0,1,0 location_community_church_small_01_101@0,0,0
+# final_40: location_community_church_small_01: Fluted column, 2 floors
+place location_community_church_small_01_32@0,0,1 location_community_church_small_01_33@0,0,0
+# final_41: location_community_church_small_01: Plain white column, 2 floors
+place location_community_church_small_01_79@0,0,1 location_community_church_small_01_87@0,0,0
+# final_42: location_community_church_small_01: Steeple cupola with spire on top
+place location_community_church_small_01_34@0,0,1 location_community_church_small_01_35@0,0,0
+# final_43: location_community_church_small_01: White double door, W wall, closed
+place location_community_church_small_01_24@0,0,0 location_community_church_small_01_28@0,1,0
+# final_44: location_community_church_small_01: White double door, N wall, closed
+place location_community_church_small_01_25@0,0,0 location_community_church_small_01_29@1,0,0
+# final_45: location_community_church_small_01: White double door, W wall, open
+place location_community_church_small_01_26@0,0,0 location_community_church_small_01_30@0,1,0
+# final_46: location_community_church_small_01: White double door, N wall, open
+place location_community_church_small_01_27@0,0,0 location_community_church_small_01_31@1,0,0
+# final_47: location_community_church_small_01: Wooden double door, W wall, closed
+place location_community_church_small_01_64@0,0,0 location_community_church_small_01_68@0,1,0
+# final_48: location_community_church_small_01: Wooden double door, N wall, closed
+place location_community_church_small_01_65@0,0,0 location_community_church_small_01_69@1,0,0
+# final_49: location_community_church_small_01: Wooden double door, W wall, open
+place location_community_church_small_01_66@0,0,0 location_community_church_small_01_70@0,1,0
+# final_50: location_community_church_small_01: Wooden double door, N wall, open
+place location_community_church_small_01_67@0,0,0 location_community_church_small_01_71@1,0,0
+# final_51: location_community_church_small_01: Tall church window, yellow stained glass, intact, W wall (upper 72 over lower 80)
+place location_community_church_small_01_72@0,0,1 location_community_church_small_01_80@0,0,0
+# final_52: location_community_church_small_01: Tall church window, yellow stained glass, intact, N wall (upper 73 over lower 81)
+place location_community_church_small_01_73@0,0,1 location_community_church_small_01_81@0,0,0
+# final_53: location_community_church_small_01: Tall church window, plain glass (Church 02), intact, N wall (upper 113 over lower 121)
+place location_community_church_small_01_113@0,0,1 location_community_church_small_01_121@0,0,0
+# final_54: location_community_church_small_01: Tall church window, dove stained glass (Church 03), intact, W wall (upper 114 over lower 122)
+place location_community_church_small_01_114@0,0,1 location_community_church_small_01_122@0,0,0
+# final_55: location_community_church_small_01: Tall church window, dove stained glass (Church 03), intact, N wall (upper 115 over lower 123)
+place location_community_church_small_01_115@0,0,1 location_community_church_small_01_123@0,0,0
+# final_56: location_community_church_small_01: Tall church window, diamond stained glass (Church 05), intact, W wall (upper 118 over lower 126)
+place location_community_church_small_01_118@0,0,1 location_community_church_small_01_126@0,0,0
+# final_57: location_community_church_small_01: Tall church window, diamond stained glass (Church 05), intact, N wall (upper 119 over lower 127)
+place location_community_church_small_01_119@0,0,1 location_community_church_small_01_127@0,0,0
+# final_58: location_community_church_small_01: Tall church window, yellow stained glass, broken, N wall (upper 227 over lower 235)
+place location_community_church_small_01_227@0,0,1 location_community_church_small_01_235@0,0,0
+# final_59: location_community_church_small_01: Tall church window, yellow stained glass, broken, W wall (upper 228 over lower 236)
+place location_community_church_small_01_228@0,0,1 location_community_church_small_01_236@0,0,0
+# final_60: location_community_church_small_01: Tall church window, yellow stained glass, glass knocked out of the lower half, W wall (upper 230 over lower 238)
+place location_community_church_small_01_230@0,0,1 location_community_church_small_01_238@0,0,0
+# final_61: location_community_church_small_01: Tall church window, yellow stained glass, glass knocked out of the lower half, N wall (upper 231 over lower 239)
+place location_community_church_small_01_231@0,0,1 location_community_church_small_01_239@0,0,0
+# final_62: location_community_church_small_01: Tall church window, plain glass, smashed, W wall (upper 240 over lower 248)
+place location_community_church_small_01_240@0,0,1 location_community_church_small_01_248@0,0,0
+# final_63: location_community_church_small_01: Tall church window, plain glass, smashed, N wall (upper 241 over lower 249)
+place location_community_church_small_01_241@0,0,1 location_community_church_small_01_249@0,0,0
+# final_64: location_community_church_small_01: Tall church window, dove glass, smashed, W wall (upper 242 over lower 250)
+place location_community_church_small_01_242@0,0,1 location_community_church_small_01_250@0,0,0
+# final_65: location_community_church_small_01: Tall church window, dove glass, smashed, N wall (upper 243 over lower 251)
+place location_community_church_small_01_243@0,0,1 location_community_church_small_01_251@0,0,0
+# final_66: location_community_church_small_01: Tall church window, blue glass, smashed, W wall (upper 244 over lower 252)
+place location_community_church_small_01_244@0,0,1 location_community_church_small_01_252@0,0,0
+# final_67: location_community_church_small_01: Tall church window, blue glass, smashed, N wall (upper 245 over lower 253)
+place location_community_church_small_01_245@0,0,1 location_community_church_small_01_253@0,0,0
+# final_68: location_community_church_small_01: Tall church window, diamond glass, smashed, W wall (upper 246 over lower 254)
+place location_community_church_small_01_246@0,0,1 location_community_church_small_01_254@0,0,0
+# final_69: location_community_church_small_01: Tall church window, diamond glass, smashed, N wall (upper 247 over lower 255)
+place location_community_church_small_01_247@0,0,1 location_community_church_small_01_255@0,0,0
+# final_70: location_community_church_small_01: Tall church window, plain glass, lower panes empty, W wall (upper 256 over lower 264)
+place location_community_church_small_01_256@0,0,1 location_community_church_small_01_264@0,0,0
+# final_71: location_community_church_small_01: Tall church window, plain glass, lower panes empty, N wall (upper 257 over lower 265)
+place location_community_church_small_01_257@0,0,1 location_community_church_small_01_265@0,0,0
+# final_72: location_community_church_small_01: Tall church window, dove glass, lower panes empty, W wall (upper 258 over lower 266)
+place location_community_church_small_01_258@0,0,1 location_community_church_small_01_266@0,0,0
+# final_73: location_community_church_small_01: Tall church window, dove glass, lower panes empty, N wall (upper 259 over lower 267)
+place location_community_church_small_01_259@0,0,1 location_community_church_small_01_267@0,0,0
+# final_74: location_community_church_small_01: Tall church window, blue glass, lower panes empty, W wall (upper 260 over lower 268)
+place location_community_church_small_01_260@0,0,1 location_community_church_small_01_268@0,0,0
+# final_75: location_community_church_small_01: Tall church window, blue glass, lower panes empty, N wall (upper 261 over lower 269)
+place location_community_church_small_01_261@0,0,1 location_community_church_small_01_269@0,0,0
+# final_76: location_community_church_small_01: Tall church window, diamond glass, lower panes empty, W wall (upper 262 over lower 270)
+place location_community_church_small_01_262@0,0,1 location_community_church_small_01_270@0,0,0
+# final_77: location_community_church_small_01: Tall church window, diamond glass, lower panes empty, N wall (upper 263 over lower 271)
+place location_community_church_small_01_263@0,0,1 location_community_church_small_01_271@0,0,0
+# final_78: location_community_church_small_01: Wall with 2-floor pointed-arch opening, white siding, W wall (top 128 over bottom 136)
+place location_community_church_small_01_128@0,0,1 location_community_church_small_01_136@0,0,0
+# final_79: location_community_church_small_01: Wall with 2-floor pointed-arch opening, cream plaster, W wall (top 130 over bottom 138)
+place location_community_church_small_01_130@0,0,1 location_community_church_small_01_138@0,0,0
+# final_80: location_community_church_small_01: Wall with 2-floor pointed-arch opening, cream plaster, N wall (top 131 over bottom 139)
+place location_community_church_small_01_131@0,0,1 location_community_church_small_01_139@0,0,0
+# final_81: location_community_church_small_01: Wall with 2-floor pointed-arch opening, red brick, W wall (top 132 over bottom 140)
+place location_community_church_small_01_132@0,0,1 location_community_church_small_01_140@0,0,0
+# final_82: location_community_church_small_01: Wall with 2-floor pointed-arch opening, red brick, N wall (top 133 over bottom 141)
+place location_community_church_small_01_133@0,0,1 location_community_church_small_01_141@0,0,0
+# final_83: location_community_church_small_01: Wall with 2-floor pointed-arch opening, dark wood, W wall (top 134 over bottom 142)
+place location_community_church_small_01_134@0,0,1 location_community_church_small_01_142@0,0,0
+# final_84: location_community_church_small_01: Wall with 2-floor pointed-arch opening, dark wood, N wall (top 135 over bottom 143)
+place location_community_church_small_01_135@0,0,1 location_community_church_small_01_143@0,0,0
+# final_85: location_community_church_small_01: Wall with 2-floor pointed-arch opening, blue-grey brick, W wall (top 144 over bottom 152)
+place location_community_church_small_01_144@0,0,1 location_community_church_small_01_152@0,0,0
+# final_86: location_community_church_small_01: Wall with 2-floor pointed-arch opening, blue-grey brick, N wall (top 145 over bottom 153)
+place location_community_church_small_01_145@0,0,1 location_community_church_small_01_153@0,0,0
+# final_87: location_community_church_small_01: Wall with 2-floor pointed-arch opening, orange brick, W wall (top 146 over bottom 154)
+place location_community_church_small_01_146@0,0,1 location_community_church_small_01_154@0,0,0
+# final_88: location_community_church_small_01: Wall with 2-floor pointed-arch opening, orange brick, N wall (top 147 over bottom 155)
+place location_community_church_small_01_147@0,0,1 location_community_church_small_01_155@0,0,0
+# final_89: location_community_church_small_01: Wall with 2-floor pointed-arch opening, dark brick, W wall (top 148 over bottom 156)
+place location_community_church_small_01_148@0,0,1 location_community_church_small_01_156@0,0,0
+# final_90: location_community_church_small_01: Wall with 2-floor pointed-arch opening, dark brick, N wall (top 149 over bottom 157)
+place location_community_church_small_01_149@0,0,1 location_community_church_small_01_157@0,0,0
+# final_91: location_community_church_small_01: Wall with 2-floor pointed-arch opening, stone, W wall (top 150 over bottom 158)
+place location_community_church_small_01_150@0,0,1 location_community_church_small_01_158@0,0,0
+# final_92: location_community_church_small_01: Wall with 2-floor pointed-arch opening, stone, N wall (top 151 over bottom 159)
+place location_community_church_small_01_151@0,0,1 location_community_church_small_01_159@0,0,0
+# final_93: location_community_church_small_01: Wall with 2-floor pointed-arch opening, grey brick, W wall (top 160 over bottom 168)
+place location_community_church_small_01_160@0,0,1 location_community_church_small_01_168@0,0,0
+# final_94: location_community_church_small_01: Wall with 2-floor pointed-arch opening, grey brick, N wall (top 161 over bottom 169)
+place location_community_church_small_01_161@0,0,1 location_community_church_small_01_169@0,0,0
+# final_95: location_community_church_small_01: Wall with 2-floor pointed-arch opening, yellow brick, W wall (top 162 over bottom 170)
+place location_community_church_small_01_162@0,0,1 location_community_church_small_01_170@0,0,0
+# final_96: location_community_church_small_01: Wall with 2-floor pointed-arch opening, brown brick, W wall (top 164 over bottom 172)
+place location_community_church_small_01_164@0,0,1 location_community_church_small_01_172@0,0,0
+# final_97: location_community_church_small_01: Wall with 2-floor pointed-arch opening, brown brick, N wall (top 165 over bottom 173)
+place location_community_church_small_01_165@0,0,1 location_community_church_small_01_173@0,0,0
+# final_98: location_community_church_small_01: Wall with 2-floor pointed-arch opening, tan plaster, W wall (top 166 over bottom 174)
+place location_community_church_small_01_166@0,0,1 location_community_church_small_01_174@0,0,0
+# final_99: location_community_church_small_01: Wall with 2-floor pointed-arch opening, tan plaster, N wall (top 167 over bottom 175)
+place location_community_church_small_01_167@0,0,1 location_community_church_small_01_175@0,0,0
+# final_100: carpentry_03: Timber roof-slope wall frame, W wall, rises over 3 tiles to 66
+place carpentry_03_64@0,2,0 carpentry_03_65@0,1,0 carpentry_03_66@0,0,0
+# final_101: carpentry_03: Timber roof-slope wall frame, N wall, falls over 3 tiles from 67
+place carpentry_03_67@0,0,0 carpentry_03_68@1,0,0 carpentry_03_69@2,0,0
+# final_102: carpentry_03: Timber stepped wall frame (under a staircase), W wall
+place carpentry_03_72@0,2,0 carpentry_03_73@0,1,0 carpentry_03_74@0,0,0
+# final_103: carpentry_03: Timber stepped wall frame (under a staircase), N wall
+place carpentry_03_75@0,0,0 carpentry_03_76@1,0,0 carpentry_03_77@2,0,0
+
+# wrong automatic pairs found by the theatre pass: a cabinet joined to its other facing, wall corners joined to loose posts
+reject location_entertainment_theatre_01_28 location_entertainment_theatre_01_29
+nopuz location_entertainment_theatre_01_28 location_entertainment_theatre_01_29
+reject location_community_church_small_01_2 location_community_church_small_01_3 location_community_church_small_01_6 location_community_church_small_01_7
+nopuz location_community_church_small_01_2 location_community_church_small_01_3 location_community_church_small_01_6 location_community_church_small_01_7
+reject carpentry_03_79 carpentry_03_90
+nopuz carpentry_03_79 carpentry_03_90
+
+# structures reassembled by hand (parallel pass): industry2
+# 1 industry_02: horizontal fuel tank, white (8 tiles)
+place industry_02_64@0,1,0 industry_02_65@1,1,0 industry_02_66@2,1,0 industry_02_67@3,1,0 industry_02_68@0,0,0 industry_02_69@1,0,0 industry_02_70@2,0,0 industry_02_71@3,0,0
+# 2 industry_02: vertical tank with valve top
+place industry_02_72@0,1,0 industry_02_73@1,1,0 industry_02_74@0,0,0 industry_02_75@1,0,0
+# 3 industry_02: orange machine with conveyor exit, facing the other way (51 back, 50 front)
+place industry_02_50@0,1,0 industry_02_51@0,0,0
+# 4 industry_02: big round storage tank: curved walls lv0, railed roof lv1
+place industry_02_80@2,6,0 industry_02_81@3,6,0 industry_02_82@4,6,0 industry_02_83@5,6,0 industry_02_84@6,6,0 industry_02_85@6,5,0 industry_02_86@6,4,0 industry_02_87@6,3,0 industry_02_88@0,4,1 industry_02_89@1,5,1 industry_02_90@2,6,1 industry_02_91@0,3,1 industry_02_92@1,4,1 industry_02_93@2,5,1 industry_02_94@3,6,1 industry_02_95@6,2,0 industry_02_96@0,2,1 industry_02_97@1,3,1 industry_02_98@2,4,1 industry_02_99@3,5,1 industry_02_100@4,6,1 industry_02_101@1,2,1 industry_02_102@2,3,1 industry_02_103@3,4,1 industry_02_104@4,5,1 industry_02_105@5,6,1 industry_02_106@1,1,1 industry_02_107@2,2,1 industry_02_108@3,3,1 industry_02_109@4,4,1 industry_02_110@5,5,1 industry_02_111@6,6,1 industry_02_112@2,1,1 industry_02_113@3,2,1 industry_02_114@4,3,1 industry_02_115@5,4,1 industry_02_116@6,5,1 industry_02_117@2,0,1 industry_02_118@3,1,1 industry_02_119@4,2,1 industry_02_120@5,3,1 industry_02_121@6,4,1 industry_02_122@4,1,1 industry_02_123@5,2,1 industry_02_124@6,3,1 industry_02_125@3,0,1 industry_02_126@4,0,1 industry_02_127@5,1,1 industry_02_128@6,2,1
+# 5 industry_02: round floor pad of the big tank (31 tiles)
+place industry_02_304@0,4,0 industry_02_305@1,5,0 industry_02_306@0,3,0 industry_02_307@1,4,0 industry_02_308@2,5,0 industry_02_309@0,2,0 industry_02_310@1,3,0 industry_02_311@2,4,0 industry_02_312@3,5,0 industry_02_313@1,2,0 industry_02_314@2,3,0 industry_02_315@3,4,0 industry_02_316@4,5,0 industry_02_317@1,1,0 industry_02_318@2,2,0 industry_02_319@3,3,0 industry_02_320@4,4,0 industry_02_321@5,5,0 industry_02_322@2,1,0 industry_02_323@3,2,0 industry_02_324@4,3,0 industry_02_325@5,4,0 industry_02_326@2,0,0 industry_02_327@3,1,0 industry_02_328@4,2,0 industry_02_329@5,3,0 industry_02_330@3,0,0 industry_02_331@4,1,0 industry_02_332@5,2,0 industry_02_333@4,0,0 industry_02_334@5,1,0
+# 6 industry_02: small round tank with lid 151 (lid was missing)
+place industry_02_129@0,1,0 industry_02_130@1,1,0 industry_02_131@1,0,0 industry_02_151@0,0,0
+# 7 industry_02: small round floor pad (2x2 quarters)
+place industry_02_132@0,1,0 industry_02_133@1,1,0 industry_02_134@0,0,0 industry_02_135@1,0,0
+# 8 industry_02: robot arm, forearm over the next tile (+dx)
+place industry_02_156@0,0,0 industry_02_157@1,0,0
+# 9 industry_02: robot arm, mirrored (forearm +dy)
+place industry_02_158@0,1,0 industry_02_159@0,0,0
+# 10 industry_overgrown_02_Simon_MD: horizontal tank, weathered/brick end
+place industry_overgrown_02_Simon_MD_64@0,1,0 industry_overgrown_02_Simon_MD_65@1,1,0 industry_overgrown_02_Simon_MD_66@2,1,0 industry_overgrown_02_Simon_MD_67@3,1,0 industry_overgrown_02_Simon_MD_68@0,0,0 industry_overgrown_02_Simon_MD_69@1,0,0 industry_overgrown_02_Simon_MD_70@2,0,0 industry_overgrown_02_Simon_MD_71@3,0,0
+# 11 industry_overgrown_02_Simon_MD: vertical tank with valve top
+place industry_overgrown_02_Simon_MD_72@0,1,0 industry_overgrown_02_Simon_MD_73@1,1,0 industry_overgrown_02_Simon_MD_74@0,0,0 industry_overgrown_02_Simon_MD_75@1,0,0
+# 12 industry_overgrown_02_Simon_MD: orange machine with conveyor (48 back, 49 front); old group wrongly held 56,58
+place industry_overgrown_02_Simon_MD_48@0,0,0 industry_overgrown_02_Simon_MD_49@1,0,0
+# 13 industry_overgrown_02_Simon_MD: orange machine, other facing
+place industry_overgrown_02_Simon_MD_50@0,1,0 industry_overgrown_02_Simon_MD_51@0,0,0
+# 14 industry_overgrown_02_Simon_MD: big round storage tank
+place industry_overgrown_02_Simon_MD_80@2,6,0 industry_overgrown_02_Simon_MD_81@3,6,0 industry_overgrown_02_Simon_MD_82@4,6,0 industry_overgrown_02_Simon_MD_83@5,6,0 industry_overgrown_02_Simon_MD_84@6,6,0 industry_overgrown_02_Simon_MD_85@6,5,0 industry_overgrown_02_Simon_MD_86@6,4,0 industry_overgrown_02_Simon_MD_87@6,3,0 industry_overgrown_02_Simon_MD_88@0,4,1 industry_overgrown_02_Simon_MD_89@1,5,1 industry_overgrown_02_Simon_MD_90@2,6,1 industry_overgrown_02_Simon_MD_91@0,3,1 industry_overgrown_02_Simon_MD_92@1,4,1 industry_overgrown_02_Simon_MD_93@2,5,1 industry_overgrown_02_Simon_MD_94@3,6,1 industry_overgrown_02_Simon_MD_95@6,2,0 industry_overgrown_02_Simon_MD_96@0,2,1 industry_overgrown_02_Simon_MD_97@1,3,1 industry_overgrown_02_Simon_MD_98@2,4,1 industry_overgrown_02_Simon_MD_99@3,5,1 industry_overgrown_02_Simon_MD_100@4,6,1 industry_overgrown_02_Simon_MD_101@1,2,1 industry_overgrown_02_Simon_MD_102@2,3,1 industry_overgrown_02_Simon_MD_103@3,4,1 industry_overgrown_02_Simon_MD_104@4,5,1 industry_overgrown_02_Simon_MD_105@5,6,1 industry_overgrown_02_Simon_MD_106@1,1,1 industry_overgrown_02_Simon_MD_107@2,2,1 industry_overgrown_02_Simon_MD_108@3,3,1 industry_overgrown_02_Simon_MD_109@4,4,1 industry_overgrown_02_Simon_MD_110@5,5,1 industry_overgrown_02_Simon_MD_111@6,6,1 industry_overgrown_02_Simon_MD_112@2,1,1 industry_overgrown_02_Simon_MD_113@3,2,1 industry_overgrown_02_Simon_MD_114@4,3,1 industry_overgrown_02_Simon_MD_115@5,4,1 industry_overgrown_02_Simon_MD_116@6,5,1 industry_overgrown_02_Simon_MD_117@2,0,1 industry_overgrown_02_Simon_MD_118@3,1,1 industry_overgrown_02_Simon_MD_119@4,2,1 industry_overgrown_02_Simon_MD_120@5,3,1 industry_overgrown_02_Simon_MD_121@6,4,1 industry_overgrown_02_Simon_MD_122@4,1,1 industry_overgrown_02_Simon_MD_123@5,2,1 industry_overgrown_02_Simon_MD_124@6,3,1 industry_overgrown_02_Simon_MD_125@3,0,1 industry_overgrown_02_Simon_MD_126@4,0,1 industry_overgrown_02_Simon_MD_127@5,1,1 industry_overgrown_02_Simon_MD_128@6,2,1
+# 15 industry_overgrown_02_Simon_MD: small open-top round tank
+place industry_overgrown_02_Simon_MD_129@0,1,0 industry_overgrown_02_Simon_MD_130@1,1,0 industry_overgrown_02_Simon_MD_131@1,0,0
+# 16 industry_overgrown_02_Simon_MD: small round floor pad
+place industry_overgrown_02_Simon_MD_132@0,1,0 industry_overgrown_02_Simon_MD_133@1,1,0 industry_overgrown_02_Simon_MD_134@0,0,0 industry_overgrown_02_Simon_MD_135@1,0,0
+# 17 industry_overgrown_02_Simon_MD: robot arm
+place industry_overgrown_02_Simon_MD_156@0,0,0 industry_overgrown_02_Simon_MD_157@1,0,0
+# 18 industry_overgrown_02_Simon_MD: robot arm, mirrored
+place industry_overgrown_02_Simon_MD_158@0,1,0 industry_overgrown_02_Simon_MD_159@0,0,0
+# 19 industry_03_Simon_MD: engine block, dirty (flywheel front-left)
+place industry_03_Simon_MD_124@0,1,0 industry_03_Simon_MD_125@0,0,0
+# 20 industry_03_Simon_MD: engine block, dirty, other facing
+place industry_03_Simon_MD_128@0,0,0 industry_03_Simon_MD_129@1,0,0
+# 21 industry_03_Simon_MD: engine block, clean
+place industry_03_Simon_MD_130@0,1,0 industry_03_Simon_MD_131@0,0,0
+# 22 industry_02_Simon_MD: arched riveted hangar: ribbed walls lv0 (74-77 front, 90-93+95 end), arch roof lv1 with spoked ring window on the +dx end
+place industry_02_Simon_MD_40@0,4,1 industry_02_Simon_MD_41@1,4,1 industry_02_Simon_MD_42@2,4,1 industry_02_Simon_MD_43@3,4,1 industry_02_Simon_MD_44@0,5,1 industry_02_Simon_MD_45@1,5,1 industry_02_Simon_MD_46@2,5,1 industry_02_Simon_MD_47@3,5,1 industry_02_Simon_MD_48@0,2,1 industry_02_Simon_MD_49@1,2,1 industry_02_Simon_MD_50@2,2,1 industry_02_Simon_MD_51@3,2,1 industry_02_Simon_MD_52@0,3,1 industry_02_Simon_MD_53@1,3,1 industry_02_Simon_MD_54@2,3,1 industry_02_Simon_MD_55@3,3,1 industry_02_Simon_MD_56@0,0,1 industry_02_Simon_MD_57@1,0,1 industry_02_Simon_MD_58@2,0,1 industry_02_Simon_MD_59@3,0,1 industry_02_Simon_MD_60@0,1,1 industry_02_Simon_MD_61@1,1,1 industry_02_Simon_MD_62@2,1,1 industry_02_Simon_MD_63@3,1,1 industry_02_Simon_MD_74@0,5,0 industry_02_Simon_MD_75@1,5,0 industry_02_Simon_MD_76@2,5,0 industry_02_Simon_MD_77@3,5,0 industry_02_Simon_MD_90@3,4,0 industry_02_Simon_MD_91@3,3,0 industry_02_Simon_MD_92@3,2,0 industry_02_Simon_MD_93@3,1,0 industry_02_Simon_MD_95@3,0,0
+# 23 industry_02_Simon_MD: small arched shelter: rim band (67,66,65,64) behind a half-cylinder with dark open end
+place industry_02_Simon_MD_64@0,0,0 industry_02_Simon_MD_65@0,1,0 industry_02_Simon_MD_66@0,2,0 industry_02_Simon_MD_67@0,3,0 industry_02_Simon_MD_68@1,0,0 industry_02_Simon_MD_69@1,1,0 industry_02_Simon_MD_70@1,2,0 industry_02_Simon_MD_71@1,3,0
+# 24 industry_02_Simon_MD: inclined conveyor ramp rising toward -dx, top on legs
+place industry_02_Simon_MD_144@2,0,0 industry_02_Simon_MD_145@1,0,0 industry_02_Simon_MD_146@0,0,0 industry_02_Simon_MD_148@3,0,0
+# 25 industry_02_Simon_MD: inclined conveyor ramp rising toward -dy, top on legs
+place industry_02_Simon_MD_152@0,2,0 industry_02_Simon_MD_153@0,1,0 industry_02_Simon_MD_154@0,0,0 industry_02_Simon_MD_156@0,3,0
+# 26 industry_02_overgrown_Simon_MD: arched riveted hangar: ribbed walls lv0 (74-77 front, 90-93+95 end), arch roof lv1 with spoked ring window on the +dx end
+place industry_02_overgrown_Simon_MD_40@0,4,1 industry_02_overgrown_Simon_MD_41@1,4,1 industry_02_overgrown_Simon_MD_42@2,4,1 industry_02_overgrown_Simon_MD_43@3,4,1 industry_02_overgrown_Simon_MD_44@0,5,1 industry_02_overgrown_Simon_MD_45@1,5,1 industry_02_overgrown_Simon_MD_46@2,5,1 industry_02_overgrown_Simon_MD_47@3,5,1 industry_02_overgrown_Simon_MD_48@0,2,1 industry_02_overgrown_Simon_MD_49@1,2,1 industry_02_overgrown_Simon_MD_50@2,2,1 industry_02_overgrown_Simon_MD_51@3,2,1 industry_02_overgrown_Simon_MD_52@0,3,1 industry_02_overgrown_Simon_MD_53@1,3,1 industry_02_overgrown_Simon_MD_54@2,3,1 industry_02_overgrown_Simon_MD_55@3,3,1 industry_02_overgrown_Simon_MD_56@0,0,1 industry_02_overgrown_Simon_MD_57@1,0,1 industry_02_overgrown_Simon_MD_58@2,0,1 industry_02_overgrown_Simon_MD_59@3,0,1 industry_02_overgrown_Simon_MD_60@0,1,1 industry_02_overgrown_Simon_MD_61@1,1,1 industry_02_overgrown_Simon_MD_62@2,1,1 industry_02_overgrown_Simon_MD_63@3,1,1 industry_02_overgrown_Simon_MD_74@0,5,0 industry_02_overgrown_Simon_MD_75@1,5,0 industry_02_overgrown_Simon_MD_76@2,5,0 industry_02_overgrown_Simon_MD_77@3,5,0 industry_02_overgrown_Simon_MD_90@3,4,0 industry_02_overgrown_Simon_MD_91@3,3,0 industry_02_overgrown_Simon_MD_92@3,2,0 industry_02_overgrown_Simon_MD_93@3,1,0 industry_02_overgrown_Simon_MD_95@3,0,0
+# 27 industry_02_overgrown_Simon_MD: small arched shelter: rim band (67,66,65,64) behind a half-cylinder with dark open end
+place industry_02_overgrown_Simon_MD_64@0,0,0 industry_02_overgrown_Simon_MD_65@0,1,0 industry_02_overgrown_Simon_MD_66@0,2,0 industry_02_overgrown_Simon_MD_67@0,3,0 industry_02_overgrown_Simon_MD_68@1,0,0 industry_02_overgrown_Simon_MD_69@1,1,0 industry_02_overgrown_Simon_MD_70@1,2,0 industry_02_overgrown_Simon_MD_71@1,3,0
+# 28 industry_02_overgrown_Simon_MD: inclined conveyor ramp rising toward -dx, top on legs
+place industry_02_overgrown_Simon_MD_144@2,0,0 industry_02_overgrown_Simon_MD_145@1,0,0 industry_02_overgrown_Simon_MD_146@0,0,0 industry_02_overgrown_Simon_MD_148@3,0,0
+# 29 industry_02_overgrown_Simon_MD: inclined conveyor ramp rising toward -dy, top on legs
+place industry_02_overgrown_Simon_MD_152@0,2,0 industry_02_overgrown_Simon_MD_153@0,1,0 industry_02_overgrown_Simon_MD_154@0,0,0 industry_02_overgrown_Simon_MD_156@0,3,0
+
+# wrong automatic groups found by the industry2 pass: duct caps, thin wall panels, legs, floor lines
+reject industry_02_142 industry_02_143 industry_02_167 industry_02_176
+nopuz industry_02_142 industry_02_143 industry_02_167 industry_02_176
+reject industry_overgrown_02_Simon_MD_14 industry_overgrown_02_Simon_MD_15 industry_overgrown_02_Simon_MD_142 industry_overgrown_02_Simon_MD_143 industry_overgrown_02_Simon_MD_172 industry_overgrown_02_Simon_MD_174 industry_overgrown_02_Simon_MD_180 industry_overgrown_02_Simon_MD_182
+nopuz industry_overgrown_02_Simon_MD_14 industry_overgrown_02_Simon_MD_15 industry_overgrown_02_Simon_MD_142 industry_overgrown_02_Simon_MD_143 industry_overgrown_02_Simon_MD_172 industry_overgrown_02_Simon_MD_174 industry_overgrown_02_Simon_MD_180 industry_overgrown_02_Simon_MD_182
+reject industry_02_Simon_MD_80 industry_02_Simon_MD_81 industry_02_Simon_MD_85 industry_02_Simon_MD_86 industry_02_Simon_MD_88 industry_02_Simon_MD_149 industry_02_Simon_MD_150 industry_02_Simon_MD_160 industry_02_Simon_MD_164 industry_02_Simon_MD_170 industry_02_Simon_MD_105 industry_02_Simon_MD_117 industry_02_Simon_MD_106 industry_02_Simon_MD_118 industry_02_Simon_MD_179 industry_02_Simon_MD_180
+nopuz industry_02_Simon_MD_80 industry_02_Simon_MD_81 industry_02_Simon_MD_85 industry_02_Simon_MD_86 industry_02_Simon_MD_88 industry_02_Simon_MD_149 industry_02_Simon_MD_150 industry_02_Simon_MD_160 industry_02_Simon_MD_164 industry_02_Simon_MD_170 industry_02_Simon_MD_105 industry_02_Simon_MD_117 industry_02_Simon_MD_106 industry_02_Simon_MD_118 industry_02_Simon_MD_179 industry_02_Simon_MD_180
+reject industry_03_Simon_MD_8 industry_03_Simon_MD_18
+nopuz industry_03_Simon_MD_8 industry_03_Simon_MD_18
