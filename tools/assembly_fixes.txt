@@ -1809,3 +1809,52 @@ place theme_park_01_Simon_MD_69@0,0,0 theme_park_01_Simon_MD_68@0,1,0
 place theme_park_01_Simon_MD_70@0,0,0 theme_park_01_Simon_MD_71@1,0,0
 place theme_park_01_Simon_MD_73@0,0,0 theme_park_01_Simon_MD_72@0,1,0
 place theme_park_01_Simon_MD_74@0,0,0 theme_park_01_Simon_MD_75@1,0,0
+
+# theme park signs (theme_park_01): HARVEST and whack-a-mole, both facings
+place theme_park_01_Simon_MD_32@0,0,0 theme_park_01_Simon_MD_33@1,0,0
+place theme_park_01_Simon_MD_35@0,0,0 theme_park_01_Simon_MD_34@0,1,0
+place theme_park_01_Simon_MD_36@0,0,0 theme_park_01_Simon_MD_37@1,0,0
+place theme_park_01_Simon_MD_39@0,0,0 theme_park_01_Simon_MD_38@0,1,0
+# Fort Knox welcome monument (and its plain twin): a row of stone blocks turning back at the end
+place location_military_knox_01_24@0,1,0 location_military_knox_01_25@1,1,0 location_military_knox_01_26@2,1,0 location_military_knox_01_27@3,1,0 location_military_knox_01_28@4,1,0 location_military_knox_01_29@5,1,0 location_military_knox_01_23@5,0,0
+place location_military_knox_01_20@0,1,0 location_military_knox_01_21@1,1,0 location_military_knox_01_22@2,1,0 location_military_knox_01_31@2,0,0
+# airport road sign (airport_01), cut in two
+place airport_01_Simon_MD_167@0,0,0 airport_01_Simon_MD_166@0,1,0
+# THE RUSTY RIFLE wall letters (location_restaurant_bar_01)
+place location_restaurant_bar_01_40@0,0,0 location_restaurant_bar_01_41@1,0,0 location_restaurant_bar_01_42@2,0,0 location_restaurant_bar_01_43@3,0,0 location_restaurant_bar_01_51@4,0,0
+# wall signs and graffiti cut one letter-run per tile
+place BlackCoffeeCo01_16@0,0,0 BlackCoffeeCo01_17@1,0,0 BlackCoffeeCo01_18@2,0,0
+place blackwood7_36@0,2,0 blackwood7_37@0,1,0 blackwood7_38@0,0,0
+place blackwood3_44@0,0,0 blackwood3_45@1,0,0 blackwood3_46@2,0,0
+place blackwood3_48@0,0,0 blackwood3_49@1,0,0
+place blackwood3_50@0,0,0 blackwood3_51@1,0,0 blackwood3_52@2,0,0 blackwood3_53@3,0,0
+place Obs_04_40@0,0,0 Obs_04_41@1,0,0 Obs_04_42@2,0,0 Obs_04_43@3,0,0 Obs_04_44@4,0,0 Obs_04_45@5,0,0
+place Obs_04_48@0,0,0 Obs_04_49@1,0,0 Obs_04_50@2,0,0 Obs_04_51@3,0,0
+place PitStop2_48@0,0,0 PitStop2_49@1,0,0 PitStop2_50@2,0,0 PitStop2_51@3,0,0 PitStop2_52@4,0,0 PitStop2_53@5,0,0 PitStop2_54@6,0,0
+place PitStop1_48@0,3,0 PitStop1_49@0,2,0 PitStop1_50@0,1,0 PitStop1_51@0,0,0
+place PitStop2_0@0,3,0 PitStop2_1@0,2,0 PitStop2_2@0,1,0 PitStop2_3@0,0,0
+place PitStop3_40@0,2,0 PitStop3_41@0,1,0 PitStop3_42@0,0,0
+place PitStop3_43@0,2,0 PitStop3_44@0,1,0 PitStop3_45@0,0,0
+place location_restaurant_bar_overgrown_01_40@0,0,0 location_restaurant_bar_overgrown_01_41@1,0,0 location_restaurant_bar_overgrown_01_42@2,0,0 location_restaurant_bar_overgrown_01_43@3,0,0 location_restaurant_bar_overgrown_01_51@4,0,0
+place pert_bar_01_40@0,0,0 pert_bar_01_41@1,0,0 pert_bar_01_42@2,0,0 pert_bar_01_43@3,0,0 pert_bar_01_51@4,0,0
+place recreational_sports_01_Simon_MD_24@0,0,0 recreational_sports_01_Simon_MD_25@1,0,0 recreational_sports_01_Simon_MD_26@2,0,0 recreational_sports_01_Simon_MD_27@3,0,0
+place recreational_sports_01_Simon_MD_28@0,0,0 recreational_sports_01_Simon_MD_29@1,0,0 recreational_sports_01_Simon_MD_30@2,0,0 recreational_sports_01_Simon_MD_31@3,0,0
+place theme_park_ghost_ride_02_Simon_MD_88@0,3,0 theme_park_ghost_ride_02_Simon_MD_89@0,2,0 theme_park_ghost_ride_02_Simon_MD_90@0,1,0 theme_park_ghost_ride_02_Simon_MD_91@0,0,0
+place walls_special_01_Simon_MD_1@0,0,0 walls_special_01_Simon_MD_2@1,0,0 walls_special_01_Simon_MD_3@2,0,0
+place pert_Christmas_02_64@0,0,0 pert_Christmas_02_65@1,0,0 pert_Christmas_02_66@2,0,0 pert_Christmas_02_67@3,0,0 pert_Christmas_02_68@4,0,0 pert_Christmas_02_69@5,0,0
+place pert_Christmas_02_0@0,0,0 pert_Christmas_02_1@1,0,0 pert_Christmas_02_2@2,0,0 pert_Christmas_02_3@3,0,0 pert_Christmas_02_4@4,0,0 pert_Christmas_02_5@5,0,0
+place damiao_r_01_0@0,0,0 damiao_r_01_1@1,0,0 damiao_r_01_2@2,0,0 damiao_r_01_3@3,0,0 damiao_r_01_4@4,0,0
+place damiao_r_01_8@0,4,0 damiao_r_01_9@0,3,0 damiao_r_01_10@0,2,0 damiao_r_01_11@0,1,0 damiao_r_01_12@0,0,0
+place damiao_r_01_18@0,2,0 damiao_r_01_19@0,1,0 damiao_r_01_20@0,0,0
+place damiao_r_01_21@0,0,0 damiao_r_01_22@1,0,0 damiao_r_01_23@2,0,0 damiao_r_01_24@3,0,0 damiao_r_01_25@4,0,0 damiao_r_01_26@5,0,0
+place pineville_signs_02_0@0,5,0 pineville_signs_02_1@0,4,0 pineville_signs_02_2@0,3,0 pineville_signs_02_3@0,2,0 pineville_signs_02_4@0,1,0 pineville_signs_02_5@0,0,0
+place location_community_school_01_56@0,4,0 location_community_school_01_57@0,3,0 location_community_school_01_58@0,2,0 location_community_school_01_59@0,1,0 location_community_school_01_60@0,0,0
+place location_shop_mall_signs_02_12@0,0,0 location_shop_mall_signs_02_13@1,0,0 location_shop_mall_signs_02_14@2,0,0 location_shop_mall_signs_02_15@3,0,0
+place location_shop_mall_signs_02_16@0,3,0 location_shop_mall_signs_02_17@0,2,0 location_shop_mall_signs_02_18@0,1,0 location_shop_mall_signs_02_19@0,0,0
+place location_shop_mall_signs_02_20@0,0,0 location_shop_mall_signs_02_21@1,0,0 location_shop_mall_signs_02_22@2,0,0 location_shop_mall_signs_02_23@3,0,0
+place signs_one-off_02_280@0,0,0 signs_one-off_02_281@1,0,0 signs_one-off_02_282@2,0,0 signs_one-off_02_283@3,0,0 signs_one-off_02_284@4,0,0
+place signs_one-off_06_on_176@0,0,0 signs_one-off_06_on_177@1,0,0 signs_one-off_06_on_178@2,0,0 signs_one-off_06_on_179@3,0,0 signs_one-off_06_on_180@4,0,0 signs_one-off_06_on_181@5,0,0
+place signs_one-off_07_196@0,2,0 signs_one-off_07_197@0,1,0 signs_one-off_07_198@0,0,0
+place recreational_sports_01_52@0,2,0 recreational_sports_01_53@0,1,0 recreational_sports_01_54@0,0,0
+place green_valley_lake_01_26@0,0,0 green_valley_lake_01_27@1,0,0 green_valley_lake_01_28@2,0,0 green_valley_lake_01_29@3,0,0
+place signs_one-off_06_176@0,0,0 signs_one-off_06_177@1,0,0 signs_one-off_06_178@2,0,0 signs_one-off_06_179@3,0,0 signs_one-off_06_180@4,0,0 signs_one-off_06_181@5,0,0
