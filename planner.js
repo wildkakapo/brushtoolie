@@ -211,6 +211,7 @@ window.Planner = (() => {
     root.innerHTML = `
       <div class="pl-bar">
         <div class="pl-brush" title="Current brush: click a tile in the catalog to change it"><div class="pl-thumb"></div><div class="pl-bname"></div></div>
+        <button class="btn small pl-fav" data-act="fav" title="Add the brush tile to your favorites" hidden>☆ Favorite</button>
         <div class="pl-tools">
           <button class="btn small" data-act="rotate" title="Rotate the brush (R, Shift+R the other way)">⟳ Rotate</button>
           <button class="btn small" data-act="piece" title="Next piece of the same thing: wall, corner, window frame, door frame… (T, Shift+T back)">⇄ Piece</button>
@@ -454,8 +455,18 @@ window.Planner = (() => {
         Object.assign(document.createElement("b"), { textContent: label }),
         Object.assign(document.createElement("span"), { textContent: extra ? `${t.name} · ${extra}` : t.name }));
       if (tool !== "brush") setTool("brush");
+      syncFav();
       dirty();
       api.brushed(idx);
+    }
+    // the star next to the brush: add / remove the brush tile from the favorites list
+    function syncFav() {
+      const b = root.querySelector(".pl-fav");
+      b.hidden = brush.idx == null;
+      if (brush.idx == null) return;
+      const on = api.isFav(TILES[brush.idx].name);
+      b.textContent = on ? "★ In favorites" : "☆ Favorite";
+      b.classList.toggle("on", on);
     }
     function rotateBrush(dir) {
       if (brush.idx == null) return;
@@ -517,7 +528,8 @@ window.Planner = (() => {
     }
     root.querySelector(".pl-bar").addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
-      if (act === "rotate") rotateBrush(1);
+      if (act === "fav") { if (brush.idx != null) { api.toggleFav(TILES[brush.idx].name); syncFav(); } }
+      else if (act === "rotate") rotateBrush(1);
       else if (act === "piece") pieceBrush(1);
       else if (act === "erase") setTool(tool === "erase" ? "brush" : "erase");
       else if (act === "undo") undo();
@@ -539,6 +551,7 @@ window.Planner = (() => {
     return {
       setBrush,
       hasBrush: () => brush.idx != null,
+      syncFav,
       shown: resize,
     };
   }

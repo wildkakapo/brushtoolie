@@ -857,6 +857,7 @@
     const idx = BY_NAME.get(name);
     document.querySelectorAll(`.tile[data-i="${idx}"]`).forEach((el) => el.classList.toggle("inreq", inReq(name)));
     toast(inReq(name) ? `★ Added ${name} to favorites` : `Removed ${name} from favorites`);
+    if (planner) planner.syncFav();
   }
   function describe(name) {
     const idx = BY_NAME.get(name);
@@ -969,7 +970,7 @@
     $("#copyNames").addEventListener("click", () => state.req.length ? copy(state.req.map((r) => r.name).join("\n"), "Tile names copied") : toast("No favorites yet"));
     $("#clearReq").addEventListener("click", () => {
       if (!state.req.length || !confirm("Remove all favorites?")) return;
-      state.req = []; saveReq(); renderReq();
+      state.req = []; saveReq(); renderReq(); if (planner) planner.syncFav();
       document.querySelectorAll(".tile.inreq").forEach((el) => el.classList.remove("inreq"));
     });
 
@@ -1005,6 +1006,8 @@
         close: () => openPlanner(false),
         brushed: markBrush,
         members: (g) => GROUPS.get(g) || null,
+        isFav: inReq,
+        toggleFav: (name) => { toggleReq(name); if (state.selected != null && TILES[state.selected].name === name) openDetail(state.selected, false); },
       });
     }
     planner.shown();
