@@ -406,9 +406,11 @@ def double_doors(sheets):
     it. Returns how many doors."""
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
     door = lambda t, side: t is not None and f"door{side}" in (t.get("p") or {})
-    double = lambda t: t is not None and "double" in ((t.get("p") or {}).get("CustomName", "") + " " + (t.get("p") or {}).get("GroupName", "")).lower()
     n = 0
     for sh in sheets:
+        # named "Double Door", or on a sheet of double doors (pert's "dbl" sheets don't name them)
+        whole = any(w in sh["name"].lower() for w in ("dbl", "double"))
+        double = lambda t: t is not None and (whole or "double" in ((t.get("p") or {}).get("CustomName", "") + " " + (t.get("p") or {}).get("GroupName", "")).lower())
         by_i = {t["i"]: t for t in sh["tiles"]}
         i0, top = min(by_i, default=0), max(by_i, default=-1)
         while i0 <= top:

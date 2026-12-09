@@ -2319,3 +2319,117 @@ place theme_park_rollercoaster_02_Simon_MD_151@0,0,0 theme_park_rollercoaster_02
 place theme_park_rollercoaster_02_Simon_MD_155@0,0,0 theme_park_rollercoaster_02_Simon_MD_157@2,3,0
 # [59] Sheet 02: track end on pillar with base (likely)
 place theme_park_rollercoaster_02_Simon_MD_180@0,0,1 theme_park_rollercoaster_02_Simon_MD_181@0,0,0 theme_park_rollercoaster_02_Simon_MD_182@0,1,0
+
+# structures reassembled by hand (parallel pass): frames
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_1@0,0,0 pert_more_dbl_doors_01_0@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_2@0,0,0 pert_more_dbl_doors_01_3@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_5@0,0,0 pert_more_dbl_doors_01_4@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_6@0,0,0 pert_more_dbl_doors_01_7@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_9@0,0,0 pert_more_dbl_doors_01_8@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_10@0,0,0 pert_more_dbl_doors_01_11@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_13@0,0,0 pert_more_dbl_doors_01_12@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_14@0,0,0 pert_more_dbl_doors_01_15@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_17@0,0,0 pert_more_dbl_doors_01_16@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_18@0,0,0 pert_more_dbl_doors_01_19@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_21@0,0,0 pert_more_dbl_doors_01_20@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_22@0,0,0 pert_more_dbl_doors_01_23@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_25@0,0,0 pert_more_dbl_doors_01_24@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_26@0,0,0 pert_more_dbl_doors_01_27@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_29@0,0,0 pert_more_dbl_doors_01_28@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_30@0,0,0 pert_more_dbl_doors_01_31@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_33@0,0,0 pert_more_dbl_doors_01_32@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_34@0,0,0 pert_more_dbl_doors_01_35@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_37@0,0,0 pert_more_dbl_doors_01_36@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_38@0,0,0 pert_more_dbl_doors_01_39@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_41@0,0,0 pert_more_dbl_doors_01_40@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_42@0,0,0 pert_more_dbl_doors_01_43@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_45@0,0,0 pert_more_dbl_doors_01_44@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_46@0,0,0 pert_more_dbl_doors_01_47@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_49@0,0,0 pert_more_dbl_doors_01_48@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_50@0,0,0 pert_more_dbl_doors_01_51@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_53@0,0,0 pert_more_dbl_doors_01_52@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_54@0,0,0 pert_more_dbl_doors_01_55@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_57@0,0,0 pert_more_dbl_doors_01_56@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_58@0,0,0 pert_more_dbl_doors_01_59@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_61@0,0,0 pert_more_dbl_doors_01_60@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_62@0,0,0 pert_more_dbl_doors_01_63@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_65@0,0,0 pert_more_dbl_doors_01_64@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_66@0,0,0 pert_more_dbl_doors_01_67@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_69@0,0,0 pert_more_dbl_doors_01_68@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_70@0,0,0 pert_more_dbl_doors_01_71@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_73@0,0,0 pert_more_dbl_doors_01_72@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_74@0,0,0 pert_more_dbl_doors_01_75@1,0,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_77@0,0,0 pert_more_dbl_doors_01_76@0,1,0
+# double-wide door frames: a post at each end, the lintel across (W wall along y, N wall along x)
+place pert_more_dbl_doors_01_78@0,0,0 pert_more_dbl_doors_01_79@1,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_1@0,0,0 melos_tiles_walls_double_doorframes_01_4@0,1,0 melos_tiles_walls_double_doorframes_01_0@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_2@0,0,0 melos_tiles_walls_double_doorframes_01_5@1,0,0 melos_tiles_walls_double_doorframes_01_3@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_9@0,0,0 melos_tiles_walls_double_doorframes_01_12@0,1,0 melos_tiles_walls_double_doorframes_01_8@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_10@0,0,0 melos_tiles_walls_double_doorframes_01_13@1,0,0 melos_tiles_walls_double_doorframes_01_11@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_17@0,0,0 melos_tiles_walls_double_doorframes_01_20@0,1,0 melos_tiles_walls_double_doorframes_01_16@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_18@0,0,0 melos_tiles_walls_double_doorframes_01_21@1,0,0 melos_tiles_walls_double_doorframes_01_19@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_25@0,0,0 melos_tiles_walls_double_doorframes_01_28@0,1,0 melos_tiles_walls_double_doorframes_01_24@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_26@0,0,0 melos_tiles_walls_double_doorframes_01_29@1,0,0 melos_tiles_walls_double_doorframes_01_27@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_33@0,0,0 melos_tiles_walls_double_doorframes_01_36@0,1,0 melos_tiles_walls_double_doorframes_01_32@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_34@0,0,0 melos_tiles_walls_double_doorframes_01_37@1,0,0 melos_tiles_walls_double_doorframes_01_35@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_41@0,0,0 melos_tiles_walls_double_doorframes_01_44@0,1,0 melos_tiles_walls_double_doorframes_01_40@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_42@0,0,0 melos_tiles_walls_double_doorframes_01_45@1,0,0 melos_tiles_walls_double_doorframes_01_43@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_49@0,0,0 melos_tiles_walls_double_doorframes_01_52@0,1,0 melos_tiles_walls_double_doorframes_01_48@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_50@0,0,0 melos_tiles_walls_double_doorframes_01_53@1,0,0 melos_tiles_walls_double_doorframes_01_51@2,0,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_57@0,0,0 melos_tiles_walls_double_doorframes_01_60@0,1,0 melos_tiles_walls_double_doorframes_01_56@0,2,0
+# triple-wide door frames: two end posts and a middle lintel
+place melos_tiles_walls_double_doorframes_01_58@0,0,0 melos_tiles_walls_double_doorframes_01_61@1,0,0 melos_tiles_walls_double_doorframes_01_59@2,0,0
