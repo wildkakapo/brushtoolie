@@ -1625,10 +1625,6 @@ nopuz dungeon_keeper_02_Simon_MD_26 dungeon_keeper_02_Simon_MD_27  # two facings
 nopuz dungeon_keeper_temple_01_Simon_MD_2 dungeon_keeper_temple_01_Simon_MD_3  # two facings or separate things joined
 nopuz dungeon_keeper_temple_01_Simon_MD_18 dungeon_keeper_temple_01_Simon_MD_21  # two facings or separate things joined
 nopuz honeywood_Simon_MD_44 honeywood_Simon_MD_45  # two facings or separate things joined
-nopuz honeywood_Simon_MD_50 honeywood_Simon_MD_51  # two facings or separate things joined
-nopuz honeywood_Simon_MD_52 honeywood_Simon_MD_53  # two facings or separate things joined
-nopuz honeywood_Simon_MD_56 honeywood_Simon_MD_57  # two facings or separate things joined
-nopuz honeywood_Simon_MD_58 honeywood_Simon_MD_59  # two facings or separate things joined
 nopuz industry_ddd_02_0 industry_ddd_02_3  # two facings or separate things joined
 nopuz industry_ddd_02_1 industry_ddd_02_2  # two facings or separate things joined
 nopuz industry_ddd_02_4 industry_ddd_02_7  # two facings or separate things joined
@@ -3023,3 +3019,72 @@ place theme_park_rollercoaster_01_Simon_MD_24@0,10,0 theme_park_rollercoaster_01
 place theme_park_rollercoaster_01_Simon_MD_46@0,1,0 theme_park_rollercoaster_01_Simon_MD_47@0,1,1 theme_park_rollercoaster_01_Simon_MD_48@0,0,0 theme_park_rollercoaster_01_Simon_MD_49@0,0,1 theme_park_rollercoaster_01_Simon_MD_110@1,0,0 theme_park_rollercoaster_01_Simon_MD_111@1,0,1 theme_park_rollercoaster_01_Simon_MD_112@0,0,0 theme_park_rollercoaster_01_Simon_MD_113@0,0,1
 # [5] Sheet 02: long top arc of the loop track = old lines 2307 (86-92) + 2309 (97-108) joined, plus unplaced 93-96 and 109-112. REPLACES assembly_fixes lines 2307 and 2309 (86/88 and 108 moved by a view-equivalent shift so depth is consistent). (likely)
 place theme_park_rollercoaster_02_Simon_MD_86@0,14,2 theme_park_rollercoaster_02_Simon_MD_88@0,13,2 theme_park_rollercoaster_02_Simon_MD_89@0,12,1 theme_park_rollercoaster_02_Simon_MD_90@0,12,2 theme_park_rollercoaster_02_Simon_MD_91@0,11,1 theme_park_rollercoaster_02_Simon_MD_92@0,11,2 theme_park_rollercoaster_02_Simon_MD_93@0,10,1 theme_park_rollercoaster_02_Simon_MD_94@0,10,2 theme_park_rollercoaster_02_Simon_MD_95@0,9,1 theme_park_rollercoaster_02_Simon_MD_96@0,9,2 theme_park_rollercoaster_02_Simon_MD_97@0,8,1 theme_park_rollercoaster_02_Simon_MD_98@0,8,2 theme_park_rollercoaster_02_Simon_MD_99@0,7,1 theme_park_rollercoaster_02_Simon_MD_100@0,7,2 theme_park_rollercoaster_02_Simon_MD_101@0,6,1 theme_park_rollercoaster_02_Simon_MD_102@0,6,2 theme_park_rollercoaster_02_Simon_MD_103@0,5,1 theme_park_rollercoaster_02_Simon_MD_104@0,5,2 theme_park_rollercoaster_02_Simon_MD_105@0,4,1 theme_park_rollercoaster_02_Simon_MD_106@0,4,2 theme_park_rollercoaster_02_Simon_MD_107@0,3,1 theme_park_rollercoaster_02_Simon_MD_108@0,2,1 theme_park_rollercoaster_02_Simon_MD_109@0,1,0 theme_park_rollercoaster_02_Simon_MD_110@0,1,1 theme_park_rollercoaster_02_Simon_MD_111@0,0,0 theme_park_rollercoaster_02_Simon_MD_112@0,0,1
+
+# structures reassembled by hand (parallel pass): decor
+# 1: furniture_03_Simon_MD — wire-mesh under-stairs panel, N/S facing (runs along x, tall end at 0)
+place furniture_03_Simon_MD_0@0,0,0 furniture_03_Simon_MD_1@1,0,0 furniture_03_Simon_MD_2@2,0,0
+# 2: furniture_03_Simon_MD — wire-mesh under-stairs panel, W/E facing (runs along y, tall end at 5)
+place furniture_03_Simon_MD_3@0,2,0 furniture_03_Simon_MD_4@0,1,0 furniture_03_Simon_MD_5@0,0,0
+# 3: furniture_03_Simon_MD — wooden under-stairs bookshelf, runs along x (tall end 10)
+place furniture_03_Simon_MD_10@0,0,0 furniture_03_Simon_MD_11@1,0,0 furniture_03_Simon_MD_12@2,0,0
+# 4: furniture_03_Simon_MD — wooden under-stairs bookshelf, runs along y (tall end 15)
+place furniture_03_Simon_MD_13@0,2,0 furniture_03_Simon_MD_14@0,1,0 furniture_03_Simon_MD_15@0,0,0
+# 5: furniture_03_Simon_MD — wire-mesh under-stairs panel with post, runs along x (tall end 16)
+place furniture_03_Simon_MD_16@0,0,0 furniture_03_Simon_MD_17@1,0,0 furniture_03_Simon_MD_18@2,0,0
+# 6: furniture_03_Simon_MD — wire-mesh under-stairs panel with post, runs along y (tall end 21)
+place furniture_03_Simon_MD_19@0,2,0 furniture_03_Simon_MD_20@0,1,0 furniture_03_Simon_MD_21@0,0,0
+# 7: fears_cumtown — CUMTOWN sticker-collage billboard, facing E (7 strips along y, 0 = left end, 6 = right end cap)
+place fears_cumtown_0@0,6,0 fears_cumtown_1@0,5,0 fears_cumtown_2@0,4,0 fears_cumtown_3@0,3,0 fears_cumtown_4@0,2,0 fears_cumtown_5@0,1,0 fears_cumtown_6@0,0,0
+# 8: fears_cumtown — CUMTOWN sticker-collage billboard, facing S (7 strips along x, 8 = left end, 14 = right end cap)
+place fears_cumtown_8@0,0,0 fears_cumtown_9@1,0,0 fears_cumtown_10@2,0,0 fears_cumtown_11@3,0,0 fears_cumtown_12@4,0,0 fears_cumtown_13@5,0,0 fears_cumtown_14@6,0,0
+# 9: fears_cumtown — neon CUMTOWN letters on stands, row along y (C..N = 16..22)
+place fears_cumtown_16@0,6,0 fears_cumtown_17@0,5,0 fears_cumtown_18@0,4,0 fears_cumtown_19@0,3,0 fears_cumtown_20@0,2,0 fears_cumtown_21@0,1,0 fears_cumtown_22@0,0,0
+# 10: fears_cumtown — neon CUMTOWN letters on stands, row along x (C..N = 24..30)
+place fears_cumtown_24@0,0,0 fears_cumtown_25@1,0,0 fears_cumtown_26@2,0,0 fears_cumtown_27@3,0,0 fears_cumtown_28@4,0,0 fears_cumtown_29@5,0,0 fears_cumtown_30@6,0,0
+# 11: honeywood_Simon_MD — "Welcome to the town of Honeywood" sign, facing S (replaces current group that also holds 2,3)
+place honeywood_Simon_MD_0@0,1,0 honeywood_Simon_MD_1@0,0,0
+# 12: honeywood_Simon_MD — "Welcome to the town of Honeywood" sign, facing E
+place honeywood_Simon_MD_2@0,0,0 honeywood_Simon_MD_3@1,0,0
+# 13: honeywood_Simon_MD — Viva La Dirt League Sportsclub wall sign, high, facing E
+place honeywood_Simon_MD_4@0,1,0 honeywood_Simon_MD_5@0,0,0
+# 14: honeywood_Simon_MD — Viva La Dirt League Sportsclub wall sign, high, facing S
+place honeywood_Simon_MD_6@0,0,0 honeywood_Simon_MD_7@1,0,0
+# 15: honeywood_Simon_MD — Viva La Dirt League Sportsclub wall sign, low, facing E
+place honeywood_Simon_MD_8@0,1,0 honeywood_Simon_MD_9@0,0,0
+# 16: honeywood_Simon_MD — Viva La Dirt League Sportsclub wall sign, low, facing S
+place honeywood_Simon_MD_10@0,0,0 honeywood_Simon_MD_11@1,0,0
+# 17: honeywood_Simon_MD — Honeywood Heights Apartments light-box sign, facing E (24+25 is the other facing, already right)
+place honeywood_Simon_MD_26@0,1,0 honeywood_Simon_MD_27@0,0,0
+# 18: honeywood_Simon_MD — Honeywood Heights Apartments banner, facing S
+place honeywood_Simon_MD_28@0,0,0 honeywood_Simon_MD_29@1,0,0
+# 19: honeywood_Simon_MD — Honeywood Heights Apartments banner, facing E
+place honeywood_Simon_MD_30@0,1,0 honeywood_Simon_MD_31@0,0,0
+# 20: honeywood_Simon_MD — HW Apts oval sign, facing E (current group wrongly merges 32,33 with 34,35)
+place honeywood_Simon_MD_32@0,1,0 honeywood_Simon_MD_33@0,0,0
+# 21: honeywood_Simon_MD — HW Apts oval sign, facing S
+place honeywood_Simon_MD_34@0,0,0 honeywood_Simon_MD_35@1,0,0
+# 22: honeywood_Simon_MD — HW Apts light-box sign, facing E (36+37 is the other facing, already right)
+place honeywood_Simon_MD_38@0,1,0 honeywood_Simon_MD_39@0,0,0
+# 23: honeywood_Simon_MD — Kindergarden Apple Tree sign, facing E
+place honeywood_Simon_MD_46@0,1,0 honeywood_Simon_MD_47@0,0,0
+# 24: honeywood_Simon_MD — Kindergarden Apple Tree sign, facing S
+place honeywood_Simon_MD_48@0,0,0 honeywood_Simon_MD_49@1,0,0
+# 25: honeywood_Simon_MD — dark wood arched fence section, N side (post at 50, arc dips toward 51)
+place honeywood_Simon_MD_50@0,0,0 honeywood_Simon_MD_51@1,0,0
+# 26: honeywood_Simon_MD — dark wood arched fence section, W side (post at 53)
+place honeywood_Simon_MD_52@0,1,0 honeywood_Simon_MD_53@0,0,0
+# 27: honeywood_Simon_MD — red wood arched fence section, N side (post at 56)
+place honeywood_Simon_MD_56@0,0,0 honeywood_Simon_MD_57@1,0,0
+# 28: honeywood_Simon_MD — red wood arched fence section, W side (post at 59)
+place honeywood_Simon_MD_58@0,1,0 honeywood_Simon_MD_59@0,0,0
+# 29: honeywood_Simon_MD — New Retro Wave Bar oval neon sign, facing E
+place honeywood_Simon_MD_108@0,1,0 honeywood_Simon_MD_109@0,0,0
+# 30: honeywood_Simon_MD — New Retro Wave Bar oval neon sign, facing S
+place honeywood_Simon_MD_146@0,0,0 honeywood_Simon_MD_147@1,0,0
+# 31: pert_furniture_outdoor_1 — Yellow dome tent 2x2 (SpriteGridPos from game data)
+place pert_furniture_outdoor_1_24@0,1,0 pert_furniture_outdoor_1_25@1,1,0 pert_furniture_outdoor_1_26@1,0,0 pert_furniture_outdoor_1_27@0,0,0
+# 32: pert_furniture_outdoor_1 — Teal dome tent 2x2 (SpriteGridPos from game data)
+place pert_furniture_outdoor_1_28@0,1,0 pert_furniture_outdoor_1_29@1,1,0 pert_furniture_outdoor_1_30@1,0,0 pert_furniture_outdoor_1_31@0,0,0
+# modular low-wall pieces, four single cooktops, fryer + coffee machine
+reject pineville_tiles_01_34 pineville_tiles_01_45 pineville_tiles_01_43 pineville_tiles_01_44 honeywood_Simon_MD_112 honeywood_Simon_MD_113 honeywood_Simon_MD_114 honeywood_Simon_MD_115 kitchen_misc_tk_01_19 kitchen_misc_tk_01_31
+nopuz pineville_tiles_01_34 pineville_tiles_01_45 pineville_tiles_01_43 pineville_tiles_01_44 honeywood_Simon_MD_112 honeywood_Simon_MD_113 honeywood_Simon_MD_114 honeywood_Simon_MD_115 kitchen_misc_tk_01_19 kitchen_misc_tk_01_31
