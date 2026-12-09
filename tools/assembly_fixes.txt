@@ -1410,6 +1410,42 @@ puzzle theme_park_01_Simon_MD
 puzzle steamboat
 puzzle quarantine_Simon_MD
 puzzle theme_park_ghost_ride_02_Simon_MD
+puzzle vegetation_indoor_Simon_MD
+puzzle melos_tiles_random_props_stalker_signs_01
+puzzle castle_tiles_Simon_MD
+puzzle DylansDiorama01
+puzzle airplane_tiles_04_Simon_MD
+puzzle airplane_tiles_C47_01_Simon_MD
+puzzle airplane_tiles_C47_03_Simon_MD
+puzzle airplane_tiles_Simon_MD
+puzzle theme_park_carousel_01_Simon_MD
+puzzle dungeon_keeper_01_Simon_MD
+puzzle dungeon_keeper_02_Simon_MD
+puzzle dungeon_keeper_temple_01_Simon_MD
+puzzle honeywood_Simon_MD
+puzzle LS_Sculptures
+puzzle LS_Sculptures2
+puzzle LS_Sculptures3
+puzzle LS_Sculptures4
+puzzle industry_ddd_02
+puzzle edit_ddd_RUS_power_station_01
+puzzle edit_ddd_RUS_Machine_01
+puzzle rus_industry_crane_ddd_01
+puzzle industry_overgrown_02_Simon_MD
+puzzle pert_big-gym_01
+puzzle pert_eltrain_01
+puzzle water_tank
+puzzle Bunker_01
+puzzle signs_one-off_09
+puzzle location_military_knox_01
+puzzle industry_railroad_ddd_01
+puzzle industry_dirkea_ddd_01
+puzzle decoration_Simon_MD
+puzzle edit_ddd_RUS_Forest
+puzzle industry_tk_01
+puzzle melos_tiles_industry_01
+puzzle location_community_museum_06_Gabester
+puzzle location_community_museum_07_Gabester
 
 # big structures laid out wrongly by puzzle.py (modules made to repeat, flat walls, tangles)
 nopuz airplane_tiles_07_Simon_MD_52 airplane_tiles_07_Simon_MD_54 airplane_tiles_07_Simon_MD_56  # airplane kit parts
@@ -1510,3 +1546,78 @@ nopuz airplane_tiles_C47_04_Simon_MD_61 airplane_tiles_C47_04_Simon_MD_62 airpla
 nopuz industry_01_overgrown_Simon_MD_80 industry_01_overgrown_Simon_MD_86 industry_01_overgrown_Simon_MD_90 industry_01_overgrown_Simon_MD_92 industry_01_overgrown_Simon_MD_95 industry_01_overgrown_Simon_MD_107  # silo panels
 nopuz signs_one-off_06_284 signs_one-off_06_287  # letters overlapping / propeller misplaced
 nopuz airplane_tiles_C47_04_Simon_MD_103 airplane_tiles_C47_04_Simon_MD_104 airplane_tiles_C47_04_Simon_MD_105 airplane_tiles_C47_04_Simon_MD_106  # letters overlapping / propeller misplaced
+nopuz Bunker_01_50 Bunker_01_53 Bunker_01_57  # two facings or separate things joined
+nopuz Bunker_01_56 Bunker_01_60  # two facings or separate things joined
+nopuz Bunker_01_69 Bunker_01_70  # two facings or separate things joined
+nopuz Bunker_01_71 Bunker_01_79 Bunker_01_89  # two facings or separate things joined
+nopuz Bunker_01_93 Bunker_01_98 Bunker_01_99 Bunker_01_108  # two facings or separate things joined
+nopuz Bunker_01_130 Bunker_01_131  # two facings or separate things joined
+nopuz Bunker_01_162 Bunker_01_163  # two facings or separate things joined
+nopuz LS_Sculptures_56 LS_Sculptures_59  # two facings or separate things joined
+nopuz LS_Sculptures2_4 LS_Sculptures2_5 LS_Sculptures2_6  # two facings or separate things joined
+nopuz castle_tiles_Simon_MD_2 castle_tiles_Simon_MD_3  # two facings or separate things joined
+nopuz castle_tiles_Simon_MD_6 castle_tiles_Simon_MD_7  # two facings or separate things joined
+nopuz castle_tiles_Simon_MD_27 castle_tiles_Simon_MD_28  # two facings or separate things joined
+nopuz castle_tiles_Simon_MD_37 castle_tiles_Simon_MD_38  # two facings or separate things joined
+nopuz decoration_Simon_MD_2 decoration_Simon_MD_11  # two facings or separate things joined
+nopuz decoration_Simon_MD_61 decoration_Simon_MD_62  # two facings or separate things joined
+nopuz decoration_Simon_MD_80 decoration_Simon_MD_82  # two facings or separate things joined
+nopuz dungeon_keeper_01_Simon_MD_26 dungeon_keeper_01_Simon_MD_27  # two facings or separate things joined
+nopuz dungeon_keeper_01_Simon_MD_30 dungeon_keeper_01_Simon_MD_31  # two facings or separate things joined
+nopuz dungeon_keeper_01_Simon_MD_34 dungeon_keeper_01_Simon_MD_35 dungeon_keeper_01_Simon_MD_38 dungeon_keeper_01_Simon_MD_39  # two facings or separate things joined
+nopuz dungeon_keeper_01_Simon_MD_82 dungeon_keeper_01_Simon_MD_83  # two facings or separate things joined
+nopuz dungeon_keeper_01_Simon_MD_92 dungeon_keeper_01_Simon_MD_95  # two facings or separate things joined
+nopuz dungeon_keeper_02_Simon_MD_16 dungeon_keeper_02_Simon_MD_18  # two facings or separate things joined
+nopuz dungeon_keeper_02_Simon_MD_17 dungeon_keeper_02_Simon_MD_19  # two facings or separate things joined
+nopuz dungeon_keeper_02_Simon_MD_20 dungeon_keeper_02_Simon_MD_22  # two facings or separate things joined
+nopuz dungeon_keeper_02_Simon_MD_26 dungeon_keeper_02_Simon_MD_27  # two facings or separate things joined
+nopuz dungeon_keeper_temple_01_Simon_MD_2 dungeon_keeper_temple_01_Simon_MD_3  # two facings or separate things joined
+nopuz dungeon_keeper_temple_01_Simon_MD_18 dungeon_keeper_temple_01_Simon_MD_21  # two facings or separate things joined
+nopuz honeywood_Simon_MD_44 honeywood_Simon_MD_45  # two facings or separate things joined
+nopuz honeywood_Simon_MD_50 honeywood_Simon_MD_51  # two facings or separate things joined
+nopuz honeywood_Simon_MD_52 honeywood_Simon_MD_53  # two facings or separate things joined
+nopuz honeywood_Simon_MD_56 honeywood_Simon_MD_57  # two facings or separate things joined
+nopuz honeywood_Simon_MD_58 honeywood_Simon_MD_59  # two facings or separate things joined
+nopuz industry_ddd_02_0 industry_ddd_02_3  # two facings or separate things joined
+nopuz industry_ddd_02_1 industry_ddd_02_2  # two facings or separate things joined
+nopuz industry_ddd_02_4 industry_ddd_02_7  # two facings or separate things joined
+nopuz industry_ddd_02_21 industry_ddd_02_22  # two facings or separate things joined
+nopuz industry_dirkea_ddd_01_10 industry_dirkea_ddd_01_11 industry_dirkea_ddd_01_15  # two facings or separate things joined
+nopuz airplane_tiles_04_Simon_MD_99 airplane_tiles_04_Simon_MD_100 airplane_tiles_04_Simon_MD_101  # airplane kit parts at odd angles
+nopuz airplane_tiles_04_Simon_MD_112 airplane_tiles_04_Simon_MD_113 airplane_tiles_04_Simon_MD_121 airplane_tiles_04_Simon_MD_129 airplane_tiles_04_Simon_MD_130  # airplane kit parts at odd angles
+nopuz airplane_tiles_C47_01_Simon_MD_23 airplane_tiles_C47_01_Simon_MD_24  # airplane kit parts at odd angles
+nopuz airplane_tiles_C47_03_Simon_MD_23 airplane_tiles_C47_03_Simon_MD_24 airplane_tiles_C47_03_Simon_MD_25  # airplane kit parts at odd angles
+nopuz airplane_tiles_Simon_MD_112 airplane_tiles_Simon_MD_113 airplane_tiles_Simon_MD_121 airplane_tiles_Simon_MD_129 airplane_tiles_Simon_MD_130 airplane_tiles_Simon_MD_139  # airplane kit parts at odd angles
+nopuz industry_overgrown_02_Simon_MD_81 industry_overgrown_02_Simon_MD_82 industry_overgrown_02_Simon_MD_83 industry_overgrown_02_Simon_MD_84 industry_overgrown_02_Simon_MD_85 industry_overgrown_02_Simon_MD_86 industry_overgrown_02_Simon_MD_87 industry_overgrown_02_Simon_MD_95 industry_overgrown_02_Simon_MD_215  # silo panels
+nopuz industry_overgrown_02_Simon_MD_122 industry_overgrown_02_Simon_MD_126 industry_overgrown_02_Simon_MD_127  # two facings or separate things joined
+nopuz industry_overgrown_02_Simon_MD_168 industry_overgrown_02_Simon_MD_169  # two facings or separate things joined
+nopuz industry_railroad_ddd_01_12 industry_railroad_ddd_01_13 industry_railroad_ddd_01_14  # two facings or separate things joined
+nopuz industry_railroad_ddd_01_26 industry_railroad_ddd_01_27  # two facings or separate things joined
+nopuz industry_railroad_ddd_01_38 industry_railroad_ddd_01_39 industry_railroad_ddd_01_50  # two facings or separate things joined
+nopuz industry_railroad_ddd_01_46 industry_railroad_ddd_01_55  # two facings or separate things joined
+nopuz industry_tk_01_2 industry_tk_01_3  # two facings or separate things joined
+nopuz industry_tk_01_6 industry_tk_01_7  # two facings or separate things joined
+nopuz industry_tk_01_20 industry_tk_01_21 industry_tk_01_22  # two facings or separate things joined
+nopuz industry_tk_01_27 industry_tk_01_30  # two facings or separate things joined
+nopuz industry_tk_01_41 industry_tk_01_42  # two facings or separate things joined
+nopuz location_community_museum_06_Gabester_100 location_community_museum_06_Gabester_102  # two facings or separate things joined
+nopuz location_community_museum_06_Gabester_117 location_community_museum_06_Gabester_118  # two facings or separate things joined
+nopuz location_community_museum_07_Gabester_9 location_community_museum_07_Gabester_11  # two facings or separate things joined
+nopuz melos_tiles_industry_01_0 melos_tiles_industry_01_5  # two facings or separate things joined
+nopuz melos_tiles_industry_01_4 melos_tiles_industry_01_7  # two facings or separate things joined
+nopuz pert_big-gym_01_7 pert_big-gym_01_13  # two facings or separate things joined
+nopuz pert_big-gym_01_8 pert_big-gym_01_9  # two facings or separate things joined
+nopuz pert_big-gym_01_14 pert_big-gym_01_15  # two facings or separate things joined
+nopuz pert_big-gym_01_26 pert_big-gym_01_27 pert_big-gym_01_28 pert_big-gym_01_39  # two facings or separate things joined
+nopuz signs_one-off_09_97 signs_one-off_09_98  # two facings or separate things joined
+nopuz signs_one-off_09_168 signs_one-off_09_169 signs_one-off_09_170 signs_one-off_09_171  # two facings or separate things joined
+nopuz signs_one-off_09_194 signs_one-off_09_195 signs_one-off_09_196  # two facings or separate things joined
+nopuz signs_one-off_09_288 signs_one-off_09_289 signs_one-off_09_290 signs_one-off_09_291 signs_one-off_09_292  # two facings or separate things joined
+nopuz theme_park_carousel_01_Simon_MD_16 theme_park_carousel_01_Simon_MD_17 theme_park_carousel_01_Simon_MD_18  # two facings or separate things joined
+nopuz airplane_tiles_C47_01_Simon_MD_25 airplane_tiles_C47_01_Simon_MD_26 airplane_tiles_C47_01_Simon_MD_28  # two facings or separate things joined
+nopuz dungeon_keeper_02_Simon_MD_21 dungeon_keeper_02_Simon_MD_23  # two facings or separate things joined
+nopuz industry_ddd_02_5 industry_ddd_02_6  # two facings or separate things joined
+nopuz industry_tk_01_26 industry_tk_01_31  # two facings or separate things joined
+nopuz industry_tk_01_45 industry_tk_01_46  # two facings or separate things joined
+nopuz theme_park_carousel_01_Simon_MD_9 theme_park_carousel_01_Simon_MD_10 theme_park_carousel_01_Simon_MD_20  # two facings or separate things joined
+nopuz industry_tk_01_40 industry_tk_01_43 industry_tk_01_44  # wall run
