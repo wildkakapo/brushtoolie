@@ -98,6 +98,14 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   edges face out, cut edges meet matching cuts, every square gets used and nothing has a hole (a square none of its
   own pieces fits may borrow another rug piece of the sheet that fits all round). In `tools/pieces.py` two tiles with
   different names are never joined. Set `BT_CATALOG` to build into another copy of the catalog.
+  Animal hides have ragged outlines, so their cut edges are found instead as the straight runs of fur along a
+  square's edge line. A hide's squares are numbered one after another (a foal 2 x 2, a horse 3 x 3); each such run
+  is laid out like a jigsaw until every cut edge meets a matching cut (patchy coats compare each spot with its
+  nearest match a pixel or two along). Only a whole hide is taken; anything less keeps the edge-matching result.
+- The gallery grid draws each thumbnail into a small canvas of its own, cut from its sheet's atlas decoded off the
+  main thread, with only a few atlases kept decoded at once. Unfiltered, one screen mixes ~100 sheets; as CSS
+  backgrounds that kept ~800 MB of atlases decoded and scrolling stuttered. Big drawings (an open item) still use
+  the atlas directly.
 - `tools/pieces.py` pieces together objects and signs cut into one sprite per square (shop signs, billboards, big
   graffiti, double doors and gates, big machines). Two tiles near each other in a sheet are neighbours when one, set
   one square over or one storey up, carries on where the other stops: their outlines meet along an unbroken straight

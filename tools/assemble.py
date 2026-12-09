@@ -386,6 +386,218 @@ def name_runs(ps, tiles):
     return runs
 
 
+HIDE = re.compile(r"\b(hide|pelt|skin|fur)\b", re.I)
+HIDE_DIRS = {(1, 0): ("LR", "UL"), (0, 1): ("LL", "UR")}  # neighbour one square on: my side, its side
+
+
+def hide_edges(cell):
+    """What lies along each edge of a floor square, just inside it: a color, or None where it's see-through. Index i
+    is the same spot on the line for the two squares that share it (LR with UL, LL with UR)."""
+    px = cell.load()
+    out = {}
+    for side in ("UL", "UR", "LL", "LR"):
+        top = side in ("UL", "UR")
+        vals = []
+        for x in (range(0, 48) if side in ("UL", "LL") else range(48, 96)):
+            e = 144 + abs(x - 47.5) / 2 if top else 191 - abs(x - 47.5) / 2
+            v = None
+            for k in (1, 2, 3):  # the art can stop a pixel or two short of the line
+                r, g, b, a = px[x, int(round(e + (k if top else -k)))]
+                if a >= 128:
+                    v = (r, g, b)
+                    break
+            vals.append(v)
+        out[side] = vals
+    return out
+
+
+def hide_cut(vals):
+    """A cut runs along the square's edge for a good stretch; a ragged outline only brushes it here and there."""
+    run = top = 0
+    for v in vals:
+        run = run + 1 if v else 0
+        top = max(top, run)
+    return top >= 10
+
+
+def hide_seam(a, b):
+    both = [i for i in range(48) if a[i] and b[i]]
+    odd = sum(1 for i in range(48) if bool(a[i]) != bool(b[i]))
+    if len(both) < 5:
+        return None
+    # patchy coats: a pixel or two along the line lands on another patch, so each spot takes its nearest match
+    near = lambda i: min(sum((a[i][k] - b[j][k]) ** 2 for k in range(3)) ** .5
+                         for j in range(max(0, i - 2), min(48, i + 3)) if b[j])
+    color = sum(near(i) for i in both) / len(both)
+    miss = odd / (len(both) + odd)
+    # a leg or tail crossing the cut is only a few pixels wide: its outline can be a few pixels off and still meet
+    limit = 0.45 if len(both) >= 24 else 0.55 if len(both) >= 12 else 0.65
+    return color + 80 * miss if color <= 60 and miss <= limit else None
+
+
+def solve_hides(unit, edges, num=None):
+    """Piece hides back together: every cut edge of a hide square meets the cut edge of another square of the same
+    hide (same name), where the fur and its outline carry straight on. Best matches first; a match is kept only when
+    everything it brings side by side fits too. [{pos: (col, row)}]"""
+    cut = {p: {s: hide_cut(edges[p][s]) for s in edges[p]} for p in unit}
+    cand = []
+    for p in unit:
+        for q in unit:
+            if p == q:
+                continue
+            for d, (sp, sq) in HIDE_DIRS.items():
+                if cut[p][sp] or cut[q][sq]:
+                    gap = abs(num[p] - num[q]) if num else 0
+                    if gap > 12:  # a sheet often has the same hide several times: its own pieces are numbered together
+                        continue
+                    c = hide_seam(edges[p][sp], edges[q][sq])
+                    if c is not None:
+                        cand.append((c + 3 * gap, p, q, d))
+    comp = {p: {p: (0, 0)} for p in unit}  # pos -> its piece (shared dict)
+
+    def fits(a, va, b, vb):
+        """Two squares side by side in a layout: their shared edges must both be cuts that match, or both not cuts."""
+        dc, dr = vb[0] - va[0], vb[1] - va[1]
+        if (dc, dr) in HIDE_DIRS:
+            x, y, d = a, b, (dc, dr)
+        elif (-dc, -dr) in HIDE_DIRS:
+            x, y, d = b, a, (-dc, -dr)
+        else:
+            return True
+        sx, sy = HIDE_DIRS[d]
+        if not cut[x][sx] and not cut[y][sy]:
+            return True
+        return hide_seam(edges[x][sx], edges[y][sy]) is not None  # one side's cut can fall just short of the test
+
+    for c, p, q, d in sorted(cand):
+        A, B = comp[p], comp[q]
+        want = (A[p][0] + d[0], A[p][1] + d[1])
+        if A is B:
+            continue
+        sh = (want[0] - B[q][0], want[1] - B[q][1])
+        moved = {x: (v[0] + sh[0], v[1] + sh[1]) for x, v in B.items()}
+        at = {v: x for x, v in A.items()}
+        if any(v in at for v in moved.values()):
+            continue
+        ok = True
+        for x, v in moved.items():
+            for dd in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                y = at.get((v[0] + dd[0], v[1] + dd[1]))
+                if y is not None and not fits(x, v, y, A[y]):
+                    ok = False
+                    break
+            if not ok:
+                break
+        if not ok:
+            continue
+        A.update(moved)
+        for x in moved:
+            comp[x] = A
+    out, seen = [], set()
+    for d in comp.values():
+        if id(d) in seen or len(d) < 2:
+            continue
+        seen.add(id(d))
+        c0 = min(v[0] for v in d.values()); r0 = min(v[1] for v in d.values())
+        out.append({x: (v[0] - c0, v[1] - r0) for x, v in d.items()})
+    return out
+
+
+def whole_hide(seg, edges, budget=30000):
+    """The squares of one hide, laid out like a jigsaw: start from the square with the most cut edges, then over and
+    over fill the open cut with the fewest pieces that fit there, backing up when one has none. A layout using every
+    square with every cut met, or None."""
+    cut = {p: {s: hide_cut(edges[p][s]) for s in edges[p]} for p in seg}
+    sides = [((1, 0), "LR", "UL"), ((-1, 0), "UL", "LR"), ((0, 1), "LL", "UR"), ((0, -1), "UR", "LL")]
+    cache = {}
+
+    def seam(a, sa, b, sb):
+        if (a, sa, b) not in cache:
+            cache[a, sa, b] = (hide_seam(edges[a][sa], edges[b][sb])
+                               if cut[a][sa] or cut[b][sb] else 0)
+        return cache[a, sa, b]
+
+    def fits_at(q, v, at):
+        for d, sq, sn in sides:
+            n = at.get((v[0] + d[0], v[1] + d[1]))
+            if n is not None and seam(q, sq, n, sn) is None:
+                return False
+        return True
+
+    nodes = [0]
+
+    def grow(at, left):
+        nodes[0] += 1
+        if nodes[0] > budget:
+            return None
+        opens = [(v, d, sp) for v, p in at.items() for d, sp, _ in sides
+                 if cut[p][sp] and (v[0] + d[0], v[1] + d[1]) not in at]
+        if not opens:
+            return dict(at) if not left else None
+        best = None
+        for v, d, sp in opens:
+            w = (v[0] + d[0], v[1] + d[1])
+            opts = [q for q in left if fits_at(q, w, at)]
+            if best is None or len(opts) < len(best[1]):
+                best = (w, opts)
+            if not opts:
+                return None
+        w, opts = best
+        for q in opts:
+            at[w] = q
+            r = grow(at, left - {q})
+            del at[w]
+            if r:
+                return r
+        return None
+
+    seed = max(seg, key=lambda p: sum(cut[p].values()))
+    r = grow({(0, 0): seed}, frozenset(seg) - {seed})
+    if not r:
+        return None
+    c0 = min(v[0] for v in r); r0 = min(v[1] for v in r)
+    return {p: (v[0] - c0, v[1] - r0) for v, p in r.items()}
+
+
+def hide_runs(unit, edges, num):
+    """Hides by their numbers: one hide is a run of sprites numbered one after another that pieces together into a
+    single whole hide with every cut edge met. The sheet is cut into such runs, covering as many squares as it can;
+    what's left over is pieced together as well as it goes."""
+    order = sorted(unit, key=lambda p: num[p])
+    n = len(order)
+    whole = {}
+
+    def ok(i, j):
+        if (i, j) not in whole:
+            whole[i, j] = whole_hide(order[i:j], edges)
+        return whole[i, j]
+
+    best = [(0, [])] * (n + 1)  # from square i on: (squares covered, [(i, j)])
+    for i in range(n - 1, -1, -1):
+        best[i] = best[i + 1]
+        for j in range(i + 2, min(n, i + 16) + 1):
+            if ok(i, j) and (j - i) + best[j][0] > best[i][0]:
+                best[i] = ((j - i) + best[j][0], [(i, j)] + best[j][1])
+    out = [whole[seg] for seg in best[0][1]]
+    used = {p for c in out for p in c}
+    rest = [p for p in unit if p not in used]
+    return out + (solve_hides(rest, edges, num) if len(rest) >= 2 else [])
+
+
+def open_cuts(comp, edges):
+    """Cut edges of a pieced hide with nothing against them: pieces still missing."""
+    cut = lambda p, s: hide_cut(edges[p][s])
+    n = 0
+    for p, (c, r) in comp.items():
+        for (dc, dr), (sp, sq) in HIDE_DIRS.items():
+            fwd = {v: x for x, v in comp.items()}
+            if cut(p, sp) and (c + dc, r + dr) not in fwd:
+                n += 1
+            if cut(p, sq) and (c - dc, r - dr) not in fwd:
+                n += 1
+    return n
+
+
 def rug_units(ps, tiles, prof):
     """Sets of rug squares to lay out together: every square of the sheet with the same name, or when those don't
     make whole rugs, each run of them one after another in the sheet."""
@@ -515,9 +727,13 @@ def main():
                 k = kind_of(t) or ("F" if cats[t["c"]] in ("rugs", "floors") and floorish(t) else None)
                 if k:
                     by_kind[k].append(pos)
-            if not any(len(v) >= 2 for v in by_kind.values()):
+            hides = collections.defaultdict(list)  # animal hides, by name
+            for pos, t in enumerate(tiles):
+                if cats[t["c"]] == "rugs" and t.get("b") and HIDE.search(name_of(t) or ""):
+                    hides[name_of(t)].append(pos)
+            if not any(len(v) >= 2 for v in by_kind.values()) and not hides:
                 continue
-            prof = {}
+            prof, hedges = {}, {}
             with Image.open(os.path.join(ATLAS_DIR, sh["file"])) as im:
                 im = im.convert("RGBA")
                 for k, ps in by_kind.items():
@@ -526,7 +742,19 @@ def main():
                     for pos in ps:
                         cell = im.crop(((pos % COLS) * CW, (pos // COLS) * CH, (pos % COLS) * CW + CW, (pos // COLS) * CH + CH))
                         prof[pos] = profiles(cell, k)
+                for pos in (p for u in hides.values() for p in u):
+                    hedges[pos] = hide_edges(im.crop(((pos % COLS) * CW, (pos // COLS) * CH,
+                                                      (pos % COLS) * CW + CW, (pos // COLS) * CH + CH)))
             found, grow, named, done = {}, set(), set(), set()
+            # a hide's squares are numbered one after another and piece together with every cut edge met; only a
+            # whole hide is taken, anything less keeps what the edge matching below makes of it
+            whole_hides = []
+            for unit in hides.values():
+                E = {p: hedges[p] for p in unit}
+                whole_hides += [c for c in hide_runs(unit, E, {p: tiles[p]["i"] for p in unit})
+                                if len(c) >= 2 and not open_cuts(c, E)]
+            hide_taken = {p for c in whole_hides for p in c}
+            done.update(hide_taken)
             for k, ps in by_kind.items():
                 ps = [p for p in ps if prof.get(p)]
                 if len(ps) >= 2:
@@ -545,6 +773,11 @@ def main():
                                 done.update(taken)
                                 found[k] = [f for f in found[k] if not taken & set(f)] + rugs
                                 named.update(id(r) for r in rugs)
+            if whole_hides:
+                for k in found:
+                    found[k] = [f for f in found[k] if not hide_taken & set(f)]
+                found.setdefault("F", []).extend(whole_hides)
+                named.update(id(c) for c in whole_hides)
             # a mural's W and N versions: about the same size, nearest in color
             def look(comp):
                 cs = [c for p in comp for side in ("L", "R", "T", "B") for c in prof[p][side]]

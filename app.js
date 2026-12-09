@@ -350,6 +350,91 @@
     // the sprite's own atlas cell, placed so its visible part sits centred (nothing from the next cell shows)
     return `--m:${m};--px:${(m - bw) / 2 - bx};--py:${(m - bh) / 2 - by};--bx:${-col * cw};--by:${-row * ch};--aw:${COLS * cw}`;
   }
+  // ---------- thumbnails ----------
+  // A grid thumbnail is drawn into a little canvas of its own, cut from its sheet's atlas decoded off the main thread
+  // (createImageBitmap). As a CSS background the browser keeps every whole atlas decoded while any tile of it shows:
+  // unfiltered, a screenful mixes ~100 sheets, ~800 MB decoded, and scrolling stuttered. Here only a few atlases
+  // stay decoded and finished thumbnails are kept small. The big drawings (an open item) still use the atlas.
+  const ATLAS_KEEP = 30e6, THUMB_KEEP = 3000, LOADS = 4;
+  const atlases = new Map(); // file -> {p: Promise<ImageBitmap>, px}, oldest first
+  let atlasPx = 0;
+  function atlas(file) {
+    let e = atlases.get(file);
+    if (e) { atlases.delete(file); atlases.set(file, e); return e.p; }
+    e = { px: 0 };
+    e.p = fetch("data/atlas/" + encodeURIComponent(file)).then((r) => r.blob()).then((b) => createImageBitmap(b)).then((bm) => {
+      e.px = bm.width * bm.height; atlasPx += e.px;
+      for (const [f, o] of atlases) {
+        if (atlasPx <= ATLAS_KEEP || atlases.size <= LOADS) break;
+        if (!o.px || o === e) continue;
+        atlases.delete(f); atlasPx -= o.px;
+        o.p.then((old) => setTimeout(() => old.close(), 3000)); // a draw may still hold it
+      }
+      return bm;
+    });
+    e.p.catch(() => atlases.delete(file));
+    atlases.set(file, e);
+    return e.p;
+  }
+  const thumbs = new Map(); // key -> ImageBitmap of a finished thumbnail, oldest first
+  const queue = [];
+  let running = 0;
+  // parts: [{t, x, y}] — where the tile's cell goes, in atlas pixels within the m x m square
+  function thumbCanvas(key, parts, m) {
+    const cv = h("canvas", { class: "th" });
+    cv._job = { key, parts, m };
+    paint(cv);
+    return cv;
+  }
+  function paint(cv) {
+    const { key, parts, m } = cv._job;
+    const r = Math.min(640, Math.ceil(tileSize() * (window.devicePixelRatio || 1)));
+    const done = thumbs.get(key);
+    if (done && done.width >= r) {
+      cv.width = cv.height = done.width;
+      cv.getContext("2d").drawImage(done, 0, 0);
+      thumbs.delete(key); thumbs.set(key, done);
+      return;
+    }
+    cv._r = r;
+    queue.push(cv);
+    if (!pumping) { pumping = true; queueMicrotask(pump); } // once the new tiles are on the page
+  }
+  let pumping = false;
+  function pump() {
+    pumping = false;
+    while (running < LOADS && queue.length) {
+      const cv = queue.shift();
+      if (!cv.isConnected) continue; // its section was emptied again
+      running++;
+      draw(cv).catch(() => {}).finally(() => { running--; pump(); });
+    }
+  }
+  async function draw(cv) {
+    const { key, parts, m } = cv._job, r = cv._r, [cw, ch] = CAT.cell;
+    const files = [...new Set(parts.map((p) => SHEETS[p.t.s].file))];
+    const bms = new Map(await Promise.all(files.map(async (f) => [f, await atlas(f)])));
+    const k = r / m;
+    cv.width = cv.height = r;
+    const g = cv.getContext("2d");
+    g.imageSmoothingQuality = "high";
+    for (const { t, x, y } of parts) {
+      const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
+      g.drawImage(bms.get(SHEETS[t.s].file), (t.pos % COLS) * cw + bx, Math.floor(t.pos / COLS) * ch + by, bw, bh,
+        (x + bx) * k, (y + by) * k, bw * k, bh * k);
+    }
+    const bm = await createImageBitmap(cv);
+    const old = thumbs.get(key);
+    if (old) old.close();
+    thumbs.delete(key); thumbs.set(key, bm);
+    if (thumbs.size > THUMB_KEEP) { const [f, o] = thumbs.entries().next().value; thumbs.delete(f); o.close(); }
+  }
+  // after the Size slider: redraw what's on screen sharper if it got bigger
+  function repaintThumbs() {
+    const r = Math.ceil(tileSize() * (window.devicePixelRatio || 1));
+    for (const cv of sectionsEl.querySelectorAll("canvas.th")) if (cv.width && cv.width < r) paint(cv);
+  }
+
   function tileEl(idx, opts = {}) {
     const t = TILES[idx];
     const sh = SHEETS[t.s];
@@ -359,7 +444,14 @@
       "data-i": idx,
       title: label ? `${t.name}\n${label}` : t.name,
       style: thumbVars(t),
-    }, h("i", { style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}")` }), opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
+    }, opts.atlas ? h("i", { style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}")` }) : tileThumb(t),
+    opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
+  }
+
+  function tileThumb(t) {
+    const [cw, ch] = CAT.cell, [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
+    const m = Math.max(bw + 6, bh + 6, 40);
+    return thumbCanvas(`t${t.pos}:${t.s}`, [{ t, x: (m - bw) / 2 - bx, y: (m - bh) / 2 - by }], m);
   }
 
   // A whole object or wall drawn from several sprites, each cut from its atlas cell and put where the game would
@@ -385,9 +477,10 @@
       title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all`
         : opts.whole ? `${label}\nClick to place the whole picture in a room` : `${label}\n${t.name}`,
       style: `--m:${m};--aw:${COLS * cw}`,
-    }, cells.map(({ t: ct, ox, oy }) => h("i", {
+    }, opts.big ? cells.map(({ t: ct, ox, oy }) => h("i", {
       style: `background-image:url("data/atlas/${encodeURIComponent(SHEETS[ct.s].file)}");--px:${ox + sx};--py:${oy + sy};--bx:${-(ct.pos % COLS) * cw};--by:${-Math.floor(ct.pos / COLS) * ch}`,
-    })), n ? h("span", { class: "gn" }, fmt(n)) : null, h("span", { class: "lbl" }, label));
+    })) : thumbCanvas(parts.map((p) => `${p.idx}@${p.dx},${p.dy},${p.l || 0}`).join(" "),
+      cells.map(({ t: ct, ox, oy }) => ({ t: ct, x: ox + sx, y: oy + sy })), m), n ? h("span", { class: "gn" }, fmt(n)) : null, h("span", { class: "lbl" }, label));
   }
   // an entry of a section: a tile index, a collapsed group {g, members}, or a drawing {comp, label}
   function entryEl(e) {
@@ -837,7 +930,11 @@
       qt = setTimeout(() => { state.query = e.target.value.trim(); state.group = null; renderMain(); }, 200);
     });
     document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => setView(b.dataset.tab)));
-    $("#size").addEventListener("input", (e) => { setSize(+e.target.value); relayoutPlaceholders(); });
+    let st;
+    $("#size").addEventListener("input", (e) => {
+      setSize(+e.target.value); relayoutPlaceholders();
+      clearTimeout(st); st = setTimeout(repaintThumbs, 250);
+    });
     $("#names").addEventListener("change", (e) => { document.body.classList.toggle("show-names", e.target.checked); store.set("names", e.target.checked); });
     document.querySelectorAll(".sw").forEach((b) => b.addEventListener("click", () => setBg(b.dataset.bg)));
 
