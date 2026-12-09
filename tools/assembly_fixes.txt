@@ -2821,3 +2821,201 @@ nopuz construction_Simon_MD_46 construction_Simon_MD_47 construction_Simon_MD_48
 # structures reassembled by hand (parallel pass): pylon2
 # electricity_pylon: lattice transmission tower (replaces the merged tower line) plus its top pair of horizontal cross-arms (right arm 99-100-101-102, left arm 128-130-131-134) at the top level; the other arm pieces and insulators are NOT included
 place electricity_pylon_0@1,4,0 electricity_pylon_1@1,5,0 electricity_pylon_2@2,5,0 electricity_pylon_3@5,5,0 electricity_pylon_4@4,5,0 electricity_pylon_5@5,4,0 electricity_pylon_6@1,1,0 electricity_pylon_7@4,3,1 electricity_pylon_8@1,2,0 electricity_pylon_9@4,1,0 electricity_pylon_10@5,2,0 electricity_pylon_11@5,1,0 electricity_pylon_12@5,2,1 electricity_pylon_13@5,1,1 electricity_pylon_14@5,5,1 electricity_pylon_15@5,4,1 electricity_pylon_16@1,2,1 electricity_pylon_17@1,1,1 electricity_pylon_18@2,1,1 electricity_pylon_19@1,4,1 electricity_pylon_20@1,5,1 electricity_pylon_21@2,5,1 electricity_pylon_22@3,1,1 electricity_pylon_23@4,1,1 electricity_pylon_24@4,5,1 electricity_pylon_25@5,3,1 electricity_pylon_26@1,3,1 electricity_pylon_27@3,5,1 electricity_pylon_28@4,4,2 electricity_pylon_29@5,3,2 electricity_pylon_30@5,4,2 electricity_pylon_31@5,2,2 electricity_pylon_32@4,2,2 electricity_pylon_33@4,5,2 electricity_pylon_34@2,4,2 electricity_pylon_35@3,4,2 electricity_pylon_36@2,2,2 electricity_pylon_37@2,4,2 electricity_pylon_38@3,5,2 electricity_pylon_39@2,5,2 electricity_pylon_40@2,4,2 electricity_pylon_41@5,2,2 electricity_pylon_42@5,1,2 electricity_pylon_43@5,2,2 electricity_pylon_44@4,3,2 electricity_pylon_45@1,5,2 electricity_pylon_48@2,4,3 electricity_pylon_49@3,4,3 electricity_pylon_50@4,4,3 electricity_pylon_51@4,3,3 electricity_pylon_52@4,2,3 electricity_pylon_53@2,2,3 electricity_pylon_54@2,3,3 electricity_pylon_55@3,2,3 electricity_pylon_56@2,4,4 electricity_pylon_57@4,4,4 electricity_pylon_58@2,2,4 electricity_pylon_59@2,3,4 electricity_pylon_60@4,2,4 electricity_pylon_61@4,3,4 electricity_pylon_62@3,2,4 electricity_pylon_63@3,4,4 electricity_pylon_64@3,2,5 electricity_pylon_65@2,3,5 electricity_pylon_66@2,2,5 electricity_pylon_67@4,2,5 electricity_pylon_68@4,3,5 electricity_pylon_69@2,4,5 electricity_pylon_70@3,4,5 electricity_pylon_71@4,4,5 electricity_pylon_99@3,1,5 electricity_pylon_100@4,1,5 electricity_pylon_101@5,0,5 electricity_pylon_102@6,0,5 electricity_pylon_128@1,3,5 electricity_pylon_130@1,4,5 electricity_pylon_131@0,5,5 electricity_pylon_134@1,6,5
+
+# structures reassembled by hand (parallel pass): bar
+# Leather Bar booth, facing N (overgrown) [location_restaurant_bar_overgrown_01] final_1.png
+place location_restaurant_bar_overgrown_01_8@0,0,0 location_restaurant_bar_overgrown_01_9@1,0,0
+# Leather Bar booth, facing W (overgrown) [location_restaurant_bar_overgrown_01] final_2.png
+place location_restaurant_bar_overgrown_01_11@0,0,0 location_restaurant_bar_overgrown_01_10@0,1,0
+# Leather Bar booth, facing E (overgrown) [location_restaurant_bar_overgrown_01] final_3.png
+place location_restaurant_bar_overgrown_01_13@0,0,0 location_restaurant_bar_overgrown_01_12@0,1,0
+# Leather Bar booth, facing S (overgrown) [location_restaurant_bar_overgrown_01] final_4.png
+place location_restaurant_bar_overgrown_01_14@0,0,0 location_restaurant_bar_overgrown_01_15@1,0,0
+# Leather Bar booth, facing N (clean) [location_restaurant_bar_01] final_5.png
+place location_restaurant_bar_01_8@0,0,0 location_restaurant_bar_01_9@1,0,0
+# Leather Bar booth, facing W (clean) [location_restaurant_bar_01] final_6.png
+place location_restaurant_bar_01_11@0,0,0 location_restaurant_bar_01_10@0,1,0
+# Leather Bar booth, facing E (clean) [location_restaurant_bar_01] final_7.png
+place location_restaurant_bar_01_13@0,0,0 location_restaurant_bar_01_12@0,1,0
+# Leather Bar booth, facing S (clean) [location_restaurant_bar_01] final_8.png
+place location_restaurant_bar_01_14@0,0,0 location_restaurant_bar_01_15@1,0,0
+# Large Modern oven, facing E (overgrown) [appliances_cooking_overgrown_01_Simon_MD] final_9.png
+place appliances_cooking_overgrown_01_Simon_MD_41@0,0,0 appliances_cooking_overgrown_01_Simon_MD_40@0,1,0
+# Large Modern oven, facing S (overgrown) [appliances_cooking_overgrown_01_Simon_MD] final_10.png
+place appliances_cooking_overgrown_01_Simon_MD_42@0,0,0 appliances_cooking_overgrown_01_Simon_MD_43@1,0,0
+# Large Modern oven, facing N (overgrown) [appliances_cooking_overgrown_01_Simon_MD] final_11.png
+place appliances_cooking_overgrown_01_Simon_MD_50@0,0,0 appliances_cooking_overgrown_01_Simon_MD_51@1,0,0
+# Large Modern oven, facing E (second set) [appliances_cooking_overgrown_01_Simon_MD] final_12.png
+place appliances_cooking_overgrown_01_Simon_MD_113@0,0,0 appliances_cooking_overgrown_01_Simon_MD_112@0,1,0
+# Large Modern oven, facing S (second set) [appliances_cooking_overgrown_01_Simon_MD] final_13.png
+place appliances_cooking_overgrown_01_Simon_MD_114@0,0,0 appliances_cooking_overgrown_01_Simon_MD_115@1,0,0
+# Large Modern oven, facing N (second set) [appliances_cooking_overgrown_01_Simon_MD] final_14.png
+place appliances_cooking_overgrown_01_Simon_MD_122@0,0,0 appliances_cooking_overgrown_01_Simon_MD_123@1,0,0
+# Large Modern oven, facing E [appliances_cooking_01] final_15.png
+place appliances_cooking_01_41@0,0,0 appliances_cooking_01_40@0,1,0
+# Large Modern oven, facing S [appliances_cooking_01] final_16.png
+place appliances_cooking_01_42@0,0,0 appliances_cooking_01_43@1,0,0
+# Large Modern oven, facing N [appliances_cooking_01] final_17.png
+place appliances_cooking_01_50@0,0,0 appliances_cooking_01_51@1,0,0
+# power line wire span, 3-cell sag (hangs between pole-top heads) [edit_ddd_RUS_Street_LEP_02] final_18.png
+place edit_ddd_RUS_Street_LEP_02_9@0,2,0 edit_ddd_RUS_Street_LEP_02_10@1,1,0 edit_ddd_RUS_Street_LEP_02_11@2,0,0
+# power line wire span, 5-cell sag (hangs between pole-top heads) [edit_ddd_RUS_Street_LEP_02] final_19.png
+place edit_ddd_RUS_Street_LEP_02_16@0,4,0 edit_ddd_RUS_Street_LEP_02_17@1,3,0 edit_ddd_RUS_Street_LEP_02_18@2,2,0 edit_ddd_RUS_Street_LEP_02_19@3,1,0 edit_ddd_RUS_Street_LEP_02_20@4,0,0
+# power line wire span, 10-cell sag (hangs between pole-top heads) [edit_ddd_RUS_Street_LEP_02] final_20.png
+place edit_ddd_RUS_Street_LEP_02_24@0,9,0 edit_ddd_RUS_Street_LEP_02_25@1,8,0 edit_ddd_RUS_Street_LEP_02_26@2,7,0 edit_ddd_RUS_Street_LEP_02_27@3,6,0 edit_ddd_RUS_Street_LEP_02_28@4,5,0 edit_ddd_RUS_Street_LEP_02_32@5,4,0 edit_ddd_RUS_Street_LEP_02_33@6,3,0 edit_ddd_RUS_Street_LEP_02_34@7,2,0 edit_ddd_RUS_Street_LEP_02_35@8,1,0 edit_ddd_RUS_Street_LEP_02_36@9,0,0
+
+# structures reassembled by hand (parallel pass): grid2
+# d_location_arcadian_01: arcadian Machine facing S
+place d_location_arcadian_01_20@0,1,0 d_location_arcadian_01_21@0,0,0
+# edit_ddd_RUS_furniture_storage_03: Medical Tool Medical rack facing E
+place edit_ddd_RUS_furniture_storage_03_0@0,1,0 edit_ddd_RUS_furniture_storage_03_1@0,0,0
+# edit_ddd_RUS_furniture_storage_03: Medical Tool Medical rack Glass facing E
+place edit_ddd_RUS_furniture_storage_03_8@0,1,0 edit_ddd_RUS_furniture_storage_03_9@0,0,0
+# melos_tiles_overgrown_ruins_fossoil_01: Old Fossoil Sign Sign facing S
+place melos_tiles_overgrown_ruins_fossoil_01_109@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_110@1,0,0 melos_tiles_overgrown_ruins_fossoil_01_111@2,0,0
+# melos_tiles_overgrown_ruins_fossoil_01: Toppled Old Fossoil Sign Sign facing S
+place melos_tiles_overgrown_ruins_fossoil_01_115@0,1,0 melos_tiles_overgrown_ruins_fossoil_01_116@1,1,0 melos_tiles_overgrown_ruins_fossoil_01_117@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_118@1,0,0 melos_tiles_overgrown_ruins_fossoil_01_119@2,0,0
+# location_community_museum_02_Gabester: Knight on Horse Museum facing S
+place location_community_museum_02_Gabester_4@0,2,0 location_community_museum_02_Gabester_5@0,1,0 location_community_museum_02_Gabester_6@0,0,0
+# location_community_museum_02_Gabester: Tall Dinosaur Exhibit facing S
+place location_community_museum_02_Gabester_8@0,2,0 location_community_museum_02_Gabester_9@1,2,0 location_community_museum_02_Gabester_10@1,1,0 location_community_museum_02_Gabester_11@1,0,0
+# location_community_museum_02_Gabester: Death Marble Statue facing S
+place location_community_museum_02_Gabester_12@0,1,0 location_community_museum_02_Gabester_13@1,1,0 location_community_museum_02_Gabester_14@1,0,0
+# location_community_museum_02_Gabester: Saber Tooth Tiger Skeleton facing S
+place location_community_museum_02_Gabester_22@0,1,0 location_community_museum_02_Gabester_23@0,0,0 location_community_museum_02_Gabester_24@0,2,0 location_community_museum_02_Gabester_25@1,2,0 location_community_museum_02_Gabester_26@1,1,0 location_community_museum_02_Gabester_27@1,0,0
+# location_community_museum_02_Gabester: Church Statue Historical facing S
+place location_community_museum_02_Gabester_32@0,2,0 location_community_museum_02_Gabester_33@0,1,0 location_community_museum_02_Gabester_34@0,0,0
+# location_community_museum_03_Gabester: Sailing Ship Exhibit facing S
+place location_community_museum_03_Gabester_2@0,2,0 location_community_museum_03_Gabester_3@0,1,0 location_community_museum_03_Gabester_4@0,0,0
+# location_community_museum_03_Gabester: Dinosaur Iguanadon Exhibit facing S
+place location_community_museum_03_Gabester_16@0,3,0 location_community_museum_03_Gabester_17@0,2,0 location_community_museum_03_Gabester_18@0,1,0 location_community_museum_03_Gabester_19@0,0,0
+# location_community_museum_03_Gabester: Camel Exhibit facing E
+place location_community_museum_03_Gabester_24@0,0,0 location_community_museum_03_Gabester_25@1,0,0 location_community_museum_03_Gabester_26@2,0,0
+# location_community_museum_06_Gabester: Elephant Exhibit facing E
+place location_community_museum_06_Gabester_35@0,0,0 location_community_museum_06_Gabester_36@1,0,0 location_community_museum_06_Gabester_37@2,0,0 location_community_museum_06_Gabester_38@3,0,0
+# location_community_museum_06_Gabester: Gong Exhibit facing E
+place location_community_museum_06_Gabester_51@0,1,0 location_community_museum_06_Gabester_52@1,1,0 location_community_museum_06_Gabester_53@1,0,0
+# location_community_museum_06_Gabester: Pterodactyl Exhibit facing E
+place location_community_museum_06_Gabester_65@0,2,0 location_community_museum_06_Gabester_66@0,1,0 location_community_museum_06_Gabester_67@0,0,0
+# location_community_museum_06_Gabester: Museum Model facing S
+place location_community_museum_06_Gabester_105@0,2,0 location_community_museum_06_Gabester_106@1,2,0 location_community_museum_06_Gabester_107@2,2,0 location_community_museum_06_Gabester_108@2,1,0 location_community_museum_06_Gabester_109@2,0,0
+# location_community_museum_06_Gabester: French Exhibit facing N
+place location_community_museum_06_Gabester_124@0,1,0 location_community_museum_06_Gabester_125@0,0,0
+# location_community_museum_07_Gabester: The Lady and the Unicorn, 1500. Part 2 Tapestry facing E
+place location_community_museum_07_Gabester_24@0,2,0 location_community_museum_07_Gabester_25@0,1,0 location_community_museum_07_Gabester_26@0,0,0
+# location_community_museum_07_Gabester: The Lady and the Unicorn, 1500 Part 1 Tapestry facing E
+place location_community_museum_07_Gabester_27@0,1,0 location_community_museum_07_Gabester_28@0,0,0
+# location_community_museum_07_Gabester: Roman Statues Group facing S
+place location_community_museum_07_Gabester_47@0,1,0 location_community_museum_07_Gabester_48@0,3,0 location_community_museum_07_Gabester_49@0,2,0 location_community_museum_07_Gabester_50@1,2,0 location_community_museum_07_Gabester_51@2,2,0 location_community_museum_07_Gabester_52@2,1,0
+# location_community_museum_07_Gabester: Steam Engine Exhibit facing S
+place location_community_museum_07_Gabester_96@0,1,0 location_community_museum_07_Gabester_97@1,1,0 location_community_museum_07_Gabester_98@2,1,0 location_community_museum_07_Gabester_99@2,0,0
+# quarantine_Simon_MD: Body Bag Carriage Body Bag Carriage facing E
+place quarantine_Simon_MD_18@0,1,0 quarantine_Simon_MD_19@0,0,0
+# quarantine_Simon_MD: Body Bag Carriage Body Bag Carriage facing S
+place quarantine_Simon_MD_20@0,0,0 quarantine_Simon_MD_21@1,0,0
+# damiao_tile_05: coffin  facing S
+place damiao_tile_05_41@0,0,0 damiao_tile_05_42@1,0,0
+# pineville_signs_02: Chewed VHS Sign facing S
+place pineville_signs_02_48@0,0,0 pineville_signs_02_49@1,0,0
+# pa_complex: complex_sw  facing W
+place pa_complex_6@0,0,0 pa_complex_7@1,0,0
+# pa_complex: complex_sw  facing N
+place pa_complex_8@0,1,0 pa_complex_9@0,0,0
+# rugs_animals_foal: American Paint Tobiano Foal Hide facing W
+place rugs_animals_foal_16@0,1,0 rugs_animals_foal_17@0,0,0 rugs_animals_foal_18@1,1,0 rugs_animals_foal_19@1,0,0
+# rugs_animals_foal: American Paint Tobiano Foal Hide facing N
+place rugs_animals_foal_20@0,1,0 rugs_animals_foal_21@1,1,0 rugs_animals_foal_22@0,0,0 rugs_animals_foal_23@1,0,0
+# rugs_animals_foal: American Paint Tobiano Foal Hide facing S
+place rugs_animals_foal_28@0,1,0 rugs_animals_foal_29@1,1,0 rugs_animals_foal_30@0,0,0 rugs_animals_foal_31@1,0,0
+# rugs_animals_foal_02: American Quarter Seal Bay Foal Hide facing S
+place rugs_animals_foal_02_44@0,1,0 rugs_animals_foal_02_45@1,1,0 rugs_animals_foal_02_46@0,0,0 rugs_animals_foal_02_47@1,0,0
+# rugs_animals_foal_02: Mustang Buckskin Dun Foal Hide facing N
+place rugs_animals_foal_02_68@0,1,0 rugs_animals_foal_02_69@1,1,0 rugs_animals_foal_02_70@0,0,0 rugs_animals_foal_02_71@1,0,0
+# rugs_animals_foal_02: Mustang Buckskin Dun Foal Hide facing E
+place rugs_animals_foal_02_72@0,1,0 rugs_animals_foal_02_73@0,0,0 rugs_animals_foal_02_74@1,1,0 rugs_animals_foal_02_75@1,0,0
+# rugs_animals_horse_02: Camarillo White Hide facing W
+place rugs_animals_horse_02_240@0,2,0 rugs_animals_horse_02_241@0,1,0 rugs_animals_horse_02_242@0,0,0 rugs_animals_horse_02_243@1,2,0 rugs_animals_horse_02_244@1,1,0 rugs_animals_horse_02_245@1,0,0 rugs_animals_horse_02_246@2,2,0 rugs_animals_horse_02_247@2,1,0 rugs_animals_horse_02_248@2,0,0
+# floors_rugs_01:  Fancy Blue Rug facing W
+place floors_rugs_01_34@1,1,0 floors_rugs_01_35@0,1,0
+# floors_rugs_01:  Fancy Blue Rug facing W
+place floors_rugs_01_42@1,2,0 floors_rugs_01_43@0,2,0
+# location_business_office_generic_01: Office Desk facing E
+place location_business_office_generic_01_72@0,2,0 location_business_office_generic_01_73@0,1,0 location_business_office_generic_01_74@0,0,0
+# location_community_medical_01: Emergency Sign facing E
+place location_community_medical_01_84@0,3,0 location_community_medical_01_85@0,2,0 location_community_medical_01_86@0,1,0 location_community_medical_01_87@0,0,0
+# location_community_medical_01: Emergency Sign facing S
+place location_community_medical_01_92@0,0,0 location_community_medical_01_93@1,0,0 location_community_medical_01_94@2,0,0 location_community_medical_01_95@3,0,0
+# location_community_school_01: Chalk Board facing E
+place location_community_school_01_64@0,3,0 location_community_school_01_65@0,2,0 location_community_school_01_66@0,1,0 location_community_school_01_67@0,0,0
+# location_military_knox_01: USA Flag facing E
+place location_military_knox_01_11@0,2,0 location_military_knox_01_12@0,1,0 location_military_knox_01_13@0,0,0
+# location_restaurant_generic_01: Brown Picknic Table facing S
+place location_restaurant_generic_01_0@0,1,0 location_restaurant_generic_01_1@0,0,0 location_restaurant_generic_01_2@1,1,0 location_restaurant_generic_01_3@1,0,0
+# location_restaurant_generic_01: Brown Picknic Table facing E
+place location_restaurant_generic_01_4@0,1,0 location_restaurant_generic_01_5@1,1,0 location_restaurant_generic_01_6@1,0,0 location_restaurant_generic_01_7@0,0,0
+# location_restaurant_generic_01: Blue Picknic Table facing S
+place location_restaurant_generic_01_8@0,1,0 location_restaurant_generic_01_9@0,0,0 location_restaurant_generic_01_10@1,1,0 location_restaurant_generic_01_11@1,0,0
+# location_restaurant_generic_01: Blue Picknic Table facing E
+place location_restaurant_generic_01_12@0,1,0 location_restaurant_generic_01_13@1,1,0 location_restaurant_generic_01_14@1,0,0 location_restaurant_generic_01_15@0,0,0
+# location_restaurant_generic_01:  Sign facing E
+place location_restaurant_generic_01_43@0,2,0 location_restaurant_generic_01_44@0,1,0 location_restaurant_generic_01_45@0,0,0
+# location_restaurant_generic_01:  Sign facing S
+place location_restaurant_generic_01_48@0,0,0 location_restaurant_generic_01_49@1,0,0 location_restaurant_generic_01_50@2,0,0 location_restaurant_generic_01_51@3,0,0
+# location_shop_generic_01: Open Wardrobe facing E
+place location_shop_generic_01_56@0,2,0 location_shop_generic_01_57@0,1,0 location_shop_generic_01_58@0,0,0
+# recreational_sports_01: Scoreboard  facing S
+place recreational_sports_01_96@0,0,0 recreational_sports_01_97@1,0,0 recreational_sports_01_98@2,0,0 recreational_sports_01_99@3,0,0
+# recreational_sports_01: Scoreboard  facing E
+place recreational_sports_01_100@0,3,0 recreational_sports_01_101@0,2,0 recreational_sports_01_102@0,1,0 recreational_sports_01_103@0,0,0
+# signs_one-off_09: Melos Records Sign facing S
+place signs_one-off_09_60@0,0,0 signs_one-off_09_61@1,0,0 signs_one-off_09_62@2,0,0 signs_one-off_09_63@3,0,0
+# signs_one-off_09:   facing S
+place signs_one-off_09_66@0,0,0 signs_one-off_09_67@1,0,0 signs_one-off_09_68@2,0,0 signs_one-off_09_69@3,0,0
+# signs_one-off_09:   facing S
+place signs_one-off_09_128@0,0,0 signs_one-off_09_129@1,0,0 signs_one-off_09_130@2,0,0 signs_one-off_09_131@3,0,0
+# signs_one-off_09:   facing E
+place signs_one-off_09_152@0,2,0 signs_one-off_09_153@0,1,0 signs_one-off_09_154@0,0,0
+# wall cabinets (N and S facings are separate objects), countertops of different colours, corner trim posts
+reject fixtures_counters_01_17 fixtures_counters_01_18 fixtures_counters_01_21 fixtures_counters_01_22 fixtures_counters_01_29 fixtures_counters_01_30 fixtures_counters_01_145 fixtures_counters_01_146 fixtures_counters_01_149 fixtures_counters_01_150 fixtures_counters_01_157 fixtures_counters_01_158 fixtures_counters_01_201 fixtures_counters_01_202 fixtures_counters_01_90 fixtures_counters_01_92 location_restaurant_bar_overgrown_01_47 location_restaurant_bar_overgrown_01_38 location_restaurant_bar_01_47 location_restaurant_bar_01_56
+nopuz fixtures_counters_01_17 fixtures_counters_01_18 fixtures_counters_01_21 fixtures_counters_01_22 fixtures_counters_01_29 fixtures_counters_01_30 fixtures_counters_01_145 fixtures_counters_01_146 fixtures_counters_01_149 fixtures_counters_01_150 fixtures_counters_01_157 fixtures_counters_01_158 fixtures_counters_01_201 fixtures_counters_01_202 fixtures_counters_01_90 fixtures_counters_01_92 location_restaurant_bar_overgrown_01_47 location_restaurant_bar_overgrown_01_38 location_restaurant_bar_01_47 location_restaurant_bar_01_56
+
+# structures reassembled by hand (parallel pass): house
+# two-tile frameless mirror on N wall
+place walls_decoration_01_0@0,0,0 walls_decoration_01_1@1,0,0
+# two-tile frameless mirror on W wall
+place walls_decoration_01_3@0,0,0 walls_decoration_01_2@0,1,0
+# two-tile screwed mirror on N wall
+place walls_decoration_01_12@0,0,0 walls_decoration_01_13@1,0,0
+# two-tile screwed mirror on W wall
+place walls_decoration_01_15@0,0,0 walls_decoration_01_14@0,1,0
+# two-tile dark board, S-edge facing
+place walls_decoration_01_20@0,0,0 walls_decoration_01_21@1,0,0
+# two-tile dark board, E-edge facing
+place walls_decoration_01_23@0,0,0 walls_decoration_01_22@0,1,0
+# two-tile seascape painting on W wall
+place walls_decoration_01_41@0,0,0 walls_decoration_01_40@0,1,0
+# two-tile seascape painting on N wall
+place walls_decoration_01_44@0,0,0 walls_decoration_01_45@1,0,0
+# two-tile forest painting on N wall
+place walls_decoration_01_52@0,0,0 walls_decoration_01_53@1,0,0
+# two-tile forest painting on W wall
+place walls_decoration_01_55@0,0,0 walls_decoration_01_54@0,1,0
+# two-tile grey board, S-edge facing
+place walls_decoration_01_58@0,0,0 walls_decoration_01_59@1,0,0
+# two-tile grey board, E-edge facing
+place walls_decoration_01_61@0,0,0 walls_decoration_01_60@0,1,0
+# red/white/blue bunting swag across a corner (two halves)
+place walls_decoration_01_65@0,1,0 walls_decoration_01_66@1,0,0
+# orange/white/brown bunting swag (two halves)
+place walls_decoration_01_73@0,1,0 walls_decoration_01_74@1,0,0
+# coloured string lights swag (two halves)
+place walls_decoration_01_77@0,1,0 walls_decoration_01_78@1,0,0
+# red/white/green bunting swag (two halves)
+place walls_decoration_01_81@0,1,0 walls_decoration_01_82@1,0,0
+# black string lights swag (two halves)
+place walls_decoration_01_89@0,1,0 walls_decoration_01_90@1,0,0
+# white bulb string lights swag (two halves)
+place walls_decoration_01_97@0,1,0 walls_decoration_01_98@1,0,0
+# awning pieces of different facings/styles; N and W wall shelves (each colour has its own corner shelf)
+reject walls_decoration_01_116 walls_decoration_01_117 walls_decoration_01_124 walls_decoration_01_125 walls_decoration_01_128 walls_decoration_01_129 walls_decoration_01_136 walls_decoration_01_137 walls_decoration_01_130 walls_decoration_01_131 walls_decoration_01_138 walls_decoration_01_139 walls_decoration_01_132 walls_decoration_01_133 walls_decoration_01_140 walls_decoration_01_141 walls_decoration_01_144 walls_decoration_01_145 walls_decoration_01_148 walls_decoration_01_149 walls_decoration_01_146 walls_decoration_01_147 walls_decoration_01_150 walls_decoration_01_151 walls_decoration_01_152 walls_decoration_01_153 walls_decoration_01_156 walls_decoration_01_157 melos_tiles_furniture_storage_02_29 melos_tiles_furniture_storage_02_30 melos_tiles_furniture_storage_02_61 melos_tiles_furniture_storage_02_62 melos_tiles_furniture_storage_02_93 melos_tiles_furniture_storage_02_94 melos_tiles_furniture_storage_02_125 melos_tiles_furniture_storage_02_126 melos_tiles_furniture_storage_02_157 melos_tiles_furniture_storage_02_158 melos_tiles_furniture_storage_02_189 melos_tiles_furniture_storage_02_190 melos_tiles_furniture_storage_02_221 melos_tiles_furniture_storage_02_222 melos_tiles_furniture_storage_02_253 melos_tiles_furniture_storage_02_254 melos_tiles_furniture_storage_02a_29 melos_tiles_furniture_storage_02a_30 melos_tiles_furniture_storage_02a_61 melos_tiles_furniture_storage_02a_62 melos_tiles_furniture_storage_02a_93 melos_tiles_furniture_storage_02a_94 melos_tiles_furniture_storage_02a_125 melos_tiles_furniture_storage_02a_126 melos_tiles_furniture_storage_02a_157 melos_tiles_furniture_storage_02a_158 melos_tiles_furniture_storage_02a_189 melos_tiles_furniture_storage_02a_190 melos_tiles_furniture_storage_02a_221 melos_tiles_furniture_storage_02a_222 melos_tiles_furniture_storage_02a_253 melos_tiles_furniture_storage_02a_254
+nopuz walls_decoration_01_116 walls_decoration_01_117 walls_decoration_01_124 walls_decoration_01_125 walls_decoration_01_128 walls_decoration_01_129 walls_decoration_01_136 walls_decoration_01_137 walls_decoration_01_130 walls_decoration_01_131 walls_decoration_01_138 walls_decoration_01_139 walls_decoration_01_132 walls_decoration_01_133 walls_decoration_01_140 walls_decoration_01_141 walls_decoration_01_144 walls_decoration_01_145 walls_decoration_01_148 walls_decoration_01_149 walls_decoration_01_146 walls_decoration_01_147 walls_decoration_01_150 walls_decoration_01_151 walls_decoration_01_152 walls_decoration_01_153 walls_decoration_01_156 walls_decoration_01_157 melos_tiles_furniture_storage_02_29 melos_tiles_furniture_storage_02_30 melos_tiles_furniture_storage_02_61 melos_tiles_furniture_storage_02_62 melos_tiles_furniture_storage_02_93 melos_tiles_furniture_storage_02_94 melos_tiles_furniture_storage_02_125 melos_tiles_furniture_storage_02_126 melos_tiles_furniture_storage_02_157 melos_tiles_furniture_storage_02_158 melos_tiles_furniture_storage_02_189 melos_tiles_furniture_storage_02_190 melos_tiles_furniture_storage_02_221 melos_tiles_furniture_storage_02_222 melos_tiles_furniture_storage_02_253 melos_tiles_furniture_storage_02_254 melos_tiles_furniture_storage_02a_29 melos_tiles_furniture_storage_02a_30 melos_tiles_furniture_storage_02a_61 melos_tiles_furniture_storage_02a_62 melos_tiles_furniture_storage_02a_93 melos_tiles_furniture_storage_02a_94 melos_tiles_furniture_storage_02a_125 melos_tiles_furniture_storage_02a_126 melos_tiles_furniture_storage_02a_157 melos_tiles_furniture_storage_02a_158 melos_tiles_furniture_storage_02a_189 melos_tiles_furniture_storage_02a_190 melos_tiles_furniture_storage_02a_221 melos_tiles_furniture_storage_02a_222 melos_tiles_furniture_storage_02a_253 melos_tiles_furniture_storage_02a_254
