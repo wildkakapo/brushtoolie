@@ -1893,7 +1893,6 @@ place signs_one-off_05_on_144@0,3,0 signs_one-off_05_on_145@0,2,0 signs_one-off_
 place signs_one-off_08_136@0,5,0 signs_one-off_08_137@0,4,0 signs_one-off_08_138@0,3,0 signs_one-off_08_139@0,2,0 signs_one-off_08_140@0,1,0 signs_one-off_08_141@0,0,0
 place signs_one-off_08_on_224@0,3,0 signs_one-off_08_on_225@0,2,0 signs_one-off_08_on_226@0,1,0 signs_one-off_08_on_227@0,0,0
 place signs_one-off_08_on_321@0,0,0 signs_one-off_08_on_322@1,0,0 signs_one-off_08_on_323@2,0,0 signs_one-off_08_on_324@3,0,0 signs_one-off_08_on_325@4,0,0
-place signs_one-off_09_173@0,0,0 signs_one-off_09_174@1,0,0 signs_one-off_09_175@2,0,0 signs_one-off_09_176@3,0,0
 place signs_one-off_09_300@0,0,0 signs_one-off_09_301@1,0,0 signs_one-off_09_302@2,0,0 signs_one-off_09_303@3,0,0
 # Louisville International Airport letter signs (front, back) and the curved entrance sign
 place airport_01_Simon_MD_155@0,10,0 airport_01_Simon_MD_156@0,9,0 airport_01_Simon_MD_157@0,8,0 airport_01_Simon_MD_158@0,7,0 airport_01_Simon_MD_159@0,6,0 airport_01_Simon_MD_160@0,5,0 airport_01_Simon_MD_161@0,4,0 airport_01_Simon_MD_162@0,3,0 airport_01_Simon_MD_163@0,2,0 airport_01_Simon_MD_164@0,1,0 airport_01_Simon_MD_165@0,0,0
@@ -2255,13 +2254,11 @@ place theme_park_rollercoaster_01_Simon_MD_242@0,0,0 theme_park_rollercoaster_01
 # [23] Elevated track run with red support posts (facing A) (likely)
 # [24] Elevated track run with red support posts, mirror (facing B) (likely)
 # [25] Track set C: 90-degree corner with curved run-in (157-160) (likely)
-place theme_park_rollercoaster_01_Simon_MD_144@2,2,0 theme_park_rollercoaster_01_Simon_MD_145@2,1,0 theme_park_rollercoaster_01_Simon_MD_150@2,0,0 theme_park_rollercoaster_01_Simon_MD_157@0,3,0 theme_park_rollercoaster_01_Simon_MD_158@1,3,0 theme_park_rollercoaster_01_Simon_MD_159@0,4,0 theme_park_rollercoaster_01_Simon_MD_160@2,3,0
 # [28] Track set C: curved run-in bits (low)
 place theme_park_rollercoaster_01_Simon_MD_149@1,1,0 theme_park_rollercoaster_01_Simon_MD_153@1,0,0 theme_park_rollercoaster_01_Simon_MD_178@0,2,0
 # [31] Track set C: symmetric double-curve hump section seen face-on (likely)
 place theme_park_rollercoaster_01_Simon_MD_163@0,2,0 theme_park_rollercoaster_01_Simon_MD_164@1,2,0 theme_park_rollercoaster_01_Simon_MD_165@0,3,0 theme_park_rollercoaster_01_Simon_MD_166@2,0,0 theme_park_rollercoaster_01_Simon_MD_167@1,1,0 theme_park_rollercoaster_01_Simon_MD_168@2,1,0
 # [32] Track set C: long ground run, corner (171/172/182/183) into a sweeping curve (185-191) and second corner (184/192) (likely)
-place theme_park_rollercoaster_01_Simon_MD_171@7,0,0 theme_park_rollercoaster_01_Simon_MD_172@7,1,0 theme_park_rollercoaster_01_Simon_MD_182@5,2,0 theme_park_rollercoaster_01_Simon_MD_183@6,2,0 theme_park_rollercoaster_01_Simon_MD_184@0,6,0 theme_park_rollercoaster_01_Simon_MD_185@1,4,0 theme_park_rollercoaster_01_Simon_MD_186@2,4,0 theme_park_rollercoaster_01_Simon_MD_187@3,3,0 theme_park_rollercoaster_01_Simon_MD_188@4,3,0 theme_park_rollercoaster_01_Simon_MD_189@4,2,0 theme_park_rollercoaster_01_Simon_MD_191@1,4,0 theme_park_rollercoaster_01_Simon_MD_192@1,5,0
 # [34] Sheet 02: track piece (low curve bits) (low)
 place theme_park_rollercoaster_02_Simon_MD_0@0,0,0 theme_park_rollercoaster_02_Simon_MD_1@0,1,0
 # [35] Sheet 02: track piece bits (low)
@@ -2949,7 +2946,6 @@ place recreational_sports_01_100@0,3,0 recreational_sports_01_101@0,2,0 recreati
 # signs_one-off_09: Melos Records Sign facing S
 place signs_one-off_09_60@0,0,0 signs_one-off_09_61@1,0,0 signs_one-off_09_62@2,0,0 signs_one-off_09_63@3,0,0
 # signs_one-off_09:   facing S
-place signs_one-off_09_66@0,0,0 signs_one-off_09_67@1,0,0 signs_one-off_09_68@2,0,0 signs_one-off_09_69@3,0,0
 # signs_one-off_09:   facing S
 place signs_one-off_09_128@0,0,0 signs_one-off_09_129@1,0,0 signs_one-off_09_130@2,0,0 signs_one-off_09_131@3,0,0
 # signs_one-off_09:   facing E
@@ -3634,3 +3630,109 @@ nopuz quarry_Simon_MD_48 quarry_Simon_MD_49 dungeon_keeper_02_Simon_MD_2 dungeon
 # HarvestZ sign, two facings
 place theme_park_01_Simon_MD_32@0,0,0 theme_park_01_Simon_MD_33@1,0,0
 place theme_park_01_Simon_MD_34@0,1,0 theme_park_01_Simon_MD_35@0,0,0
+
+# structures reassembled by hand (parallel pass): signs9
+# [01] signs_one-off_09: THEATRE FELIX letters, facing E (sure)
+place signs_one-off_09_16@0,2,0 signs_one-off_09_17@0,1,0 signs_one-off_09_18@0,0,0
+# [02] signs_one-off_09: LITTLE GAS STOP / FUEL / MINIMART / CAR WASH sign with wall bracket, facing E (sure)
+place signs_one-off_09_30@0,7,0 signs_one-off_09_31@0,6,0 signs_one-off_09_32@0,5,0 signs_one-off_09_33@0,4,0 signs_one-off_09_34@0,3,0 signs_one-off_09_35@0,2,0 signs_one-off_09_36@0,1,0 signs_one-off_09_37@0,0,0
+# [03] signs_one-off_09: BULLETIN COUNTY Veterans Services sign, SpriteGridPos 0-3 (sure)
+place signs_one-off_09_48@0,0,0 signs_one-off_09_49@1,0,0 signs_one-off_09_50@2,0,0 signs_one-off_09_51@3,0,0
+# [04] signs_one-off_09: "SEAMS" possible! quick repair & alterations sign, SpriteGridPos 0-3 (sure)
+place signs_one-off_09_52@0,0,0 signs_one-off_09_53@1,0,0 signs_one-off_09_54@2,0,0 signs_one-off_09_55@3,0,0
+# [05] signs_one-off_09: Peaceful Hands massage sign (sure)
+place signs_one-off_09_56@0,0,0 signs_one-off_09_57@1,0,0 signs_one-off_09_58@2,0,0 signs_one-off_09_59@3,0,0
+# [06] signs_one-off_09: ROSEWOOD DENTAL SERVICES sign, all six pieces; replaces the 66-69 line (sure)
+place signs_one-off_09_66@0,0,0 signs_one-off_09_67@1,0,0 signs_one-off_09_68@2,0,0 signs_one-off_09_69@3,0,0 signs_one-off_09_70@4,0,0 signs_one-off_09_71@5,0,0
+# [07] signs_one-off_09: Starburst sign on a tall white pole (sure)
+place signs_one-off_09_72@2,0,0 signs_one-off_09_73@2,0,1 signs_one-off_09_74@2,0,2 signs_one-off_09_75@2,0,3 signs_one-off_09_76@0,0,4 signs_one-off_09_77@1,0,4 signs_one-off_09_78@2,0,4 signs_one-off_09_79@3,0,4
+# [08] signs_one-off_09: J. Quire's MUSIC SCHOOL sign, SpriteGridPos 0-3 (sure)
+place signs_one-off_09_80@0,0,0 signs_one-off_09_81@1,0,0 signs_one-off_09_82@2,0,0 signs_one-off_09_83@3,0,0
+# [09] signs_one-off_09: ROSEWOOD COMMUNITY CENTER lettering, SpriteGridPos 0-3 (sure)
+place signs_one-off_09_84@0,0,0 signs_one-off_09_85@1,0,0 signs_one-off_09_86@2,0,0 signs_one-off_09_87@3,0,0
+# [10] signs_one-off_09: ENDURANCE banner between two poles (sure)
+place signs_one-off_09_89@0,0,0 signs_one-off_09_90@1,0,0 signs_one-off_09_91@2,0,0 signs_one-off_09_92@3,0,0 signs_one-off_09_93@4,0,0 signs_one-off_09_94@5,0,0 signs_one-off_09_95@6,0,0
+# [11] signs_one-off_09: Short Rest MOTEL letters, facing E (sure)
+place signs_one-off_09_96@0,4,0 signs_one-off_09_97@0,3,0 signs_one-off_09_98@0,2,0 signs_one-off_09_99@0,1,0 signs_one-off_09_100@0,0,0
+# [12] signs_one-off_09: HIGH STREET HEELS awning sign, three lettered awning pieces (likely)
+place signs_one-off_09_114@0,2,0 signs_one-off_09_115@0,1,0 signs_one-off_09_116@0,0,0
+# [13] signs_one-off_09: ROSEWOOD Senior Living stone entrance sign with two lamp pillars (sure)
+place signs_one-off_09_132@0,3,0 signs_one-off_09_133@0,2,0 signs_one-off_09_134@0,1,0 signs_one-off_09_135@0,0,0
+# [14] signs_one-off_09: Field's MOTEL arrow sign on two posts, facing E (sure)
+place signs_one-off_09_136@0,4,1 signs_one-off_09_137@0,3,1 signs_one-off_09_138@0,2,1 signs_one-off_09_139@0,1,1 signs_one-off_09_140@0,0,1 signs_one-off_09_144@0,4,0 signs_one-off_09_145@0,3,0 signs_one-off_09_146@0,2,0 signs_one-off_09_147@0,1,0 signs_one-off_09_148@0,0,0
+# [15] signs_one-off_09: Tall wooden pole, two storeys (likely)
+place signs_one-off_09_149@0,0,0 signs_one-off_09_150@0,0,1
+# [16] signs_one-off_09: BINGO lightbox sign, facing E (sure)
+place signs_one-off_09_155@0,4,0 signs_one-off_09_156@0,3,0 signs_one-off_09_157@0,2,0 signs_one-off_09_158@0,1,0 signs_one-off_09_159@0,0,0
+# [17] signs_one-off_09: WELCOME TO Rosewood wall mural with rose and leaves, two storeys; replaces the 173-176 WELCOME line (sure)
+place signs_one-off_09_160@0,0,0 signs_one-off_09_161@1,0,0 signs_one-off_09_162@2,0,0 signs_one-off_09_163@3,0,0 signs_one-off_09_164@4,0,0 signs_one-off_09_165@5,0,0 signs_one-off_09_166@6,0,0 signs_one-off_09_167@7,0,0 signs_one-off_09_168@8,0,0 signs_one-off_09_169@9,0,0 signs_one-off_09_170@10,0,0 signs_one-off_09_171@11,0,0 signs_one-off_09_172@12,0,0 signs_one-off_09_173@1,0,1 signs_one-off_09_174@2,0,1 signs_one-off_09_175@3,0,1 signs_one-off_09_176@4,0,1 signs_one-off_09_177@5,0,1 signs_one-off_09_178@6,0,1 signs_one-off_09_179@7,0,1 signs_one-off_09_180@8,0,1 signs_one-off_09_181@9,0,1 signs_one-off_09_182@10,0,1 signs_one-off_09_183@11,0,1 signs_one-off_09_184@12,0,1
+# [18] signs_one-off_09: OLD PRISON ROAD BAR / cold beer & billiards sign, facing E (sure)
+place signs_one-off_09_185@0,6,0 signs_one-off_09_186@0,5,0 signs_one-off_09_187@0,4,0 signs_one-off_09_188@0,3,0 signs_one-off_09_189@0,2,0 signs_one-off_09_190@0,1,0 signs_one-off_09_191@0,0,0
+# [19] signs_one-off_09: RIVERSIDE MEADOWS iron entrance arch on two WELCOME pillars (sure; 216 is a 10px speck of the arch frame, likely)
+place signs_one-off_09_216@0,0,2 signs_one-off_09_217@1,0,2 signs_one-off_09_218@2,0,2 signs_one-off_09_219@3,0,2 signs_one-off_09_220@4,0,2 signs_one-off_09_221@5,0,2 signs_one-off_09_222@6,0,2 signs_one-off_09_223@7,0,2 signs_one-off_09_224@8,0,2 signs_one-off_09_225@9,0,2 signs_one-off_09_226@10,0,2 signs_one-off_09_227@11,0,2 signs_one-off_09_228@12,0,2 signs_one-off_09_229@13,0,2 signs_one-off_09_232@0,0,0 signs_one-off_09_233@0,0,1 signs_one-off_09_234@1,0,1 signs_one-off_09_235@12,0,1 signs_one-off_09_236@13,0,1 signs_one-off_09_237@13,0,0
+# [20] signs_one-off_09: Welcome to WEST POINT lettering, facing E (sure)
+place signs_one-off_09_248@0,2,0 signs_one-off_09_249@0,1,0 signs_one-off_09_250@0,0,0 signs_one-off_09_256@0,4,0 signs_one-off_09_257@0,3,0
+# [21] signs_one-off_09: MOUNTED POLICE TRAINING lettering, facing E (sure)
+place signs_one-off_09_272@0,8,0 signs_one-off_09_273@0,7,0 signs_one-off_09_274@0,6,0 signs_one-off_09_275@0,5,0 signs_one-off_09_276@0,4,0 signs_one-off_09_277@0,3,0 signs_one-off_09_278@0,2,0 signs_one-off_09_279@0,1,0 signs_one-off_09_287@0,0,0
+# [22] signs_one-off_09: KENTUCKY RAIL / FREIGHT & LOGISTICS lettering, two blocks side by side (likely)
+place signs_one-off_09_280@0,5,0 signs_one-off_09_281@0,4,0 signs_one-off_09_282@0,3,0 signs_one-off_09_283@0,2,0 signs_one-off_09_284@0,1,0 signs_one-off_09_285@0,0,0
+# [23] signs_one-off_09: McCoy LOGGING CO. log-framed sign, facing E (sure)
+place signs_one-off_09_288@0,5,0 signs_one-off_09_289@0,4,0 signs_one-off_09_290@0,3,0 signs_one-off_09_291@0,2,0 signs_one-off_09_292@0,1,0 signs_one-off_09_293@0,0,0
+# [24] signs_one-off_09: WELCOME TO RIVERSIDE summer festival banner, 16 pieces, facing E (sure)
+place signs_one-off_09_312@0,15,0 signs_one-off_09_313@0,14,0 signs_one-off_09_314@0,13,0 signs_one-off_09_315@0,12,0 signs_one-off_09_316@0,11,0 signs_one-off_09_317@0,10,0 signs_one-off_09_318@0,9,0 signs_one-off_09_319@0,8,0 signs_one-off_09_320@0,7,0 signs_one-off_09_321@0,6,0 signs_one-off_09_322@0,5,0 signs_one-off_09_323@0,4,0 signs_one-off_09_324@0,3,0 signs_one-off_09_325@0,2,0 signs_one-off_09_326@0,1,0 signs_one-off_09_327@0,0,0
+# [PF01] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_0@0,0,0 LS_Painting_Frames_Large_B_1@1,0,0
+# [PF02] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_2@0,0,0 LS_Painting_Frames_Large_B_3@1,0,0
+# [PF03] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_4@0,0,0 LS_Painting_Frames_Large_B_5@1,0,0
+# [PF04] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_6@0,0,0 LS_Painting_Frames_Large_B_7@1,0,0
+# [PF05] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_8@0,0,0 LS_Painting_Frames_Large_B_9@1,0,0
+# [PF06] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_10@0,0,0 LS_Painting_Frames_Large_B_11@1,0,0
+# [PF07] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_12@0,0,0 LS_Painting_Frames_Large_B_13@1,0,0
+# [PF08] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_14@0,0,0 LS_Painting_Frames_Large_B_15@1,0,0
+# [PF09] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_16@0,0,0 LS_Painting_Frames_Large_B_17@1,0,0
+# [PF10] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_18@0,0,0 LS_Painting_Frames_Large_B_19@1,0,0
+# [PF11] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_20@0,0,0 LS_Painting_Frames_Large_B_21@1,0,0
+# [PF12] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_22@0,0,0 LS_Painting_Frames_Large_B_23@1,0,0
+# [PF13] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_24@0,0,0 LS_Painting_Frames_Large_B_25@1,0,0
+# [PF14] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_26@0,0,0 LS_Painting_Frames_Large_B_27@1,0,0
+# [PF15] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_28@0,0,0 LS_Painting_Frames_Large_B_29@1,0,0
+# [PF16] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_30@0,0,0 LS_Painting_Frames_Large_B_31@1,0,0
+# [PF17] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_32@0,0,0 LS_Painting_Frames_Large_B_33@1,0,0
+# [PF18] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_34@0,0,0 LS_Painting_Frames_Large_B_35@1,0,0
+# [PF19] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_36@0,0,0 LS_Painting_Frames_Large_B_37@1,0,0
+# [PF20] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_38@0,0,0 LS_Painting_Frames_Large_B_39@1,0,0
+# [PF21] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_40@0,0,0 LS_Painting_Frames_Large_B_41@1,0,0
+# [PF22] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_42@0,0,0 LS_Painting_Frames_Large_B_43@1,0,0
+# [PF23] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_44@0,0,0 LS_Painting_Frames_Large_B_45@1,0,0
+# [PF24] LS_Painting_Frames_Large_B: large painting frame, two wall cells (N wall) (sure)
+place LS_Painting_Frames_Large_B_46@0,0,0 LS_Painting_Frames_Large_B_47@1,0,0
+
+# structures reassembled by hand (parallel pass): coaster5b
+# [1] Track set C: smooth ground-level 90-degree front curve (U), dx leg 184-186, centre cell 187+189, dy leg 190-192. REPLACES assembly_fixes line 2264 (with [2] below). (sure)
+place theme_park_rollercoaster_01_Simon_MD_184@0,4,0 theme_park_rollercoaster_01_Simon_MD_185@1,4,0 theme_park_rollercoaster_01_Simon_MD_186@2,4,0 theme_park_rollercoaster_01_Simon_MD_187@3,3,0 theme_park_rollercoaster_01_Simon_MD_189@3,3,0 theme_park_rollercoaster_01_Simon_MD_190@4,2,0 theme_park_rollercoaster_01_Simon_MD_191@4,1,0 theme_park_rollercoaster_01_Simon_MD_192@4,0,0
+# [2] Track set C: sharp ground-level 90-degree front corner (V), post legs 182 and 171, vertex 183|172. Together with [1] REPLACES line 2264. (sure)
+place theme_park_rollercoaster_01_Simon_MD_171@2,0,0 theme_park_rollercoaster_01_Simon_MD_172@2,1,0 theme_park_rollercoaster_01_Simon_MD_182@0,2,0 theme_park_rollercoaster_01_Simon_MD_183@1,2,0
+# [3] Track set C: second sharp front corner (V), same design split differently: left post 159 shares the cell with 158, vertex 158|144, right post 145. REPLACES line 2258 (150, 157, 160 left out). (likely)
+place theme_park_rollercoaster_01_Simon_MD_144@1,1,0 theme_park_rollercoaster_01_Simon_MD_145@1,0,0 theme_park_rollercoaster_01_Simon_MD_158@0,2,0 theme_park_rollercoaster_01_Simon_MD_159@0,2,0
