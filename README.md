@@ -39,7 +39,7 @@ Steam has to have the mods downloaded (it does once you've joined the server). T
 
 ```sh
 tools/fetch_collection.sh            # refresh the collection's mod list from Steam
-.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group, assemble, pieces and themes)
+.venv/bin/python -I tools/extract.py # rebuild data/atlas + data/catalog.json (~12 min, includes categorize, bounds, colors, group, assemble, pieces, puzzle and themes)
 ```
 
 Tweaking categories only (seconds, no re-extraction): edit the rules in `tools/categorize.py`, then
@@ -118,12 +118,22 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   touch across the cut, so a sign tile also takes the next tile in its sheet row as the rest of the word when that one
   hangs on the same wall in the reading direction, at the same height, in the same colors and at most a few pixels
   (`LETTER_GAP`) further on; these come last and never take anything from the other joins.
+- `tools/puzzle.py` puts big structures back together whole (a rollercoaster, airliner parts, factory chimneys and
+  silos, cranes, a shop sign in big block letters): sheets where a mod cut one big picture into columns half a square
+  wide and a storey tall. Each tile goes on the screen lattice the game draws squares on (48 px across, 24 px down),
+  so pieces can meet anywhere, not just one square over. Two tiles fit when they meet along a straight cut (upright or
+  an iso diagonal) and everything that reaches the cut on one side carries on across it on the other, at the same
+  height and in the same colors; a fit only counts when it's clearly the best thing for both tiles to have there, and
+  clusters join biggest agreement first, only when they then fit everywhere they meet and nothing lands on anything
+  else. What `pieces.py` joined is where it starts. It only runs on the sheets named `puzzle <sheet>` in
+  `assembly_fixes.txt`.
 - `tools/assembly_fixes.txt` holds corrections from looking at every pieced-together result by eye: `reject <sprite>`
   leaves whatever got joined with that tile in pieces, and `grow <sprite>` marks a rug, sign or object that came out
   with pieces missing, so `assemble.py` / `pieces.py` keep looking past its usual size for squares that fit on, until
   nothing more does. `noedge <sprite>` stops just the joins across a square's edge for that tile, `norow <sprite>` just the
-  next-letters ones. Both scripts read
-  it.
+  next-letters ones. `puzzle <sheet>` names a structure sheet for `puzzle.py`, `nopuz <sprite>` leaves a tile out of
+  it, and `place <sprite>@dx,dy,level ...` puts a group together by hand (one per line), for kits whose pieces are
+  made to repeat. The scripts read it.
 - `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17) from
   `tools/cyberpunk.txt`, a list of sprite names picked by looking at every item in the catalog (plus every
   `subzero_*` sheet). Tiles pieced together with a picked one come along. To change the collection, edit the list and
