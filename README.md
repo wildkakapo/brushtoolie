@@ -114,11 +114,15 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   **R** turns the whole object. A sign on a W wall only carries on along that wall (and the same for N), so signs
   don't get joined round a corner. A sign piece cut off right at its square's edge (the next piece along a W wall,
   or half-square signs sticking out of a wall) meets the next one just outside the square, so those seams are looked
-  at from both pieces' sides; such joins only add on to what's already there.
+  at from both pieces' sides; such joins only add on to what's already there. Letters with a gap between them never
+  touch across the cut, so a sign tile also takes the next tile in its sheet row as the rest of the word when that one
+  hangs on the same wall in the reading direction, at the same height, in the same colors and at most a few pixels
+  (`LETTER_GAP`) further on; these come last and never take anything from the other joins.
 - `tools/assembly_fixes.txt` holds corrections from looking at every pieced-together result by eye: `reject <sprite>`
   leaves whatever got joined with that tile in pieces, and `grow <sprite>` marks a rug, sign or object that came out
   with pieces missing, so `assemble.py` / `pieces.py` keep looking past its usual size for squares that fit on, until
-  nothing more does. `noedge <sprite>` stops just the joins across a square's edge for that tile. Both scripts read
+  nothing more does. `noedge <sprite>` stops just the joins across a square's edge for that tile, `norow <sprite>` just the
+  next-letters ones. Both scripts read
   it.
 - `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17) from
   `tools/cyberpunk.txt`, a list of sprite names picked by looking at every item in the catalog (plus every

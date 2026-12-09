@@ -34,6 +34,7 @@ STRAIGHT = 0.6    # share of the seam that must lie on one straight line (vertic
 MIN_RUN = 10       # ... and run unbroken for this many pixels
 MIN_PIXELS = 350   # thinner pieces (neon tube bends, bulb strings) are modular parts, not slices of one picture
 NEAR = 9           # compare tiles at most this far apart in the sheet
+LETTER_GAP = 6     # the most room between two letters of a word across a cut (separate posters and labels sit further apart)
 SKIP_CATS = {"walls", "roofs", "floors", "rugs", "fences", "stairs", "plants"}
 # the slices of a sign cut off at their cells' edges (see edge_fit()); elsewhere things next to each other in a sheet are mostly different
 # ones (window colors, paintings), and big structures would chain up into one heap
@@ -165,7 +166,7 @@ def touches(ba, bb, o):
 def sheet_links(job):
     """The pieced-together things of one sheet: [{pos: [dx, dy, level]}]. job: (atlas file, [(pos, bbox, g)], {pos to
     complete})."""
-    file, cand, grow, names, edge_ok, rejected = job
+    file, cand, grow, names, edge_ok, row_ok, rejected = job
     # parts of one thing share its name: two tiles with different names are different things
     other = lambda x, y: names[x] and names[y] and names[x] != names[y]
     if len(cand) < 2:
@@ -231,6 +232,22 @@ def sheet_links(job):
                 if any(s and s[1] <= f[1] + 2 for s in (self_fit(x, step), self_fit(y, step))):
                     continue  # made to repeat
                 found.append((f[1], -f[0], x, y, step))
+    # letters of a sign with a gap between them never touch across the cut: the next tile in the sheet row, on the same
+    # wall in the reading direction, at the same height and in the same colors carries the word on (see row_next()).
+    # Scored after every real seam, so these come last
+    rows = set()
+    for p in row_ok & set(box):
+        n = p + 1
+        if n not in row_ok or n not in box or n // COLS != p // COLS or other(p, n):
+            continue
+        for step in ((1, 0, 0), (0, -1, 0)):
+            o = tuple(STEPS[tuple(abs(v) for v in step)][i] * (-1 if min(step) < 0 else 1) for i in range(2))
+            r = row_next(p, n, step, o, box, pieces)
+            (ax, _, aw, _), (bx, _, bw, _) = box[p], box[n]
+            if r is not None and max(bx + o[0] - ax - aw, ax - bx - o[0] - bw) <= LETTER_GAP:
+                e = (r, 0, p, n, step) if min(step) >= 0 else (r, 0, n, p, tuple(-v for v in step))
+                edge_found.append(e)
+                rows.add(e[2:])
     best_from, best_to = collections.defaultdict(list), collections.defaultdict(list)
     for f in sorted(found):
         _, _, x, y, step = f
@@ -256,8 +273,8 @@ def sheet_links(job):
     for x, y, _ in out:
         root[find(x)] = find(y)
     growing = {find(t) for t in grow}
-    banned = set()
-    while True:
+
+    def assign(edge_found, banned):
         edge, pair2, side2 = [], set(pair), set(side)
         for d, _, x, y, step in sorted(edge_found):
             if (x, y, step) in banned or find(x) in growing or find(y) in growing:
@@ -266,15 +283,26 @@ def sheet_links(job):
                 continue
             pair2.add((min(x, y), max(x, y))); side2.add((x, step, 1)); side2.add((y, step, -1))
             edge.append((x, y, step))
-        comps = layout(out + edge)
-        if grow:
-            comps = complete(comps, grow, pieces, box, other)
-        lost = {t for c in comps if rejected & c.keys() for t in c}
-        drop = {e for e in edge if e[0] in lost or e[1] in lost}
-        if not drop:
-            break
-        banned |= drop
-    return comps
+        return edge
+
+    def build(edge_found):
+        banned = set()
+        while True:
+            edge = assign(edge_found, banned)
+            comps = layout(out + edge)
+            if grow:
+                comps = complete(comps, grow, pieces, box, other)
+            lost = {t for c in comps if rejected & c.keys() for t in c}
+            drop = {e for e in edge if e[0] in lost or e[1] in lost}
+            if not drop:
+                return comps
+            banned |= drop & rows or drop  # row links go first: what the seams found alone stays as it was
+
+    if grow and rows:
+        # what grows takes its pieces before any row link does
+        grown = {t for c in build([e for e in edge_found if e[2:] not in rows]) if grow & c.keys() for t in c}
+        edge_found = [e for e in edge_found if e[2:] not in rows or not {e[2], e[3]} & grown]
+    return build(edge_found)
 
 
 def complete(comps, grow, pieces, box, other=lambda x, y: False):
@@ -382,8 +410,9 @@ def main():
         names = {pos: assemble.name_of(sh["tiles"][pos]) for pos, _, _ in cand}
         edge_ok = {pos for pos, _, _ in cand if cats[sh["tiles"][pos]["c"]] in EDGE_CATS
                    and f'{sh["name"]}_{sh["tiles"][pos]["i"]}' not in fixes["noedge"]}
+        row_ok = {pos for pos in edge_ok if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' not in fixes["norow"]}
         rejected = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["reject"]}
-        jobs.append((sh["file"], cand, grow, names, edge_ok, rejected))
+        jobs.append((sh["file"], cand, grow, names, edge_ok, row_ok, rejected))
     with Pool() as pool:
         results = pool.map(sheet_links, jobs, chunksize=4)
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
