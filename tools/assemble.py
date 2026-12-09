@@ -260,8 +260,17 @@ def load_fixes():
     if os.path.exists(path):
         for line in open(path):
             w = line.split("#")[0].split()
-            if len(w) >= 2 and w[0] in out:
-                out[w[0]].update(w[1:])
+            if len(w) >= 2 and w[0] == "puzzle":
+                out["puzzle"].add(" ".join(w[1:]))  # a sheet name may hold a space
+            elif len(w) >= 2 and w[0] in out:
+                # a sprite is <sheet>_<n>; a word that doesn't end in a number is the first half of a sheet name with
+                # a space in it ("edit_ddd_RUS_Forest Survival_01_16")
+                names, part = [], ""
+                for x in w[1:]:
+                    part = f"{part} {x}" if part else x
+                    if x.rsplit("_", 1)[-1].isdigit():
+                        names.append(part); part = ""
+                out[w[0]].update(names)
     return out
 
 

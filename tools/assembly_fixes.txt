@@ -1798,8 +1798,6 @@ place theme_park_01_Simon_MD_73@0,0,0 theme_park_01_Simon_MD_72@0,1,0
 place theme_park_01_Simon_MD_74@0,0,0 theme_park_01_Simon_MD_75@1,0,0
 
 # theme park signs (theme_park_01): HARVEST and whack-a-mole, both facings
-place theme_park_01_Simon_MD_32@0,0,0 theme_park_01_Simon_MD_33@1,0,0
-place theme_park_01_Simon_MD_35@0,0,0 theme_park_01_Simon_MD_34@0,1,0
 place theme_park_01_Simon_MD_36@0,0,0 theme_park_01_Simon_MD_37@1,0,0
 place theme_park_01_Simon_MD_39@0,0,0 theme_park_01_Simon_MD_38@0,1,0
 # Fort Knox welcome monument (and its plain twin): a row of stone blocks turning back at the end
@@ -2058,7 +2056,6 @@ place airplane_tiles_C47_03_Simon_MD_0@14,0,0 airplane_tiles_C47_03_Simon_MD_1@1
 # C-47 W-facing roof + tail fin (lv1) for the sheet-03 plane; same coordinates as the sheet-03 line
 place airplane_tiles_C47_04_Simon_MD_0@12,2,1 airplane_tiles_C47_04_Simon_MD_1@13,2,1 airplane_tiles_C47_04_Simon_MD_2@12,3,1 airplane_tiles_C47_04_Simon_MD_3@13,3,1 airplane_tiles_C47_04_Simon_MD_4@12,4,1 airplane_tiles_C47_04_Simon_MD_5@13,4,1 airplane_tiles_C47_04_Simon_MD_6@12,5,1 airplane_tiles_C47_04_Simon_MD_7@13,5,1 airplane_tiles_C47_04_Simon_MD_8@12,6,1 airplane_tiles_C47_04_Simon_MD_9@13,6,1 airplane_tiles_C47_04_Simon_MD_10@12,7,1 airplane_tiles_C47_04_Simon_MD_11@13,7,1 airplane_tiles_C47_04_Simon_MD_12@12,8,1 airplane_tiles_C47_04_Simon_MD_13@13,8,1 airplane_tiles_C47_04_Simon_MD_14@12,9,1 airplane_tiles_C47_04_Simon_MD_15@13,9,1 airplane_tiles_C47_04_Simon_MD_16@12,10,1 airplane_tiles_C47_04_Simon_MD_17@13,10,1 airplane_tiles_C47_04_Simon_MD_18@12,11,1 airplane_tiles_C47_04_Simon_MD_19@13,11,1 airplane_tiles_C47_04_Simon_MD_20@12,12,1 airplane_tiles_C47_04_Simon_MD_21@13,12,1 airplane_tiles_C47_04_Simon_MD_22@12,13,1 airplane_tiles_C47_04_Simon_MD_23@13,13,1 airplane_tiles_C47_04_Simon_MD_24@12,14,1 airplane_tiles_C47_04_Simon_MD_25@13,14,1 airplane_tiles_C47_04_Simon_MD_26@12,15,1 airplane_tiles_C47_04_Simon_MD_27@13,15,1 airplane_tiles_C47_04_Simon_MD_28@12,16,1 airplane_tiles_C47_04_Simon_MD_29@13,16,1 airplane_tiles_C47_04_Simon_MD_30@12,17,1 airplane_tiles_C47_04_Simon_MD_31@13,17,1 airplane_tiles_C47_04_Simon_MD_32@12,18,1 airplane_tiles_C47_04_Simon_MD_33@13,18,1 airplane_tiles_C47_04_Simon_MD_34@12,19,1 airplane_tiles_C47_04_Simon_MD_35@13,19,1 airplane_tiles_C47_04_Simon_MD_36@12,20,1 airplane_tiles_C47_04_Simon_MD_37@13,20,1 airplane_tiles_C47_04_Simon_MD_38@12,21,1 airplane_tiles_C47_04_Simon_MD_39@13,21,1 airplane_tiles_C47_04_Simon_MD_40@12,22,1 airplane_tiles_C47_04_Simon_MD_41@13,22,1 airplane_tiles_C47_04_Simon_MD_42@12,23,1 airplane_tiles_C47_04_Simon_MD_43@13,23,1 airplane_tiles_C47_04_Simon_MD_44@13,24,1 airplane_tiles_C47_04_Simon_MD_45@13,25,1 airplane_tiles_C47_04_Simon_MD_46@13,26,1 airplane_tiles_C47_04_Simon_MD_47@13,27,1
 # C-47 wreck (W-facing): broken-off rear fuselage with striped barrel and holed tail fin
-place airplane_tiles_C47_04_Simon_MD_129@0,0,0 airplane_tiles_C47_04_Simon_MD_130@0,1,0 airplane_tiles_C47_04_Simon_MD_131@0,2,0 airplane_tiles_C47_04_Simon_MD_132@0,3,0 airplane_tiles_C47_04_Simon_MD_133@0,4,0 airplane_tiles_C47_04_Simon_MD_134@0,5,0 airplane_tiles_C47_04_Simon_MD_135@0,6,0 airplane_tiles_C47_04_Simon_MD_136@0,7,0 airplane_tiles_C47_04_Simon_MD_137@0,0,1 airplane_tiles_C47_04_Simon_MD_138@0,1,1 airplane_tiles_C47_04_Simon_MD_139@0,2,1 airplane_tiles_C47_04_Simon_MD_140@0,3,1 airplane_tiles_C47_04_Simon_MD_141@0,4,1 airplane_tiles_C47_04_Simon_MD_142@0,5,1 airplane_tiles_C47_04_Simon_MD_143@0,6,1 airplane_tiles_C47_04_Simon_MD_144@0,7,1 airplane_tiles_C47_04_Simon_MD_145@0,8,1
 # C-47 wreck (W-facing): horizontal stabilizer half lying on the ground
 place airplane_tiles_C47_04_Simon_MD_150@0,0,0 airplane_tiles_C47_04_Simon_MD_151@0,1,0 airplane_tiles_C47_04_Simon_MD_152@0,2,0 airplane_tiles_C47_04_Simon_MD_153@0,3,0 airplane_tiles_C47_04_Simon_MD_154@1,0,0 airplane_tiles_C47_04_Simon_MD_155@1,1,0 airplane_tiles_C47_04_Simon_MD_156@1,2,0 airplane_tiles_C47_04_Simon_MD_157@1,3,0 airplane_tiles_C47_04_Simon_MD_158@1,4,0 airplane_tiles_C47_04_Simon_MD_159@2,1,0 airplane_tiles_C47_04_Simon_MD_160@2,2,0 airplane_tiles_C47_04_Simon_MD_161@2,3,0
 # C-47 wreck (W-facing): broken-off wingtip lying on the ground
@@ -2250,21 +2247,13 @@ place theme_park_rollercoaster_01_Simon_MD_242@0,0,0 theme_park_rollercoaster_01
 # [11] Track curve, ground level: straight-along-y bending to a steep heading (facing A) (sure)
 # [12] Track curve, mirror of the one above (facing B) (sure)
 # [13] Track curve to the diagonal apex, ground level (facing A) (likely)
-place theme_park_rollercoaster_01_Simon_MD_51@0,5,0 theme_park_rollercoaster_01_Simon_MD_52@0,4,0 theme_park_rollercoaster_01_Simon_MD_53@0,3,0 theme_park_rollercoaster_01_Simon_MD_54@0,2,0 theme_park_rollercoaster_01_Simon_MD_55@0,1,0 theme_park_rollercoaster_01_Simon_MD_56@0,0,0 theme_park_rollercoaster_01_Simon_MD_57@1,1,0
 # [14] Track curve to the diagonal apex, mirror (facing B) (likely)
-place theme_park_rollercoaster_01_Simon_MD_115@5,0,0 theme_park_rollercoaster_01_Simon_MD_116@4,0,0 theme_park_rollercoaster_01_Simon_MD_117@3,0,0 theme_park_rollercoaster_01_Simon_MD_118@2,0,0 theme_park_rollercoaster_01_Simon_MD_119@1,0,0 theme_park_rollercoaster_01_Simon_MD_120@0,0,0 theme_park_rollercoaster_01_Simon_MD_121@1,1,0
 # [15] Track curve from the diagonal back to a grid heading (facing A) (likely)
-place theme_park_rollercoaster_01_Simon_MD_73@0,4,0 theme_park_rollercoaster_01_Simon_MD_74@0,3,0 theme_park_rollercoaster_01_Simon_MD_75@0,2,0 theme_park_rollercoaster_01_Simon_MD_76@0,1,0 theme_park_rollercoaster_01_Simon_MD_77@0,0,0
 # [16] Track curve from the diagonal back to a grid heading, mirror (facing B) (likely)
-place theme_park_rollercoaster_01_Simon_MD_137@4,0,0 theme_park_rollercoaster_01_Simon_MD_138@3,0,0 theme_park_rollercoaster_01_Simon_MD_139@2,0,0 theme_park_rollercoaster_01_Simon_MD_140@1,0,0 theme_park_rollercoaster_01_Simon_MD_141@0,0,0
 # [21] Elevated track run ending on a concrete-footed pillar (facing A) (likely)
-place theme_park_rollercoaster_01_Simon_MD_63@1,0,0 theme_park_rollercoaster_01_Simon_MD_64@4,2,1 theme_park_rollercoaster_01_Simon_MD_65@4,2,0 theme_park_rollercoaster_01_Simon_MD_67@0,1,0 theme_park_rollercoaster_01_Simon_MD_68@0,0,0 theme_park_rollercoaster_01_Simon_MD_69@5,2,0 theme_park_rollercoaster_01_Simon_MD_70@5,2,1 theme_park_rollercoaster_01_Simon_MD_71@5,1,1 theme_park_rollercoaster_01_Simon_MD_72@5,1,0
 # [22] Elevated track run on pillar, mirror (facing B) (likely)
-place theme_park_rollercoaster_01_Simon_MD_127@0,1,0 theme_park_rollercoaster_01_Simon_MD_128@2,4,1 theme_park_rollercoaster_01_Simon_MD_129@2,4,0 theme_park_rollercoaster_01_Simon_MD_131@1,0,0 theme_park_rollercoaster_01_Simon_MD_132@0,0,0 theme_park_rollercoaster_01_Simon_MD_133@2,5,0 theme_park_rollercoaster_01_Simon_MD_134@2,5,1 theme_park_rollercoaster_01_Simon_MD_135@1,5,1 theme_park_rollercoaster_01_Simon_MD_136@1,5,0
 # [23] Elevated track run with red support posts (facing A) (likely)
-place theme_park_rollercoaster_01_Simon_MD_58@0,0,0 theme_park_rollercoaster_01_Simon_MD_59@3,2,1 theme_park_rollercoaster_01_Simon_MD_60@3,2,0 theme_park_rollercoaster_01_Simon_MD_61@3,1,0 theme_park_rollercoaster_01_Simon_MD_62@3,1,1 theme_park_rollercoaster_01_Simon_MD_66@4,1,1 theme_park_rollercoaster_01_Simon_MD_78@6,2,0 theme_park_rollercoaster_01_Simon_MD_79@4,1,0
 # [24] Elevated track run with red support posts, mirror (facing B) (likely)
-place theme_park_rollercoaster_01_Simon_MD_122@0,0,0 theme_park_rollercoaster_01_Simon_MD_123@2,3,1 theme_park_rollercoaster_01_Simon_MD_124@2,3,0 theme_park_rollercoaster_01_Simon_MD_125@1,3,0 theme_park_rollercoaster_01_Simon_MD_126@1,3,1 theme_park_rollercoaster_01_Simon_MD_130@1,4,1 theme_park_rollercoaster_01_Simon_MD_142@2,6,0 theme_park_rollercoaster_01_Simon_MD_143@1,4,0
 # [25] Track set C: 90-degree corner with curved run-in (157-160) (likely)
 place theme_park_rollercoaster_01_Simon_MD_144@2,2,0 theme_park_rollercoaster_01_Simon_MD_145@2,1,0 theme_park_rollercoaster_01_Simon_MD_150@2,0,0 theme_park_rollercoaster_01_Simon_MD_157@0,3,0 theme_park_rollercoaster_01_Simon_MD_158@1,3,0 theme_park_rollercoaster_01_Simon_MD_159@0,4,0 theme_park_rollercoaster_01_Simon_MD_160@2,3,0
 # [28] Track set C: curved run-in bits (low)
@@ -2886,11 +2875,9 @@ place location_community_museum_03_Gabester_24@0,0,0 location_community_museum_0
 # location_community_museum_06_Gabester: Elephant Exhibit facing E
 place location_community_museum_06_Gabester_35@0,0,0 location_community_museum_06_Gabester_36@1,0,0 location_community_museum_06_Gabester_37@2,0,0 location_community_museum_06_Gabester_38@3,0,0
 # location_community_museum_06_Gabester: Gong Exhibit facing E
-place location_community_museum_06_Gabester_51@0,1,0 location_community_museum_06_Gabester_52@1,1,0 location_community_museum_06_Gabester_53@1,0,0
 # location_community_museum_06_Gabester: Pterodactyl Exhibit facing E
 place location_community_museum_06_Gabester_65@0,2,0 location_community_museum_06_Gabester_66@0,1,0 location_community_museum_06_Gabester_67@0,0,0
 # location_community_museum_06_Gabester: Museum Model facing S
-place location_community_museum_06_Gabester_105@0,2,0 location_community_museum_06_Gabester_106@1,2,0 location_community_museum_06_Gabester_107@2,2,0 location_community_museum_06_Gabester_108@2,1,0 location_community_museum_06_Gabester_109@2,0,0
 # location_community_museum_06_Gabester: French Exhibit facing N
 place location_community_museum_06_Gabester_124@0,1,0 location_community_museum_06_Gabester_125@0,0,0
 # location_community_museum_07_Gabester: The Lady and the Unicorn, 1500. Part 2 Tapestry facing E
@@ -3088,3 +3075,562 @@ place pert_furniture_outdoor_1_28@0,1,0 pert_furniture_outdoor_1_29@1,1,0 pert_f
 # modular low-wall pieces, four single cooktops, fryer + coffee machine
 reject pineville_tiles_01_34 pineville_tiles_01_45 pineville_tiles_01_43 pineville_tiles_01_44 honeywood_Simon_MD_112 honeywood_Simon_MD_113 honeywood_Simon_MD_114 honeywood_Simon_MD_115 kitchen_misc_tk_01_19 kitchen_misc_tk_01_31
 nopuz pineville_tiles_01_34 pineville_tiles_01_45 pineville_tiles_01_43 pineville_tiles_01_44 honeywood_Simon_MD_112 honeywood_Simon_MD_113 honeywood_Simon_MD_114 honeywood_Simon_MD_115 kitchen_misc_tk_01_19 kitchen_misc_tk_01_31
+# two upright bars on one spot, floor grates, different truss pieces
+reject industry_ddd_02_24 industry_ddd_02_25 industry_ddd_02_26 industry_ddd_02_27 edit_ddd_RUS_industry_crane_01_1 edit_ddd_RUS_industry_crane_01_2 edit_ddd_RUS_industry_crane_01_Simon_MD_1 edit_ddd_RUS_industry_crane_01_Simon_MD_2 edit_ddd_RUS_industry_crane_01_Simon_MD_82 edit_ddd_RUS_industry_crane_01_Simon_MD_83
+nopuz industry_ddd_02_24 industry_ddd_02_25 industry_ddd_02_26 industry_ddd_02_27 edit_ddd_RUS_industry_crane_01_1 edit_ddd_RUS_industry_crane_01_2 edit_ddd_RUS_industry_crane_01_Simon_MD_1 edit_ddd_RUS_industry_crane_01_Simon_MD_2 edit_ddd_RUS_industry_crane_01_Simon_MD_82 edit_ddd_RUS_industry_crane_01_Simon_MD_83
+
+# structures reassembled by hand (parallel pass): rus
+# [1] edit_ddd_RUS_power_station_01: turbine/generator casing, 6x4 half-cylinder with windowed end face (LVHarbor map placement + tileGeometry) - sure
+place edit_ddd_RUS_power_station_01_24@5,3,0 edit_ddd_RUS_power_station_01_25@5,2,0 edit_ddd_RUS_power_station_01_26@5,1,0 edit_ddd_RUS_power_station_01_27@5,0,0 edit_ddd_RUS_power_station_01_28@4,3,0 edit_ddd_RUS_power_station_01_29@4,2,0 edit_ddd_RUS_power_station_01_30@4,1,0 edit_ddd_RUS_power_station_01_31@4,0,0 edit_ddd_RUS_power_station_01_32@3,3,0 edit_ddd_RUS_power_station_01_33@3,2,0 edit_ddd_RUS_power_station_01_34@3,1,0 edit_ddd_RUS_power_station_01_35@3,0,0 edit_ddd_RUS_power_station_01_36@2,3,0 edit_ddd_RUS_power_station_01_37@2,2,0 edit_ddd_RUS_power_station_01_38@2,1,0 edit_ddd_RUS_power_station_01_39@2,0,0 edit_ddd_RUS_power_station_01_40@1,3,0 edit_ddd_RUS_power_station_01_41@1,2,0 edit_ddd_RUS_power_station_01_42@1,1,0 edit_ddd_RUS_power_station_01_43@1,0,0 edit_ddd_RUS_power_station_01_44@0,3,0 edit_ddd_RUS_power_station_01_45@0,2,0 edit_ddd_RUS_power_station_01_46@0,1,0 edit_ddd_RUS_power_station_01_47@0,0,0
+# [2] edit_ddd_RUS_power_station_01: smaller half-cylinder casing section with flange, 4x2 (tileGeometry cylinders) - likely
+place edit_ddd_RUS_power_station_01_48@3,1,0 edit_ddd_RUS_power_station_01_49@2,1,0 edit_ddd_RUS_power_station_01_50@1,1,0 edit_ddd_RUS_power_station_01_51@0,1,0 edit_ddd_RUS_power_station_01_52@3,0,0 edit_ddd_RUS_power_station_01_53@2,0,0 edit_ddd_RUS_power_station_01_54@1,0,0 edit_ddd_RUS_power_station_01_55@0,0,0
+# [3] edit_ddd_RUS_Street_01: rubble heap 2x2 (LVHarbor map + tileGeometry) - sure
+place edit_ddd_RUS_Street_01_80@0,1,0 edit_ddd_RUS_Street_01_81@1,0,0 edit_ddd_RUS_Street_01_82@1,1,0 edit_ddd_RUS_Street_01_83@0,0,0
+# [4] edit_ddd_RUS_Street_01: concrete rubble pile 2x1 (LVHarbor map + tileGeometry) - sure
+place edit_ddd_RUS_Street_01_84@0,0,0 edit_ddd_RUS_Street_01_85@1,0,0
+# [5] edit_ddd_RUS_Street_01: broken concrete slab debris 2x3 (tileGeometry) - likely
+place edit_ddd_RUS_Street_01_88@0,2,0 edit_ddd_RUS_Street_01_89@1,1,0 edit_ddd_RUS_Street_01_90@0,0,0 edit_ddd_RUS_Street_01_91@1,0,0 edit_ddd_RUS_Street_01_92@1,2,0 edit_ddd_RUS_Street_01_93@0,1,0
+# [6] edit_ddd_RUS_Street_01: broken concrete slab debris 3x3 (tileGeometry; 113 by id pattern, its geometry is a copy of 105) - likely
+place edit_ddd_RUS_Street_01_96@0,2,0 edit_ddd_RUS_Street_01_97@1,2,0 edit_ddd_RUS_Street_01_98@2,2,0 edit_ddd_RUS_Street_01_104@0,1,0 edit_ddd_RUS_Street_01_105@1,1,0 edit_ddd_RUS_Street_01_106@2,1,0 edit_ddd_RUS_Street_01_112@0,0,0 edit_ddd_RUS_Street_01_113@1,0,0 edit_ddd_RUS_Street_01_114@2,0,0
+# [7] edit_ddd_RUS_Forest Survival_01: log lean-to frame, 3 tiles rising along x (map shows 16,17,18 in a row) - likely
+place edit_ddd_RUS_Forest Survival_01_16@0,0,0 edit_ddd_RUS_Forest Survival_01_17@1,0,0 edit_ddd_RUS_Forest Survival_01_18@2,0,0
+# [8] edit_ddd_RUS_Forest Survival_01: log lean-to roof on posts, 3 tiles (tileGeometry links 20-21) - likely
+place edit_ddd_RUS_Forest Survival_01_19@0,0,0 edit_ddd_RUS_Forest Survival_01_20@1,0,0 edit_ddd_RUS_Forest Survival_01_21@2,0,0
+# [9] edit_ddd_RUS_Forest Survival_01: log lean-to roof on posts, facing E, 3 tiles (tileGeometry) - sure
+place edit_ddd_RUS_Forest Survival_01_66@0,0,0 edit_ddd_RUS_Forest Survival_01_67@1,0,0 edit_ddd_RUS_Forest Survival_01_68@2,0,0
+# [10] edit_ddd_RUS_Forest Survival_01: log lean-to roof on posts, facing S, 3 tiles (tileGeometry) - sure
+place edit_ddd_RUS_Forest Survival_01_69@0,2,0 edit_ddd_RUS_Forest Survival_01_70@0,1,0 edit_ddd_RUS_Forest Survival_01_71@0,0,0
+# [11] edit_ddd_RUS_Forest Survival_01: log stairs, along x (tileGeometry) - sure
+place edit_ddd_RUS_Forest Survival_01_74@2,0,0 edit_ddd_RUS_Forest Survival_01_75@1,0,0 edit_ddd_RUS_Forest Survival_01_76@0,0,0
+# [12] edit_ddd_RUS_Forest Survival_01: log stairs, along y (Trelai/ValuTech maps + tileGeometry) - sure
+place edit_ddd_RUS_Forest Survival_01_77@0,0,0 edit_ddd_RUS_Forest Survival_01_78@0,1,0 edit_ddd_RUS_Forest Survival_01_79@0,2,0
+# [13] industry_ddd_02: pallet rack, plywood sheets, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_0@0,0,0 industry_ddd_02_1@1,0,0
+# [14] industry_ddd_02: pallet rack, wood planks, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_6@0,0,0 industry_ddd_02_7@1,0,0
+# [15] industry_ddd_02: pallet rack, sofas pink/green, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_8@0,0,0 industry_ddd_02_9@1,0,0
+# [16] industry_ddd_02: pallet rack, armchairs blue/purple, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_14@0,0,0 industry_ddd_02_15@1,0,0
+# [17] industry_ddd_02: pallet rack, green crates, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_16@0,0,0 industry_ddd_02_17@1,0,0
+# [18] industry_ddd_02: pallet rack, cardboard boxes, along x (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_22@0,0,0 industry_ddd_02_23@1,0,0
+# [19] industry_ddd_02: pallet rack, plywood sheets, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_2@0,1,0 industry_ddd_02_3@0,0,0
+# [20] industry_ddd_02: pallet rack, red planks, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_4@0,1,0 industry_ddd_02_5@0,0,0
+# [21] industry_ddd_02: pallet rack, sofas orange/blue, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_10@0,1,0 industry_ddd_02_11@0,0,0
+# [22] industry_ddd_02: pallet rack, armchairs pink/orange/yellow, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_12@0,1,0 industry_ddd_02_13@0,0,0
+# [23] industry_ddd_02: pallet rack, mixed crates, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_18@0,1,0 industry_ddd_02_19@0,0,0
+# [24] industry_ddd_02: pallet rack, cardboard boxes, along y (maps: Cedar Hill/LVHarbor/Trelai/ValuTech) - sure
+place industry_ddd_02_20@0,1,0 industry_ddd_02_21@0,0,0
+# [25] industry_ddd_02: large dark oak table, facing S (maps place 29 at x+1, SpriteGridPos would put it at y+1) - sure
+place industry_ddd_02_28@0,0,0 industry_ddd_02_29@1,0,0
+# [26] industry_dirkea_ddd_01: DIRKEA store lettering, wall sign along y (letters read on) - sure
+place industry_dirkea_ddd_01_0@0,7,0 industry_dirkea_ddd_01_1@0,6,0 industry_dirkea_ddd_01_2@0,5,0 industry_dirkea_ddd_01_3@0,4,0 industry_dirkea_ddd_01_4@0,3,0 industry_dirkea_ddd_01_5@0,2,0 industry_dirkea_ddd_01_6@0,1,0 industry_dirkea_ddd_01_7@0,0,0
+# [27] industry_dirkea_ddd_01: white display shelving 2x2 (BBL map + tileGeometry) - sure
+place industry_dirkea_ddd_01_24@0,1,0 industry_dirkea_ddd_01_25@1,1,0 industry_dirkea_ddd_01_26@1,0,0 industry_dirkea_ddd_01_27@0,0,0
+# [28] industry_dirkea_ddd_01: pallet rack, empty, along y (maps + tileGeometry) - sure
+place industry_dirkea_ddd_01_12@0,1,0 industry_dirkea_ddd_01_13@0,0,0
+# [29] industry_dirkea_ddd_01: pallet rack, empty, along x (maps + tileGeometry) - sure
+place industry_dirkea_ddd_01_14@0,0,0 industry_dirkea_ddd_01_15@1,0,0
+
+# structures reassembled by hand (parallel pass): hulls props coaster4 geo
+# [1] airplane_tiles_C47_04_Simon_MD: C-47 wreck (W-facing): broken-off rear fuselage with holed tail fin; REPLACES assembly_fixes line 2065 (adds fin top 147/148 that completes the cut-off fin and the green snake marking)
+place airplane_tiles_C47_04_Simon_MD_129@0,0,0 airplane_tiles_C47_04_Simon_MD_130@0,1,0 airplane_tiles_C47_04_Simon_MD_131@0,2,0 airplane_tiles_C47_04_Simon_MD_132@0,3,0 airplane_tiles_C47_04_Simon_MD_133@0,4,0 airplane_tiles_C47_04_Simon_MD_134@0,5,0 airplane_tiles_C47_04_Simon_MD_135@0,6,0 airplane_tiles_C47_04_Simon_MD_136@0,7,0 airplane_tiles_C47_04_Simon_MD_137@0,0,1 airplane_tiles_C47_04_Simon_MD_138@0,1,1 airplane_tiles_C47_04_Simon_MD_139@0,2,1 airplane_tiles_C47_04_Simon_MD_140@0,3,1 airplane_tiles_C47_04_Simon_MD_141@0,4,1 airplane_tiles_C47_04_Simon_MD_142@0,5,1 airplane_tiles_C47_04_Simon_MD_143@0,6,1 airplane_tiles_C47_04_Simon_MD_144@0,7,1 airplane_tiles_C47_04_Simon_MD_145@0,8,1 airplane_tiles_C47_04_Simon_MD_147@0,7,2 airplane_tiles_C47_04_Simon_MD_148@0,8,2
+# [2] airplane_tiles_C47_04_Simon_MD: C-47 shark-mouth nose-art panels: swap-in for sheet-03 nose wall strip (03_0..03_3), nose tip to cargo-door wall
+place airplane_tiles_C47_04_Simon_MD_192@0,0,0 airplane_tiles_C47_04_Simon_MD_193@0,1,0 airplane_tiles_C47_04_Simon_MD_194@0,2,0 airplane_tiles_C47_04_Simon_MD_195@0,3,0
+# [3] airplane_tiles_C47_04_Simon_MD: C-47 damaged nose panels: torn nose tip, shattered cockpit frame, two bullet-holed walls (swap-in for sheet-03 nose strip)
+place airplane_tiles_C47_04_Simon_MD_90@0,0,0 airplane_tiles_C47_04_Simon_MD_91@0,1,0 airplane_tiles_C47_04_Simon_MD_93@0,2,0 airplane_tiles_C47_04_Simon_MD_94@0,3,0
+# [4] ship_hull_01_Simon_MD: Ship hull bow section (lower plating + upper plating with green rail, anchor chain, "105"); layout from LVHarbor map
+place ship_hull_01_Simon_MD_0@0,8,0 ship_hull_01_Simon_MD_1@1,7,0 ship_hull_01_Simon_MD_2@2,7,0 ship_hull_01_Simon_MD_3@3,7,0 ship_hull_01_Simon_MD_4@4,7,0 ship_hull_01_Simon_MD_5@5,7,0 ship_hull_01_Simon_MD_6@6,7,0 ship_hull_01_Simon_MD_7@7,7,0 ship_hull_01_Simon_MD_8@8,7,0 ship_hull_01_Simon_MD_9@9,7,0 ship_hull_01_Simon_MD_10@10,6,0 ship_hull_01_Simon_MD_11@11,6,0 ship_hull_01_Simon_MD_12@12,6,0 ship_hull_01_Simon_MD_13@13,6,0 ship_hull_01_Simon_MD_14@14,6,0 ship_hull_01_Simon_MD_15@15,5,0 ship_hull_01_Simon_MD_16@16,5,0 ship_hull_01_Simon_MD_17@17,4,0 ship_hull_01_Simon_MD_18@18,4,0 ship_hull_01_Simon_MD_19@19,3,0 ship_hull_01_Simon_MD_20@20,3,0 ship_hull_01_Simon_MD_21@21,2,0 ship_hull_01_Simon_MD_22@22,2,0 ship_hull_01_Simon_MD_23@23,1,0 ship_hull_01_Simon_MD_24@24,1,0 ship_hull_01_Simon_MD_30@0,8,1 ship_hull_01_Simon_MD_31@1,8,1 ship_hull_01_Simon_MD_32@1,7,1 ship_hull_01_Simon_MD_33@2,7,1 ship_hull_01_Simon_MD_34@3,7,1 ship_hull_01_Simon_MD_35@4,7,1 ship_hull_01_Simon_MD_36@5,7,1 ship_hull_01_Simon_MD_37@6,7,1 ship_hull_01_Simon_MD_38@7,7,1 ship_hull_01_Simon_MD_39@8,7,1 ship_hull_01_Simon_MD_40@9,7,1 ship_hull_01_Simon_MD_41@10,6,1 ship_hull_01_Simon_MD_42@11,6,1 ship_hull_01_Simon_MD_43@12,6,1 ship_hull_01_Simon_MD_44@13,6,1 ship_hull_01_Simon_MD_45@14,6,1 ship_hull_01_Simon_MD_46@15,5,1 ship_hull_01_Simon_MD_47@16,5,1 ship_hull_01_Simon_MD_48@17,5,1 ship_hull_01_Simon_MD_49@18,4,1 ship_hull_01_Simon_MD_50@19,4,1 ship_hull_01_Simon_MD_51@20,3,1 ship_hull_01_Simon_MD_52@21,3,1 ship_hull_01_Simon_MD_53@22,2,1 ship_hull_01_Simon_MD_54@23,2,1 ship_hull_01_Simon_MD_55@24,1,1 ship_hull_01_Simon_MD_56@25,1,1 ship_hull_01_Simon_MD_57@25,0,1 ship_hull_01_Simon_MD_58@1,8,1
+# [5] ship_hull_01_Simon_MD: Ship hull stern section (lower plating + upper plating with green rail); layout from LVHarbor map
+place ship_hull_01_Simon_MD_63@1,0,0 ship_hull_01_Simon_MD_64@2,0,0 ship_hull_01_Simon_MD_65@3,0,0 ship_hull_01_Simon_MD_66@4,1,0 ship_hull_01_Simon_MD_67@5,1,0 ship_hull_01_Simon_MD_68@6,1,0 ship_hull_01_Simon_MD_69@7,1,0 ship_hull_01_Simon_MD_70@7,2,0 ship_hull_01_Simon_MD_71@8,2,0 ship_hull_01_Simon_MD_72@9,2,0 ship_hull_01_Simon_MD_73@10,2,0 ship_hull_01_Simon_MD_74@11,2,0 ship_hull_01_Simon_MD_75@12,2,0 ship_hull_01_Simon_MD_76@13,2,0 ship_hull_01_Simon_MD_77@14,2,0 ship_hull_01_Simon_MD_78@15,2,0 ship_hull_01_Simon_MD_79@16,2,0 ship_hull_01_Simon_MD_80@17,2,0 ship_hull_01_Simon_MD_81@18,2,0 ship_hull_01_Simon_MD_82@19,3,0 ship_hull_01_Simon_MD_87@0,0,1 ship_hull_01_Simon_MD_88@1,0,1 ship_hull_01_Simon_MD_89@2,0,1 ship_hull_01_Simon_MD_90@3,0,1 ship_hull_01_Simon_MD_91@4,0,1 ship_hull_01_Simon_MD_92@4,1,1 ship_hull_01_Simon_MD_93@5,1,1 ship_hull_01_Simon_MD_94@6,1,1 ship_hull_01_Simon_MD_95@7,1,1 ship_hull_01_Simon_MD_96@7,2,1 ship_hull_01_Simon_MD_97@8,2,1 ship_hull_01_Simon_MD_98@9,2,1 ship_hull_01_Simon_MD_99@10,2,1 ship_hull_01_Simon_MD_100@11,2,1 ship_hull_01_Simon_MD_101@12,2,1 ship_hull_01_Simon_MD_102@13,2,1 ship_hull_01_Simon_MD_103@14,2,1 ship_hull_01_Simon_MD_104@15,2,1
+# [6] quarry_Simon_MD: Flatbed trailer loaded with two strapped marble blocks; layout from LVHarbor map
+place quarry_Simon_MD_112@1,3,0 quarry_Simon_MD_113@2,2,0 quarry_Simon_MD_114@1,7,0 quarry_Simon_MD_115@2,6,0 quarry_Simon_MD_116@3,5,0 quarry_Simon_MD_117@4,4,0 quarry_Simon_MD_118@2,0,0 quarry_Simon_MD_119@4,0,0 quarry_Simon_MD_120@2,10,0 quarry_Simon_MD_121@3,10,0 quarry_Simon_MD_122@3,9,0 quarry_Simon_MD_123@4,8,0 quarry_Simon_MD_124@4,6,0 quarry_Simon_MD_125@3,4,0 quarry_Simon_MD_126@4,2,0 quarry_Simon_MD_127@4,1,0
+# [7] quarry_Simon_MD: Marble wire saw / cutter on rails, facing 1 (strip along y)
+place quarry_Simon_MD_130@0,2,0 quarry_Simon_MD_131@0,1,0 quarry_Simon_MD_132@0,0,0
+# [8] quarry_Simon_MD: Marble wire saw / cutter on rails, facing 2 (strip along x)
+place quarry_Simon_MD_136@0,0,0 quarry_Simon_MD_137@1,0,0 quarry_Simon_MD_138@2,0,0
+# [9] quarry_Simon_MD: Marble block, 2 long along y (LVHarbor map)
+place quarry_Simon_MD_152@0,1,0 quarry_Simon_MD_153@0,0,0
+# [10] quarry_Simon_MD: Marble blocks stacked two high, along y (155/154 lower, 157/156 upper on same squares; LVHarbor map)
+place quarry_Simon_MD_154@0,1,0 quarry_Simon_MD_155@0,0,0 quarry_Simon_MD_156@0,1,0 quarry_Simon_MD_157@0,0,0
+# [11] quarry_Simon_MD: Marble blocks stacked two high, along x (158/159 lower, 162/163 upper on same squares; LVHarbor map)
+place quarry_Simon_MD_158@0,0,0 quarry_Simon_MD_159@1,0,0 quarry_Simon_MD_162@0,0,0 quarry_Simon_MD_163@1,0,0
+# [12] industry_tk_01: Round concrete tank 4x4: front wall 72-78 + lid 96-108 from map (19_25); back inner wall 80-86 added; centre lid tile 96 is used 4x in the map but can only sit once here
+place industry_tk_01_72@0,3,0 industry_tk_01_73@1,3,0 industry_tk_01_74@2,3,0 industry_tk_01_75@3,3,0 industry_tk_01_76@3,2,0 industry_tk_01_77@3,1,0 industry_tk_01_78@3,0,0 industry_tk_01_80@0,3,0 industry_tk_01_81@0,2,0 industry_tk_01_82@0,1,0 industry_tk_01_83@0,0,0 industry_tk_01_84@1,0,0 industry_tk_01_85@2,0,0 industry_tk_01_86@3,0,0 industry_tk_01_96@2,2,1 industry_tk_01_97@3,3,1 industry_tk_01_98@2,3,1 industry_tk_01_99@1,3,1 industry_tk_01_100@0,3,1 industry_tk_01_101@0,2,1 industry_tk_01_102@0,1,1 industry_tk_01_103@0,0,1 industry_tk_01_104@1,0,1 industry_tk_01_105@2,0,1 industry_tk_01_106@3,0,1 industry_tk_01_107@3,1,1 industry_tk_01_108@3,2,1
+# [13] industry_tk_01: Stack of three concrete pipes (along y); layout from 3 maps
+place industry_tk_01_52@0,2,0 industry_tk_01_53@1,2,0 industry_tk_01_54@1,1,0 industry_tk_01_55@1,0,0 industry_tk_01_58@0,1,0 industry_tk_01_59@0,0,0
+# [14] industry_tk_01: Stack of three concrete pipes (along x); layout from 2 maps
+place industry_tk_01_48@0,1,0 industry_tk_01_49@1,1,0 industry_tk_01_50@2,1,0 industry_tk_01_51@2,0,0 industry_tk_01_56@0,0,0 industry_tk_01_57@1,0,0
+# [15] industry_tk_01: Single concrete pipe lying along x
+place industry_tk_01_60@0,0,0 industry_tk_01_61@1,0,0 industry_tk_01_62@2,0,0
+# [16] industry_tk_01: Single concrete pipe lying along y
+place industry_tk_01_64@0,2,0 industry_tk_01_65@0,1,0 industry_tk_01_66@0,0,0
+# [17] melos_tiles_overgrown_ruins_gas2go_01: Old Gas2Go sticker "GAS-2-GO", facing S, upper band (88 = plain filler strip, left single)
+place melos_tiles_overgrown_ruins_gas2go_01_89@0,0,0 melos_tiles_overgrown_ruins_gas2go_01_90@1,0,0 melos_tiles_overgrown_ruins_gas2go_01_91@2,0,0 melos_tiles_overgrown_ruins_gas2go_01_92@3,0,0 melos_tiles_overgrown_ruins_gas2go_01_93@4,0,0
+# [18] melos_tiles_overgrown_ruins_gas2go_01: Old Gas2Go sticker "GAS-2-GO", facing E, lower band (117 = plain filler strip, left single)
+place melos_tiles_overgrown_ruins_gas2go_01_112@0,4,0 melos_tiles_overgrown_ruins_gas2go_01_113@0,3,0 melos_tiles_overgrown_ruins_gas2go_01_114@0,2,0 melos_tiles_overgrown_ruins_gas2go_01_115@0,1,0 melos_tiles_overgrown_ruins_gas2go_01_116@0,0,0
+# [19] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 0-3 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_0@0,1,0 melos_tiles_furniture_bedding_overlays_01_1@1,1,0 melos_tiles_furniture_bedding_overlays_01_2@0,0,0 melos_tiles_furniture_bedding_overlays_01_3@1,0,0
+# [20] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 4-7 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_4@0,1,0 melos_tiles_furniture_bedding_overlays_01_5@1,1,0 melos_tiles_furniture_bedding_overlays_01_6@0,0,0 melos_tiles_furniture_bedding_overlays_01_7@1,0,0
+# [21] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 8-11 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_8@0,1,0 melos_tiles_furniture_bedding_overlays_01_9@1,1,0 melos_tiles_furniture_bedding_overlays_01_10@0,0,0 melos_tiles_furniture_bedding_overlays_01_11@1,0,0
+# [22] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 12-15 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_12@0,1,0 melos_tiles_furniture_bedding_overlays_01_13@1,1,0 melos_tiles_furniture_bedding_overlays_01_14@0,0,0 melos_tiles_furniture_bedding_overlays_01_15@1,0,0
+# [23] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 16-19 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_16@0,1,0 melos_tiles_furniture_bedding_overlays_01_17@1,1,0 melos_tiles_furniture_bedding_overlays_01_18@0,0,0 melos_tiles_furniture_bedding_overlays_01_19@1,0,0
+# [24] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 20-23 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_20@0,1,0 melos_tiles_furniture_bedding_overlays_01_21@1,1,0 melos_tiles_furniture_bedding_overlays_01_22@0,0,0 melos_tiles_furniture_bedding_overlays_01_23@1,0,0
+# [25] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 24-27 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_24@0,1,0 melos_tiles_furniture_bedding_overlays_01_25@1,1,0 melos_tiles_furniture_bedding_overlays_01_26@0,0,0 melos_tiles_furniture_bedding_overlays_01_27@1,0,0
+# [26] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 28-31 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_28@0,1,0 melos_tiles_furniture_bedding_overlays_01_29@1,1,0 melos_tiles_furniture_bedding_overlays_01_30@0,0,0 melos_tiles_furniture_bedding_overlays_01_31@1,0,0
+# [27] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 32-35 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_32@0,1,0 melos_tiles_furniture_bedding_overlays_01_33@1,1,0 melos_tiles_furniture_bedding_overlays_01_34@0,0,0 melos_tiles_furniture_bedding_overlays_01_35@1,0,0
+# [28] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 36-39 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_36@0,1,0 melos_tiles_furniture_bedding_overlays_01_37@1,1,0 melos_tiles_furniture_bedding_overlays_01_38@0,0,0 melos_tiles_furniture_bedding_overlays_01_39@1,0,0
+# [29] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 40-43 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_40@0,1,0 melos_tiles_furniture_bedding_overlays_01_41@1,1,0 melos_tiles_furniture_bedding_overlays_01_42@0,0,0 melos_tiles_furniture_bedding_overlays_01_43@1,0,0
+# [30] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 44-47 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_44@0,1,0 melos_tiles_furniture_bedding_overlays_01_45@1,1,0 melos_tiles_furniture_bedding_overlays_01_46@0,0,0 melos_tiles_furniture_bedding_overlays_01_47@1,0,0
+# [31] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 48-51 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_48@0,1,0 melos_tiles_furniture_bedding_overlays_01_49@1,1,0 melos_tiles_furniture_bedding_overlays_01_50@0,0,0 melos_tiles_furniture_bedding_overlays_01_51@1,0,0
+# [32] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 52-55 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_52@0,1,0 melos_tiles_furniture_bedding_overlays_01_53@1,1,0 melos_tiles_furniture_bedding_overlays_01_54@0,0,0 melos_tiles_furniture_bedding_overlays_01_55@1,0,0
+# [33] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 56-59 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_56@0,1,0 melos_tiles_furniture_bedding_overlays_01_57@1,1,0 melos_tiles_furniture_bedding_overlays_01_58@0,0,0 melos_tiles_furniture_bedding_overlays_01_59@1,0,0
+# [34] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 60-63 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_60@0,1,0 melos_tiles_furniture_bedding_overlays_01_61@1,1,0 melos_tiles_furniture_bedding_overlays_01_62@0,0,0 melos_tiles_furniture_bedding_overlays_01_63@1,0,0
+# [35] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 64-67 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_64@0,1,0 melos_tiles_furniture_bedding_overlays_01_65@1,1,0 melos_tiles_furniture_bedding_overlays_01_66@0,0,0 melos_tiles_furniture_bedding_overlays_01_67@1,0,0
+# [36] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 68-71 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_68@0,1,0 melos_tiles_furniture_bedding_overlays_01_69@1,1,0 melos_tiles_furniture_bedding_overlays_01_70@0,0,0 melos_tiles_furniture_bedding_overlays_01_71@1,0,0
+# [37] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 72-75 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_72@0,1,0 melos_tiles_furniture_bedding_overlays_01_73@1,1,0 melos_tiles_furniture_bedding_overlays_01_74@0,0,0 melos_tiles_furniture_bedding_overlays_01_75@1,0,0
+# [38] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 76-79 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_76@0,1,0 melos_tiles_furniture_bedding_overlays_01_77@1,1,0 melos_tiles_furniture_bedding_overlays_01_78@0,0,0 melos_tiles_furniture_bedding_overlays_01_79@1,0,0
+# [39] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 104-107 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_104@0,1,0 melos_tiles_furniture_bedding_overlays_01_105@1,1,0 melos_tiles_furniture_bedding_overlays_01_106@0,0,0 melos_tiles_furniture_bedding_overlays_01_107@1,0,0
+# [40] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 108-111 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_108@0,1,0 melos_tiles_furniture_bedding_overlays_01_109@1,1,0 melos_tiles_furniture_bedding_overlays_01_110@0,0,0 melos_tiles_furniture_bedding_overlays_01_111@1,0,0
+# [41] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 112-115 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_112@0,1,0 melos_tiles_furniture_bedding_overlays_01_113@1,1,0 melos_tiles_furniture_bedding_overlays_01_114@0,0,0 melos_tiles_furniture_bedding_overlays_01_115@1,0,0
+# [42] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 116-119 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_116@0,1,0 melos_tiles_furniture_bedding_overlays_01_117@1,1,0 melos_tiles_furniture_bedding_overlays_01_118@0,0,0 melos_tiles_furniture_bedding_overlays_01_119@1,0,0
+# [43] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 120-123 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_120@0,1,0 melos_tiles_furniture_bedding_overlays_01_121@1,1,0 melos_tiles_furniture_bedding_overlays_01_122@0,0,0 melos_tiles_furniture_bedding_overlays_01_123@1,0,0
+# [44] melos_tiles_furniture_bedding_overlays_01: Double-bed bedding overlay 124-127 (2x2; sits on a bed from another sheet)
+place melos_tiles_furniture_bedding_overlays_01_124@0,1,0 melos_tiles_furniture_bedding_overlays_01_125@1,1,0 melos_tiles_furniture_bedding_overlays_01_126@0,0,0 melos_tiles_furniture_bedding_overlays_01_127@1,0,0
+# [45] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing E, open (tied back)
+place melos_tiles_curtains_01_4@0,1,0 melos_tiles_curtains_01_12@0,0,0
+# [46] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing E, closed
+place melos_tiles_curtains_01_0@0,1,0 melos_tiles_curtains_01_8@0,0,0
+# [47] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing W, open (tied back)
+place melos_tiles_curtains_01_5@0,1,0 melos_tiles_curtains_01_13@0,0,0
+# [48] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing W, closed
+place melos_tiles_curtains_01_1@0,1,0 melos_tiles_curtains_01_9@0,0,0
+# [49] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing S, open (tied back)
+place melos_tiles_curtains_01_6@0,0,0 melos_tiles_curtains_01_14@1,0,0
+# [50] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing S, closed
+place melos_tiles_curtains_01_2@0,0,0 melos_tiles_curtains_01_10@1,0,0
+# [51] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing N, open (tied back)
+place melos_tiles_curtains_01_7@0,0,0 melos_tiles_curtains_01_15@1,0,0
+# [52] melos_tiles_curtains_01: Victorian Green Double curtain, 2-tile window, facing N, closed
+place melos_tiles_curtains_01_3@0,0,0 melos_tiles_curtains_01_11@1,0,0
+# [53] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing E, open (tied back)
+place melos_tiles_curtains_01_36@0,1,0 melos_tiles_curtains_01_44@0,0,0
+# [54] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing E, closed
+place melos_tiles_curtains_01_32@0,1,0 melos_tiles_curtains_01_40@0,0,0
+# [55] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing W, open (tied back)
+place melos_tiles_curtains_01_37@0,1,0 melos_tiles_curtains_01_45@0,0,0
+# [56] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing W, closed
+place melos_tiles_curtains_01_33@0,1,0 melos_tiles_curtains_01_41@0,0,0
+# [57] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing S, open (tied back)
+place melos_tiles_curtains_01_38@0,0,0 melos_tiles_curtains_01_46@1,0,0
+# [58] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing S, closed
+place melos_tiles_curtains_01_34@0,0,0 melos_tiles_curtains_01_42@1,0,0
+# [59] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing N, open (tied back)
+place melos_tiles_curtains_01_39@0,0,0 melos_tiles_curtains_01_47@1,0,0
+# [60] melos_tiles_curtains_01: Victorian Smaragd Double curtain, 2-tile window, facing N, closed
+place melos_tiles_curtains_01_35@0,0,0 melos_tiles_curtains_01_43@1,0,0
+# [61] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing E, open (tied back)
+place melos_tiles_curtains_01_68@0,1,0 melos_tiles_curtains_01_76@0,0,0
+# [62] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing E, closed
+place melos_tiles_curtains_01_64@0,1,0 melos_tiles_curtains_01_72@0,0,0
+# [63] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing W, open (tied back)
+place melos_tiles_curtains_01_69@0,1,0 melos_tiles_curtains_01_77@0,0,0
+# [64] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing W, closed
+place melos_tiles_curtains_01_65@0,1,0 melos_tiles_curtains_01_73@0,0,0
+# [65] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing S, open (tied back)
+place melos_tiles_curtains_01_70@0,0,0 melos_tiles_curtains_01_78@1,0,0
+# [66] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing S, closed
+place melos_tiles_curtains_01_66@0,0,0 melos_tiles_curtains_01_74@1,0,0
+# [67] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing N, open (tied back)
+place melos_tiles_curtains_01_71@0,0,0 melos_tiles_curtains_01_79@1,0,0
+# [68] melos_tiles_curtains_01: Victorian Rubin Double curtain, 2-tile window, facing N, closed
+place melos_tiles_curtains_01_67@0,0,0 melos_tiles_curtains_01_75@1,0,0
+# [69] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing E, open (tied back)
+place melos_tiles_curtains_01_100@0,1,0 melos_tiles_curtains_01_108@0,0,0
+# [70] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing E, closed
+place melos_tiles_curtains_01_96@0,1,0 melos_tiles_curtains_01_104@0,0,0
+# [71] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing W, open (tied back)
+place melos_tiles_curtains_01_101@0,1,0 melos_tiles_curtains_01_109@0,0,0
+# [72] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing W, closed
+place melos_tiles_curtains_01_97@0,1,0 melos_tiles_curtains_01_105@0,0,0
+# [73] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing S, open (tied back)
+place melos_tiles_curtains_01_102@0,0,0 melos_tiles_curtains_01_110@1,0,0
+# [74] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing S, closed
+place melos_tiles_curtains_01_98@0,0,0 melos_tiles_curtains_01_106@1,0,0
+# [75] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing N, open (tied back)
+place melos_tiles_curtains_01_103@0,0,0 melos_tiles_curtains_01_111@1,0,0
+# [76] melos_tiles_curtains_01: Victorian Bernstein Double curtain, 2-tile window, facing N, closed
+place melos_tiles_curtains_01_99@0,0,0 melos_tiles_curtains_01_107@1,0,0
+# [1] LS_Misc_2: Bathtub with shower (clean), 2 tiles along x (sure)
+place LS_Misc_2_0@0,0,0 LS_Misc_2_1@1,0,0
+# [2] LS_Misc_2: Bathtub with shower (dirty), 2 tiles along x (sure)
+place LS_Misc_2_8@0,0,0 LS_Misc_2_9@1,0,0
+# [3] LS_Misc_2: Bathtub with shower (filthy), 2 tiles along x (sure)
+place LS_Misc_2_16@0,0,0 LS_Misc_2_17@1,0,0
+# [4] LS_Misc_2: Bathtub with shower (clean), 2 tiles along y (sure)
+place LS_Misc_2_2@0,0,0 LS_Misc_2_3@0,1,0
+# [5] LS_Misc_2: Bathtub with shower (dirty), 2 tiles along y (sure)
+place LS_Misc_2_10@0,0,0 LS_Misc_2_11@0,1,0
+# [6] LS_Misc_2: Bathtub with shower (filthy), 2 tiles along y (sure)
+place LS_Misc_2_18@0,0,0 LS_Misc_2_19@0,1,0
+# [7] LS_Misc_2: Bathtub with shower (clean), 2 tiles along x (sure)
+place LS_Misc_2_4@1,0,0 LS_Misc_2_5@0,0,0
+# [8] LS_Misc_2: Bathtub with shower (dirty), 2 tiles along x (sure)
+place LS_Misc_2_12@1,0,0 LS_Misc_2_13@0,0,0
+# [9] LS_Misc_2: Bathtub with shower (filthy), 2 tiles along x (sure)
+place LS_Misc_2_20@1,0,0 LS_Misc_2_21@0,0,0
+# [10] LS_Misc_2: Bathtub with shower (clean), 2 tiles along y (sure)
+place LS_Misc_2_6@0,1,0 LS_Misc_2_7@0,0,0
+# [11] LS_Misc_2: Bathtub with shower (dirty), 2 tiles along y (sure)
+place LS_Misc_2_14@0,1,0 LS_Misc_2_15@0,0,0
+# [12] LS_Misc_2: Bathtub with shower (filthy), 2 tiles along y (sure)
+place LS_Misc_2_22@0,1,0 LS_Misc_2_23@0,0,0
+# [13] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_0@0,1,0 LS_Painting_Frames_Large_1@0,0,0
+# [14] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_2@0,1,0 LS_Painting_Frames_Large_3@0,0,0
+# [15] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_4@0,1,0 LS_Painting_Frames_Large_5@0,0,0
+# [16] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_6@0,1,0 LS_Painting_Frames_Large_7@0,0,0
+# [17] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_8@0,1,0 LS_Painting_Frames_Large_9@0,0,0
+# [18] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_10@0,1,0 LS_Painting_Frames_Large_11@0,0,0
+# [19] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_12@0,1,0 LS_Painting_Frames_Large_13@0,0,0
+# [20] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_14@0,1,0 LS_Painting_Frames_Large_15@0,0,0
+# [21] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_16@0,1,0 LS_Painting_Frames_Large_17@0,0,0
+# [22] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_18@0,1,0 LS_Painting_Frames_Large_19@0,0,0
+# [23] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_20@0,1,0 LS_Painting_Frames_Large_21@0,0,0
+# [24] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_22@0,1,0 LS_Painting_Frames_Large_23@0,0,0
+# [25] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_24@0,1,0 LS_Painting_Frames_Large_25@0,0,0
+# [26] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_26@0,1,0 LS_Painting_Frames_Large_27@0,0,0
+# [27] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_28@0,1,0 LS_Painting_Frames_Large_29@0,0,0
+# [28] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_30@0,1,0 LS_Painting_Frames_Large_31@0,0,0
+# [29] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_32@0,1,0 LS_Painting_Frames_Large_33@0,0,0
+# [30] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_34@0,1,0 LS_Painting_Frames_Large_35@0,0,0
+# [31] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_36@0,1,0 LS_Painting_Frames_Large_37@0,0,0
+# [32] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_38@0,1,0 LS_Painting_Frames_Large_39@0,0,0
+# [33] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_40@0,1,0 LS_Painting_Frames_Large_41@0,0,0
+# [34] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_42@0,1,0 LS_Painting_Frames_Large_43@0,0,0
+# [35] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_44@0,1,0 LS_Painting_Frames_Large_45@0,0,0
+# [36] LS_Painting_Frames_Large: Large painting frame, two wall cells (W wall) (sure)
+place LS_Painting_Frames_Large_46@0,1,0 LS_Painting_Frames_Large_47@0,0,0
+# [37] location_community_museum_06_Gabester: Knox County History Museum sign facing S, SpriteGridPos 0..2 (replaces auto pair 77+78; 79 was stuck on the Halloween sign) (sure)
+place location_community_museum_06_Gabester_77@0,0,0 location_community_museum_06_Gabester_78@1,0,0 location_community_museum_06_Gabester_79@2,0,0
+# [38] location_community_museum_06_Gabester: Knox County History Museum sign facing N, SpriteGridPos (sure)
+place location_community_museum_06_Gabester_74@0,2,0 location_community_museum_06_Gabester_75@0,1,0 location_community_museum_06_Gabester_76@0,0,0
+# [39] location_community_museum_06_Gabester: Knox County History Museum sign facing E, two posts (sure)
+place location_community_museum_06_Gabester_68@0,1,0 location_community_museum_06_Gabester_69@0,0,0
+# [40] location_community_museum_06_Gabester: Knox County History Museum sign, unnamed 4th variant without posts; art spans two cells so 71 sits two steps from 70 (likely)
+place location_community_museum_06_Gabester_70@0,0,0 location_community_museum_06_Gabester_71@2,0,0
+# [41] location_community_museum_06_Gabester: Halloween Exhibition sign E, lower copy (sure)
+place location_community_museum_06_Gabester_90@0,4,0 location_community_museum_06_Gabester_91@0,3,0 location_community_museum_06_Gabester_92@0,2,0 location_community_museum_06_Gabester_93@0,1,0 location_community_museum_06_Gabester_94@0,0,0
+# [42] location_community_museum_06_Gabester: Halloween Exhibition sign E, raised copy (sure)
+place location_community_museum_06_Gabester_82@0,4,0 location_community_museum_06_Gabester_83@0,3,0 location_community_museum_06_Gabester_84@0,2,0 location_community_museum_06_Gabester_85@0,1,0 location_community_museum_06_Gabester_86@0,0,0
+# [43] location_community_museum_06_Gabester: Painting cut across two N-wall cells (same picture as 101) (likely)
+place location_community_museum_06_Gabester_97@0,0,0 location_community_museum_06_Gabester_98@1,0,0
+# [44] location_community_museum_06_Gabester: Zebra Exhibit S, SpriteGridPos (sure)
+place location_community_museum_06_Gabester_25@0,1,0 location_community_museum_06_Gabester_26@0,0,0
+# [45] location_community_museum_06_Gabester: Tiger Exhibit E, SpriteGridPos (sure)
+place location_community_museum_06_Gabester_29@0,0,0 location_community_museum_06_Gabester_30@1,0,0
+# [46] location_community_museum_06_Gabester: Bison Exhibit S, SpriteGridPos (sure)
+place location_community_museum_06_Gabester_33@0,1,0 location_community_museum_06_Gabester_34@0,0,0
+# [47] location_community_museum_06_Gabester: Lion Taxidermy E, SpriteGridPos (sure)
+place location_community_museum_06_Gabester_41@0,0,0 location_community_museum_06_Gabester_42@1,0,0
+# [48] location_community_museum_06_Gabester: Gong Exhibit E incl. its foot 31 (SpriteGridPos 0,0); replaces line 2893 (sure)
+place location_community_museum_06_Gabester_31@0,0,0 location_community_museum_06_Gabester_51@0,1,0 location_community_museum_06_Gabester_52@1,1,0 location_community_museum_06_Gabester_53@1,0,0
+# [49] location_community_museum_06_Gabester: Museum Model S, full 3x3 incl. hidden back cells 114,115,122,123 (SpriteGridPos); replaces line 2897 (sure)
+place location_community_museum_06_Gabester_105@0,2,0 location_community_museum_06_Gabester_106@1,2,0 location_community_museum_06_Gabester_107@2,2,0 location_community_museum_06_Gabester_108@2,1,0 location_community_museum_06_Gabester_109@2,0,0 location_community_museum_06_Gabester_114@0,1,0 location_community_museum_06_Gabester_115@0,0,0 location_community_museum_06_Gabester_122@1,1,0 location_community_museum_06_Gabester_123@1,0,0
+# [50] melos_tiles_random_props_playground_01: Red & Blue swingset A-frame end (bar along x); bars/swings stay modular singles (sure)
+place melos_tiles_random_props_playground_01_32@0,1,0 melos_tiles_random_props_playground_01_33@0,0,0
+# [51] melos_tiles_random_props_playground_01: Red & Blue swingset A-frame end (bar along y) (sure)
+place melos_tiles_random_props_playground_01_40@0,0,0 melos_tiles_random_props_playground_01_41@1,0,0
+# [52] melos_tiles_random_props_playground_01: Grey & Brown swingset A-frame end (bar along x); bars/swings stay modular singles (sure)
+place melos_tiles_random_props_playground_01_48@0,1,0 melos_tiles_random_props_playground_01_49@0,0,0
+# [53] melos_tiles_random_props_playground_01: Grey & Brown swingset A-frame end (bar along y) (sure)
+place melos_tiles_random_props_playground_01_56@0,0,0 melos_tiles_random_props_playground_01_57@1,0,0
+# [54] melos_tiles_random_props_playground_01: Yellow & Grey swingset A-frame end (bar along x); bars/swings stay modular singles (sure)
+place melos_tiles_random_props_playground_01_64@0,1,0 melos_tiles_random_props_playground_01_65@0,0,0
+# [55] melos_tiles_random_props_playground_01: Yellow & Grey swingset A-frame end (bar along y) (sure)
+place melos_tiles_random_props_playground_01_72@0,0,0 melos_tiles_random_props_playground_01_73@1,0,0
+# [56] melos_tiles_random_props_playground_01: Large Colorful Bouncy Castle, whole: auto group plus back-right wall tops 91,92 and right corner tower 93,94 (likely)
+place melos_tiles_random_props_playground_01_88@3,3,1 melos_tiles_random_props_playground_01_89@4,3,1 melos_tiles_random_props_playground_01_90@5,3,1 melos_tiles_random_props_playground_01_91@6,3,1 melos_tiles_random_props_playground_01_92@7,3,1 melos_tiles_random_props_playground_01_93@5,0,0 melos_tiles_random_props_playground_01_94@8,3,1 melos_tiles_random_props_playground_01_97@4,4,1 melos_tiles_random_props_playground_01_98@5,4,1 melos_tiles_random_props_playground_01_99@3,1,0 melos_tiles_random_props_playground_01_100@4,1,0 melos_tiles_random_props_playground_01_101@5,1,0 melos_tiles_random_props_playground_01_105@4,5,1 melos_tiles_random_props_playground_01_106@2,2,0 melos_tiles_random_props_playground_01_107@3,2,0 melos_tiles_random_props_playground_01_108@4,2,0 melos_tiles_random_props_playground_01_109@5,2,0 melos_tiles_random_props_playground_01_113@1,3,0 melos_tiles_random_props_playground_01_114@2,3,0 melos_tiles_random_props_playground_01_115@3,3,0 melos_tiles_random_props_playground_01_116@4,3,0 melos_tiles_random_props_playground_01_117@5,3,0 melos_tiles_random_props_playground_01_120@0,4,0 melos_tiles_random_props_playground_01_121@1,4,0 melos_tiles_random_props_playground_01_122@2,4,0 melos_tiles_random_props_playground_01_123@3,4,0 melos_tiles_random_props_playground_01_124@4,4,0 melos_tiles_random_props_playground_01_125@5,4,0
+# [57] melos_tiles_fencing_04: Large Wood Brown Fence double gate, closed W (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_8@0,1,0 melos_tiles_fencing_04_9@0,0,0 melos_tiles_fencing_04_16@0,3,0 melos_tiles_fencing_04_17@0,2,0
+# [58] melos_tiles_fencing_04: Large Wood Brown Fence double gate, closed N (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_10@0,0,0 melos_tiles_fencing_04_11@1,0,0 melos_tiles_fencing_04_18@2,0,0 melos_tiles_fencing_04_19@3,0,0
+# [59] melos_tiles_fencing_04: Large Wood Brown Fence double gate, open W (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_12@0,0,0 melos_tiles_fencing_04_13@1,0,0 melos_tiles_fencing_04_20@0,3,0 melos_tiles_fencing_04_21@1,3,0
+# [60] melos_tiles_fencing_04: Large Wood Brown Fence double gate, open N (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_14@0,1,0 melos_tiles_fencing_04_15@0,0,0 melos_tiles_fencing_04_22@3,1,0 melos_tiles_fencing_04_23@3,0,0
+# [61] melos_tiles_fencing_04: Large Wood Eggshell Fence double gate, closed W (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_40@0,1,0 melos_tiles_fencing_04_41@0,0,0 melos_tiles_fencing_04_48@0,3,0 melos_tiles_fencing_04_49@0,2,0
+# [62] melos_tiles_fencing_04: Large Wood Eggshell Fence double gate, closed N (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_42@0,0,0 melos_tiles_fencing_04_43@1,0,0 melos_tiles_fencing_04_50@2,0,0 melos_tiles_fencing_04_51@3,0,0
+# [63] melos_tiles_fencing_04: Large Wood Eggshell Fence double gate, open W (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_44@0,0,0 melos_tiles_fencing_04_45@1,0,0 melos_tiles_fencing_04_52@0,3,0 melos_tiles_fencing_04_53@1,3,0
+# [64] melos_tiles_fencing_04: Large Wood Eggshell Fence double gate, open N (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_46@0,1,0 melos_tiles_fencing_04_47@0,0,0 melos_tiles_fencing_04_54@3,1,0 melos_tiles_fencing_04_55@3,0,0
+# [65] melos_tiles_fencing_04: Large Wood Blue Fence double gate, closed W (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_72@0,1,0 melos_tiles_fencing_04_73@0,0,0 melos_tiles_fencing_04_80@0,3,0 melos_tiles_fencing_04_81@0,2,0
+# [66] melos_tiles_fencing_04: Large Wood Blue Fence double gate, closed N (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_74@0,0,0 melos_tiles_fencing_04_75@1,0,0 melos_tiles_fencing_04_82@2,0,0 melos_tiles_fencing_04_83@3,0,0
+# [67] melos_tiles_fencing_04: Large Wood Blue Fence double gate, open W (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_76@0,0,0 melos_tiles_fencing_04_77@1,0,0 melos_tiles_fencing_04_84@0,3,0 melos_tiles_fencing_04_85@1,3,0
+# [68] melos_tiles_fencing_04: Large Wood Blue Fence double gate, open N (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_78@0,1,0 melos_tiles_fencing_04_79@0,0,0 melos_tiles_fencing_04_86@3,1,0 melos_tiles_fencing_04_87@3,0,0
+# [69] melos_tiles_fencing_04: Large Wood Green Fence double gate, closed W (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_104@0,1,0 melos_tiles_fencing_04_105@0,0,0 melos_tiles_fencing_04_112@0,3,0 melos_tiles_fencing_04_113@0,2,0
+# [70] melos_tiles_fencing_04: Large Wood Green Fence double gate, closed N (open leaves swing out from their hinges) (sure)
+place melos_tiles_fencing_04_106@0,0,0 melos_tiles_fencing_04_107@1,0,0 melos_tiles_fencing_04_114@2,0,0 melos_tiles_fencing_04_115@3,0,0
+# [71] melos_tiles_fencing_04: Large Wood Green Fence double gate, open W (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_108@0,0,0 melos_tiles_fencing_04_109@1,0,0 melos_tiles_fencing_04_116@0,3,0 melos_tiles_fencing_04_117@1,3,0
+# [72] melos_tiles_fencing_04: Large Wood Green Fence double gate, open N (open leaves swing out from their hinges) (likely)
+place melos_tiles_fencing_04_110@0,1,0 melos_tiles_fencing_04_111@0,0,0 melos_tiles_fencing_04_118@3,1,0 melos_tiles_fencing_04_119@3,0,0
+# [73] fixtures_doors_fences_01: Vanilla wrought iron double gate, closed W (sure)
+place fixtures_doors_fences_01_32@0,1,0 fixtures_doors_fences_01_33@0,0,0 fixtures_doors_fences_01_40@0,3,0 fixtures_doors_fences_01_41@0,2,0
+# [74] fixtures_doors_fences_01: Vanilla wrought iron double gate, closed N (sure)
+place fixtures_doors_fences_01_34@0,0,0 fixtures_doors_fences_01_35@1,0,0 fixtures_doors_fences_01_42@2,0,0 fixtures_doors_fences_01_43@3,0,0
+# [75] fixtures_doors_fences_01: Vanilla wrought iron double gate, open W (likely)
+place fixtures_doors_fences_01_36@0,0,0 fixtures_doors_fences_01_37@1,0,0 fixtures_doors_fences_01_44@0,3,0 fixtures_doors_fences_01_45@1,3,0
+# [76] fixtures_doors_fences_01: Vanilla wrought iron double gate, open N (likely)
+place fixtures_doors_fences_01_38@0,1,0 fixtures_doors_fences_01_39@0,0,0 fixtures_doors_fences_01_46@3,1,0 fixtures_doors_fences_01_47@3,0,0
+# [77] fixtures_doors_fences_01: Vanilla wood double gate, closed W (sure)
+place fixtures_doors_fences_01_48@0,1,0 fixtures_doors_fences_01_49@0,0,0 fixtures_doors_fences_01_56@0,3,0 fixtures_doors_fences_01_57@0,2,0
+# [78] fixtures_doors_fences_01: Vanilla wood double gate, closed N (sure)
+place fixtures_doors_fences_01_50@0,0,0 fixtures_doors_fences_01_51@1,0,0 fixtures_doors_fences_01_58@2,0,0 fixtures_doors_fences_01_59@3,0,0
+# [79] fixtures_doors_fences_01: Vanilla wood double gate, open W (likely)
+place fixtures_doors_fences_01_52@0,0,0 fixtures_doors_fences_01_53@1,0,0 fixtures_doors_fences_01_60@0,3,0 fixtures_doors_fences_01_61@1,3,0
+# [80] fixtures_doors_fences_01: Vanilla wood double gate, open N (likely)
+place fixtures_doors_fences_01_54@0,1,0 fixtures_doors_fences_01_55@0,0,0 fixtures_doors_fences_01_62@3,1,0 fixtures_doors_fences_01_63@3,0,0
+# [81] fixtures_doors_fences_01: Vanilla chain-link double gate, closed W (sure)
+place fixtures_doors_fences_01_64@0,1,0 fixtures_doors_fences_01_65@0,0,0 fixtures_doors_fences_01_72@0,3,0 fixtures_doors_fences_01_73@0,2,0
+# [82] fixtures_doors_fences_01: Vanilla chain-link double gate, closed N (sure)
+place fixtures_doors_fences_01_66@0,0,0 fixtures_doors_fences_01_67@1,0,0 fixtures_doors_fences_01_74@2,0,0 fixtures_doors_fences_01_75@3,0,0
+# [83] fixtures_doors_fences_01: Vanilla chain-link double gate, open W (likely)
+place fixtures_doors_fences_01_68@0,0,0 fixtures_doors_fences_01_69@1,0,0 fixtures_doors_fences_01_76@0,3,0 fixtures_doors_fences_01_77@1,3,0
+# [84] fixtures_doors_fences_01: Vanilla chain-link double gate, open N (likely)
+place fixtures_doors_fences_01_70@0,1,0 fixtures_doors_fences_01_71@0,0,0 fixtures_doors_fences_01_78@3,1,0 fixtures_doors_fences_01_79@3,0,0
+# [85] fixtures_doors_fences_01: Vanilla stick double gate, closed W (sure)
+place fixtures_doors_fences_01_80@0,1,0 fixtures_doors_fences_01_81@0,0,0 fixtures_doors_fences_01_88@0,3,0 fixtures_doors_fences_01_89@0,2,0
+# [86] fixtures_doors_fences_01: Vanilla stick double gate, closed N (sure)
+place fixtures_doors_fences_01_82@0,0,0 fixtures_doors_fences_01_83@1,0,0 fixtures_doors_fences_01_90@2,0,0 fixtures_doors_fences_01_91@3,0,0
+# [87] fixtures_doors_fences_01: Vanilla stick double gate, open W (likely)
+place fixtures_doors_fences_01_84@0,0,0 fixtures_doors_fences_01_85@1,0,0 fixtures_doors_fences_01_92@0,3,0 fixtures_doors_fences_01_93@1,3,0
+# [88] fixtures_doors_fences_01: Vanilla stick double gate, open N (likely)
+place fixtures_doors_fences_01_86@0,1,0 fixtures_doors_fences_01_87@0,0,0 fixtures_doors_fences_01_94@3,1,0 fixtures_doors_fences_01_95@3,0,0
+# [89] fixtures_doors_fences_01: Vanilla plank double gate, closed W (sure)
+place fixtures_doors_fences_01_96@0,1,0 fixtures_doors_fences_01_97@0,0,0 fixtures_doors_fences_01_104@0,3,0 fixtures_doors_fences_01_105@0,2,0
+# [90] fixtures_doors_fences_01: Vanilla plank double gate, closed N (sure)
+place fixtures_doors_fences_01_98@0,0,0 fixtures_doors_fences_01_99@1,0,0 fixtures_doors_fences_01_106@2,0,0 fixtures_doors_fences_01_107@3,0,0
+# [91] fixtures_doors_fences_01: Vanilla plank double gate, open W (likely)
+place fixtures_doors_fences_01_100@0,0,0 fixtures_doors_fences_01_101@1,0,0 fixtures_doors_fences_01_108@0,3,0 fixtures_doors_fences_01_109@1,3,0
+# [92] fixtures_doors_fences_01: Vanilla plank double gate, open N (likely)
+place fixtures_doors_fences_01_102@0,1,0 fixtures_doors_fences_01_103@0,0,0 fixtures_doors_fences_01_110@3,1,0 fixtures_doors_fences_01_111@3,0,0
+# [93] fixtures_doors_fences_01: Vanilla metal farm double gate, closed W (sure)
+place fixtures_doors_fences_01_112@0,1,0 fixtures_doors_fences_01_113@0,0,0 fixtures_doors_fences_01_120@0,3,0 fixtures_doors_fences_01_121@0,2,0
+# [94] fixtures_doors_fences_01: Vanilla metal farm double gate, closed N (sure)
+place fixtures_doors_fences_01_114@0,0,0 fixtures_doors_fences_01_115@1,0,0 fixtures_doors_fences_01_122@2,0,0 fixtures_doors_fences_01_123@3,0,0
+# [95] fixtures_doors_fences_01: Vanilla metal farm double gate, open W (likely)
+place fixtures_doors_fences_01_116@0,0,0 fixtures_doors_fences_01_117@1,0,0 fixtures_doors_fences_01_124@0,3,0 fixtures_doors_fences_01_125@1,3,0
+# [96] fixtures_doors_fences_01: Vanilla metal farm double gate, open N (likely)
+place fixtures_doors_fences_01_118@0,1,0 fixtures_doors_fences_01_119@0,0,0 fixtures_doors_fences_01_126@3,1,0 fixtures_doors_fences_01_127@3,0,0
+# [97] decoration_Simon_MD: Alienation Birth: torso 22 + legs 23 (likely)
+place decoration_Simon_MD_22@0,0,0 decoration_Simon_MD_23@1,0,0
+# [98] decoration_Simon_MD: Sword and Shield 2 Tiles, E (sure)
+place decoration_Simon_MD_50@0,1,0 decoration_Simon_MD_51@0,0,0
+# [99] decoration_Simon_MD: Gundisplay Wall E (SpriteGridPos, axes as drawn) (sure)
+place decoration_Simon_MD_60@0,1,0 decoration_Simon_MD_61@0,0,0
+# [100] decoration_Simon_MD: Gundisplay Wall S (sure)
+place decoration_Simon_MD_62@0,0,0 decoration_Simon_MD_63@1,0,0
+# [101] decoration_Simon_MD: Eagle Statue E: body 84 + far wing 85 (sure)
+place decoration_Simon_MD_84@0,1,0 decoration_Simon_MD_85@0,0,0
+# [102] decoration_Simon_MD: Eagle Statue S: body 87 + far wing 86 (sure)
+place decoration_Simon_MD_86@1,0,0 decoration_Simon_MD_87@0,0,0
+# [103] decoration_Simon_MD: Spencer Mansion Sign E (sure)
+place decoration_Simon_MD_114@0,1,0 decoration_Simon_MD_115@0,0,0
+# [104] decoration_Simon_MD: Neon Light Wall E (SpriteGridPos) (sure)
+place decoration_Simon_MD_138@0,2,0 decoration_Simon_MD_139@0,1,0 decoration_Simon_MD_140@0,0,0
+# [105] decoration_Simon_MD: Neon Light Wall S (sure)
+place decoration_Simon_MD_141@0,0,0 decoration_Simon_MD_142@1,0,0 decoration_Simon_MD_143@2,0,0
+# [106] signs_one-off_09: "THE PLAGUE" theatre marquee: end face, corner, long face, far end with back panel (likely)
+place signs_one-off_09_0@0,4,0 signs_one-off_09_1@1,4,0 signs_one-off_09_2@1,3,0 signs_one-off_09_3@1,2,0 signs_one-off_09_4@1,1,0 signs_one-off_09_5@1,0,0 signs_one-off_09_6@0,0,0
+# [107] signs_one-off_09: BOUQUETS BY TINKA hanging sign with bracket (sure)
+place signs_one-off_09_122@0,0,0 signs_one-off_09_123@1,0,0 signs_one-off_09_124@2,0,0 signs_one-off_09_125@3,0,0 signs_one-off_09_126@4,0,0 signs_one-off_09_127@5,0,0
+# [108] signs_one-off_09: Lily beauty spa oval hanging sign with bracket (sure)
+place signs_one-off_09_194@0,0,0 signs_one-off_09_195@1,0,0
+# [109] signs_one-off_09: RAILWAY STREET WELDING FACTORY sign (sure)
+place signs_one-off_09_196@0,3,0 signs_one-off_09_197@0,2,0 signs_one-off_09_198@0,1,0 signs_one-off_09_199@0,0,0
+# [110] signs_one-off_09: MULDRAUGH FURNITURE STORE sign (sure)
+place signs_one-off_09_200@0,7,0 signs_one-off_09_201@0,6,0 signs_one-off_09_202@0,5,0 signs_one-off_09_203@0,4,0 signs_one-off_09_204@0,3,0 signs_one-off_09_205@0,2,0 signs_one-off_09_206@0,1,0 signs_one-off_09_207@0,0,0
+# [111] signs_one-off_09: BIG AL'S GENERAL STORE sign with bracket (sure)
+place signs_one-off_09_208@0,4,0 signs_one-off_09_209@0,3,0 signs_one-off_09_210@0,2,0 signs_one-off_09_211@0,1,0 signs_one-off_09_212@0,0,0
+# [1] Sheet 01: ground-level smooth 90-degree corner (back corner, apex away from viewer). Left half 51-57 + mirrored right half 115-121; 56/120 and 57/121 share the apex cells. REPLACES the separate lines for 51-57 and 115-121. (likely)
+place theme_park_rollercoaster_01_Simon_MD_51@0,5,0 theme_park_rollercoaster_01_Simon_MD_52@0,4,0 theme_park_rollercoaster_01_Simon_MD_53@0,3,0 theme_park_rollercoaster_01_Simon_MD_54@0,2,0 theme_park_rollercoaster_01_Simon_MD_55@0,1,0 theme_park_rollercoaster_01_Simon_MD_56@0,0,0 theme_park_rollercoaster_01_Simon_MD_57@1,1,0 theme_park_rollercoaster_01_Simon_MD_115@5,0,0 theme_park_rollercoaster_01_Simon_MD_116@4,0,0 theme_park_rollercoaster_01_Simon_MD_117@3,0,0 theme_park_rollercoaster_01_Simon_MD_118@2,0,0 theme_park_rollercoaster_01_Simon_MD_119@1,0,0 theme_park_rollercoaster_01_Simon_MD_120@0,0,0 theme_park_rollercoaster_01_Simon_MD_121@1,1,0
+# [2] Sheet 01: elevated sharp 90-degree corner (front corner, vertex toward viewer) on a concrete pillar. Left leg 63-72 + mirrored right leg 127-136, axis through the pillar cell (72 and 136 share it). REPLACES the separate lines for 63-72 and 127-136. (likely)
+place theme_park_rollercoaster_01_Simon_MD_63@1,4,0 theme_park_rollercoaster_01_Simon_MD_64@4,6,1 theme_park_rollercoaster_01_Simon_MD_65@4,6,0 theme_park_rollercoaster_01_Simon_MD_67@0,5,0 theme_park_rollercoaster_01_Simon_MD_68@0,4,0 theme_park_rollercoaster_01_Simon_MD_69@5,6,0 theme_park_rollercoaster_01_Simon_MD_70@5,6,1 theme_park_rollercoaster_01_Simon_MD_71@5,5,1 theme_park_rollercoaster_01_Simon_MD_72@5,5,0 theme_park_rollercoaster_01_Simon_MD_127@4,1,0 theme_park_rollercoaster_01_Simon_MD_128@6,4,1 theme_park_rollercoaster_01_Simon_MD_129@6,4,0 theme_park_rollercoaster_01_Simon_MD_131@5,0,0 theme_park_rollercoaster_01_Simon_MD_132@4,0,0 theme_park_rollercoaster_01_Simon_MD_133@6,5,0 theme_park_rollercoaster_01_Simon_MD_134@6,5,1 theme_park_rollercoaster_01_Simon_MD_135@5,5,1 theme_park_rollercoaster_01_Simon_MD_136@5,5,0
+# [3] Sheet 01: elevated rounded 90-degree corner (back corner, arch) on red posts. Half 58-62,66,78,79 + mirror 122-126,130,142,143, joined at the left edge of 58 (tall posts 78/142 at the outer ends). REPLACES the separate lines for 58..79 and 122..143. (likely)
+place theme_park_rollercoaster_01_Simon_MD_58@1,0,0 theme_park_rollercoaster_01_Simon_MD_59@4,2,1 theme_park_rollercoaster_01_Simon_MD_60@4,2,0 theme_park_rollercoaster_01_Simon_MD_61@4,1,0 theme_park_rollercoaster_01_Simon_MD_62@4,1,1 theme_park_rollercoaster_01_Simon_MD_66@5,1,1 theme_park_rollercoaster_01_Simon_MD_78@7,2,0 theme_park_rollercoaster_01_Simon_MD_79@5,1,0 theme_park_rollercoaster_01_Simon_MD_122@0,1,0 theme_park_rollercoaster_01_Simon_MD_123@2,4,1 theme_park_rollercoaster_01_Simon_MD_124@2,4,0 theme_park_rollercoaster_01_Simon_MD_125@1,4,0 theme_park_rollercoaster_01_Simon_MD_126@1,4,1 theme_park_rollercoaster_01_Simon_MD_130@1,5,1 theme_park_rollercoaster_01_Simon_MD_142@2,7,0 theme_park_rollercoaster_01_Simon_MD_143@1,5,0
+# [4] Sheet 01: smooth 90-degree corner (front corner, U shape) with a red post stub at the centre. Half 73-77 + mirror 137-141, joined at the left edge of 73. REPLACES the separate lines for 73-77 and 137-141. (likely)
+place theme_park_rollercoaster_01_Simon_MD_73@5,4,0 theme_park_rollercoaster_01_Simon_MD_74@5,3,0 theme_park_rollercoaster_01_Simon_MD_75@5,2,0 theme_park_rollercoaster_01_Simon_MD_76@5,1,0 theme_park_rollercoaster_01_Simon_MD_77@5,0,0 theme_park_rollercoaster_01_Simon_MD_137@4,5,0 theme_park_rollercoaster_01_Simon_MD_138@3,5,0 theme_park_rollercoaster_01_Simon_MD_139@2,5,0 theme_park_rollercoaster_01_Simon_MD_140@1,5,0 theme_park_rollercoaster_01_Simon_MD_141@0,5,0
+# geo 0: fencing_01
+place fencing_01_112@0,1,0 fencing_01_113@0,0,0
+# geo 1: fencing_01
+place fencing_01_114@0,0,0 fencing_01_115@1,0,0
+# geo 2: location_business_office_generic_01
+place location_business_office_generic_01_19@1,0,0 location_business_office_generic_01_20@0,0,0 location_business_office_generic_01_21@0,1,0
+# geo 3: fixtures_fireplaces_01
+place fixtures_fireplaces_01_19@0,0,0 fixtures_fireplaces_01_20@1,0,0 fixtures_fireplaces_01_21@2,0,0
+# geo 4: fixtures_fireplaces_01
+place fixtures_fireplaces_01_32@0,2,0 fixtures_fireplaces_01_33@0,1,0 fixtures_fireplaces_01_34@0,0,0
+# geo 5: fixtures_fireplaces_01
+place fixtures_fireplaces_01_48@0,2,0 fixtures_fireplaces_01_49@0,1,0 fixtures_fireplaces_01_50@0,0,0
+# geo 15: location_shop_fossoil_01
+place location_shop_fossoil_01_50@0,2,0 location_shop_fossoil_01_51@0,1,0 location_shop_fossoil_01_52@0,0,0
+# geo 16: recreational_sports_01
+place recreational_sports_01_61@0,1,0 recreational_sports_01_62@0,0,0
+# geo 17: signs_one-off_02
+place signs_one-off_02_0@0,0,0 signs_one-off_02_1@1,0,0 signs_one-off_02_2@2,0,0 signs_one-off_02_3@3,0,0 signs_one-off_02_4@4,0,0
+# geo 19: damaged_objects_01
+place damaged_objects_01_56@0,3,0 damaged_objects_01_57@0,2,0 damaged_objects_01_58@0,1,0 damaged_objects_01_59@0,0,0
+# geo 20: damaged_objects_01
+place damaged_objects_01_61@0,0,0 damaged_objects_01_62@1,0,0 damaged_objects_01_63@2,0,0
+# geo 21: damaged_objects_01
+place damaged_objects_01_64@0,0,0 damaged_objects_01_65@1,0,0 damaged_objects_01_66@2,0,0 damaged_objects_01_67@3,0,0
+# geo 22: damaged_objects_01
+place damaged_objects_01_68@0,3,0 damaged_objects_01_69@0,2,0 damaged_objects_01_70@0,1,0 damaged_objects_01_71@0,0,0
+# geo 23: walls_detailing_02
+place walls_detailing_02_56@0,0,0 walls_detailing_02_57@1,0,0
+# geo 24: walls_detailing_02
+place walls_detailing_02_58@0,1,0 walls_detailing_02_59@0,0,0
+# geo 25: walls_detailing_02
+place walls_detailing_02_62@0,1,0 walls_detailing_02_63@0,0,0
+# geo 26: signs_one-off_05
+place signs_one-off_05_368@0,0,0 signs_one-off_05_369@1,0,0 signs_one-off_05_370@2,0,0 signs_one-off_05_371@3,0,0 signs_one-off_05_372@4,0,0
+# geo 27: location_entertainment_theatre_01_on
+place location_entertainment_theatre_01_on_136@0,1,0 location_entertainment_theatre_01_on_137@0,0,0 location_entertainment_theatre_01_on_138@1,0,0 location_entertainment_theatre_01_on_139@2,0,0 location_entertainment_theatre_01_on_140@2,1,0 location_entertainment_theatre_01_on_141@2,2,0 location_entertainment_theatre_01_on_142@1,2,0 location_entertainment_theatre_01_on_143@0,2,0
+# geo 28: location_entertainment_theatre_01_on
+place location_entertainment_theatre_01_on_152@0,1,0 location_entertainment_theatre_01_on_153@0,0,0 location_entertainment_theatre_01_on_154@1,0,0 location_entertainment_theatre_01_on_155@2,0,0 location_entertainment_theatre_01_on_156@2,1,0 location_entertainment_theatre_01_on_157@2,2,0 location_entertainment_theatre_01_on_158@1,2,0 location_entertainment_theatre_01_on_159@0,2,0
+# geo 29: details_ddd_02
+place details_ddd_02_0@0,0,0 details_ddd_02_1@1,0,0 details_ddd_02_2@2,0,0 details_ddd_02_3@0,1,0 details_ddd_02_4@1,1,0 details_ddd_02_5@2,1,0 details_ddd_02_6@0,2,0 details_ddd_02_7@1,2,0 details_ddd_02_8@2,2,0
+# geo 30: d_rocks_ddd_01
+place d_rocks_ddd_01_40@0,1,0 d_rocks_ddd_01_41@1,1,0 d_rocks_ddd_01_42@0,0,0 d_rocks_ddd_01_43@1,0,0
+# geo 31: d_rocks_ddd_01
+place d_rocks_ddd_01_45@1,1,0 d_rocks_ddd_01_46@0,0,0 d_rocks_ddd_01_47@1,0,0
+# geo 32: edit_ddd_RUS_decor_house_01
+place edit_ddd_RUS_decor_house_01_88@0,0,0 edit_ddd_RUS_decor_house_01_89@1,0,0
+# geo 35: junkyard_singles_ddd_tk_02
+place junkyard_singles_ddd_tk_02_0@0,4,0 junkyard_singles_ddd_tk_02_1@0,3,0 junkyard_singles_ddd_tk_02_2@0,2,0 junkyard_singles_ddd_tk_02_3@0,1,0 junkyard_singles_ddd_tk_02_4@0,0,0
+# geo 36: junkyard_singles_ddd_tk_02
+place junkyard_singles_ddd_tk_02_40@0,0,0 junkyard_singles_ddd_tk_02_41@1,0,0 junkyard_singles_ddd_tk_02_42@2,0,0 junkyard_singles_ddd_tk_02_43@3,0,0 junkyard_singles_ddd_tk_02_44@4,0,0
+# geo 37: junkyard_singles_ddd_tk_03
+place junkyard_singles_ddd_tk_03_24@0,0,0 junkyard_singles_ddd_tk_03_25@1,0,0 junkyard_singles_ddd_tk_03_26@2,0,0 junkyard_singles_ddd_tk_03_27@3,0,0 junkyard_singles_ddd_tk_03_28@4,0,0
+# geo 38: junkyard_singles_ddd_tk_03
+place junkyard_singles_ddd_tk_03_40@0,0,0 junkyard_singles_ddd_tk_03_41@1,0,0 junkyard_singles_ddd_tk_03_42@2,0,0 junkyard_singles_ddd_tk_03_43@3,0,0 junkyard_singles_ddd_tk_03_44@4,0,0
+# geo 39: location_farm_accesories_spyjack_01
+place location_farm_accesories_spyjack_01_32@0,0,0 location_farm_accesories_spyjack_01_33@1,0,0
+# geo 40: location_farm_accesories_spyjack_01
+place location_farm_accesories_spyjack_01_34@0,0,0 location_farm_accesories_spyjack_01_35@1,0,0
+# geo 41: location_farm_accesories_spyjack_01
+place location_farm_accesories_spyjack_01_36@0,1,0 location_farm_accesories_spyjack_01_37@0,0,0
+# geo 42: location_farm_accesories_spyjack_01
+place location_farm_accesories_spyjack_01_38@0,1,0 location_farm_accesories_spyjack_01_39@0,0,0
+# geo 43: misc_ddd_01
+place misc_ddd_01_49@0,0,0 misc_ddd_01_50@1,0,0
+# geo 44: signs_ddd_01
+place signs_ddd_01_65@0,0,0 signs_ddd_01_66@1,0,0 signs_ddd_01_67@2,0,0 signs_ddd_01_68@3,0,0 signs_ddd_01_69@4,0,0 signs_ddd_01_70@5,0,0 signs_ddd_01_71@6,0,0
+# geo 45: fears_nemford
+place fears_nemford_0@0,0,0 fears_nemford_1@1,0,0 fears_nemford_2@2,0,0 fears_nemford_3@3,0,0
+# geo 46: fears_nemford
+place fears_nemford_8@0,3,0 fears_nemford_9@0,2,0 fears_nemford_10@0,1,0 fears_nemford_11@0,0,0
+# geo 73: theme_park_ghost_ride_02_Simon_MD
+place theme_park_ghost_ride_02_Simon_MD_47@0,1,0 theme_park_ghost_ride_02_Simon_MD_93@0,0,0
+# geo 76: dungeon_keeper_02_Simon_MD
+place dungeon_keeper_02_Simon_MD_20@1,0,0 dungeon_keeper_02_Simon_MD_21@0,1,0
+# geo 77: dungeon_keeper_02_Simon_MD
+place dungeon_keeper_02_Simon_MD_22@1,0,0 dungeon_keeper_02_Simon_MD_23@0,1,0
+# geo 78: dungeon_keeper_02_Simon_MD
+place dungeon_keeper_02_Simon_MD_53@0,1,0 dungeon_keeper_02_Simon_MD_54@0,0,0
+# geo 79: dungeon_keeper_02_Simon_MD
+place dungeon_keeper_02_Simon_MD_60@0,1,0 dungeon_keeper_02_Simon_MD_61@0,0,0
+# geo 80: dungeon_keeper_temple_01_Simon_MD
+place dungeon_keeper_temple_01_Simon_MD_32@0,1,0 dungeon_keeper_temple_01_Simon_MD_33@1,0,0 dungeon_keeper_temple_01_Simon_MD_34@1,1,0
+# geo 99: quarantine_Simon_MD
+place quarantine_Simon_MD_2@0,0,0 quarantine_Simon_MD_4@0,1,0
+# geo 111: rugs_Simon_MD
+place rugs_Simon_MD_88@1,0,0 rugs_Simon_MD_89@0,0,0
+# geo 112: rugs_Simon_MD
+place rugs_Simon_MD_96@0,2,0 rugs_Simon_MD_97@0,1,0 rugs_Simon_MD_98@0,0,0
+# geo 118: castle_tiles_02_Simon_MD
+place castle_tiles_02_Simon_MD_22@0,0,0 castle_tiles_02_Simon_MD_64@1,0,0
+# geo 128: pert_cyberdrive_systems_1
+place pert_cyberdrive_systems_1_44@0,1,0 pert_cyberdrive_systems_1_45@0,0,0
+# geo 129: pert_cyberdrive_systems_1
+place pert_cyberdrive_systems_1_46@0,0,0 pert_cyberdrive_systems_1_47@1,0,0
+# geo 130: pert_railings_01
+place pert_railings_01_38@0,0,0 pert_railings_01_39@1,0,0
+# geo 131: pert_railings_01
+place pert_railings_01_48@0,1,0 pert_railings_01_49@0,0,0
+# geo 132: pert_re-phoenix_4
+place pert_re-phoenix_4_6@0,3,0 pert_re-phoenix_4_7@0,2,0 pert_re-phoenix_4_14@0,1,0 pert_re-phoenix_4_15@0,0,0
+# geo 133: pert_re-phoenix_4
+place pert_re-phoenix_4_70@0,0,0 pert_re-phoenix_4_78@1,0,0 pert_re-phoenix_4_79@2,0,0
+# geo 134: pert_re-phoenix_4
+place pert_re-phoenix_4_75@0,2,0 pert_re-phoenix_4_76@0,1,0 pert_re-phoenix_4_77@0,0,0
+# geo 135: melos_tiles_gardencenter_02
+place melos_tiles_gardencenter_02_96@0,2,0 melos_tiles_gardencenter_02_97@1,2,0 melos_tiles_gardencenter_02_98@1,1,0 melos_tiles_gardencenter_02_99@1,0,0
+# door states, separate traps, bunker singles, stencils, swings of two facings, waxworks, single camp tables
+reject quarry_Simon_MD_48 quarry_Simon_MD_49 dungeon_keeper_02_Simon_MD_2 dungeon_keeper_02_Simon_MD_3 dungeon_keeper_02_Simon_MD_10 dungeon_keeper_02_Simon_MD_28 dungeon_keeper_02_Simon_MD_29 Bunker_01_48 Bunker_01_51 Bunker_01_63 Bunker_01_64 Bunker_01_77 Bunker_01_78 Bunker_01_83 Bunker_01_84 Bunker_01_88 Bunker_01_93 Bunker_01_99 Bunker_01_37 Bunker_01_45 Bunker_01_41 Bunker_01_43 melos_tiles_overgrown_ruins_fossoil_01_60 melos_tiles_overgrown_ruins_fossoil_01_63 melos_tiles_overgrown_ruins_gas2go_01_60 melos_tiles_overgrown_ruins_gas2go_01_63 object_snow_overlay_03_119 object_snow_overlay_03_121 LS_Sculptures4_41 LS_Sculptures4_49 LS_Sculptures4_42 LS_Sculptures4_48 melos_tiles_random_props_playground_01_34 melos_tiles_random_props_playground_01_35 melos_tiles_random_props_playground_01_38 melos_tiles_random_props_playground_01_39 melos_tiles_random_props_playground_01_43 melos_tiles_random_props_playground_01_44 melos_tiles_random_props_playground_01_45 melos_tiles_random_props_playground_01_46 melos_tiles_random_props_playground_01_48 melos_tiles_random_props_playground_01_49 melos_tiles_random_props_playground_01_50 melos_tiles_random_props_playground_01_51 melos_tiles_random_props_playground_01_52 melos_tiles_random_props_playground_01_53 melos_tiles_random_props_playground_01_54 melos_tiles_random_props_playground_01_55 melos_tiles_random_props_playground_01_56 melos_tiles_random_props_playground_01_57 melos_tiles_random_props_playground_01_58 melos_tiles_random_props_playground_01_59 melos_tiles_random_props_playground_01_60 melos_tiles_random_props_playground_01_61 melos_tiles_random_props_playground_01_62 melos_tiles_random_props_playground_01_63 melos_tiles_random_props_playground_01_66 melos_tiles_random_props_playground_01_67 melos_tiles_random_props_playground_01_69 melos_tiles_random_props_playground_01_70 melos_tiles_random_props_playground_01_71 melos_tiles_random_props_playground_01_75 melos_tiles_random_props_playground_01_76 melos_tiles_random_props_playground_01_77 melos_tiles_random_props_playground_01_78 melos_tiles_random_props_playground_01_79 location_community_museum_06_Gabester_2 location_community_museum_06_Gabester_7 edit_ddd_RUS_Forest Survival_01_58 edit_ddd_RUS_Forest Survival_01_61 edit_ddd_RUS_Forest Survival_01_59 edit_ddd_RUS_Forest Survival_01_60
+nopuz quarry_Simon_MD_48 quarry_Simon_MD_49 dungeon_keeper_02_Simon_MD_2 dungeon_keeper_02_Simon_MD_3 dungeon_keeper_02_Simon_MD_10 dungeon_keeper_02_Simon_MD_28 dungeon_keeper_02_Simon_MD_29 Bunker_01_48 Bunker_01_51 Bunker_01_63 Bunker_01_64 Bunker_01_77 Bunker_01_78 Bunker_01_83 Bunker_01_84 Bunker_01_88 Bunker_01_93 Bunker_01_99 Bunker_01_37 Bunker_01_45 Bunker_01_41 Bunker_01_43 melos_tiles_overgrown_ruins_fossoil_01_60 melos_tiles_overgrown_ruins_fossoil_01_63 melos_tiles_overgrown_ruins_gas2go_01_60 melos_tiles_overgrown_ruins_gas2go_01_63 object_snow_overlay_03_119 object_snow_overlay_03_121 LS_Sculptures4_41 LS_Sculptures4_49 LS_Sculptures4_42 LS_Sculptures4_48 melos_tiles_random_props_playground_01_34 melos_tiles_random_props_playground_01_35 melos_tiles_random_props_playground_01_38 melos_tiles_random_props_playground_01_39 melos_tiles_random_props_playground_01_43 melos_tiles_random_props_playground_01_44 melos_tiles_random_props_playground_01_45 melos_tiles_random_props_playground_01_46 melos_tiles_random_props_playground_01_48 melos_tiles_random_props_playground_01_49 melos_tiles_random_props_playground_01_50 melos_tiles_random_props_playground_01_51 melos_tiles_random_props_playground_01_52 melos_tiles_random_props_playground_01_53 melos_tiles_random_props_playground_01_54 melos_tiles_random_props_playground_01_55 melos_tiles_random_props_playground_01_56 melos_tiles_random_props_playground_01_57 melos_tiles_random_props_playground_01_58 melos_tiles_random_props_playground_01_59 melos_tiles_random_props_playground_01_60 melos_tiles_random_props_playground_01_61 melos_tiles_random_props_playground_01_62 melos_tiles_random_props_playground_01_63 melos_tiles_random_props_playground_01_66 melos_tiles_random_props_playground_01_67 melos_tiles_random_props_playground_01_69 melos_tiles_random_props_playground_01_70 melos_tiles_random_props_playground_01_71 melos_tiles_random_props_playground_01_75 melos_tiles_random_props_playground_01_76 melos_tiles_random_props_playground_01_77 melos_tiles_random_props_playground_01_78 melos_tiles_random_props_playground_01_79 location_community_museum_06_Gabester_2 location_community_museum_06_Gabester_7 edit_ddd_RUS_Forest Survival_01_58 edit_ddd_RUS_Forest Survival_01_61 edit_ddd_RUS_Forest Survival_01_59 edit_ddd_RUS_Forest Survival_01_60
+# HarvestZ sign, two facings
+place theme_park_01_Simon_MD_32@0,0,0 theme_park_01_Simon_MD_33@1,0,0
+place theme_park_01_Simon_MD_34@0,1,0 theme_park_01_Simon_MD_35@0,0,0

@@ -19,6 +19,7 @@ Run after pieces.py:
 import collections
 import json
 import os
+import re
 import sys
 from multiprocessing import Pool
 
@@ -246,16 +247,19 @@ def to_squares(c, sides):
     return {p: [a[0] - m[0], a[1] - m[1], a[2] - m[2]] for p, a in out.items()}
 
 
+PLACE_ITEM = re.compile(r"\s*(.+?)@(-?\d+,-?\d+,-?\d+)(?=\s|$)")
+
+
 def load_places():
     """assembly_fixes.txt "place <sprite>@dx,dy,level ..." lines: {sprite: (line number, [dx, dy, level])}"""
     out = {}
     path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
     for n, line in enumerate(open(path)):
-        w = line.split("#")[0].split()
-        if len(w) >= 3 and w[0] == "place":
-            for tok in w[1:]:
-                s, at = tok.rsplit("@", 1)
-                out[s] = (n, [int(x) for x in at.split(",")])
+        body = line.split("#")[0].strip()
+        if body.startswith("place "):
+            # a sheet name may hold a space ("edit_ddd_RUS_Forest Survival_01"), so read sprite@dx,dy,level items whole
+            for s, at in PLACE_ITEM.findall(body[6:]):
+                out[s.strip()] = (n, [int(x) for x in at.split(",")])
     return out
 
 
