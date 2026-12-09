@@ -250,8 +250,9 @@ def layout(items, lk, idx):
 
 def load_fixes():
     """tools/assembly_fixes.txt: what looking at the results said. "reject <sprite>": whatever got pieced together with
-    that tile is wrong, leave it in pieces. "grow <sprite>": that rug or sign is missing pieces, look further."""
-    out = {"reject": set(), "grow": set()}
+    that tile is wrong, leave it in pieces. "grow <sprite>": that rug or sign is missing pieces, look further.
+    "noedge <sprite>": that tile got joined wrongly across its cell's edge (pieces.py, edge_fit()); keep the rest."""
+    out = {"reject": set(), "grow": set(), "noedge": set()}
     path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
     if os.path.exists(path):
         for line in open(path):

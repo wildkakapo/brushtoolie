@@ -35,9 +35,9 @@ MIN_RUN = 10       # ... and run unbroken for this many pixels
 MIN_PIXELS = 350   # thinner pieces (neon tube bends, bulb strings) are modular parts, not slices of one picture
 NEAR = 9           # compare tiles at most this far apart in the sheet
 SKIP_CATS = {"walls", "roofs", "floors", "rugs", "fences", "stairs", "plants"}
-# the slices of a sign along a W wall (see w_fit()); elsewhere things next to each other in a sheet are mostly different
+# the slices of a sign cut off at their cells' edges (see edge_fit()); elsewhere things next to each other in a sheet are mostly different
 # ones (window colors, paintings), and big structures would chain up into one heap
-W_CATS = {"signs"}
+EDGE_CATS = {"signs"}
 # one step to the next square / storey -> where its sprite is drawn, relative to this one (atlas pixels)
 STEPS = {(1, 0, 0): (48, 24), (0, 1, 0): (-48, 24), (0, 0, 1): (0, -144)}
 
@@ -74,7 +74,7 @@ class Piece:
 
 def fit(A, B, o, loose=False, edge=False):
     """(contact pixels, mean color difference) of B drawn at offset o next to A, or None if they don't meet.
-    edge: B is cut off right at its cell's edge (see w_fit())."""
+    edge: B is cut off right at its cell's edge (see edge_fit())."""
     bm = shifted(B.m, o)
     bd = shifted(B.dil_out, (o[0] - 1, o[1] - 1)) if edge else shifted(B.dil, o)
     contact = ImageChops.multiply(ImageChops.multiply(A.m, bd), ImageChops.invert(bm))
@@ -117,10 +117,12 @@ def fit(A, B, o, loose=False, edge=False):
     return (n, tot / k) if top >= MIN_RUN else None
 
 
-def w_fit(A, B, o, loose=False):
-    """fit() for the next piece of a sign along a W wall: drawn 48px left of A's cell it can hardly be seen from
-    there, so look from its side, where A comes in right at the cell's edge."""
-    return fit(B, A, (-o[0], -o[1]), loose, edge=True)
+def edge_fit(A, B, o, loose=False):
+    """fit() for the next piece of a sign where one of them runs right up to its cell's edge: B drawn half outside A's
+    cell (48px to the left along a W wall, to the right along an N wall) can hardly be seen from there, so look from
+    its side too, and either way let the cut piece's outline reach past its edge."""
+    fs = [f for f in (fit(A, B, o, loose, edge=True), fit(B, A, (-o[0], -o[1]), loose, edge=True)) if f]
+    return min(fs, key=lambda f: f[1]) if fs else None
 
 
 def wall_side(b):
@@ -163,7 +165,7 @@ def touches(ba, bb, o):
 def sheet_links(job):
     """The pieced-together things of one sheet: [{pos: [dx, dy, level]}]. job: (atlas file, [(pos, bbox, g)], {pos to
     complete})."""
-    file, cand, grow, names, w_ok, rejected = job
+    file, cand, grow, names, edge_ok, rejected = job
     # parts of one thing share its name: two tiles with different names are different things
     other = lambda x, y: names[x] and names[y] and names[x] != names[y]
     if len(cand) < 2:
@@ -198,25 +200,31 @@ def sheet_links(job):
             selfcache[a, step] = fit(pieces[a], pieces[a], o) if touches(box[a], box[a], o) else None
         return selfcache[a, step]
 
-    def w_self(a):
-        if (a, "w") not in selfcache:
-            selfcache[a, "w"] = w_fit(pieces[a], pieces[a], STEPS[0, 1, 0]) if touches(box[a], box[a], STEPS[0, 1, 0]) else None
-        return selfcache[a, "w"]
+    def edge_self(a, step):
+        if (a, step, "edge") not in selfcache:
+            o = STEPS[step]
+            selfcache[a, step, "edge"] = edge_fit(pieces[a], pieces[a], o) if touches(box[a], box[a], o) else None
+        return selfcache[a, step, "edge"]
 
     found = []  # (diff, -contact, a, b, step)
-    w_found = []  # the same for the next piece of a sign along a W wall, see w_fit()
+    edge_found = []  # the same for the next piece of a sign cut off at its cell's edge, see edge_fit()
     pairs = {(a, b) for a, b in pairs if pieces[a].n >= MIN_PIXELS and pieces[b].n >= MIN_PIXELS}
     for a, b in pairs:
         for x, y in ((a, b), (b, a)):
             for step, o in STEPS.items():
-                if not touches(box[x], box[y], o) or not along_wall(box[x], box[y], step) or other(x, y):
+                if not touches(box[x], box[y], o) or other(x, y):
                     continue
                 row = abs(x - y) == 1 and x // COLS == y // COLS or names[x] and names[x] == names[y]
-                if step == (0, 1, 0) and row and x in w_ok and y in w_ok and wall_side(box[x]) == wall_side(box[y]) == "W":
-                    f = w_fit(pieces[x], pieces[y], o, loose=True)
+                # a sign's pieces side by side in the sheet, on the same side of their squares (so not round a corner;
+                # signs sticking out of a wall run across it, so either way)
+                if not step[2] and row and x in edge_ok and y in edge_ok and wall_side(box[x]) and \
+                        wall_side(box[x]) == wall_side(box[y]):
+                    f = edge_fit(pieces[x], pieces[y], o, loose=True)
                     if f and f[1] <= MAX_DIFF_ROW and not any(
-                            s and s[1] <= f[1] + 2 for s in (w_self(x), w_self(y))):  # not made to repeat
-                        w_found.append((f[1], -f[0], x, y, step))
+                            s and s[1] <= f[1] + 2 for s in (edge_self(x, step), edge_self(y, step))):  # not made to repeat
+                        edge_found.append((f[1], -f[0], x, y, step))
+                if not along_wall(box[x], box[y], step):
+                    continue
                 f = fit(pieces[x], pieces[y], o, loose=row)
                 if not f or f[1] > (MAX_DIFF_ROW if row else MAX_DIFF):
                     continue
@@ -240,19 +248,32 @@ def sheet_links(job):
             continue
         pair.add((min(x, y), max(x, y))); side.add((x, step, 1)); side.add((y, step, -1))
         out.append((x, y, step))
-    # then a W-wall sign's next pieces, where both still have that side free: these only add on, and stay away from
-    # anything that will be rejected, which would take what they join with down with it, and from what grows (below)
-    w_bad = {t for c in layout(out) if (rejected | grow) & c.keys() for t in c} | rejected | grow
-    for d, _, x, y, step in sorted(w_found):
-        if x in w_bad or y in w_bad:
-            continue
-        if (min(x, y), max(x, y)) in pair or (x, step, 1) in side or (y, step, -1) in side:
-            continue
-        pair.add((min(x, y), max(x, y))); side.add((x, step, 1)); side.add((y, step, -1))
-        out.append((x, y, step))
-    comps = layout(out)
-    if grow:
-        comps = complete(comps, grow, pieces, box, other)
+    # then the next pieces of signs cut off at their cells' edges, where both still have that side free: these only
+    # add on, and leave what grows (below) as it was looked at. One that ends up in something rejected would take what
+    # it joined with down too, so drop those again
+    root = {}
+    find = lambda t: t if root.get(t, t) == t else find(root[t])
+    for x, y, _ in out:
+        root[find(x)] = find(y)
+    growing = {find(t) for t in grow}
+    banned = set()
+    while True:
+        edge, pair2, side2 = [], set(pair), set(side)
+        for d, _, x, y, step in sorted(edge_found):
+            if (x, y, step) in banned or find(x) in growing or find(y) in growing:
+                continue
+            if (min(x, y), max(x, y)) in pair2 or (x, step, 1) in side2 or (y, step, -1) in side2:
+                continue
+            pair2.add((min(x, y), max(x, y))); side2.add((x, step, 1)); side2.add((y, step, -1))
+            edge.append((x, y, step))
+        comps = layout(out + edge)
+        if grow:
+            comps = complete(comps, grow, pieces, box, other)
+        lost = {t for c in comps if rejected & c.keys() for t in c}
+        drop = {e for e in edge if e[0] in lost or e[1] in lost}
+        if not drop:
+            break
+        banned |= drop
     return comps
 
 
@@ -359,9 +380,10 @@ def main():
         cand = [(pos, t["b"], t.get("g")) for pos, t in enumerate(sh["tiles"]) if eligible(t, cats)]
         grow = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["grow"]}
         names = {pos: assemble.name_of(sh["tiles"][pos]) for pos, _, _ in cand}
-        w_ok = {pos for pos, _, _ in cand if cats[sh["tiles"][pos]["c"]] in W_CATS}
+        edge_ok = {pos for pos, _, _ in cand if cats[sh["tiles"][pos]["c"]] in EDGE_CATS
+                   and f'{sh["name"]}_{sh["tiles"][pos]["i"]}' not in fixes["noedge"]}
         rejected = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["reject"]}
-        jobs.append((sh["file"], cand, grow, names, w_ok, rejected))
+        jobs.append((sh["file"], cand, grow, names, edge_ok, rejected))
     with Pool() as pool:
         results = pool.map(sheet_links, jobs, chunksize=4)
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
