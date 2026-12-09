@@ -398,10 +398,46 @@ def layout(links):
     return comps
 
 
+def double_doors(sheets):
+    """A double door is 8 tiles in a row: leaf A closed on a W wall, closed on an N wall, open (W), open (N), then
+    leaf B the same. Closed, the two leaves stand side by side along the wall, A first, so the handles meet in the
+    middle; open, each leaf stays on its own square, swung back at its hinge. Matching pixels pairs a closed leaf with
+    an open one, so they're laid out by that order instead: one group, four versions (closed W/N, open W/N), R turns
+    it. Returns how many doors."""
+    next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
+    door = lambda t, side: t is not None and f"door{side}" in (t.get("p") or {})
+    double = lambda t: t is not None and "double" in ((t.get("p") or {}).get("CustomName", "") + " " + (t.get("p") or {}).get("GroupName", "")).lower()
+    n = 0
+    for sh in sheets:
+        by_i = {t["i"]: t for t in sh["tiles"]}
+        i0, top = min(by_i, default=0), max(by_i, default=-1)
+        while i0 <= top:
+            block = [by_i.get(i0 + k) for k in range(8)]
+            if (all(double(t) for t in block) and door(block[0], "W") and door(block[1], "N") and door(block[4], "W")
+                    and door(block[5], "N") and not any(door(block[k], s_) for k in (2, 3, 6, 7) for s_ in "WN")):
+                gs = {t.get("g") for t in block}
+                g = gs.pop() if len(gs) == 1 and None not in gs else None
+                # keep the door's own group, unless that group holds other tiles too (a sheet group of several doors)
+                if g is not None and sum(t.get("g") == g for t in sh["tiles"]) != 8:
+                    g = None
+                if g is None:
+                    g = next_g; next_g += 1
+                # version: (leaf A, leaf B, where B goes)
+                for k, (a, b, step) in enumerate(((0, 4, (0, 1)), (1, 5, (1, 0)), (2, 6, (0, 1)), (3, 7, (1, 0)))):
+                    for t, (dx, dy) in ((block[a], (0, 0)), (block[b], step)):
+                        t["g"] = g; t["a"] = [dx, dy, 0, k]; t.pop("v", None)
+                n += 1
+                i0 += 8
+            else:
+                i0 += 1
+    return n
+
+
 def main():
     cat = json.load(open(CATALOG))
     cats = [c["id"] for c in cat["categories"]]
     sheets = [sh for m in cat["mods"] for sh in m["sheets"]]
+    n_doors = double_doors(sheets)  # before the pixel matching, which pairs a closed leaf with an open one
     fixes = assemble.load_fixes()
     jobs = []
     for sh in sheets:
@@ -464,7 +500,7 @@ def main():
                 t.pop("g"); t.pop("v", None); t.pop("a", None)
     with open(CATALOG, "w") as f:
         json.dump(cat, f, separators=(",", ":"))
-    print(f"PIECED {n_comp} objects and signs back together ({n_tiles} tiles)")
+    print(f"PIECED {n_comp} objects and signs back together ({n_tiles} tiles), {n_doors} double doors")
 
 
 if __name__ == "__main__":

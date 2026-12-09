@@ -47,6 +47,16 @@
   const FAMILY_OF = new Map(); // group number -> family number
   const LIGHT = new Map();   // tile index -> [r, g, b, radius]: it gives off light (data/lights.json)
   const LIT = new Map();     // tile index -> tile index of its lit version (a "_on" sheet)
+  const SPOT = new Map();    // tile index -> [x, y]: where in its atlas cell the light comes from (bulb, shade, tube)
+  // the mods give light colors dim (they're added onto the world); at full strength, keeping the hue
+  const bright = ([r, g, b]) => { const f = 255 / Math.max(r, g, b, 1); return [r, g, b].map((v) => Math.round(v * f)); };
+  // what color a light glows: a tile with lit art glows the color of that art (some mods give a cyan tube a red light);
+  // a lamp without, the color of its light
+  const glow = (i, lt) => {
+    const sp = SPOT.get(i), rad = lt ? lt[3] : 1;
+    if (sp && (LIT.has(i) || !lt)) return [...sp.slice(2), rad];
+    return lt ? [...bright(lt), rad] : [255, 236, 200, 1];
+  };
   let night = false;         // night mode: dark tiles, lights on
 
   // ---------- state ----------
@@ -420,7 +430,7 @@
     const parts = cv._job.parts.map((p) => {
       if (!dark) return p;
       const i = BY_NAME.get(p.t.name), on = LIT.get(i), lt = LIGHT.get(i) || (on != null ? LIGHT.get(on) : null);
-      return on == null && !lt ? p : { ...p, t: on != null ? TILES[on] : p.t, lt: lt || [255, 236, 200, 1] };
+      return on == null && !lt ? p : { ...p, t: on != null ? TILES[on] : p.t, lt: glow(i, lt), spot: SPOT.get(i), on: on != null };
     });
     const files = [...new Set(parts.map((p) => SHEETS[p.t.s].file))];
     const bms = new Map(await Promise.all(files.map(async (f) => [f, await atlas(f)])));
@@ -438,17 +448,34 @@
       g.globalCompositeOperation = "source-atop"; // night falls on what's drawn...
       g.fillStyle = "rgba(6, 10, 28, .62)";
       g.fillRect(0, 0, r, r);
-      g.globalCompositeOperation = "source-over"; // ...but not on the lights
-      const lights = parts.filter((p) => p.lt);
-      lights.forEach(put);
+      g.globalCompositeOperation = "source-over";
+      // ...but not on the lights: each is lit from its bulb outwards (the shade glows, the pole and foot fall back into the dark)
+      const lights = parts.filter((p) => p.lt).map((p) => {
+        const [bx, by, bw, bh] = p.t.b || [0, 0, cw, ch];
+        const [sx, sy] = p.spot || [bx + bw / 2, by + bh * 0.3];
+        return { ...p, cx: (p.x + sx) * k, cy: (p.y + sy) * k, size: Math.max(bw, bh) * k };
+      });
+      const lay = document.createElement("canvas"); lay.width = lay.height = r;
+      const lg = lay.getContext("2d");
+      for (const p of lights) {
+        lg.globalCompositeOperation = "source-over"; lg.clearRect(0, 0, r, r); // the part alone, kept only near its light
+        const [bx, by, bw, bh] = p.t.b || [0, 0, cw, ch];
+        lg.drawImage(bms.get(SHEETS[p.t.s].file), (p.t.pos % COLS) * cw + bx, Math.floor(p.t.pos / COLS) * ch + by, bw, bh,
+          (p.x + bx) * k, (p.y + by) * k, bw * k, bh * k);
+        const r0 = 14 * k, r1 = r0 + p.size * (p.on ? 0.9 : 0.55);
+        const m = lg.createRadialGradient(p.cx, p.cy, 0, p.cx, p.cy, r1);
+        m.addColorStop(0, "rgba(0,0,0,1)"); m.addColorStop(r0 / r1, "rgba(0,0,0,1)"); m.addColorStop(1, "rgba(0,0,0,0)");
+        lg.globalCompositeOperation = "destination-in"; lg.fillStyle = m; lg.fillRect(0, 0, r, r);
+        g.drawImage(lay, 0, 0);
+      }
       g.globalCompositeOperation = "destination-over"; // their glow goes behind
-      for (const { t, x, y, lt } of lights) {
-        const [bx, by, bw, bh] = t.b || [0, 0, cw, ch];
-        const cx = (x + bx + bw / 2) * k, cy = (y + by + bh * 0.45) * k;
-        const R = Math.max(bw, bh) * k * (0.75 + Math.min(lt[3], 12) * 0.04);
+      for (const { cx, cy, size, lt } of lights) {
+        const [cr, cg, cb] = lt;
+        const R = size * (0.55 + Math.min(lt[3], 12) * 0.035);
         const gr = g.createRadialGradient(cx, cy, 0, cx, cy, R);
-        gr.addColorStop(0, `rgba(${lt[0]},${lt[1]},${lt[2]},.6)`);
-        gr.addColorStop(1, `rgba(${lt[0]},${lt[1]},${lt[2]},0)`);
+        gr.addColorStop(0, `rgba(${cr},${cg},${cb},.55)`);
+        gr.addColorStop(0.35, `rgba(${cr},${cg},${cb},.22)`);
+        gr.addColorStop(1, `rgba(${cr},${cg},${cb},0)`);
         g.fillStyle = gr; g.fillRect(0, 0, r, r);
       }
       g.globalCompositeOperation = "source-over";
@@ -971,6 +998,7 @@
       const d = await res.json();
       for (const [n, v] of Object.entries(d.light || {})) { const i = BY_NAME.get(n); if (i != null) LIGHT.set(i, v); }
       for (const [n, v] of Object.entries(d.on || {})) { const i = BY_NAME.get(n), j = BY_NAME.get(v); if (i != null && j != null) LIT.set(i, j); }
+      for (const [n, v] of Object.entries(d.spot || {})) { const i = BY_NAME.get(n); if (i != null) SPOT.set(i, v); }
       if (night) setNight(true);
     } catch { /* no lights: night mode just darkens */ }
   }
@@ -1059,7 +1087,7 @@
     if (!planner) {
       planner = Planner.create({
         TILES, SHEETS, CAT, COLS, BY_NAME, toast, copy,
-        lights: { get night() { return night; }, light: (i) => LIGHT.get(i) || (LIT.has(i) ? LIGHT.get(LIT.get(i)) : null) || null, lit: (i) => LIT.get(i) ?? null },
+        lights: { get night() { return night; }, light: (i) => LIGHT.get(i) || (LIT.has(i) ? LIGHT.get(LIT.get(i)) : null) || null, lit: (i) => LIT.get(i) ?? null, spot: (i) => SPOT.get(i) || null, glow: (i) => glow(i, LIGHT.get(i) || (LIT.has(i) ? LIGHT.get(LIT.get(i)) : null)) },
         thumb: (i, parts) => (parts && parts.length > 1 ? compEl({ parts, rep: i }, { noLabel: true }) : tileEl(i, { noLabel: true })),
         close: () => openPlanner(false),
         brushed: markBrush,

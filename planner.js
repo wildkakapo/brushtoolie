@@ -338,12 +338,13 @@ window.Planner = (() => {
         for (const o of s.o) {
           const idx = BY_NAME.get(o.n);
           if (idx == null) continue;
-          const lt = L.light(idx);
-          if (lt) src.push({ x, y, l: o.l, rgb: lt, rad: lt[3] });
-          else if (L.lit(idx) != null) src.push({ x, y, l: o.l, rgb: [255, 236, 200], rad: 1.2, sign: true });
+          const lt = L.light(idx), spot = L.spot(idx);
+          if (lt) src.push({ x, y, l: o.l, rgb: L.glow(idx), rad: lt[3], spot });
+          else if (L.lit(idx) != null) src.push({ x, y, l: o.l, rgb: L.glow(idx), rad: 1.2, sign: true, spot });
         }
       }
       const W = g.canvas.width, H = g.canvas.height;
+      if (!W || !H) return; // the planner is closed or hidden
       if (!darkCv) darkCv = document.createElement("canvas");
       if (darkCv.width !== W || darkCv.height !== H) { darkCv.width = W; darkCv.height = H; }
       const d = darkCv.getContext("2d");
@@ -360,13 +361,19 @@ window.Planner = (() => {
         for (const [at, col] of stops) gr.addColorStop(at, col);
         ctx.fillStyle = gr; ctx.fillRect(-R, -R, 2 * R, 2 * R); ctx.restore();
       };
+      // where on screen the light comes from: the spot in its sprite (bulb, shade, tube), else partway up the square
+      const bulb = (p) => {
+        const [sx, sy] = corner(c, p.x, p.y), lift = p.l * LEVEL * c.z;
+        if (!p.spot) return [sx, sy + TH / 2 * c.z - lift - 70 * c.z];
+        return [sx - (CW / 2) * c.z + p.spot[0] * c.z, sy - (CH - TH) * c.z - lift + p.spot[1] * c.z];
+      };
       for (const p of src) {
         const [fx, fy] = corner(c, p.x + 0.5, p.y + 0.5);
-        const lift = p.l * LEVEL * c.z;
+        const lift = p.l * LEVEL * c.z, [bx, by] = bulb(p);
         const R = Math.max(1.2, Math.min(p.rad, 14)) * TW * 0.55 * c.z;
         if (!p.sign) pool(d, fx, fy - lift, R, 0.5, [[0, "rgba(0,0,0,.95)"], [0.45, "rgba(0,0,0,.6)"], [1, "rgba(0,0,0,0)"]]);
-        // the lamp or sign itself shines
-        pool(d, fx, fy - lift - 70 * c.z, 80 * c.z, 1, [[0, "rgba(0,0,0,1)"], [0.6, "rgba(0,0,0,.85)"], [1, "rgba(0,0,0,0)"]]);
+        // the lamp or sign itself shines, brightest at the bulb
+        pool(d, bx, by, (p.sign ? 70 : 46) * c.z, 1, [[0, "rgba(0,0,0,1)"], [0.5, "rgba(0,0,0,.8)"], [1, "rgba(0,0,0,0)"]]);
       }
       g.save();
       g.setTransform(1, 0, 0, 1, 0, 0);
@@ -377,10 +384,10 @@ window.Planner = (() => {
       g.globalCompositeOperation = onlyDrawn ? "source-atop" : "lighter";
       for (const p of src) {
         const [fx, fy] = corner(c, p.x + 0.5, p.y + 0.5);
-        const lift = p.l * LEVEL * c.z, [r, gg, b] = p.rgb;
+        const lift = p.l * LEVEL * c.z, [r, gg, b] = p.rgb, [bx, by] = bulb(p);
         const R = Math.max(1.2, Math.min(p.rad, 14)) * TW * 0.55 * c.z;
         if (!p.sign) pool(g, fx, fy - lift, R, 0.5, [[0, `rgba(${r},${gg},${b},.28)`], [1, `rgba(${r},${gg},${b},0)`]]);
-        pool(g, fx, fy - lift - 70 * c.z, 90 * c.z, 1, [[0, `rgba(${r},${gg},${b},.22)`], [1, `rgba(${r},${gg},${b},0)`]]);
+        pool(g, bx, by, 70 * c.z, 1, [[0, `rgba(${r},${gg},${b},.3)`], [0.4, `rgba(${r},${gg},${b},.12)`], [1, `rgba(${r},${gg},${b},0)`]]);
       }
       g.restore();
     }
