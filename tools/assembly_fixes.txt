@@ -1250,6 +1250,9 @@ reject signs_one-off_06_99  # grow3
 reject signs_one-off_09_96  # grow3
 reject theme_park_ghost_ride_01_Simon_MD_93  # grow3
 reject rugs_animals_horse_183  # two hides mixed
+reject edit_ddd_RUS_industry_crane_01_5  # rail sleepers stuck on a crate
+reject edit_ddd_RUS_industry_crane_01_17  # cab window stuck on a black panel
+reject theme_park_01_Simon_MD_98  # ticket box stuck on a bumper car
 
 # signs joined wrongly across their cells' edges
 noedge DylanPitstopExpSigns_28 DylanPitstopExpSigns_34 DylanPitstopExpSigns_35 DylanPitstopExpSigns_36
@@ -1447,6 +1450,53 @@ puzzle melos_tiles_industry_01
 puzzle location_community_museum_06_Gabester
 puzzle location_community_museum_07_Gabester
 puzzle theme_park_ferris_wheel_01_SimonMD
+puzzle carpentry_03
+puzzle pineville_tiles_01
+puzzle furniture_03_Simon_MD
+puzzle fears_cumtown
+puzzle LS_Misc_2
+puzzle k8_puk_01
+puzzle edit_ddd_RUS_Forest Survival_01
+puzzle LS_Painting_Frames_Large
+puzzle melos_tiles_random_props_playground_01
+puzzle location_restaurant_bar_01
+puzzle kitchen_misc_tk_01
+puzzle melos_tiles_overgrown_ruins_gas2go_01
+puzzle melos_tiles_overgrown_ruins_fossoil_01
+puzzle furniture_02_Simon_MD
+puzzle d_furniture_kitchen_01
+puzzle crafted_04
+puzzle location_shop_generic_01
+puzzle industry_02
+puzzle appliances_cooking_overgrown_01_Simon_MD
+puzzle pert_cyberdrive_systems_1
+puzzle location_shop_mall_01
+puzzle location_entertainment_theatre_01
+puzzle location_community_museum_04_Gabester
+puzzle location_community_museum_03_Gabester
+puzzle location_community_church_small_01
+puzzle location_business_office_ddd_01
+puzzle edit_ddd_RUS_furniture_storage_03
+puzzle construction_01
+puzzle carpentry_02
+puzzle appliances_cooking_01
+puzzle walls_logs
+puzzle theme_park_ghost_ride_01_Simon_MD
+puzzle signs_one-off_08
+puzzle recreational_sports_01_Simon_MD
+puzzle pert_re-phoenix_5
+puzzle mineshaft_01_Simon_MD
+puzzle melos_tiles_overgrown_objects_02
+puzzle location_restaurant_generic_01
+puzzle location_community_museum_02_Gabester
+puzzle location_community_medical_01
+puzzle location_business_distillery_01
+puzzle industry_tk_02
+puzzle edit_ddd_RUS_Street_LEP_01
+puzzle dungeon_keeper_prison_01_Simon_MD
+puzzle d_location_sofaking
+puzzle blackwood7
+puzzle DylansMusicStore
 
 # big structures laid out wrongly by puzzle.py (modules made to repeat, flat walls, tangles)
 nopuz airplane_tiles_07_Simon_MD_52 airplane_tiles_07_Simon_MD_54 airplane_tiles_07_Simon_MD_56  # airplane kit parts
@@ -1650,3 +1700,112 @@ place industry_01_overgrown_Simon_MD_195@0,1,0 industry_01_overgrown_Simon_MD_19
 place industry_01_overgrown_Simon_MD_200@0,1,4 industry_01_overgrown_Simon_MD_201@0,0,4 industry_01_overgrown_Simon_MD_202@1,0,4 industry_01_overgrown_Simon_MD_203@0,1,3 industry_01_overgrown_Simon_MD_204@0,0,3 industry_01_overgrown_Simon_MD_205@1,0,3 industry_01_overgrown_Simon_MD_206@0,1,2 industry_01_overgrown_Simon_MD_207@0,0,2 industry_01_overgrown_Simon_MD_208@1,0,2 industry_01_overgrown_Simon_MD_209@0,1,1 industry_01_overgrown_Simon_MD_210@0,0,1 industry_01_overgrown_Simon_MD_211@1,0,1 industry_01_overgrown_Simon_MD_212@0,1,0 industry_01_overgrown_Simon_MD_213@0,0,0 industry_01_overgrown_Simon_MD_214@1,0,0
 place industry_01_overgrown_Simon_MD_216@0,1,0 industry_01_overgrown_Simon_MD_217@0,0,0 industry_01_overgrown_Simon_MD_218@1,0,0
 place industry_01_overgrown_Simon_MD_219@0,1,0 industry_01_overgrown_Simon_MD_220@0,0,0 industry_01_overgrown_Simon_MD_221@1,0,0
+# airliner tail fins (airplane_tiles_07): tail cone and fin root along the row, fin top one level up
+place airplane_tiles_07_Simon_MD_50@0,0,0 airplane_tiles_07_Simon_MD_51@1,0,0 airplane_tiles_07_Simon_MD_52@2,0,0 airplane_tiles_07_Simon_MD_53@3,0,0 airplane_tiles_07_Simon_MD_54@4,0,0 airplane_tiles_07_Simon_MD_55@5,0,0 airplane_tiles_07_Simon_MD_56@6,0,0 airplane_tiles_07_Simon_MD_57@7,0,0 airplane_tiles_07_Simon_MD_58@8,0,0 airplane_tiles_07_Simon_MD_59@9,0,0 airplane_tiles_07_Simon_MD_60@5,0,1 airplane_tiles_07_Simon_MD_61@6,0,1 airplane_tiles_07_Simon_MD_62@7,0,1 airplane_tiles_07_Simon_MD_63@8,0,1 airplane_tiles_07_Simon_MD_64@9,0,1
+place airplane_tiles_07_Simon_MD_82@0,0,0 airplane_tiles_07_Simon_MD_83@0,1,0 airplane_tiles_07_Simon_MD_84@0,2,0 airplane_tiles_07_Simon_MD_85@0,3,0 airplane_tiles_07_Simon_MD_86@0,4,0 airplane_tiles_07_Simon_MD_87@0,5,0 airplane_tiles_07_Simon_MD_88@0,6,0 airplane_tiles_07_Simon_MD_89@0,7,0 airplane_tiles_07_Simon_MD_90@0,8,0 airplane_tiles_07_Simon_MD_91@0,9,0 airplane_tiles_07_Simon_MD_92@0,5,1 airplane_tiles_07_Simon_MD_93@0,6,1 airplane_tiles_07_Simon_MD_94@0,7,1 airplane_tiles_07_Simon_MD_95@0,8,1 airplane_tiles_07_Simon_MD_96@0,9,1
+place airplane_tiles_07_Simon_MD_170@0,0,0 airplane_tiles_07_Simon_MD_171@1,0,0 airplane_tiles_07_Simon_MD_172@2,0,0 airplane_tiles_07_Simon_MD_173@3,0,0 airplane_tiles_07_Simon_MD_174@4,0,0 airplane_tiles_07_Simon_MD_175@5,0,0 airplane_tiles_07_Simon_MD_176@6,0,0 airplane_tiles_07_Simon_MD_177@7,0,0 airplane_tiles_07_Simon_MD_178@8,0,0 airplane_tiles_07_Simon_MD_179@9,0,0 airplane_tiles_07_Simon_MD_180@5,0,1 airplane_tiles_07_Simon_MD_181@6,0,1 airplane_tiles_07_Simon_MD_182@7,0,1 airplane_tiles_07_Simon_MD_183@8,0,1 airplane_tiles_07_Simon_MD_184@9,0,1
+place airplane_tiles_07_Simon_MD_202@0,0,0 airplane_tiles_07_Simon_MD_203@0,1,0 airplane_tiles_07_Simon_MD_204@0,2,0 airplane_tiles_07_Simon_MD_205@0,3,0 airplane_tiles_07_Simon_MD_206@0,4,0 airplane_tiles_07_Simon_MD_207@0,5,0 airplane_tiles_07_Simon_MD_208@0,6,0 airplane_tiles_07_Simon_MD_209@0,7,0 airplane_tiles_07_Simon_MD_210@0,8,0 airplane_tiles_07_Simon_MD_211@0,9,0 airplane_tiles_07_Simon_MD_212@0,5,1 airplane_tiles_07_Simon_MD_213@0,6,1 airplane_tiles_07_Simon_MD_214@0,7,1 airplane_tiles_07_Simon_MD_215@0,8,1 airplane_tiles_07_Simon_MD_216@0,9,1
+# the same tail fin kit on the other airliner sheets
+place airplane_tiles_02_Simon_MD_172@0,0,0 airplane_tiles_02_Simon_MD_173@1,0,0 airplane_tiles_02_Simon_MD_174@2,0,0 airplane_tiles_02_Simon_MD_175@3,0,0 airplane_tiles_02_Simon_MD_176@4,0,0 airplane_tiles_02_Simon_MD_177@5,0,0 airplane_tiles_02_Simon_MD_178@6,0,0 airplane_tiles_02_Simon_MD_179@7,0,0 airplane_tiles_02_Simon_MD_180@8,0,0 airplane_tiles_02_Simon_MD_181@9,0,0 airplane_tiles_02_Simon_MD_182@5,0,1 airplane_tiles_02_Simon_MD_183@6,0,1 airplane_tiles_02_Simon_MD_184@7,0,1 airplane_tiles_02_Simon_MD_185@8,0,1 airplane_tiles_02_Simon_MD_186@9,0,1
+place airplane_tiles_05_Simon_MD_172@0,0,0 airplane_tiles_05_Simon_MD_173@0,1,0 airplane_tiles_05_Simon_MD_174@0,2,0 airplane_tiles_05_Simon_MD_175@0,3,0 airplane_tiles_05_Simon_MD_176@0,4,0 airplane_tiles_05_Simon_MD_177@0,5,0 airplane_tiles_05_Simon_MD_178@0,6,0 airplane_tiles_05_Simon_MD_179@0,7,0 airplane_tiles_05_Simon_MD_180@0,8,0 airplane_tiles_05_Simon_MD_181@0,9,0 airplane_tiles_05_Simon_MD_182@0,5,1 airplane_tiles_05_Simon_MD_183@0,6,1 airplane_tiles_05_Simon_MD_184@0,7,1 airplane_tiles_05_Simon_MD_185@0,8,1 airplane_tiles_05_Simon_MD_186@0,9,1
+place airplane_tiles_08_Simon_MD_40@1,0,0 airplane_tiles_08_Simon_MD_41@2,0,0 airplane_tiles_08_Simon_MD_42@3,0,0 airplane_tiles_08_Simon_MD_43@4,0,0 airplane_tiles_08_Simon_MD_44@5,0,0 airplane_tiles_08_Simon_MD_45@6,0,0 airplane_tiles_08_Simon_MD_46@7,0,0 airplane_tiles_08_Simon_MD_47@8,0,0 airplane_tiles_08_Simon_MD_48@9,0,0 airplane_tiles_08_Simon_MD_49@5,0,1 airplane_tiles_08_Simon_MD_50@6,0,1 airplane_tiles_08_Simon_MD_51@7,0,1 airplane_tiles_08_Simon_MD_52@8,0,1 airplane_tiles_08_Simon_MD_53@9,0,1
+place airplane_tiles_08_Simon_MD_64@0,1,0 airplane_tiles_08_Simon_MD_65@0,2,0 airplane_tiles_08_Simon_MD_66@0,3,0 airplane_tiles_08_Simon_MD_67@0,4,0 airplane_tiles_08_Simon_MD_68@0,5,0 airplane_tiles_08_Simon_MD_69@0,6,0 airplane_tiles_08_Simon_MD_70@0,7,0 airplane_tiles_08_Simon_MD_71@0,8,0 airplane_tiles_08_Simon_MD_72@0,9,0 airplane_tiles_08_Simon_MD_73@0,5,1 airplane_tiles_08_Simon_MD_74@0,6,1 airplane_tiles_08_Simon_MD_75@0,7,1 airplane_tiles_08_Simon_MD_76@0,8,1 airplane_tiles_08_Simon_MD_77@0,9,1
+# junkyard car stacks (junkyard_tk_01): five wall tiles round the front, the top car's roof a level up
+place junkyard_tk_01_8@0,3,0 junkyard_tk_01_9@1,3,0 junkyard_tk_01_10@1,2,0 junkyard_tk_01_11@1,1,0 junkyard_tk_01_12@1,0,0 junkyard_tk_01_0@0,3,1 junkyard_tk_01_1@0,2,1 junkyard_tk_01_2@0,1,1 junkyard_tk_01_3@0,0,1 junkyard_tk_01_4@1,3,1 junkyard_tk_01_5@1,2,1 junkyard_tk_01_6@1,1,1 junkyard_tk_01_7@1,0,1 
+place junkyard_tk_01_40@0,3,0 junkyard_tk_01_41@1,3,0 junkyard_tk_01_42@1,2,0 junkyard_tk_01_43@1,1,0 junkyard_tk_01_44@1,0,0 junkyard_tk_01_32@0,3,1 junkyard_tk_01_33@0,2,1 junkyard_tk_01_34@0,1,1 junkyard_tk_01_35@0,0,1 junkyard_tk_01_36@1,3,1 junkyard_tk_01_37@1,2,1 junkyard_tk_01_38@1,1,1 junkyard_tk_01_39@1,0,1 
+place junkyard_tk_01_72@0,3,0 junkyard_tk_01_73@1,3,0 junkyard_tk_01_74@1,2,0 junkyard_tk_01_75@1,1,0 junkyard_tk_01_76@1,0,0 junkyard_tk_01_64@0,3,1 junkyard_tk_01_65@0,2,1 junkyard_tk_01_66@0,1,1 junkyard_tk_01_67@0,0,1 junkyard_tk_01_68@1,3,1 junkyard_tk_01_69@1,2,1 junkyard_tk_01_70@1,1,1 junkyard_tk_01_71@1,0,1 
+place junkyard_tk_01_24@0,1,0 junkyard_tk_01_25@1,1,0 junkyard_tk_01_26@2,1,0 junkyard_tk_01_27@3,1,0 junkyard_tk_01_28@3,0,0 junkyard_tk_01_16@3,1,1 junkyard_tk_01_17@2,1,1 junkyard_tk_01_18@1,1,1 junkyard_tk_01_19@0,1,1 junkyard_tk_01_20@3,0,1 junkyard_tk_01_21@2,0,1 junkyard_tk_01_22@1,0,1 junkyard_tk_01_23@0,0,1 
+place junkyard_tk_01_56@0,1,0 junkyard_tk_01_57@1,1,0 junkyard_tk_01_58@2,1,0 junkyard_tk_01_59@3,1,0 junkyard_tk_01_60@3,0,0 junkyard_tk_01_48@3,1,1 junkyard_tk_01_49@2,1,1 junkyard_tk_01_50@1,1,1 junkyard_tk_01_51@0,1,1 junkyard_tk_01_52@3,0,1 junkyard_tk_01_53@2,0,1 junkyard_tk_01_54@1,0,1 junkyard_tk_01_55@0,0,1 
+place junkyard_tk_01_88@0,1,0 junkyard_tk_01_89@1,1,0 junkyard_tk_01_90@2,1,0 junkyard_tk_01_91@3,1,0 junkyard_tk_01_92@3,0,0 junkyard_tk_01_80@3,1,1 junkyard_tk_01_81@2,1,1 junkyard_tk_01_82@1,1,1 junkyard_tk_01_83@0,1,1 junkyard_tk_01_84@3,0,1 junkyard_tk_01_85@2,0,1 junkyard_tk_01_86@1,0,1 junkyard_tk_01_87@0,0,1 
+# batch 3 joins that put separate things together (two stoves, cabinets of two colours, a sign onto a wall)
+nopuz appliances_cooking_01_1 appliances_cooking_01_5
+nopuz appliances_cooking_01_16 appliances_cooking_01_18
+nopuz appliances_cooking_01_20 appliances_cooking_01_31
+nopuz appliances_cooking_01_50 appliances_cooking_01_52
+nopuz appliances_cooking_overgrown_01_Simon_MD_122 appliances_cooking_overgrown_01_Simon_MD_124
+nopuz blackwood7_11 blackwood7_12
+nopuz carpentry_03_78 carpentry_03_89
+nopuz construction_01_25 construction_01_26 construction_01_35 construction_01_36
+nopuz d_furniture_kitchen_01_3 d_furniture_kitchen_01_15
+nopuz d_furniture_kitchen_01_7 d_furniture_kitchen_01_19
+nopuz d_furniture_kitchen_01_59 d_furniture_kitchen_01_62
+nopuz d_furniture_kitchen_01_112 d_furniture_kitchen_01_113
+nopuz dungeon_keeper_prison_01_Simon_MD_25 dungeon_keeper_prison_01_Simon_MD_40
+nopuz edit_ddd_RUS_furniture_storage_03_1 edit_ddd_RUS_furniture_storage_03_8
+nopuz edit_ddd_RUS_furniture_storage_03_64 edit_ddd_RUS_furniture_storage_03_70 edit_ddd_RUS_furniture_storage_03_77
+nopuz edit_ddd_RUS_furniture_storage_03_71 edit_ddd_RUS_furniture_storage_03_76
+nopuz furniture_02_Simon_MD_8 furniture_02_Simon_MD_11
+nopuz furniture_02_Simon_MD_60 furniture_02_Simon_MD_62
+nopuz furniture_02_Simon_MD_70 furniture_02_Simon_MD_71 furniture_02_Simon_MD_78 furniture_02_Simon_MD_81 furniture_02_Simon_MD_90 furniture_02_Simon_MD_91 furniture_02_Simon_MD_96
+nopuz furniture_02_Simon_MD_114 furniture_02_Simon_MD_122
+nopuz furniture_02_Simon_MD_175 furniture_02_Simon_MD_187
+nopuz furniture_02_Simon_MD_244 furniture_02_Simon_MD_245
+nopuz furniture_03_Simon_MD_6 furniture_03_Simon_MD_9
+nopuz furniture_03_Simon_MD_10 furniture_03_Simon_MD_15
+nopuz furniture_03_Simon_MD_11 furniture_03_Simon_MD_14
+nopuz furniture_03_Simon_MD_16 furniture_03_Simon_MD_21
+nopuz furniture_03_Simon_MD_17 furniture_03_Simon_MD_20
+nopuz industry_02_81 industry_02_82 industry_02_83 industry_02_84 industry_02_85 industry_02_86 industry_02_87 industry_02_95
+nopuz industry_02_89 industry_02_90 industry_02_92 industry_02_93 industry_02_94
+nopuz industry_02_112 industry_02_117
+nopuz industry_02_116 industry_02_121
+nopuz industry_02_122 industry_02_127
+nopuz industry_02_264 industry_02_265
+nopuz industry_tk_02_48 industry_tk_02_51
+nopuz industry_tk_02_88 industry_tk_02_95
+nopuz k8_puk_01_11 k8_puk_01_18
+nopuz k8_puk_01_24 k8_puk_01_35 k8_puk_01_37
+nopuz k8_puk_01_54 k8_puk_01_55
+nopuz k8_puk_01_64 k8_puk_01_68 k8_puk_01_69
+nopuz kitchen_misc_tk_01_9 kitchen_misc_tk_01_11
+nopuz location_business_distillery_01_13 location_business_distillery_01_30
+nopuz location_business_office_ddd_01_16 location_business_office_ddd_01_17 location_business_office_ddd_01_18
+nopuz location_community_church_small_01_17 location_community_church_small_01_20
+nopuz location_community_church_small_01_61 location_community_church_small_01_66
+nopuz location_community_church_small_01_88 location_community_church_small_01_91 location_community_church_small_01_96
+nopuz location_community_church_small_01_89 location_community_church_small_01_98
+nopuz location_community_church_small_01_90 location_community_church_small_01_97
+nopuz location_community_church_small_01_94 location_community_church_small_01_100
+nopuz location_community_church_small_01_211 location_community_church_small_01_218
+nopuz location_community_museum_02_Gabester_21 location_community_museum_02_Gabester_29 location_community_museum_02_Gabester_37 location_community_museum_02_Gabester_47
+nopuz location_community_museum_02_Gabester_28 location_community_museum_02_Gabester_38
+nopuz location_community_museum_03_Gabester_0 location_community_museum_03_Gabester_1
+nopuz location_community_museum_04_Gabester_21 location_community_museum_04_Gabester_33 location_community_museum_04_Gabester_34
+nopuz location_restaurant_bar_01_5 location_restaurant_bar_01_6
+nopuz location_restaurant_bar_01_21 location_restaurant_bar_01_22
+nopuz location_restaurant_bar_01_46 location_restaurant_bar_01_47 location_restaurant_bar_01_56
+nopuz location_restaurant_bar_01_61 location_restaurant_bar_01_76
+nopuz location_shop_generic_01_76 location_shop_generic_01_77
+nopuz location_shop_mall_01_42 location_shop_mall_01_46
+nopuz melos_tiles_overgrown_objects_02_4 melos_tiles_overgrown_objects_02_8 melos_tiles_overgrown_objects_02_9 melos_tiles_overgrown_objects_02_11 melos_tiles_overgrown_objects_02_12 melos_tiles_overgrown_objects_02_16 melos_tiles_overgrown_objects_02_17 melos_tiles_overgrown_objects_02_18 melos_tiles_overgrown_objects_02_28 melos_tiles_overgrown_objects_02_29
+nopuz melos_tiles_overgrown_objects_02_50 melos_tiles_overgrown_objects_02_53
+nopuz melos_tiles_overgrown_objects_02_64 melos_tiles_overgrown_objects_02_65 melos_tiles_overgrown_objects_02_68 melos_tiles_overgrown_objects_02_75 melos_tiles_overgrown_objects_02_76
+nopuz melos_tiles_overgrown_ruins_fossoil_01_50 melos_tiles_overgrown_ruins_fossoil_01_51
+nopuz melos_tiles_overgrown_ruins_fossoil_01_125 melos_tiles_overgrown_ruins_fossoil_01_126
+nopuz melos_tiles_overgrown_ruins_gas2go_01_72 melos_tiles_overgrown_ruins_gas2go_01_73
+nopuz mineshaft_01_Simon_MD_7 mineshaft_01_Simon_MD_10 mineshaft_01_Simon_MD_11
+nopuz recreational_sports_01_Simon_MD_70 recreational_sports_01_Simon_MD_71
+nopuz theme_park_ghost_ride_01_Simon_MD_2 theme_park_ghost_ride_01_Simon_MD_3 theme_park_ghost_ride_01_Simon_MD_4 theme_park_ghost_ride_01_Simon_MD_5
+nopuz theme_park_ghost_ride_01_Simon_MD_32 theme_park_ghost_ride_01_Simon_MD_33 theme_park_ghost_ride_01_Simon_MD_34 theme_park_ghost_ride_01_Simon_MD_35 theme_park_ghost_ride_01_Simon_MD_36 theme_park_ghost_ride_01_Simon_MD_46 theme_park_ghost_ride_01_Simon_MD_47
+nopuz theme_park_ghost_ride_01_Simon_MD_91 theme_park_ghost_ride_01_Simon_MD_96
+nopuz walls_logs_54 walls_logs_57
+nopuz walls_logs_64 walls_logs_72
+nopuz walls_logs_65 walls_logs_66
+nopuz walls_logs_92 walls_logs_93
+# castle stone stairs, three steps in a run
+place castle_tiles_02_Simon_MD_96@0,0,0 castle_tiles_02_Simon_MD_97@0,1,0 castle_tiles_02_Simon_MD_98@0,2,0
+place castle_tiles_02_Simon_MD_104@0,0,0 castle_tiles_02_Simon_MD_105@1,0,0 castle_tiles_02_Simon_MD_106@2,0,0
+nopuz construction_01_27 construction_01_32
+nopuz edit_ddd_RUS_furniture_storage_03_65 edit_ddd_RUS_furniture_storage_03_73
+nopuz kitchen_misc_tk_01_10 kitchen_misc_tk_01_19 kitchen_misc_tk_01_31
+# bumper cars (theme_park_01): the car and its back end, five colours, two facings each
+place theme_park_01_Simon_MD_57@0,0,0 theme_park_01_Simon_MD_56@0,1,0
+place theme_park_01_Simon_MD_58@0,0,0 theme_park_01_Simon_MD_59@1,0,0
+place theme_park_01_Simon_MD_61@0,0,0 theme_park_01_Simon_MD_60@0,1,0
+place theme_park_01_Simon_MD_62@0,0,0 theme_park_01_Simon_MD_63@1,0,0
+place theme_park_01_Simon_MD_65@0,0,0 theme_park_01_Simon_MD_64@0,1,0
+place theme_park_01_Simon_MD_66@0,0,0 theme_park_01_Simon_MD_67@1,0,0
+place theme_park_01_Simon_MD_69@0,0,0 theme_park_01_Simon_MD_68@0,1,0
+place theme_park_01_Simon_MD_70@0,0,0 theme_park_01_Simon_MD_71@1,0,0
+place theme_park_01_Simon_MD_73@0,0,0 theme_park_01_Simon_MD_72@0,1,0
+place theme_park_01_Simon_MD_74@0,0,0 theme_park_01_Simon_MD_75@1,0,0

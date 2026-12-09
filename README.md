@@ -133,7 +133,8 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   nothing more does. `noedge <sprite>` stops just the joins across a square's edge for that tile, `norow <sprite>` just the
   next-letters ones. `puzzle <sheet>` names a structure sheet for `puzzle.py`, `nopuz <sprite>` leaves a tile out of
   it, and `place <sprite>@dx,dy,level ...` puts a group together by hand (one per line), for kits whose pieces are
-  made to repeat. The scripts read it.
+  made to repeat or whose picture alone can't say where they go (the ferris wheel, chimney stacks, airliner tail fins,
+  junkyard car stacks); a placed tile wins over `nopuz` and is left out of the puzzle. The scripts read it.
 - `tools/themes.py` builds the style collections under Rooms › Styles (just Cyberpunk for now, room bit 17) from
   `tools/cyberpunk.txt`, a list of sprite names picked by looking at every item in the catalog (plus every
   `subzero_*` sheet). Tiles pieced together with a picked one come along. To change the collection, edit the list and
