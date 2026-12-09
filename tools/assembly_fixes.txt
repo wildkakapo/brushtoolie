@@ -535,6 +535,7 @@ reject melos_tiles_random_props_corpses_01_16  # signs3
 reject melos_tiles_shop_signs_01_48  # signs3
 reject melos_tiles_shop_signs_03_32  # signs3
 reject melos_tiles_shop_signs_03_4  # signs3
+reject melos_tiles_shop_signs_03_40  # signs
 reject melos_tiles_shop_signs_03_41  # signs3
 reject melos_tiles_shop_signs_04_20  # signs3
 reject melos_tiles_shop_signs_04_242  # signs3
@@ -634,6 +635,7 @@ reject signs_one-off_08_64  # signs3
 reject signs_one-off_08_77  # signs3
 reject signs_one-off_08_88  # signs3
 reject signs_one-off_09_313  # signs3
+reject signs_one-off_09_on_122  # signs
 reject signs_one-off_09_on_127  # signs3
 reject signs_one-off_lights_01_3  # signs3
 grow airplane_tiles_02_Simon_MD_100  # floors

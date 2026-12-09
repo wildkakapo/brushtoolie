@@ -112,7 +112,8 @@ First-time setup for the extractor: `python3 -m venv .venv && .venv/bin/pip inst
   cut with matching colors, and neither fits a copy of itself that way (counters, fences and trims are made to
   repeat). Places go in `a` = [dx, dy, level, version]; pieces of an object with several facings keep their group, so
   **R** turns the whole object. A sign on a W wall only carries on along that wall (and the same for N), so signs
-  don't get joined round a corner.
+  don't get joined round a corner. The next piece of a sign along a W wall is drawn half outside the first one's
+  square, so that seam is looked at from the other piece's side; those joins only add on to what's already there.
 - `tools/assembly_fixes.txt` holds corrections from looking at every pieced-together result by eye: `reject <sprite>`
   leaves whatever got joined with that tile in pieces, and `grow <sprite>` marks a rug, sign or object that came out
   with pieces missing, so `assemble.py` / `pieces.py` keep looking past its usual size for squares that fit on, until

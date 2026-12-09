@@ -35,6 +35,9 @@ MIN_RUN = 10       # ... and run unbroken for this many pixels
 MIN_PIXELS = 350   # thinner pieces (neon tube bends, bulb strings) are modular parts, not slices of one picture
 NEAR = 9           # compare tiles at most this far apart in the sheet
 SKIP_CATS = {"walls", "roofs", "floors", "rugs", "fences", "stairs", "plants"}
+# the slices of a sign along a W wall (see w_fit()); elsewhere things next to each other in a sheet are mostly different
+# ones (window colors, paintings), and big structures would chain up into one heap
+W_CATS = {"signs"}
 # one step to the next square / storey -> where its sprite is drawn, relative to this one (atlas pixels)
 STEPS = {(1, 0, 0): (48, 24), (0, 1, 0): (-48, 24), (0, 0, 1): (0, -144)}
 
@@ -47,8 +50,8 @@ def eligible(t, cats):
             and cats[t["c"]] not in SKIP_CATS and not assemble.kind_of(t))
 
 
-def shifted(img, o, mode="L"):
-    c = Image.new(mode, (CW, CH), 0)
+def shifted(img, o, mode="L", size=(CW, CH)):
+    c = Image.new(mode, size, 0)
     c.paste(img, o)
     return c
 
@@ -62,14 +65,18 @@ class Piece:
         self.rgb = cell.convert("RGB")
         self.m = cell.getchannel("A").point(lambda v: 255 if v >= 128 else 0)
         self.dil = self.m.filter(ImageFilter.MaxFilter(3))
+        # the same with a pixel of room round the cell: a piece cut off at its cell's edge still reaches past it
+        self.dil_out = shifted(self.m, (1, 1), size=(CW + 2, CH + 2)).filter(ImageFilter.MaxFilter(3))
         self.px = self.rgb.load()
         self.n = count(self.m)
         self.mean = ImageStat.Stat(self.rgb, self.m).mean if self.n else [0, 0, 0]
 
 
-def fit(A, B, o, loose=False):
-    """(contact pixels, mean color difference) of B drawn at offset o next to A, or None if they don't meet."""
-    bm, bd = shifted(B.m, o), shifted(B.dil, o)
+def fit(A, B, o, loose=False, edge=False):
+    """(contact pixels, mean color difference) of B drawn at offset o next to A, or None if they don't meet.
+    edge: B is cut off right at its cell's edge (see w_fit())."""
+    bm = shifted(B.m, o)
+    bd = shifted(B.dil_out, (o[0] - 1, o[1] - 1)) if edge else shifted(B.dil, o)
     contact = ImageChops.multiply(ImageChops.multiply(A.m, bd), ImageChops.invert(bm))
     n = count(contact)
     if n < MIN_CONTACT:
@@ -108,6 +115,12 @@ def fit(A, B, o, loose=False):
         run = run + 1 if q - p <= 2 else 1
         top = max(top, run)
     return (n, tot / k) if top >= MIN_RUN else None
+
+
+def w_fit(A, B, o, loose=False):
+    """fit() for the next piece of a sign along a W wall: drawn 48px left of A's cell it can hardly be seen from
+    there, so look from its side, where A comes in right at the cell's edge."""
+    return fit(B, A, (-o[0], -o[1]), loose, edge=True)
 
 
 def wall_side(b):
@@ -150,7 +163,7 @@ def touches(ba, bb, o):
 def sheet_links(job):
     """The pieced-together things of one sheet: [{pos: [dx, dy, level]}]. job: (atlas file, [(pos, bbox, g)], {pos to
     complete})."""
-    file, cand, grow, names = job
+    file, cand, grow, names, w_ok, rejected = job
     # parts of one thing share its name: two tiles with different names are different things
     other = lambda x, y: names[x] and names[y] and names[x] != names[y]
     if len(cand) < 2:
@@ -185,7 +198,13 @@ def sheet_links(job):
             selfcache[a, step] = fit(pieces[a], pieces[a], o) if touches(box[a], box[a], o) else None
         return selfcache[a, step]
 
+    def w_self(a):
+        if (a, "w") not in selfcache:
+            selfcache[a, "w"] = w_fit(pieces[a], pieces[a], STEPS[0, 1, 0]) if touches(box[a], box[a], STEPS[0, 1, 0]) else None
+        return selfcache[a, "w"]
+
     found = []  # (diff, -contact, a, b, step)
+    w_found = []  # the same for the next piece of a sign along a W wall, see w_fit()
     pairs = {(a, b) for a, b in pairs if pieces[a].n >= MIN_PIXELS and pieces[b].n >= MIN_PIXELS}
     for a, b in pairs:
         for x, y in ((a, b), (b, a)):
@@ -193,6 +212,11 @@ def sheet_links(job):
                 if not touches(box[x], box[y], o) or not along_wall(box[x], box[y], step) or other(x, y):
                     continue
                 row = abs(x - y) == 1 and x // COLS == y // COLS or names[x] and names[x] == names[y]
+                if step == (0, 1, 0) and row and x in w_ok and y in w_ok and wall_side(box[x]) == wall_side(box[y]) == "W":
+                    f = w_fit(pieces[x], pieces[y], o, loose=True)
+                    if f and f[1] <= MAX_DIFF_ROW and not any(
+                            s and s[1] <= f[1] + 2 for s in (w_self(x), w_self(y))):  # not made to repeat
+                        w_found.append((f[1], -f[0], x, y, step))
                 f = fit(pieces[x], pieces[y], o, loose=row)
                 if not f or f[1] > (MAX_DIFF_ROW if row else MAX_DIFF):
                     continue
@@ -212,6 +236,16 @@ def sheet_links(job):
     # each tile gets at most one neighbour per side, one way round per pair: sheet neighbours first, then best fit
     out, pair, side = [], set(), set()
     for d, _, x, y, step in sorted(cand, key=lambda f: (abs(f[2] - f[3]) != 1, f[0])):
+        if (min(x, y), max(x, y)) in pair or (x, step, 1) in side or (y, step, -1) in side:
+            continue
+        pair.add((min(x, y), max(x, y))); side.add((x, step, 1)); side.add((y, step, -1))
+        out.append((x, y, step))
+    # then a W-wall sign's next pieces, where both still have that side free: these only add on, and stay away from
+    # anything that will be rejected, which would take what they join with down with it, and from what grows (below)
+    w_bad = {t for c in layout(out) if (rejected | grow) & c.keys() for t in c} | rejected | grow
+    for d, _, x, y, step in sorted(w_found):
+        if x in w_bad or y in w_bad:
+            continue
         if (min(x, y), max(x, y)) in pair or (x, step, 1) in side or (y, step, -1) in side:
             continue
         pair.add((min(x, y), max(x, y))); side.add((x, step, 1)); side.add((y, step, -1))
@@ -325,7 +359,9 @@ def main():
         cand = [(pos, t["b"], t.get("g")) for pos, t in enumerate(sh["tiles"]) if eligible(t, cats)]
         grow = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["grow"]}
         names = {pos: assemble.name_of(sh["tiles"][pos]) for pos, _, _ in cand}
-        jobs.append((sh["file"], cand, grow, names))
+        w_ok = {pos for pos, _, _ in cand if cats[sh["tiles"][pos]["c"]] in W_CATS}
+        rejected = {pos for pos, _, _ in cand if f'{sh["name"]}_{sh["tiles"][pos]["i"]}' in fixes["reject"]}
+        jobs.append((sh["file"], cand, grow, names, w_ok, rejected))
     with Pool() as pool:
         results = pool.map(sheet_links, jobs, chunksize=4)
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
