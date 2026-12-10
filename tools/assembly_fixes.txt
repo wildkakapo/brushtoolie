@@ -933,7 +933,6 @@ grow location_entertainment_theatre_01_105  # signs3
 grow location_entertainment_theatre_01_42  # signs3
 grow location_entertainment_theatre_01_on_105  # signs3
 grow location_entertainment_theatre_01_on_112  # signs3
-grow location_restaurant_pileocrepe_01_20  # signs3
 grow location_restaurant_pizzawhirled_01_19  # signs3
 grow location_restaurant_pizzawhirled_01_26  # signs3
 grow location_restaurant_pizzawhirled_01_on_19  # signs3
@@ -2209,17 +2208,11 @@ place airplane_tiles_05_Simon_MD_246@0,0,0 airplane_tiles_05_Simon_MD_247@0,1,0 
 # small flat wing piece with a panel line (flap or fairing panel)  [final_12.png]
 place airplane_tiles_05_Simon_MD_143@0,0,0 airplane_tiles_05_Simon_MD_144@0,1,0 airplane_tiles_05_Simon_MD_145@0,2,0 airplane_tiles_05_Simon_MD_146@1,0,0 airplane_tiles_05_Simon_MD_147@1,1,0 airplane_tiles_05_Simon_MD_148@1,2,0 airplane_tiles_05_Simon_MD_149@2,1,0 airplane_tiles_05_Simon_MD_150@2,2,0
 # [1] Track end (straight end with support frame, cap spills into next square), facing A: 0+12 (sure)
-place theme_park_rollercoaster_01_Simon_MD_0@0,0,0 theme_park_rollercoaster_01_Simon_MD_12@0,1,0
 # [2] Track end (straight end with support frame, cap spills into next square), facing A: 4+14 (sure)
-place theme_park_rollercoaster_01_Simon_MD_4@0,0,0 theme_park_rollercoaster_01_Simon_MD_14@0,1,0
 # [3] Track end (straight end with support frame, cap spills into next square), facing A: 8+16 (sure)
-place theme_park_rollercoaster_01_Simon_MD_8@0,0,0 theme_park_rollercoaster_01_Simon_MD_16@0,1,0
 # [4] Track end, facing B (mirror): 3+13 (sure)
-place theme_park_rollercoaster_01_Simon_MD_3@0,0,0 theme_park_rollercoaster_01_Simon_MD_13@1,0,0
 # [5] Track end, facing B (mirror): 7+15 (sure)
-place theme_park_rollercoaster_01_Simon_MD_7@0,0,0 theme_park_rollercoaster_01_Simon_MD_15@1,0,0
 # [6] Track end, facing B (mirror): 11+17 (sure)
-place theme_park_rollercoaster_01_Simon_MD_11@0,0,0 theme_park_rollercoaster_01_Simon_MD_17@1,0,0
 # [7] Green Mamba train (5 cars), facing along y (sure)
 place theme_park_rollercoaster_01_Simon_MD_200@0,14,0 theme_park_rollercoaster_01_Simon_MD_201@0,13,0 theme_park_rollercoaster_01_Simon_MD_202@0,12,0 theme_park_rollercoaster_01_Simon_MD_203@0,11,0 theme_park_rollercoaster_01_Simon_MD_204@0,10,0 theme_park_rollercoaster_01_Simon_MD_205@0,9,0 theme_park_rollercoaster_01_Simon_MD_206@0,8,0 theme_park_rollercoaster_01_Simon_MD_207@0,7,0 theme_park_rollercoaster_01_Simon_MD_208@0,6,0 theme_park_rollercoaster_01_Simon_MD_209@0,5,0 theme_park_rollercoaster_01_Simon_MD_210@0,4,0 theme_park_rollercoaster_01_Simon_MD_211@0,3,0 theme_park_rollercoaster_01_Simon_MD_212@0,2,0 theme_park_rollercoaster_01_Simon_MD_213@0,1,0 theme_park_rollercoaster_01_Simon_MD_214@0,0,0
 # [8] Green Mamba train (5 cars), facing along x (sure)
@@ -4229,7 +4222,6 @@ place location_community_park_01_13@0,0,0 location_community_park_01_14@1,0,0 lo
 # final_29: walls_logs: Log gate, 2 tiles along dx (same build as the auto pair 94-95 along dy)
 place walls_logs_92@0,0,0 walls_logs_93@1,0,0
 # final_30: industry_03: Metal lathe, 2 tiles along dx (bed 8, tailstock end 9)
-place industry_03_8@0,0,0 industry_03_9@1,0,0
 # [85] location_entertainment_gallery_02: Lying Horse Statue (facing S) - has snow cap; laid out by eye to match its snow cap (base id = overlay id - 192) (sure)  [final_85.png]
 place location_entertainment_gallery_02_80@0,1,1 location_entertainment_gallery_02_81@1,1,1 location_entertainment_gallery_02_82@2,1,1 location_entertainment_gallery_02_83@3,1,1 location_entertainment_gallery_02_88@0,1,0 location_entertainment_gallery_02_89@1,1,0 location_entertainment_gallery_02_90@2,1,0 location_entertainment_gallery_02_91@3,1,0 location_entertainment_gallery_02_92@0,0,0 location_entertainment_gallery_02_93@1,0,0 location_entertainment_gallery_02_94@2,0,0 location_entertainment_gallery_02_95@3,0,0
 # [86] industry_01: Steel Truss (facing y) - has snow cap; laid out by eye to match its snow cap (base id = overlay id - 192) (likely)  [final_86.png]
@@ -4630,3 +4622,205 @@ reject airplane_tiles_C47_02_Simon_MD_60 airplane_tiles_C47_02_Simon_MD_61 airpl
 reject melos_tiles_doors_01_25 melos_tiles_doors_01_26
 reject melos_tiles_doors_01_29 melos_tiles_doors_01_30
 reject melos_tiles_doors_01_37 melos_tiles_doors_01_38
+
+# structures reassembled by hand (parallel pass): melos2b sculpt2b kits3b kits2b vanilla2b snowrusb simon3b
+# [1] melos_tiles_overgrown_objects_02: overgrown "Soldier and Cross" statue: soldier (85) leaning on the rose-covered cross (88), cross to his right on the diagonal neighbour cell (sure)  [final_1.png]
+place melos_tiles_overgrown_objects_02_85@0,1,0 melos_tiles_overgrown_objects_02_88@1,0,0
+# [final_1] Obs_01: black steel truss along x: end cap 53, middle 54, end cap 55 (same art and layout as industry_01 53-55, assembly_fixes line 4238) (sure)
+place Obs_01_53@0,0,0 Obs_01_54@1,0,0 Obs_01_55@2,0,0
+# [final_2] Obs_01: black steel truss along y: end cap 52, middle 51, end cap 50 (same as industry_01 50-52, line 4236) (sure)
+place Obs_01_52@0,0,0 Obs_01_51@0,1,0 Obs_01_50@0,2,0
+# [final_7] pert_re-phoenix_5: wall trophy case, W wall: right end cap 66, middle 64, left end cap 65 (likely)
+place pert_re-phoenix_5_66@0,0,0 pert_re-phoenix_5_64@0,1,0 pert_re-phoenix_5_65@0,2,0
+# [final_8] pert_re-phoenix_5: wall trophy case, N wall: left end cap 67, middle 69, right end cap 68 (likely)
+place pert_re-phoenix_5_67@0,0,0 pert_re-phoenix_5_69@1,0,0 pert_re-phoenix_5_68@2,0,0
+# final_1: DylansDiorama01: Mars diorama base, 2x2 sand blocks (props 8-38 stand on it)
+place DylansDiorama01_0@0,0,0 DylansDiorama01_1@1,0,0 DylansDiorama01_2@0,1,0 DylansDiorama01_3@1,1,0
+# final_2: DylansDiorama01: Moon diorama base, 2x2 grey cratered blocks
+place DylansDiorama01_4@0,0,0 DylansDiorama01_5@1,0,0 DylansDiorama01_6@0,1,0 DylansDiorama01_7@1,1,0
+# final_3: DylansDiorama01: Prehistoric forest diorama base, 4x2 grass blocks, pine tiles at the four corners
+place DylansDiorama01_40@0,0,0 DylansDiorama01_41@1,0,0 DylansDiorama01_42@2,0,0 DylansDiorama01_43@3,0,0 DylansDiorama01_44@0,1,0 DylansDiorama01_45@1,1,0 DylansDiorama01_46@2,1,0 DylansDiorama01_47@3,1,0
+# final_4: junkyard_tk_02: Junk pile (fridge, red barrel, green car hood), other facing of 4+5
+place junkyard_tk_02_0@0,1,0 junkyard_tk_02_1@0,0,0
+# final_5: carpentry_03: Low timber gable frame along S edge: posts rise 23-39-57 then fall 44-32
+place carpentry_03_80@3,0,0 carpentry_03_81@2,0,0 carpentry_03_82@1,0,0 carpentry_03_83@0,0,0
+# final_6: carpentry_03: Low timber gable frame along E edge (mirror of 80-83)
+place carpentry_03_84@0,0,0 carpentry_03_85@0,1,0 carpentry_03_86@0,2,0 carpentry_03_87@0,3,0
+# final_7: crafted_02: Stone forge, unlit, opening on the E side (chimney tile 24 + rear tile 25)
+place crafted_02_24@0,1,0 crafted_02_25@0,0,0
+# final_8: crafted_02: Stone forge, unlit, opening on the S side (chimney tile 27 + rear tile 26)
+place crafted_02_26@0,0,0 crafted_02_27@1,0,0
+# final_9: crafted_02: Stone forge, lit, opening on the E side (28 + 29)
+place crafted_02_28@0,1,0 crafted_02_29@0,0,0
+# final_10: crafted_02: Stone forge, lit, opening on the S side (31 + 30)
+place crafted_02_30@0,0,0 crafted_02_31@1,0,0
+# carpentry_02 stair flight 88-90
+place carpentry_02_88@2,0,0 carpentry_02_89@1,0,0 carpentry_02_90@0,0,0
+# carpentry_02 stair flight 96-98
+place carpentry_02_96@0,2,0 carpentry_02_97@0,1,0 carpentry_02_98@0,0,0
+# mall planter, tall brick, 3x3 (corners, edges, centre) - vegetation_indoor_Simon_MD
+place vegetation_indoor_Simon_MD_34@0,2,0 vegetation_indoor_Simon_MD_35@1,2,0 vegetation_indoor_Simon_MD_36@2,2,0 vegetation_indoor_Simon_MD_37@2,1,0 vegetation_indoor_Simon_MD_38@2,0,0 vegetation_indoor_Simon_MD_39@1,0,0 vegetation_indoor_Simon_MD_40@0,0,0 vegetation_indoor_Simon_MD_41@0,1,0 vegetation_indoor_Simon_MD_42@1,1,0
+# mall planter, tall brick, 1x3 run along dy (end, middle, end)
+place vegetation_indoor_Simon_MD_28@0,2,0 vegetation_indoor_Simon_MD_29@0,1,0 vegetation_indoor_Simon_MD_30@0,0,0
+# mall planter, tall brick, 1x3 run along dx (end, middle, end)
+place vegetation_indoor_Simon_MD_31@0,0,0 vegetation_indoor_Simon_MD_32@1,0,0 vegetation_indoor_Simon_MD_33@2,0,0
+# mall planter, brick with plinth, 3x3 (uses the shared y=90 soil centre/back pieces 71-74)
+place vegetation_indoor_Simon_MD_66@0,2,0 vegetation_indoor_Simon_MD_67@1,2,0 vegetation_indoor_Simon_MD_68@2,2,0 vegetation_indoor_Simon_MD_69@2,1,0 vegetation_indoor_Simon_MD_70@2,0,0 vegetation_indoor_Simon_MD_71@1,0,0 vegetation_indoor_Simon_MD_72@0,0,0 vegetation_indoor_Simon_MD_73@0,1,0 vegetation_indoor_Simon_MD_74@1,1,0
+# mall planter, brick with plinth, 1x3 run along dy
+place vegetation_indoor_Simon_MD_60@0,2,0 vegetation_indoor_Simon_MD_61@0,1,0 vegetation_indoor_Simon_MD_62@0,0,0
+# mall planter, brick with plinth, 1x3 run along dx
+place vegetation_indoor_Simon_MD_63@0,0,0 vegetation_indoor_Simon_MD_64@1,0,0 vegetation_indoor_Simon_MD_65@2,0,0
+# ground-level planter bed with low curb, 3x3
+place vegetation_indoor_Simon_MD_103@1,0,0 vegetation_indoor_Simon_MD_104@0,0,0 vegetation_indoor_Simon_MD_105@0,1,0 vegetation_indoor_Simon_MD_106@1,1,0 vegetation_indoor_Simon_MD_107@0,2,0 vegetation_indoor_Simon_MD_108@1,2,0 vegetation_indoor_Simon_MD_109@2,2,0 vegetation_indoor_Simon_MD_110@2,1,0 vegetation_indoor_Simon_MD_111@2,0,0
+# ground-level planter bed with low curb, 1x3 run along dy
+place vegetation_indoor_Simon_MD_114@0,2,0 vegetation_indoor_Simon_MD_115@0,1,0 vegetation_indoor_Simon_MD_116@0,0,0
+# ground-level planter bed with low curb, 1x3 run along dx
+place vegetation_indoor_Simon_MD_112@1,0,0 vegetation_indoor_Simon_MD_113@2,0,0 vegetation_indoor_Simon_MD_117@0,0,0
+# raised planter bed with low curb (same art as the ground bed, 48px higher), 1x3 run along dy
+place vegetation_indoor_Simon_MD_76@0,2,0 vegetation_indoor_Simon_MD_77@0,1,0 vegetation_indoor_Simon_MD_78@0,0,0
+# raised planter bed with low curb, 1x3 run along dx
+place vegetation_indoor_Simon_MD_79@0,0,0 vegetation_indoor_Simon_MD_80@1,0,0 vegetation_indoor_Simon_MD_81@2,0,0
+# final_1: location_restaurant_bar_01: Bar back-wall shelving, light oak, S facing: Left Bar Wall 29, Bar Wall 30, Right Bar Wall 31 along dx
+place location_restaurant_bar_01_29@0,0,0 location_restaurant_bar_01_30@1,0,0 location_restaurant_bar_01_31@2,0,0
+# final_2: location_restaurant_bar_01: Bar back-wall shelving, light oak, E facing: Right 39, middle 38, Left 37 along dy
+place location_restaurant_bar_01_39@0,0,0 location_restaurant_bar_01_38@0,1,0 location_restaurant_bar_01_37@0,2,0
+# final_3: location_restaurant_bar_01: Bar back-wall shelving, light oak, N facing (back view): Right 114, middle 113, Left 112 along dx
+place location_restaurant_bar_01_114@0,0,0 location_restaurant_bar_01_113@1,0,0 location_restaurant_bar_01_112@2,0,0
+# final_4: location_restaurant_bar_01: Bar back-wall shelving, light oak, W facing (back view): Left 115, middle 116, Right 117 along dy
+place location_restaurant_bar_01_115@0,0,0 location_restaurant_bar_01_116@0,1,0 location_restaurant_bar_01_117@0,2,0
+# final_5: location_restaurant_bar_01: Bar back-wall shelving, dark, S facing: Dark Left 64, middle 65, Dark Right 66 along dx
+place location_restaurant_bar_01_64@0,0,0 location_restaurant_bar_01_65@1,0,0 location_restaurant_bar_01_66@2,0,0
+# final_6: location_restaurant_bar_01: Bar back-wall shelving, dark, E facing: Right 74, middle 73, Left 72 along dy
+place location_restaurant_bar_01_74@0,0,0 location_restaurant_bar_01_73@0,1,0 location_restaurant_bar_01_72@0,2,0
+# final_7: location_restaurant_bar_01: Bar back-wall shelving, dark, N facing (back view): Right 122, middle 121, Left 120 along dx
+place location_restaurant_bar_01_122@0,0,0 location_restaurant_bar_01_121@1,0,0 location_restaurant_bar_01_120@2,0,0
+# final_8: location_restaurant_bar_01: Bar back-wall shelving, dark, W facing (back view): Left 123, middle 124, Right 125 along dy
+place location_restaurant_bar_01_123@0,0,0 location_restaurant_bar_01_124@0,1,0 location_restaurant_bar_01_125@0,2,0
+# final_9: d_location_sofaking: Stone mall planter wall, 3x3 L-frame: end returns 24 and 26, straight runs 32 and 34, front corner 25 (replaces the auto group 24-25-26)
+place d_location_sofaking_24@0,2,0 d_location_sofaking_32@1,2,0 d_location_sofaking_25@2,2,0 d_location_sofaking_34@2,1,0 d_location_sofaking_26@2,0,0
+# final_10: industry_03: Metal lathe, S facing: headstock gearbox 3, bed and carriage 4, tailstock cabinet 5 along dx
+place industry_03_3@0,0,0 industry_03_4@1,0,0 industry_03_5@2,0,0
+# final_11: industry_03: Metal lathe, E facing: headstock gearbox 0 at the front, bed 1, tailstock 2 along dy (adds 0 to the auto group 1-2)
+place industry_03_0@0,2,0 industry_03_1@0,1,0 industry_03_2@0,0,0
+# final_12: industry_03: Metal lathe, N facing (back view): tailstock cabinet 8, bed 9, headstock gearbox 10 along dx (replaces the hand line 8-9)
+place industry_03_8@0,0,0 industry_03_9@1,0,0 industry_03_10@2,0,0
+# final_13: industry_03: Metal lathe, W facing (back view): headstock gearbox 13, bed and chuck 12, tailstock cabinet 11 along dy
+place industry_03_13@0,0,0 industry_03_12@0,1,0 industry_03_11@0,2,0
+# final_14: location_restaurant_generic_01: Buffet counter with sneeze guard, S facing: Corner A 24, Middle 25, Corner B 26 along dx
+place location_restaurant_generic_01_24@0,0,0 location_restaurant_generic_01_25@1,0,0 location_restaurant_generic_01_26@2,0,0
+# final_15: location_restaurant_generic_01: Buffet counter with sneeze guard, E facing: Corner B 29, Middle 28, Corner A 27 along dy
+place location_restaurant_generic_01_29@0,0,0 location_restaurant_generic_01_28@0,1,0 location_restaurant_generic_01_27@0,2,0
+# final_16: location_restaurant_generic_01: Buffet counter with sneeze guard, N facing: Corner B 32, Middle 33, Corner A 34 along dx
+place location_restaurant_generic_01_32@0,0,0 location_restaurant_generic_01_33@1,0,0 location_restaurant_generic_01_34@2,0,0
+# final_17: location_restaurant_generic_01: Buffet counter with sneeze guard, W facing: Corner A 37, Middle 36, Corner B 35 along dy
+place location_restaurant_generic_01_37@0,0,0 location_restaurant_generic_01_36@0,1,0 location_restaurant_generic_01_35@0,2,0
+# final_18: location_restaurant_pileocrepe_01: Pile o' Crepe Pancake House wall sign (unlit), S facing, 4 tiles along dx (adds 16 and 19 to the auto pair 17-18; mirrors the lit sheet)
+place location_restaurant_pileocrepe_01_16@0,0,0 location_restaurant_pileocrepe_01_17@1,0,0 location_restaurant_pileocrepe_01_18@2,0,0 location_restaurant_pileocrepe_01_19@3,0,0
+# final_19: location_restaurant_pileocrepe_01: Pile o' Crepe Pancake House wall sign (unlit), E facing, 4 tiles along dy (replaces the auto group that also stacked the separate POC pole sign 7 under it)
+place location_restaurant_pileocrepe_01_23@0,0,0 location_restaurant_pileocrepe_01_22@0,1,0 location_restaurant_pileocrepe_01_21@0,2,0 location_restaurant_pileocrepe_01_20@0,3,0
+# final_20: signs_one-off_08: Children's Medical Center / Edgren Foundation sign, 4 tiles along dx (split out of auto group 30992, which also held the Riverside sign)
+place signs_one-off_08_290@0,0,0 signs_one-off_08_291@1,0,0 signs_one-off_08_292@2,0,0 signs_one-off_08_293@3,0,0
+# final_21: signs_one-off_08: Riverside Fish & Seafood Market sign, 4 tiles along dy, on the ground (split out of auto group 30992, where it floated one floor up)
+place signs_one-off_08_296@0,3,0 signs_one-off_08_297@0,2,0 signs_one-off_08_298@0,1,0 signs_one-off_08_299@0,0,0
+# [1] object_snow_overlay_03: icicles on a 30-degree gable bargeboard along a W wall (roofs_accents_30_01 0-14): eave wedge 56(+62 below), rising 57-61, apex 88 one floor up, falling 64-68, eave wedge 69(+70 below); replaces auto pair 69/70 - likely  [final_1.png]
+place object_snow_overlay_03_56@0,12,1 object_snow_overlay_03_57@0,11,1 object_snow_overlay_03_58@0,10,1 object_snow_overlay_03_59@0,9,1 object_snow_overlay_03_60@0,8,1 object_snow_overlay_03_61@0,7,1 object_snow_overlay_03_62@0,12,0 object_snow_overlay_03_64@0,5,1 object_snow_overlay_03_65@0,4,1 object_snow_overlay_03_66@0,3,1 object_snow_overlay_03_67@0,2,1 object_snow_overlay_03_68@0,1,1 object_snow_overlay_03_69@0,0,1 object_snow_overlay_03_70@0,0,0 object_snow_overlay_03_88@0,6,2
+# [2] object_snow_overlay_03: icicles on a 30-degree gable bargeboard along an N wall (roofs_accents_30_01 16-30, 40): eave wedge 72(+78 below), rising 73-77, apex 96 one floor up, falling 80-84, eave wedge 85(+86 below) - likely  [final_2.png]
+place object_snow_overlay_03_72@0,0,1 object_snow_overlay_03_73@1,0,1 object_snow_overlay_03_74@2,0,1 object_snow_overlay_03_75@3,0,1 object_snow_overlay_03_76@4,0,1 object_snow_overlay_03_77@5,0,1 object_snow_overlay_03_78@0,0,0 object_snow_overlay_03_80@7,0,1 object_snow_overlay_03_81@8,0,1 object_snow_overlay_03_82@9,0,1 object_snow_overlay_03_83@10,0,1 object_snow_overlay_03_84@11,0,1 object_snow_overlay_03_85@12,0,1 object_snow_overlay_03_86@12,0,0 object_snow_overlay_03_96@6,0,2
+# [3] object_snow_overlay_03: icicle eave corner, top height: NW corner 23, W run 21,22 + end cap 46, N run 45,44 + end cap 20 - likely  [final_3.png]
+place object_snow_overlay_03_20@3,0,0 object_snow_overlay_03_21@0,1,0 object_snow_overlay_03_22@0,2,0 object_snow_overlay_03_23@0,0,0 object_snow_overlay_03_44@2,0,0 object_snow_overlay_03_45@1,0,0 object_snow_overlay_03_46@0,3,0
+# [4] object_snow_overlay_03: icicle eave ring round a 1x1 roof, low height: NW corner 15, E side 18, S side 17, SE post 19, corner cap 16 - likely  [final_4.png]
+place object_snow_overlay_03_15@0,0,0 object_snow_overlay_03_16@0,1,0 object_snow_overlay_03_17@0,1,0 object_snow_overlay_03_18@1,0,0 object_snow_overlay_03_19@1,1,0
+# [5] object_snow_overlay_03: icicle eave ring round a 1x1 roof: NW corner 42, E side 41 + cap 54, S side 40 + cap 55, SE post 43 - likely  [final_5.png]
+place object_snow_overlay_03_40@0,1,0 object_snow_overlay_03_41@1,0,0 object_snow_overlay_03_42@0,0,0 object_snow_overlay_03_43@1,1,0 object_snow_overlay_03_54@1,0,0 object_snow_overlay_03_55@0,1,0
+# [6] object_snow_overlay_03: icicle eave ring round a 1x1 roof: NW corner 48, E side 50 + cap 52, S side 51 + cap 49, SE post 53 - likely  [final_6.png]
+place object_snow_overlay_03_48@0,0,0 object_snow_overlay_03_49@0,1,0 object_snow_overlay_03_50@1,0,0 object_snow_overlay_03_51@0,1,0 object_snow_overlay_03_52@1,0,0 object_snow_overlay_03_53@1,1,0
+# [7] object_snow_overlay_01: snow on a 1x1 log palisade (carpentry_02 80-83): corner 178, E wall 176, S wall 177, SE post 179 - likely  [final_7.png]
+place object_snow_overlay_01_176@1,0,0 object_snow_overlay_01_177@0,1,0 object_snow_overlay_01_178@0,0,0 object_snow_overlay_01_179@1,1,0
+# [8] f_bunker_ddd_01: N bunker wall panel 5 with its separate end-edge strip 0 (same cell; W panel 3 has the strip baked in) - likely  [final_8.png]
+place f_bunker_ddd_01_0@0,0,0 f_bunker_ddd_01_5@0,0,0
+# 1: castle_tiles_02_Simon_MD: corner merlon block split across the E/W tile corner: 53 left half, 52 right half (cut edges meet at x=96) (likely)  [final_1.png]
+place castle_tiles_02_Simon_MD_52@1,0,0 castle_tiles_02_Simon_MD_53@0,1,0
+# 2: castle_tiles_02_Simon_MD: taller corner merlon block split across the tile corner: 54 left half, 55 right half (likely)  [final_2.png]
+place castle_tiles_02_Simon_MD_54@0,1,0 castle_tiles_02_Simon_MD_55@1,0,0
+# 3: castle_tiles_02_Simon_MD: small square stone post split across the tile corner: 57 left half, 59 right half (likely)  [final_3.png]
+place castle_tiles_02_Simon_MD_57@0,1,0 castle_tiles_02_Simon_MD_59@1,0,0
+# 4: castle_tiles_02_Simon_MD: pair of small arch-top frames (dark recess) meeting at a shared pier across the tile corner: 60 left, 61 right (likely)  [final_4.png]
+place castle_tiles_02_Simon_MD_60@0,1,0 castle_tiles_02_Simon_MD_61@1,0,0
+# 5: fixtures_doors_Simon_MD: shipping-container double door, N wall, closed: left leaf 33, right leaf 41 (replaces auto group 41+42) (sure)  [final_5.png]
+place fixtures_doors_Simon_MD_33@0,0,0 fixtures_doors_Simon_MD_41@1,0,0
+# 6: fixtures_doors_Simon_MD: shipping-container double door, N wall, open: leaves 35 and 43 swung back at their outer hinges (likely)  [final_6.png]
+place fixtures_doors_Simon_MD_35@0,0,0 fixtures_doors_Simon_MD_43@1,0,0
+# 7: fixtures_doors_Simon_MD: shipping-container double door, W wall, closed: 40 (upper-right leaf), 32 (lower-left leaf) (sure)  [final_7.png]
+place fixtures_doors_Simon_MD_32@0,1,0 fixtures_doors_Simon_MD_40@0,0,0
+# 8: fixtures_doors_Simon_MD: shipping-container double door, W wall, open: leaves 42 and 34 swung back at their outer hinges (likely)  [final_8.png]
+place fixtures_doors_Simon_MD_34@0,1,0 fixtures_doors_Simon_MD_42@0,0,0
+# 9: quarantine_Simon_MD: plastic quarantine sheet on bamboo frame, W wall, 2 wide: 34+35 (splits auto group 34-37, which glued the W and N facings together) (sure)  [final_9.png]
+place quarantine_Simon_MD_34@0,1,0 quarantine_Simon_MD_35@0,0,0
+# 10: quarantine_Simon_MD: plastic quarantine sheet on bamboo frame, N wall, 2 wide: 36+37 (sure)  [final_10.png]
+place quarantine_Simon_MD_36@0,0,0 quarantine_Simon_MD_37@1,0,0
+# 11: location_business_machinery_overgrown_01_Simon_MD: pegboards N-facing (28 + left half of 29) and W-facing (right half of 29 + 30): this overgrown sheet packed vanilla 29 and 30 into the single cell 29, so both boards must share it (likely)  [final_11.png]
+place location_business_machinery_overgrown_01_Simon_MD_28@0,1,0 location_business_machinery_overgrown_01_Simon_MD_29@1,1,0 location_business_machinery_overgrown_01_Simon_MD_30@1,0,0
+# 12: location_business_machinery_overgrown_01_Simon_MD: second pegboard set, same packing: 68 + 69 (two halves) + 70 (likely)  [final_12.png]
+place location_business_machinery_overgrown_01_Simon_MD_68@0,1,0 location_business_machinery_overgrown_01_Simon_MD_69@1,1,0 location_business_machinery_overgrown_01_Simon_MD_70@1,0,0
+# 13: industry_02_Simon_MD: short sloped wooden railing rising along -dy: bottom 169, top post 168 (its post cap is the shared sprite 163, already used in line 3795) (likely)  [final_13.png]
+place industry_02_Simon_MD_168@0,0,0 industry_02_Simon_MD_169@0,1,0
+# 14: industry_02_Simon_MD: short sloped wooden railing rising along -dx: bottom 171, top post 170 (cap = shared 167) (likely)  [final_14.png]
+place industry_02_Simon_MD_170@0,0,0 industry_02_Simon_MD_171@1,0,0
+# 15: industry_02_overgrown_Simon_MD: overgrown twin: short sloped railing along -dy (169 bottom, 168 top) (likely)  [final_15.png]
+place industry_02_overgrown_Simon_MD_168@0,0,0 industry_02_overgrown_Simon_MD_169@0,1,0
+# 16: industry_02_overgrown_Simon_MD: overgrown twin: short sloped railing along -dx (171 bottom, 170 top); replaces auto group 170+171 that lifted 171 a floor (likely)  [final_16.png]
+place industry_02_overgrown_Simon_MD_170@0,0,0 industry_02_overgrown_Simon_MD_171@1,0,0
+# 17: recreational_sports_01_Simon_MD: low board wall, L-shaped run: lipped end 3, panels 5,4, corner 6, panels 0,1, lipped end 2 (replaces auto group 2+6+7; 7 is a loose end-post) (likely)  [final_17.png]
+place recreational_sports_01_Simon_MD_0@1,0,0 recreational_sports_01_Simon_MD_1@2,0,0 recreational_sports_01_Simon_MD_2@3,0,0 recreational_sports_01_Simon_MD_3@0,3,0 recreational_sports_01_Simon_MD_4@0,1,0 recreational_sports_01_Simon_MD_5@0,2,0 recreational_sports_01_Simon_MD_6@0,0,0
+# 18: theme_park_rollercoaster_01_Simon_MD: track end set A facing A with its straight: straight 1 + end 0 + cap 12 (replaces line 2212) (likely)  [final_18.png]
+place theme_park_rollercoaster_01_Simon_MD_0@0,1,0 theme_park_rollercoaster_01_Simon_MD_1@0,0,0 theme_park_rollercoaster_01_Simon_MD_12@0,2,0
+# 19: theme_park_rollercoaster_01_Simon_MD: track end set A facing B with its straight: straight 2 + end 3 + cap 13 (replaces line 2218) (likely)  [final_19.png]
+place theme_park_rollercoaster_01_Simon_MD_2@0,0,0 theme_park_rollercoaster_01_Simon_MD_3@1,0,0 theme_park_rollercoaster_01_Simon_MD_13@2,0,0
+# 20: theme_park_rollercoaster_01_Simon_MD: track end set B facing A: straight 5 + end 4 + cap 14 (replaces line 2214) (likely)  [final_20.png]
+place theme_park_rollercoaster_01_Simon_MD_4@0,1,0 theme_park_rollercoaster_01_Simon_MD_5@0,0,0 theme_park_rollercoaster_01_Simon_MD_14@0,2,0
+# 21: theme_park_rollercoaster_01_Simon_MD: track end set B facing B: straight 6 + end 7 + cap 15 (replaces line 2220) (likely)  [final_21.png]
+place theme_park_rollercoaster_01_Simon_MD_6@0,0,0 theme_park_rollercoaster_01_Simon_MD_7@1,0,0 theme_park_rollercoaster_01_Simon_MD_15@2,0,0
+# 22: theme_park_rollercoaster_01_Simon_MD: track end set C facing A: straight 9 + end 8 + cap 16 (replaces line 2216) (likely)  [final_22.png]
+place theme_park_rollercoaster_01_Simon_MD_8@0,1,0 theme_park_rollercoaster_01_Simon_MD_9@0,0,0 theme_park_rollercoaster_01_Simon_MD_16@0,2,0
+# 23: theme_park_rollercoaster_01_Simon_MD: track end set C facing B: straight 10 + end 11 + cap 17 (replaces line 2222) (likely)  [final_23.png]
+place theme_park_rollercoaster_01_Simon_MD_10@0,0,0 theme_park_rollercoaster_01_Simon_MD_11@1,0,0 theme_park_rollercoaster_01_Simon_MD_17@2,0,0
+
+# melos2: melos_tiles_doors_01 double doors
+ddoor melos_tiles_doors_01_0
+ddoor melos_tiles_doors_01_8
+ddoor melos_tiles_doors_01_16
+# kits3 rejects
+reject DylansWallDeco01_7 DylansWallDeco01_13
+reject DylansWallDeco01_13 DylansWallDeco01_14
+reject DylansWallDeco01_14 DylansWallDeco01_16
+reject DylansWallDeco01_27 DylansWallDeco01_31
+reject crafted_04_114 crafted_04_122
+reject crafted_04_117 crafted_04_118
+reject carpentry_02_65 carpentry_02_66
+reject carpentry_02_88 carpentry_02_96
+reject carpentry_02_89 carpentry_02_97
+reject carpentry_02_88 carpentry_02_97
+reject carpentry_02_89 carpentry_02_96
+reject carpentry_02_123 carpentry_02_124
+# sculpt2: pert_Christmas_02 snowflake double door; pert_bar_01 counter/stool off booth panels
+ddoor pert_Christmas_02_24
+reject pert_bar_01_9 pert_bar_01_21
+reject pert_bar_01_9 pert_bar_01_26
+reject pert_bar_01_8 pert_bar_01_21
+reject pert_bar_01_8 pert_bar_01_26
+reject pert_bar_01_21 pert_bar_01_26
+# vanilla2 rejects
+reject location_community_medical_ddd_01_15 location_community_medical_ddd_01_18
+reject location_community_medical_ddd_01_19 location_community_medical_ddd_01_27
+reject location_hospitality_sunstarmotel_02_21 location_hospitality_sunstarmotel_02_22
+reject location_hospitality_sunstarmotel_02_22 location_hospitality_sunstarmotel_02_23
+reject location_hospitality_sunstarmotel_02_45 location_hospitality_sunstarmotel_02_46
+reject construction_01_81 construction_01_84
+# kits2 rejects
+reject vegetation_indoor_Simon_MD_118 vegetation_indoor_Simon_MD_119
+reject vegetation_indoor_Simon_MD_119 vegetation_indoor_Simon_MD_121
+# simon3 rejects
+reject dungeon_keeper_prison_01_Simon_MD_41 dungeon_keeper_prison_01_Simon_MD_43
+reject fixtures_doors_Simon_MD_41 fixtures_doors_Simon_MD_42
+reject fixtures_doors_Simon_MD_25 fixtures_doors_Simon_MD_26
+reject quarantine_Simon_MD_35 quarantine_Simon_MD_36
