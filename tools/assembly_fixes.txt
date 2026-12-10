@@ -9671,7 +9671,6 @@ alone location_military_Simon_MD 73 76 79 80
 alone melos_tiles_detailing_exterior_01 10 11 17 18 24 25 26 27 31 37 58 59 60 64 65 66 72 73 82 83 89 90 96 97 98 99 101 103 106 107 112 113 114 120 121 122 123 126 127
 alone melos_tiles_floors_01 0 16
 alone melos_tiles_furniture_tables_01 110
-alone melos_tiles_overgrown_objects_02 75 76
 alone melos_tiles_overgrown_ruins_01_Simon_MD 25 32
 alone melos_tiles_overgrown_ruins_04 148 184 196 232
 alone melos_tiles_overgrown_ruins_05 52 88
@@ -11108,7 +11107,6 @@ item lighting_outdoor_01_18 lighting_outdoor_01_19
 # #1580 lighting_outdoor_01: twin hanging-lamp post, 2 facings (rest of the item = hanging traffic lights)
 item lighting_outdoor_01_53 lighting_outdoor_01_54
 # #1596 lighting_outdoor_tk_01: traffic-light pole, 4 facings
-item lighting_outdoor_tk_01_0 lighting_outdoor_tk_01_1 lighting_outdoor_tk_01_2 lighting_outdoor_tk_01_3
 # #1596 lighting_outdoor_tk_01: twin globe lamp post, 2 facings (8/10 mast arms stay)
 item lighting_outdoor_tk_01_12 lighting_outdoor_tk_01_13
 # #1633 location_community_police_overgrown_01_Simon_MD: barred door frame, 2 facings (apart from the cell doors 4/5)
@@ -12734,3 +12732,244 @@ place Obs_01_52@0,0,0 Obs_01_51@0,1,0 Obs_01_50@0,2,0
 item location_military_generic_01_32 location_military_generic_01_33 location_military_generic_01_34 location_military_generic_01_35 location_military_generic_01_36 location_military_generic_01_37 location_military_generic_01_38 location_military_generic_01_39 location_military_generic_01_40 location_military_generic_01_41 location_military_generic_01_42 location_military_generic_01_43 location_military_generic_01_44 location_military_generic_01_45 location_military_generic_01_46 location_military_generic_01_47
 # leftovers of old line 11287 ([#2401 MIXED] snow on dark storefront windows)
 item object_snow_overlay_03_168 object_snow_overlay_03_169 object_snow_overlay_03_170 object_snow_overlay_03_172 object_snow_overlay_03_173 object_snow_overlay_03_174 object_snow_overlay_03_180 object_snow_overlay_03_181 object_snow_overlay_03_182 object_snow_overlay_03_188 object_snow_overlay_03_189 object_snow_overlay_03_190
+
+# sweep 5: beehive kilns and clay ovens, blast furnace, gallery sculptures, traffic-light poles with arms, Lenin Fallen, sewer exit, breaking wheels, drying-rack produce, gym mirrors, fume hood, cooled shelves
+# crafted_02: stone blast furnace, unlit, 2x2: 11 open top (back), 8 left, 9 right, 10 front corner with fire arches; all loose (sure) [#195-197]
+place crafted_02_11@0,0,0 crafted_02_8@0,1,0 crafted_02_9@1,0,0 crafted_02_10@1,1,0
+# crafted_02: stone blast furnace, lit, 2x2: 15 top, 12 left, 13 right, 14 front (sure) [#195-197]
+place crafted_02_15@0,0,0 crafted_02_12@0,1,0 crafted_02_13@1,0,0 crafted_02_14@1,1,0
+# Not one object cut in two; one item of pieces per colour, no layout (36/37 were loose singles, 38/39 a two-piece item) [#227-239]
+# purple
+item d_location_sofaking_36 d_location_sofaking_37 d_location_sofaking_38 d_location_sofaking_39
+# pink
+item d_location_sofaking_44 d_location_sofaking_45 d_location_sofaking_46 d_location_sofaking_47
+# orange
+item d_location_sofaking_52 d_location_sofaking_53 d_location_sofaking_54 d_location_sofaking_55
+# dungeon_keeper_torture_chamber_01_Simon_MD: breaking wheel lying flat with prisoner, 3x3: hub 22, arms 19/21/23/25, rim+hand 18 (top corner), rim 26 (bottom corner) - was split across items 23+25 (g16932) and loose tiles (sure)
+place dungeon_keeper_torture_chamber_01_Simon_MD_18@0,0,0 dungeon_keeper_torture_chamber_01_Simon_MD_19@1,0,0 dungeon_keeper_torture_chamber_01_Simon_MD_21@0,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_22@1,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_23@2,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_25@1,2,0 dungeon_keeper_torture_chamber_01_Simon_MD_26@2,2,0
+# dungeon_keeper_torture_chamber_01_Simon_MD: empty breaking wheel lying flat, 3x3: hub 30, arms 28/29/31/33, rim 27 (top corner), rim 34 (bottom corner) (sure)
+place dungeon_keeper_torture_chamber_01_Simon_MD_27@0,0,0 dungeon_keeper_torture_chamber_01_Simon_MD_28@1,0,0 dungeon_keeper_torture_chamber_01_Simon_MD_29@0,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_30@1,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_31@2,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_33@1,2,0 dungeon_keeper_torture_chamber_01_Simon_MD_34@2,2,0
+# industry_03: steel workbench with two vises, 2 tiles along dx (122 left end, 123 right end); both were loose, same layout as grouped 126+127 (sure)
+place industry_03_122@0,0,0 industry_03_123@1,0,0
+# location_community_medical_01: Wide Medical cabinet (fume hood), facing S, 2 tiles along dx (154 left, 155 right); was 153+154 mixed-facing item, 155 alone (sure) [#493]
+place location_community_medical_01_154@0,0,0 location_community_medical_01_155@1,0,0
+# location_community_medical_01: Wide Medical cabinet (fume hood), facing E, 2 tiles along dy (153 back, 152 front); 152 was alone (sure) [#493]
+place location_community_medical_01_152@0,1,0 location_community_medical_01_153@0,0,0
+# location_shop_generic_01: Generic Cooled fridge shelves, facing S, 3 tiles along dx (64 left end, 65 middle, 66 right end); each was in a mixed S/E item (sure) [#574,#575,#577]
+place location_shop_generic_01_64@0,0,0 location_shop_generic_01_65@1,0,0 location_shop_generic_01_66@2,0,0
+# location_shop_generic_01: Generic Cooled fridge shelves, facing E, 3 tiles along dy (69 end, 68 middle, 67 end) (sure) [#581,#583,#584]
+place location_shop_generic_01_67@0,2,0 location_shop_generic_01_68@0,1,0 location_shop_generic_01_69@0,0,0
+# [final_1] recreational_sports_01: gym wall mirror facing S, three panels: Corner A 74 + Middle 76 + Corner B 75 along x (sure)
+place recreational_sports_01_74@0,0,0 recreational_sports_01_76@1,0,0 recreational_sports_01_75@2,0,0
+# [final_2] recreational_sports_01: gym wall mirror facing E, three panels: Corner B 79 + Middle 77 + Corner A 78 along y (sure)
+place recreational_sports_01_79@0,0,0 recreational_sports_01_77@0,1,0 recreational_sports_01_78@0,2,0
+# [final_4] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (2+3) (sure)
+place vegetation_drying_01_3@0,0,0 vegetation_drying_01_2@0,1,0
+# [final_5] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (4+5) (sure)
+place vegetation_drying_01_5@0,0,0 vegetation_drying_01_4@0,1,0
+# [final_6] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (6+7) (sure)
+place vegetation_drying_01_7@0,0,0 vegetation_drying_01_6@0,1,0
+# [final_7] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (10+11) (sure)
+place vegetation_drying_01_10@0,0,0 vegetation_drying_01_11@1,0,0
+# [final_8] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (12+13) (sure)
+place vegetation_drying_01_12@0,0,0 vegetation_drying_01_13@1,0,0
+# [final_9] vegetation_drying_01: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (14+15) (sure)
+place vegetation_drying_01_14@0,0,0 vegetation_drying_01_15@1,0,0
+# [final_10] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (24+25+26) (sure)
+place vegetation_drying_01_26@1,0,0 vegetation_drying_01_24@0,1,0 vegetation_drying_01_25@1,1,0
+# [final_11] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (27+28+29) (sure)
+place vegetation_drying_01_29@1,0,0 vegetation_drying_01_27@0,1,0 vegetation_drying_01_28@1,1,0
+# [final_12] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (32+33+34) (sure)
+place vegetation_drying_01_34@1,0,0 vegetation_drying_01_32@0,1,0 vegetation_drying_01_33@1,1,0
+# [final_13] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (40+41+42) (sure)
+place vegetation_drying_01_42@1,0,0 vegetation_drying_01_40@0,1,0 vegetation_drying_01_41@1,1,0
+# [final_14] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (43+44+45) (sure)
+place vegetation_drying_01_45@1,0,0 vegetation_drying_01_43@0,1,0 vegetation_drying_01_44@1,1,0
+# [final_15] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (48+49+50) (sure)
+place vegetation_drying_01_50@1,0,0 vegetation_drying_01_48@0,1,0 vegetation_drying_01_49@1,1,0
+# [final_16] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (56+57+58) (sure)
+place vegetation_drying_01_58@1,0,0 vegetation_drying_01_56@0,1,0 vegetation_drying_01_57@1,1,0
+# [final_17] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (59+60+61) (sure)
+place vegetation_drying_01_61@1,0,0 vegetation_drying_01_59@0,1,0 vegetation_drying_01_60@1,1,0
+# [final_18] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (64+65+66) (sure)
+place vegetation_drying_01_66@1,0,0 vegetation_drying_01_64@0,1,0 vegetation_drying_01_65@1,1,0
+# [final_19] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (72+73+74) (sure)
+place vegetation_drying_01_74@1,0,0 vegetation_drying_01_72@0,1,0 vegetation_drying_01_73@1,1,0
+# [final_20] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (75+76+77) (sure)
+place vegetation_drying_01_77@1,0,0 vegetation_drying_01_75@0,1,0 vegetation_drying_01_76@1,1,0
+# [final_21] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (80+81+82) (sure)
+place vegetation_drying_01_82@1,0,0 vegetation_drying_01_80@0,1,0 vegetation_drying_01_81@1,1,0
+# [final_22] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (88+89+90) (sure)
+place vegetation_drying_01_90@1,0,0 vegetation_drying_01_88@0,1,0 vegetation_drying_01_89@1,1,0
+# [final_23] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (91+92+93) (sure)
+place vegetation_drying_01_93@1,0,0 vegetation_drying_01_91@0,1,0 vegetation_drying_01_92@1,1,0
+# [final_24] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (96+97+98) (sure)
+place vegetation_drying_01_98@1,0,0 vegetation_drying_01_96@0,1,0 vegetation_drying_01_97@1,1,0
+# [final_25] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (104+105+106) (sure)
+place vegetation_drying_01_106@1,0,0 vegetation_drying_01_104@0,1,0 vegetation_drying_01_105@1,1,0
+# [final_26] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (107+108+109) (sure)
+place vegetation_drying_01_109@1,0,0 vegetation_drying_01_107@0,1,0 vegetation_drying_01_108@1,1,0
+# [final_27] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing S (112+113+114) (sure)
+place vegetation_drying_01_114@1,0,0 vegetation_drying_01_112@0,1,0 vegetation_drying_01_113@1,1,0
+# [final_28] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (120+121+122) (sure)
+place vegetation_drying_01_122@1,0,0 vegetation_drying_01_120@0,1,0 vegetation_drying_01_121@1,1,0
+# [final_29] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (123+124+125) (sure)
+place vegetation_drying_01_125@1,0,0 vegetation_drying_01_123@0,1,0 vegetation_drying_01_124@1,1,0
+# [final_30] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (128+129+130) (sure)
+place vegetation_drying_01_130@1,0,0 vegetation_drying_01_128@0,1,0 vegetation_drying_01_129@1,1,0
+# [final_31] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (136+137+138) (sure)
+place vegetation_drying_01_138@1,0,0 vegetation_drying_01_136@0,1,0 vegetation_drying_01_137@1,1,0
+# [final_32] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (139+140+141) (sure)
+place vegetation_drying_01_141@1,0,0 vegetation_drying_01_139@0,1,0 vegetation_drying_01_140@1,1,0
+# [final_33] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (144+145+146) (sure)
+place vegetation_drying_01_146@1,0,0 vegetation_drying_01_144@0,1,0 vegetation_drying_01_145@1,1,0
+# [final_34] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (152+153+154) (sure)
+place vegetation_drying_01_154@1,0,0 vegetation_drying_01_152@0,1,0 vegetation_drying_01_153@1,1,0
+# [final_35] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (155+156+157) (sure)
+place vegetation_drying_01_157@1,0,0 vegetation_drying_01_155@0,1,0 vegetation_drying_01_156@1,1,0
+# [final_36] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (160+161+162) (sure)
+place vegetation_drying_01_162@1,0,0 vegetation_drying_01_160@0,1,0 vegetation_drying_01_161@1,1,0
+# [final_37] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (168+169+170) (sure)
+place vegetation_drying_01_170@1,0,0 vegetation_drying_01_168@0,1,0 vegetation_drying_01_169@1,1,0
+# [final_38] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (171+172+173) (sure)
+place vegetation_drying_01_173@1,0,0 vegetation_drying_01_171@0,1,0 vegetation_drying_01_172@1,1,0
+# [final_39] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (176+177+178) (sure)
+place vegetation_drying_01_178@1,0,0 vegetation_drying_01_176@0,1,0 vegetation_drying_01_177@1,1,0
+# [final_40] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (184+185+186) (sure)
+place vegetation_drying_01_186@1,0,0 vegetation_drying_01_184@0,1,0 vegetation_drying_01_185@1,1,0
+# [final_41] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (187+188+189) (sure)
+place vegetation_drying_01_189@1,0,0 vegetation_drying_01_187@0,1,0 vegetation_drying_01_188@1,1,0
+# [final_42] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (192+193+194) (sure)
+place vegetation_drying_01_194@1,0,0 vegetation_drying_01_192@0,1,0 vegetation_drying_01_193@1,1,0
+# [final_43] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (200+201+202) (sure)
+place vegetation_drying_01_202@1,0,0 vegetation_drying_01_200@0,1,0 vegetation_drying_01_201@1,1,0
+# [final_44] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (203+204+205) (sure)
+place vegetation_drying_01_205@1,0,0 vegetation_drying_01_203@0,1,0 vegetation_drying_01_204@1,1,0
+# [final_45] vegetation_drying_01: produce hung to dry, 3 tiles on the 2x2 Large rack facing E (208+209+210) (sure)
+place vegetation_drying_01_210@1,0,0 vegetation_drying_01_208@0,1,0 vegetation_drying_01_209@1,1,0
+# [final_46] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (0+1) (sure)
+place vegetation_drying_02_1@0,0,0 vegetation_drying_02_0@0,1,0
+# [final_47] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (2+3) (sure)
+place vegetation_drying_02_3@0,0,0 vegetation_drying_02_2@0,1,0
+# [final_48] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (4+5) (sure)
+place vegetation_drying_02_5@0,0,0 vegetation_drying_02_4@0,1,0
+# [final_49] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (8+9) (sure)
+place vegetation_drying_02_8@0,0,0 vegetation_drying_02_9@1,0,0
+# [final_50] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (10+11) (sure)
+place vegetation_drying_02_10@0,0,0 vegetation_drying_02_11@1,0,0
+# [final_51] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (12+13) (sure)
+place vegetation_drying_02_12@0,0,0 vegetation_drying_02_13@1,0,0
+# [final_52] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (16+17) (sure)
+place vegetation_drying_02_17@0,0,0 vegetation_drying_02_16@0,1,0
+# [final_53] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (18+19) (sure)
+place vegetation_drying_02_19@0,0,0 vegetation_drying_02_18@0,1,0
+# [final_54] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (20+21) (sure)
+place vegetation_drying_02_21@0,0,0 vegetation_drying_02_20@0,1,0
+# [final_55] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (24+25) (sure)
+place vegetation_drying_02_24@0,0,0 vegetation_drying_02_25@1,0,0
+# [final_56] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (26+27) (sure)
+place vegetation_drying_02_26@0,0,0 vegetation_drying_02_27@1,0,0
+# [final_57] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (28+29) (sure)
+place vegetation_drying_02_28@0,0,0 vegetation_drying_02_29@1,0,0
+# [final_58] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (32+33) (sure)
+place vegetation_drying_02_33@0,0,0 vegetation_drying_02_32@0,1,0
+# [final_59] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (34+35) (sure)
+place vegetation_drying_02_35@0,0,0 vegetation_drying_02_34@0,1,0
+# [final_60] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (36+37) (sure)
+place vegetation_drying_02_37@0,0,0 vegetation_drying_02_36@0,1,0
+# [final_61] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (40+41) (sure)
+place vegetation_drying_02_40@0,0,0 vegetation_drying_02_41@1,0,0
+# [final_62] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (42+43) (sure)
+place vegetation_drying_02_42@0,0,0 vegetation_drying_02_43@1,0,0
+# [final_63] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (44+45) (sure)
+place vegetation_drying_02_44@0,0,0 vegetation_drying_02_45@1,0,0
+# [final_64] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (48+49) (sure)
+place vegetation_drying_02_49@0,0,0 vegetation_drying_02_48@0,1,0
+# [final_65] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (50+51) (sure)
+place vegetation_drying_02_51@0,0,0 vegetation_drying_02_50@0,1,0
+# [final_66] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (52+53) (sure)
+place vegetation_drying_02_53@0,0,0 vegetation_drying_02_52@0,1,0
+# [final_67] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (56+57) (sure)
+place vegetation_drying_02_56@0,0,0 vegetation_drying_02_57@1,0,0
+# [final_68] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (58+59) (sure)
+place vegetation_drying_02_58@0,0,0 vegetation_drying_02_59@1,0,0
+# [final_69] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (60+61) (sure)
+place vegetation_drying_02_60@0,0,0 vegetation_drying_02_61@1,0,0
+# [final_70] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (64+65) (sure)
+place vegetation_drying_02_65@0,0,0 vegetation_drying_02_64@0,1,0
+# [final_71] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (66+67) (sure)
+place vegetation_drying_02_67@0,0,0 vegetation_drying_02_66@0,1,0
+# [final_72] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (68+69) (sure)
+place vegetation_drying_02_69@0,0,0 vegetation_drying_02_68@0,1,0
+# [final_73] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (72+73) (sure)
+place vegetation_drying_02_72@0,0,0 vegetation_drying_02_73@1,0,0
+# [final_74] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (74+75) (sure)
+place vegetation_drying_02_74@0,0,0 vegetation_drying_02_75@1,0,0
+# [final_75] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (76+77) (sure)
+place vegetation_drying_02_76@0,0,0 vegetation_drying_02_77@1,0,0
+# [final_76] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (80+81) (sure)
+place vegetation_drying_02_81@0,0,0 vegetation_drying_02_80@0,1,0
+# [final_77] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (82+83) (sure)
+place vegetation_drying_02_83@0,0,0 vegetation_drying_02_82@0,1,0
+# [final_78] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (84+85) (sure)
+place vegetation_drying_02_85@0,0,0 vegetation_drying_02_84@0,1,0
+# [final_79] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (88+89) (sure)
+place vegetation_drying_02_88@0,0,0 vegetation_drying_02_89@1,0,0
+# [final_80] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (90+91) (sure)
+place vegetation_drying_02_90@0,0,0 vegetation_drying_02_91@1,0,0
+# [final_81] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (92+93) (sure)
+place vegetation_drying_02_92@0,0,0 vegetation_drying_02_93@1,0,0
+# [final_82] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (96+97) (sure)
+place vegetation_drying_02_97@0,0,0 vegetation_drying_02_96@0,1,0
+# [final_83] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (98+99) (sure)
+place vegetation_drying_02_99@0,0,0 vegetation_drying_02_98@0,1,0
+# [final_84] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing S (100+101) (sure)
+place vegetation_drying_02_101@0,0,0 vegetation_drying_02_100@0,1,0
+# [final_85] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (104+105) (sure)
+place vegetation_drying_02_104@0,0,0 vegetation_drying_02_105@1,0,0
+# [final_86] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (106+107) (sure)
+place vegetation_drying_02_106@0,0,0 vegetation_drying_02_107@1,0,0
+# [final_87] vegetation_drying_02: produce hung to dry, 2 tiles on the 2-tile Small rack facing E (108+109) (sure)
+place vegetation_drying_02_108@0,0,0 vegetation_drying_02_109@1,0,0
+# [1] crafted_01: clay oven with chimney, door facing SW: front 57 + chimney back 58 (likely)  [final_1.png]
+place crafted_01_57@0,1,0 crafted_01_58@0,0,0
+# [2] crafted_01: clay oven with chimney, second state of [1]: front 60 + chimney back 63 (likely)  [final_2.png]
+place crafted_01_60@0,1,0 crafted_01_63@0,0,0
+# [3] crafted_01: clay oven with chimney, door facing SE: chimney back 106 + front 107 (likely)  [final_3.png]
+place crafted_01_106@0,0,0 crafted_01_107@1,0,0
+# [4] crafted_01: clay oven with chimney, second state of [3]: chimney back 108 + front 109 (likely)  [final_4.png]
+place crafted_01_108@0,0,0 crafted_01_109@1,0,0
+# [5] crafted_01: beehive kiln, 2x2, door on the left wall: top opening 81 back, wall arcs 80/83 at the sides, dome 82 front (sure)  [final_5.png]
+place crafted_01_80@0,1,0 crafted_01_81@0,0,0 crafted_01_82@1,1,0 crafted_01_83@1,0,0
+# [6] crafted_01: beehive kiln, second state of [5] (bricked door): 85 back, 84/87 sides, dome 86 front (sure)  [final_6.png]
+place crafted_01_84@0,1,0 crafted_01_85@0,0,0 crafted_01_86@1,1,0 crafted_01_87@1,0,0
+# [7] crafted_01: beehive kiln, door on the right wall: 98 back, 96/99 sides, dome 97 front (sure)  [final_7.png]
+place crafted_01_96@0,1,0 crafted_01_97@1,1,0 crafted_01_98@0,0,0 crafted_01_99@1,0,0
+# [8] crafted_01: beehive kiln, second state of [7] (bricked door): 102 back, 100/103 sides, dome 101 front (sure)  [final_8.png]
+place crafted_01_100@0,1,0 crafted_01_101@1,1,0 crafted_01_102@0,0,0 crafted_01_103@1,0,0
+# [9] location_entertainment_gallery_02: white abstract sculpture on a 3x2 plinth, 0-5 laid out by their SpriteGridPos tags (sure)  [final_9.png]
+place location_entertainment_gallery_02_0@0,1,0 location_entertainment_gallery_02_1@1,1,0 location_entertainment_gallery_02_2@2,1,0 location_entertainment_gallery_02_3@0,0,0 location_entertainment_gallery_02_4@1,0,0 location_entertainment_gallery_02_5@2,0,0
+# [10] location_entertainment_gallery_02: white abstract sculpture (figure with outstretched arm), 3x2 plinth, 8-13 by SpriteGridPos (sure)  [final_10.png]
+place location_entertainment_gallery_02_8@0,1,0 location_entertainment_gallery_02_9@1,1,0 location_entertainment_gallery_02_10@2,1,0 location_entertainment_gallery_02_11@0,0,0 location_entertainment_gallery_02_12@1,0,0 location_entertainment_gallery_02_13@2,0,0
+# [11] location_entertainment_gallery_02: white abstract sculpture (looped figure), 2x3 plinth, 16-21 by SpriteGridPos (sure)  [final_11.png]
+place location_entertainment_gallery_02_16@0,2,0 location_entertainment_gallery_02_17@0,1,0 location_entertainment_gallery_02_18@0,0,0 location_entertainment_gallery_02_19@1,2,0 location_entertainment_gallery_02_20@1,1,0 location_entertainment_gallery_02_21@1,0,0
+# [12] location_entertainment_gallery_02: dark bronze arch sculpture, 2x3 plinth, 25-30 by SpriteGridPos; 24 is a separate one-tile statuette (sure)  [final_12.png]
+place location_entertainment_gallery_02_25@1,2,0 location_entertainment_gallery_02_26@1,1,0 location_entertainment_gallery_02_27@1,0,0 location_entertainment_gallery_02_28@0,2,0 location_entertainment_gallery_02_29@0,1,0 location_entertainment_gallery_02_30@0,0,0
+# [13] location_entertainment_gallery_02: Pat Bren green blob statue on a dark 3x2 plinth, 32-37 by SpriteGridPos (sure)  [final_13.png]
+place location_entertainment_gallery_02_32@0,1,0 location_entertainment_gallery_02_33@1,1,0 location_entertainment_gallery_02_34@2,1,0 location_entertainment_gallery_02_35@0,0,0 location_entertainment_gallery_02_36@1,0,0 location_entertainment_gallery_02_37@2,0,0
+# [14] lighting_outdoor_tk_01: traffic-light pole 0 with mast arm 8 running up-left from its collar, heads facing S. Needs line 11111 (item 0-3) dropped (likely)  [final_14.png]
+place lighting_outdoor_tk_01_0@1,0,0 lighting_outdoor_tk_01_8@0,0,0
+# [15] lighting_outdoor_tk_01: traffic-light pole 1 with mast arm 9 running up-right, heads facing W (backs shown) (likely)  [final_15.png]
+place lighting_outdoor_tk_01_1@0,1,0 lighting_outdoor_tk_01_9@0,0,0
+# [16] lighting_outdoor_tk_01: traffic-light pole 2 with mast arm 10 running down-right, heads facing N (backs shown) (likely)  [final_16.png]
+place lighting_outdoor_tk_01_2@0,0,0 lighting_outdoor_tk_01_10@1,0,0
+# [17] lighting_outdoor_tk_01: traffic-light pole 3 with mast arm 11 running down-left, heads facing E (likely)  [final_17.png]
+place lighting_outdoor_tk_01_3@0,0,0 lighting_outdoor_tk_01_11@0,1,0
+# [18] melos_tiles_overgrown_objects_02: Lenin Fallen statue lying on its back: head 48, coat 51/52, arm 49 with hand 50, legs broken off at the shins 53 and 54 side by side (likely)  [final_18.png]
+place melos_tiles_overgrown_objects_02_48@0,3,0 melos_tiles_overgrown_objects_02_49@1,2,0 melos_tiles_overgrown_objects_02_50@1,1,0 melos_tiles_overgrown_objects_02_51@0,2,0 melos_tiles_overgrown_objects_02_52@0,1,0 melos_tiles_overgrown_objects_02_53@0,0,0 melos_tiles_overgrown_objects_02_54@1,0,0
+# [19] melos_tiles_overgrown_objects_02: Overgrown Sewer Exit as ONE object: culvert 56-58, grate floor 69 in front of the pipe, mound 68, stepped concrete apron 64-67 and 70-78 (edge-continuity chain closes on every row) (sure)  [final_19.png]
+place melos_tiles_overgrown_objects_02_56@0,0,0 melos_tiles_overgrown_objects_02_57@1,0,0 melos_tiles_overgrown_objects_02_58@2,0,0 melos_tiles_overgrown_objects_02_64@0,2,0 melos_tiles_overgrown_objects_02_65@1,2,0 melos_tiles_overgrown_objects_02_66@2,2,0 melos_tiles_overgrown_objects_02_67@3,2,0 melos_tiles_overgrown_objects_02_68@0,1,0 melos_tiles_overgrown_objects_02_69@1,1,0 melos_tiles_overgrown_objects_02_70@2,1,0 melos_tiles_overgrown_objects_02_71@3,1,0 melos_tiles_overgrown_objects_02_72@1,4,0 melos_tiles_overgrown_objects_02_73@2,4,0 melos_tiles_overgrown_objects_02_74@3,4,0 melos_tiles_overgrown_objects_02_75@0,3,0 melos_tiles_overgrown_objects_02_76@1,3,0 melos_tiles_overgrown_objects_02_77@2,3,0 melos_tiles_overgrown_objects_02_78@3,3,0
+# [20] fears_rp_tiles: body bag, other facing of the 2-tile bag 28+29 (which is right as grouped): 30 + 31 along dx; 30 carries a reject (line 336) (likely)  [final_20.png]
+place fears_rp_tiles_30@0,0,0 fears_rp_tiles_31@1,0,0
+# single pieces from sweep 5
+alone melos_tiles_random_props_corpses_01 1 5
