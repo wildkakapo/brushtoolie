@@ -2225,7 +2225,6 @@ place theme_park_rollercoaster_01_Simon_MD_242@0,0,0 theme_park_rollercoaster_01
 place theme_park_rollercoaster_01_Simon_MD_163@0,2,0 theme_park_rollercoaster_01_Simon_MD_164@1,2,0 theme_park_rollercoaster_01_Simon_MD_165@0,3,0 theme_park_rollercoaster_01_Simon_MD_166@2,0,0 theme_park_rollercoaster_01_Simon_MD_167@1,1,0 theme_park_rollercoaster_01_Simon_MD_168@2,1,0
 # [32] Track set C: long ground run, corner (171/172/182/183) into a sweeping curve (185-191) and second corner (184/192) (likely)
 # [34] Sheet 02: track piece (low curve bits) (low)
-place theme_park_rollercoaster_02_Simon_MD_0@0,0,0 theme_park_rollercoaster_02_Simon_MD_1@0,1,0
 # [35] Sheet 02: track piece bits (low)
 place theme_park_rollercoaster_02_Simon_MD_3@0,0,0 theme_park_rollercoaster_02_Simon_MD_4@0,1,0
 # [36] Sheet 02: track section on red frame with concrete base (likely)
@@ -2957,7 +2956,6 @@ nopuz walls_decoration_01_116 walls_decoration_01_117 walls_decoration_01_124 wa
 place theme_park_rollercoaster_01_Simon_MD_24@0,10,0 theme_park_rollercoaster_01_Simon_MD_25@0,9,0 theme_park_rollercoaster_01_Simon_MD_26@0,8,0 theme_park_rollercoaster_01_Simon_MD_27@0,7,0 theme_park_rollercoaster_01_Simon_MD_28@0,6,0 theme_park_rollercoaster_01_Simon_MD_29@0,5,0 theme_park_rollercoaster_01_Simon_MD_30@0,5,1 theme_park_rollercoaster_01_Simon_MD_32@0,4,0 theme_park_rollercoaster_01_Simon_MD_33@0,4,1 theme_park_rollercoaster_01_Simon_MD_34@0,3,0 theme_park_rollercoaster_01_Simon_MD_35@0,3,1 theme_park_rollercoaster_01_Simon_MD_36@1,3,1 theme_park_rollercoaster_01_Simon_MD_37@0,3,2 theme_park_rollercoaster_01_Simon_MD_38@0,2,1 theme_park_rollercoaster_01_Simon_MD_39@0,2,2 theme_park_rollercoaster_01_Simon_MD_40@0,1,1 theme_park_rollercoaster_01_Simon_MD_41@0,1,2 theme_park_rollercoaster_01_Simon_MD_42@0,0,1 theme_park_rollercoaster_01_Simon_MD_43@0,0,2 theme_park_rollercoaster_01_Simon_MD_44@0,0,3 theme_park_rollercoaster_01_Simon_MD_88@10,0,0 theme_park_rollercoaster_01_Simon_MD_89@9,0,0 theme_park_rollercoaster_01_Simon_MD_90@8,0,0 theme_park_rollercoaster_01_Simon_MD_91@7,0,0 theme_park_rollercoaster_01_Simon_MD_92@6,0,0 theme_park_rollercoaster_01_Simon_MD_93@5,0,0 theme_park_rollercoaster_01_Simon_MD_94@5,0,1 theme_park_rollercoaster_01_Simon_MD_96@4,0,0 theme_park_rollercoaster_01_Simon_MD_97@4,0,1 theme_park_rollercoaster_01_Simon_MD_98@3,0,0 theme_park_rollercoaster_01_Simon_MD_99@3,0,1 theme_park_rollercoaster_01_Simon_MD_100@3,1,1 theme_park_rollercoaster_01_Simon_MD_101@3,0,2 theme_park_rollercoaster_01_Simon_MD_102@2,0,1 theme_park_rollercoaster_01_Simon_MD_103@2,0,2 theme_park_rollercoaster_01_Simon_MD_104@1,0,1 theme_park_rollercoaster_01_Simon_MD_105@1,0,2 theme_park_rollercoaster_01_Simon_MD_106@0,0,1 theme_park_rollercoaster_01_Simon_MD_107@0,0,2 theme_park_rollercoaster_01_Simon_MD_108@0,0,3
 # [2] Sheet 01: small steep apex cap, left half 46-49 + right half 110-113 (likely)
 # [5] Sheet 02: long top arc of the loop track = old lines 2307 (86-92) + 2309 (97-108) joined, plus unplaced 93-96 and 109-112. REPLACES assembly_fixes lines 2307 and 2309 (86/88 and 108 moved by a view-equivalent shift so depth is consistent). (likely)
-place theme_park_rollercoaster_02_Simon_MD_86@0,14,2 theme_park_rollercoaster_02_Simon_MD_88@0,13,2 theme_park_rollercoaster_02_Simon_MD_89@0,12,1 theme_park_rollercoaster_02_Simon_MD_90@0,12,2 theme_park_rollercoaster_02_Simon_MD_91@0,11,1 theme_park_rollercoaster_02_Simon_MD_92@0,11,2 theme_park_rollercoaster_02_Simon_MD_93@0,10,1 theme_park_rollercoaster_02_Simon_MD_94@0,10,2 theme_park_rollercoaster_02_Simon_MD_95@0,9,1 theme_park_rollercoaster_02_Simon_MD_96@0,9,2 theme_park_rollercoaster_02_Simon_MD_97@0,8,1 theme_park_rollercoaster_02_Simon_MD_98@0,8,2 theme_park_rollercoaster_02_Simon_MD_99@0,7,1 theme_park_rollercoaster_02_Simon_MD_100@0,7,2 theme_park_rollercoaster_02_Simon_MD_101@0,6,1 theme_park_rollercoaster_02_Simon_MD_102@0,6,2 theme_park_rollercoaster_02_Simon_MD_103@0,5,1 theme_park_rollercoaster_02_Simon_MD_104@0,5,2 theme_park_rollercoaster_02_Simon_MD_105@0,4,1 theme_park_rollercoaster_02_Simon_MD_106@0,4,2 theme_park_rollercoaster_02_Simon_MD_107@0,3,1 theme_park_rollercoaster_02_Simon_MD_108@0,2,1 theme_park_rollercoaster_02_Simon_MD_109@0,1,0 theme_park_rollercoaster_02_Simon_MD_110@0,1,1 theme_park_rollercoaster_02_Simon_MD_111@0,0,0 theme_park_rollercoaster_02_Simon_MD_112@0,0,1
 
 # structures reassembled by hand (parallel pass): decor
 # 1: furniture_03_Simon_MD — wire-mesh under-stairs panel, N/S facing (runs along x, tall end at 0)
@@ -4516,7 +4514,6 @@ place airport_01_Simon_MD_106@1,0,0 airport_01_Simon_MD_107@0,1,0
 # [35] theme_park_01_Simon_MD: Corner booth, back corner, empty: 7 + 6 (likely)
 # [36] theme_park_01_Simon_MD: Corner booth, back corner, cans variant: 11 + 10 (likely)
 # [37] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with both run-in stubs: 180 on the left leg, 146 on the right leg. REPLACES the existing place line 171,172,182,183 (Track set C sharp front corner V, post legs 182 and 171) (likely)
-place theme_park_rollercoaster_01_Simon_MD_146@3,0,0 theme_park_rollercoaster_01_Simon_MD_171@3,1,0 theme_park_rollercoaster_01_Simon_MD_172@3,2,0 theme_park_rollercoaster_01_Simon_MD_180@0,3,0 theme_park_rollercoaster_01_Simon_MD_182@1,3,0 theme_park_rollercoaster_01_Simon_MD_183@2,3,0
 # [38] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with rails running on: 156 on the left leg, 170 on the right leg. REPLACES the existing place line 144,145,158,159 (Track set C second sharp front corner V) (likely)
 # [39] theme_park_rollercoaster_01_Simon_MD: Steep apex cap plus its two rail brackets 50 + 114 (depth seams -2). REPLACES the existing place line 46-49,110-113 (small steep apex cap) (likely)
 place theme_park_rollercoaster_01_Simon_MD_46@1,2,0 theme_park_rollercoaster_01_Simon_MD_47@1,2,1 theme_park_rollercoaster_01_Simon_MD_48@1,1,0 theme_park_rollercoaster_01_Simon_MD_49@1,1,1 theme_park_rollercoaster_01_Simon_MD_50@1,0,0 theme_park_rollercoaster_01_Simon_MD_110@2,1,0 theme_park_rollercoaster_01_Simon_MD_111@2,1,1 theme_park_rollercoaster_01_Simon_MD_112@1,1,0 theme_park_rollercoaster_01_Simon_MD_113@1,1,1 theme_park_rollercoaster_01_Simon_MD_114@0,1,0
@@ -4785,7 +4782,6 @@ place location_restaurant_generic_01_20@0,1,0 location_restaurant_generic_01_21@
 # [1] object_snow_overlay_03: icicles on a standard-pitch (45-degree) gable bargeboard along a W wall: eave/rising 28,29,30, apex 24 one floor up, falling 38,37,36. Replaces auto group 28-30 - likely  [final_1.png]
 # [2] object_snow_overlay_03: icicles on a standard-pitch (45-degree) gable bargeboard along an N wall: rising 14,13,12, apex 34 one floor up, falling 4,5,6. Replaces auto group 4-6 - likely  [final_2.png]
 # [3] theme_park_rollercoaster_01_Simon_MD: elevated rounded back corner (arch) on red posts, as before plus ground posts under the two mid-span stubs: 196 (post + spine bit, near-copy of end post 142) under 125/143, 95 (bare post, notched top) under 61/79. REPLACES line 3495 - likely  [final_3.png]
-place theme_park_rollercoaster_01_Simon_MD_58@1,0,0 theme_park_rollercoaster_01_Simon_MD_59@4,2,1 theme_park_rollercoaster_01_Simon_MD_60@4,2,0 theme_park_rollercoaster_01_Simon_MD_61@4,1,0 theme_park_rollercoaster_01_Simon_MD_62@4,1,1 theme_park_rollercoaster_01_Simon_MD_66@5,1,1 theme_park_rollercoaster_01_Simon_MD_78@7,2,0 theme_park_rollercoaster_01_Simon_MD_79@5,1,0 theme_park_rollercoaster_01_Simon_MD_95@5,2,0 theme_park_rollercoaster_01_Simon_MD_122@0,1,0 theme_park_rollercoaster_01_Simon_MD_123@2,4,1 theme_park_rollercoaster_01_Simon_MD_124@2,4,0 theme_park_rollercoaster_01_Simon_MD_125@1,4,0 theme_park_rollercoaster_01_Simon_MD_126@1,4,1 theme_park_rollercoaster_01_Simon_MD_130@1,5,1 theme_park_rollercoaster_01_Simon_MD_142@2,7,0 theme_park_rollercoaster_01_Simon_MD_143@1,5,0 theme_park_rollercoaster_01_Simon_MD_196@2,5,0
 # [4] theme_park_rollercoaster_01_Simon_MD: set C sharp front V corner with rising run-ins: left 161 (left half of the cell, fits the split 158+159 core with no overlap) mirrors right 170. REPLACES line 4559-[38] (156 moves to [6]) - likely  [final_4.png]
 # [5] theme_park_rollercoaster_01_Simon_MD: set C tight curve with outer arc, facing A: 173-177, 179 + foot bracket 178. Replaces auto pair 173/174 and takes 178 from line 2236 - likely  [final_5.png]
 place theme_park_rollercoaster_01_Simon_MD_173@0,0,0 theme_park_rollercoaster_01_Simon_MD_174@0,1,0 theme_park_rollercoaster_01_Simon_MD_175@0,2,0 theme_park_rollercoaster_01_Simon_MD_176@1,2,0 theme_park_rollercoaster_01_Simon_MD_177@1,3,0 theme_park_rollercoaster_01_Simon_MD_178@2,4,0 theme_park_rollercoaster_01_Simon_MD_179@2,3,0
@@ -7383,15 +7379,6 @@ item melos_tiles_industry_02a_64 melos_tiles_industry_02a_65 melos_tiles_industr
 item melos_tiles_industry_02b_0 melos_tiles_industry_02b_1 melos_tiles_industry_02b_2 melos_tiles_industry_02b_3 melos_tiles_industry_02b_4 melos_tiles_industry_02b_5 melos_tiles_industry_02b_6 melos_tiles_industry_02b_7 melos_tiles_industry_02b_8 melos_tiles_industry_02b_9 melos_tiles_industry_02b_10 melos_tiles_industry_02b_11 melos_tiles_industry_02b_12 melos_tiles_industry_02b_13 melos_tiles_industry_02b_14 melos_tiles_industry_02b_15 melos_tiles_industry_02b_16 melos_tiles_industry_02b_17 melos_tiles_industry_02b_18 melos_tiles_industry_02b_19 melos_tiles_industry_02b_20 melos_tiles_industry_02b_21 melos_tiles_industry_02b_22 melos_tiles_industry_02b_23 melos_tiles_industry_02b_24 melos_tiles_industry_02b_25 melos_tiles_industry_02b_26 melos_tiles_industry_02b_27 melos_tiles_industry_02b_32 melos_tiles_industry_02b_33 melos_tiles_industry_02b_34 melos_tiles_industry_02b_35 melos_tiles_industry_02b_40 melos_tiles_industry_02b_41 melos_tiles_industry_02b_42 melos_tiles_industry_02b_43 melos_tiles_industry_02b_48 melos_tiles_industry_02b_49 melos_tiles_industry_02b_50 melos_tiles_industry_02b_51 melos_tiles_industry_02b_56 melos_tiles_industry_02b_57 melos_tiles_industry_02b_58 melos_tiles_industry_02b_59
 item melos_tiles_industry_02b_64 melos_tiles_industry_02b_65 melos_tiles_industry_02b_66 melos_tiles_industry_02b_67 melos_tiles_industry_02b_68 melos_tiles_industry_02b_69 melos_tiles_industry_02b_70 melos_tiles_industry_02b_71 melos_tiles_industry_02b_72 melos_tiles_industry_02b_73 melos_tiles_industry_02b_74 melos_tiles_industry_02b_75 melos_tiles_industry_02b_76 melos_tiles_industry_02b_77 melos_tiles_industry_02b_78 melos_tiles_industry_02b_79 melos_tiles_industry_02b_80 melos_tiles_industry_02b_81 melos_tiles_industry_02b_82 melos_tiles_industry_02b_83 melos_tiles_industry_02b_84 melos_tiles_industry_02b_85 melos_tiles_industry_02b_86 melos_tiles_industry_02b_87 melos_tiles_industry_02b_88 melos_tiles_industry_02b_89 melos_tiles_industry_02b_90 melos_tiles_industry_02b_91 melos_tiles_industry_02b_96 melos_tiles_industry_02b_97 melos_tiles_industry_02b_98 melos_tiles_industry_02b_99 melos_tiles_industry_02b_105 melos_tiles_industry_02b_106 melos_tiles_industry_02b_107 melos_tiles_industry_02b_112 melos_tiles_industry_02b_113 melos_tiles_industry_02b_114 melos_tiles_industry_02b_115 melos_tiles_industry_02b_120 melos_tiles_industry_02b_121 melos_tiles_industry_02b_122 melos_tiles_industry_02b_123
 # melos_tiles_junk_02 OVER, groups 10680 10681 10682 10685 29470 29471 29472 29473: separate junk / floor-junk pieces joined; each line below is one kit/family as a layout-less item (variants), restoring the pre-puzzle grouping
-item melos_tiles_junk_02_0 melos_tiles_junk_02_1 melos_tiles_junk_02_2 melos_tiles_junk_02_3 melos_tiles_junk_02_4 melos_tiles_junk_02_8 melos_tiles_junk_02_9 melos_tiles_junk_02_10 melos_tiles_junk_02_11 melos_tiles_junk_02_12 melos_tiles_junk_02_16 melos_tiles_junk_02_17 melos_tiles_junk_02_18 melos_tiles_junk_02_19 melos_tiles_junk_02_20
-item melos_tiles_junk_02_32 melos_tiles_junk_02_33 melos_tiles_junk_02_34 melos_tiles_junk_02_40 melos_tiles_junk_02_41 melos_tiles_junk_02_42 melos_tiles_junk_02_48 melos_tiles_junk_02_49 melos_tiles_junk_02_50 melos_tiles_junk_02_56 melos_tiles_junk_02_57 melos_tiles_junk_02_58
-item melos_tiles_junk_02_6 melos_tiles_junk_02_31 melos_tiles_junk_02_38 melos_tiles_junk_02_39 melos_tiles_junk_02_47 melos_tiles_junk_02_52 melos_tiles_junk_02_54 melos_tiles_junk_02_60 melos_tiles_junk_02_66 melos_tiles_junk_02_79 melos_tiles_junk_02_81 melos_tiles_junk_02_82 melos_tiles_junk_02_83 melos_tiles_junk_02_89
-item melos_tiles_junk_02_7 melos_tiles_junk_02_14 melos_tiles_junk_02_45 melos_tiles_junk_02_64 melos_tiles_junk_02_65 melos_tiles_junk_02_67 melos_tiles_junk_02_73 melos_tiles_junk_02_76 melos_tiles_junk_02_78 melos_tiles_junk_02_88 melos_tiles_junk_02_91
-item melos_tiles_junk_02_15 melos_tiles_junk_02_23 melos_tiles_junk_02_29
-item melos_tiles_junk_02_22 melos_tiles_junk_02_26 melos_tiles_junk_02_28 melos_tiles_junk_02_30
-item melos_tiles_junk_02_27 melos_tiles_junk_02_46 melos_tiles_junk_02_61 melos_tiles_junk_02_70 melos_tiles_junk_02_80
-item melos_tiles_junk_02_36 melos_tiles_junk_02_37 melos_tiles_junk_02_44 melos_tiles_junk_02_93
-item melos_tiles_junk_02_59 melos_tiles_junk_02_62 melos_tiles_junk_02_68 melos_tiles_junk_02_69 melos_tiles_junk_02_95
 # [final_1] 31115 + 29475 (BIGGER/OVER) melos_tiles_overgrown_objects_02: overgrown stone slab, 4 pieces along dx (1 tapered end .. 4 sloped end)
 place melos_tiles_overgrown_objects_02_1@0,0,0 melos_tiles_overgrown_objects_02_2@1,0,0 melos_tiles_overgrown_objects_02_3@2,0,0 melos_tiles_overgrown_objects_02_4@3,0,0
 # [final_2] 29475 (OVER) melos_tiles_overgrown_objects_02: vine-covered stone column, 2 storeys, without slab 4
@@ -9494,17 +9481,11 @@ place walls_decoration_04_24@0,5,0 walls_decoration_04_25@0,4,0 walls_decoration
 # final_29: walls_detailing_02: oval ornamental window, N facing (its two halves were only a no-layout pair)
 place walls_detailing_02_60@0,0,0 walls_detailing_02_61@1,0,0
 # final_30: walls_double_window_01_Simon_MD: 28518 WRONG: green double window N, halves swapped
-place walls_double_window_01_Simon_MD_14@0,0,0 walls_double_window_01_Simon_MD_15@1,0,0
 # final_31: walls_double_window_01_Simon_MD: 28521 WRONG: mauve double window N, halves swapped
-place walls_double_window_01_Simon_MD_30@0,0,0 walls_double_window_01_Simon_MD_31@1,0,0
 # final_32: walls_double_window_01_Simon_MD: 28519 OVER: two-tone cream/brown double window N
-place walls_double_window_01_Simon_MD_18@0,0,0 walls_double_window_01_Simon_MD_19@1,0,0
 # final_33: walls_double_window_01_Simon_MD: 28519 OVER: beige brick double window N
-place walls_double_window_01_Simon_MD_26@0,0,0 walls_double_window_01_Simon_MD_27@1,0,0
 # final_34: walls_double_window_ddd_01: 25913 OVER: green double window N
-place walls_double_window_ddd_01_42@0,0,0 walls_double_window_ddd_01_43@1,0,0
 # final_35: walls_double_window_ddd_01: 25913 OVER: speckled pale double window N
-place walls_double_window_ddd_01_50@0,0,0 walls_double_window_ddd_01_51@1,0,0
 # final_36: walls_exterior_house_04: 29140 WRONG: orange brick double window N, halves swapped
 place walls_exterior_house_04_10@0,0,0 walls_exterior_house_04_11@1,0,0
 # final_37: walls_exterior_house_04: 29145 WRONG: light blue siding double window N, halves swapped
@@ -9735,7 +9716,6 @@ alone location_military_Simon_MD 73 76 79 80
 alone melos_tiles_detailing_exterior_01 10 11 17 18 24 25 26 27 31 37 58 59 60 64 65 66 72 73 82 83 89 90 96 97 98 99 101 103 106 107 112 113 114 120 121 122 123 126 127
 alone melos_tiles_floors_01 0 16
 alone melos_tiles_furniture_tables_01 110
-alone melos_tiles_junk_02 53
 alone melos_tiles_overgrown_objects_02 75 76
 alone melos_tiles_overgrown_ruins_01_Simon_MD 25 32
 alone melos_tiles_overgrown_ruins_04 148 184 196 232
@@ -9747,7 +9727,6 @@ alone melos_tiles_overgrown_ruins_concrete_02 0 3 5 8 9 10 11 12 16 17 18 19 24 
 alone melos_tiles_overgrown_ruins_fossoil_01 10 11 48 49 52 53 54 55
 alone melos_tiles_overgrown_ruins_gas2go_01 10 11 48 49 50 51 145 146 147
 alone melos_tiles_overgrown_ruins_overlay_broken_tiles_01 20 21 32 33 34 35
-alone melos_tiles_overgrown_vehicles_03 17 18 19
 alone melos_tiles_overlays_01 19 45 90 91 94 95
 alone melos_tiles_overlays_02 39 47
 alone melos_tiles_random_props_01 57 58
@@ -10077,3 +10056,183 @@ alone pineville_signs_03 58 59
 # Lattice fire tower (fire_tower_Simon_MD, all 112 tiles): 4 footings on an 8-cell square base, tapering legs, X-braced faces with open portal arch at the bottom, railed top platform. Front-face top railing is 2 tiles short per side (sheet has only 29/30 and 57/58 for 4 slots); 87/111 duplicate the right/left top corner (31/56) and sit in a spare cell.
 place fire_tower_Simon_MD_0@8,8,0 fire_tower_Simon_MD_1@8,7,0 fire_tower_Simon_MD_2@8,1,0 fire_tower_Simon_MD_3@8,0,0 fire_tower_Simon_MD_4@8,8,1 fire_tower_Simon_MD_5@8,7,1 fire_tower_Simon_MD_6@8,6,1 fire_tower_Simon_MD_7@8,5,1 fire_tower_Simon_MD_8@8,4,1 fire_tower_Simon_MD_9@8,3,1 fire_tower_Simon_MD_10@8,2,1 fire_tower_Simon_MD_11@8,1,1 fire_tower_Simon_MD_12@8,0,1 fire_tower_Simon_MD_13@7,7,2 fire_tower_Simon_MD_14@7,6,2 fire_tower_Simon_MD_15@7,5,2 fire_tower_Simon_MD_16@7,4,2 fire_tower_Simon_MD_17@7,3,2 fire_tower_Simon_MD_18@7,2,2 fire_tower_Simon_MD_19@7,1,2 fire_tower_Simon_MD_20@7,0,2 fire_tower_Simon_MD_21@6,6,3 fire_tower_Simon_MD_22@6,5,3 fire_tower_Simon_MD_23@6,4,3 fire_tower_Simon_MD_24@6,3,3 fire_tower_Simon_MD_25@6,2,3 fire_tower_Simon_MD_26@6,1,3 fire_tower_Simon_MD_27@6,0,3 fire_tower_Simon_MD_28@5,5,4 fire_tower_Simon_MD_29@5,4,4 fire_tower_Simon_MD_30@5,3,4 fire_tower_Simon_MD_31@5,0,4 fire_tower_Simon_MD_32@0,8,0 fire_tower_Simon_MD_33@1,8,0 fire_tower_Simon_MD_34@7,8,0 fire_tower_Simon_MD_35@0,8,1 fire_tower_Simon_MD_36@1,8,1 fire_tower_Simon_MD_37@2,8,1 fire_tower_Simon_MD_38@3,8,1 fire_tower_Simon_MD_39@4,8,1 fire_tower_Simon_MD_40@5,8,1 fire_tower_Simon_MD_41@6,8,1 fire_tower_Simon_MD_42@7,8,1 fire_tower_Simon_MD_43@0,7,2 fire_tower_Simon_MD_44@1,7,2 fire_tower_Simon_MD_45@2,7,2 fire_tower_Simon_MD_46@3,7,2 fire_tower_Simon_MD_47@4,7,2 fire_tower_Simon_MD_48@5,7,2 fire_tower_Simon_MD_49@6,7,2 fire_tower_Simon_MD_50@0,6,3 fire_tower_Simon_MD_51@1,6,3 fire_tower_Simon_MD_52@2,6,3 fire_tower_Simon_MD_53@3,6,3 fire_tower_Simon_MD_54@4,6,3 fire_tower_Simon_MD_55@5,6,3 fire_tower_Simon_MD_56@0,5,4 fire_tower_Simon_MD_57@4,5,4 fire_tower_Simon_MD_58@3,5,4 fire_tower_Simon_MD_59@0,0,0 fire_tower_Simon_MD_60@1,0,0 fire_tower_Simon_MD_61@7,0,0 fire_tower_Simon_MD_62@0,0,1 fire_tower_Simon_MD_63@1,0,1 fire_tower_Simon_MD_64@2,0,1 fire_tower_Simon_MD_65@3,0,1 fire_tower_Simon_MD_66@4,0,1 fire_tower_Simon_MD_67@5,0,1 fire_tower_Simon_MD_68@6,0,1 fire_tower_Simon_MD_69@7,0,1 fire_tower_Simon_MD_70@0,0,2 fire_tower_Simon_MD_71@1,0,2 fire_tower_Simon_MD_72@2,0,2 fire_tower_Simon_MD_73@3,0,2 fire_tower_Simon_MD_74@4,0,2 fire_tower_Simon_MD_75@5,0,2 fire_tower_Simon_MD_76@0,0,3 fire_tower_Simon_MD_77@1,0,3 fire_tower_Simon_MD_78@2,0,3 fire_tower_Simon_MD_79@3,0,3 fire_tower_Simon_MD_80@4,0,3 fire_tower_Simon_MD_81@5,0,3 fire_tower_Simon_MD_82@0,0,4 fire_tower_Simon_MD_83@1,0,4 fire_tower_Simon_MD_84@2,0,4 fire_tower_Simon_MD_85@3,0,4 fire_tower_Simon_MD_86@4,0,4 fire_tower_Simon_MD_87@8,3,5 fire_tower_Simon_MD_88@0,1,0 fire_tower_Simon_MD_89@0,7,0 fire_tower_Simon_MD_90@0,1,1 fire_tower_Simon_MD_91@0,2,1 fire_tower_Simon_MD_92@0,3,1 fire_tower_Simon_MD_93@0,4,1 fire_tower_Simon_MD_94@0,5,1 fire_tower_Simon_MD_95@0,6,1 fire_tower_Simon_MD_96@0,7,1 fire_tower_Simon_MD_97@0,1,2 fire_tower_Simon_MD_98@0,2,2 fire_tower_Simon_MD_99@0,3,2 fire_tower_Simon_MD_100@0,4,2 fire_tower_Simon_MD_101@0,5,2 fire_tower_Simon_MD_102@0,1,3 fire_tower_Simon_MD_103@0,2,3 fire_tower_Simon_MD_104@0,3,3 fire_tower_Simon_MD_105@0,4,3 fire_tower_Simon_MD_106@0,5,3 fire_tower_Simon_MD_107@0,1,4 fire_tower_Simon_MD_108@0,2,4 fire_tower_Simon_MD_109@0,3,4 fire_tower_Simon_MD_110@0,4,4 fire_tower_Simon_MD_111@3,8,5
 # kit tiles (floors, wall and trim pieces, curbs, decals) taken out of the shapes they were glued into
+
+# last leads: coaster leftovers, Melos junk split per object, double windows N+W
+# [1] Sheet 01 set C sharp front V corner with run-ins 180/146, now with left run-in end bracket 181 (like 162 on the twin corner). REPLACES assembly_fixes line 4519  [final_1.png]
+place theme_park_rollercoaster_01_Simon_MD_146@3,0,0 theme_park_rollercoaster_01_Simon_MD_171@3,1,0 theme_park_rollercoaster_01_Simon_MD_172@3,2,0 theme_park_rollercoaster_01_Simon_MD_180@0,3,0 theme_park_rollercoaster_01_Simon_MD_181@0,3,0 theme_park_rollercoaster_01_Simon_MD_182@1,3,0 theme_park_rollercoaster_01_Simon_MD_183@2,3,0
+# [2] Sheet 01 elevated rounded back corner on red posts, now standing on concrete pillar bases: 83 under 142, 81 under 196, 19 under 95, 31 under 78 (whole object raised one level). REPLACES assembly_fixes line 4788  [final_2.png]
+place theme_park_rollercoaster_01_Simon_MD_19@5,2,0 theme_park_rollercoaster_01_Simon_MD_31@7,2,0 theme_park_rollercoaster_01_Simon_MD_58@1,0,1 theme_park_rollercoaster_01_Simon_MD_59@4,2,2 theme_park_rollercoaster_01_Simon_MD_60@4,2,1 theme_park_rollercoaster_01_Simon_MD_61@4,1,1 theme_park_rollercoaster_01_Simon_MD_62@4,1,2 theme_park_rollercoaster_01_Simon_MD_66@5,1,2 theme_park_rollercoaster_01_Simon_MD_78@7,2,1 theme_park_rollercoaster_01_Simon_MD_79@5,1,1 theme_park_rollercoaster_01_Simon_MD_81@2,5,0 theme_park_rollercoaster_01_Simon_MD_83@2,7,0 theme_park_rollercoaster_01_Simon_MD_95@5,2,1 theme_park_rollercoaster_01_Simon_MD_122@0,1,1 theme_park_rollercoaster_01_Simon_MD_123@2,4,2 theme_park_rollercoaster_01_Simon_MD_124@2,4,1 theme_park_rollercoaster_01_Simon_MD_125@1,4,1 theme_park_rollercoaster_01_Simon_MD_126@1,4,2 theme_park_rollercoaster_01_Simon_MD_130@1,5,2 theme_park_rollercoaster_01_Simon_MD_142@2,7,1 theme_park_rollercoaster_01_Simon_MD_143@1,5,1 theme_park_rollercoaster_01_Simon_MD_196@2,5,1
+# [4] Sheet 02 short straight track run 0, 1 + straight 2 on the end. REPLACES assembly_fixes line 2228  [final_4.png]
+place theme_park_rollercoaster_02_Simon_MD_0@0,0,0 theme_park_rollercoaster_02_Simon_MD_1@0,1,0 theme_park_rollercoaster_02_Simon_MD_2@0,2,0
+# [5] Sheet 02 long top arc of the loop, now with lower rail 87 under 88 at the start. REPLACES assembly_fixes line 2960  [final_5.png]
+place theme_park_rollercoaster_02_Simon_MD_86@0,14,2 theme_park_rollercoaster_02_Simon_MD_87@0,13,1 theme_park_rollercoaster_02_Simon_MD_88@0,13,2 theme_park_rollercoaster_02_Simon_MD_89@0,12,1 theme_park_rollercoaster_02_Simon_MD_90@0,12,2 theme_park_rollercoaster_02_Simon_MD_91@0,11,1 theme_park_rollercoaster_02_Simon_MD_92@0,11,2 theme_park_rollercoaster_02_Simon_MD_93@0,10,1 theme_park_rollercoaster_02_Simon_MD_94@0,10,2 theme_park_rollercoaster_02_Simon_MD_95@0,9,1 theme_park_rollercoaster_02_Simon_MD_96@0,9,2 theme_park_rollercoaster_02_Simon_MD_97@0,8,1 theme_park_rollercoaster_02_Simon_MD_98@0,8,2 theme_park_rollercoaster_02_Simon_MD_99@0,7,1 theme_park_rollercoaster_02_Simon_MD_100@0,7,2 theme_park_rollercoaster_02_Simon_MD_101@0,6,1 theme_park_rollercoaster_02_Simon_MD_102@0,6,2 theme_park_rollercoaster_02_Simon_MD_103@0,5,1 theme_park_rollercoaster_02_Simon_MD_104@0,5,2 theme_park_rollercoaster_02_Simon_MD_105@0,4,1 theme_park_rollercoaster_02_Simon_MD_106@0,4,2 theme_park_rollercoaster_02_Simon_MD_107@0,3,1 theme_park_rollercoaster_02_Simon_MD_108@0,2,1 theme_park_rollercoaster_02_Simon_MD_109@0,1,0 theme_park_rollercoaster_02_Simon_MD_110@0,1,1 theme_park_rollercoaster_02_Simon_MD_111@0,0,0 theme_park_rollercoaster_02_Simon_MD_112@0,0,1
+# Junk pit (melos_tiles_junk_02): 5x3 floor pit, sheet order
+place melos_tiles_junk_02_0@0,0,0 melos_tiles_junk_02_1@1,0,0 melos_tiles_junk_02_2@2,0,0 melos_tiles_junk_02_3@3,0,0 melos_tiles_junk_02_4@4,0,0 melos_tiles_junk_02_8@0,1,0 melos_tiles_junk_02_9@1,1,0 melos_tiles_junk_02_10@2,1,0 melos_tiles_junk_02_11@3,1,0 melos_tiles_junk_02_12@4,1,0 melos_tiles_junk_02_16@0,2,0 melos_tiles_junk_02_17@1,2,0 melos_tiles_junk_02_18@2,2,0 melos_tiles_junk_02_19@3,2,0 melos_tiles_junk_02_20@4,2,0
+# Trash pit with mannequin and pipe (junk_02): 3x4
+place melos_tiles_junk_02_32@0,0,0 melos_tiles_junk_02_33@1,0,0 melos_tiles_junk_02_34@2,0,0 melos_tiles_junk_02_40@0,1,0 melos_tiles_junk_02_41@1,1,0 melos_tiles_junk_02_42@2,1,0 melos_tiles_junk_02_48@0,2,0 melos_tiles_junk_02_49@1,2,0 melos_tiles_junk_02_50@2,2,0 melos_tiles_junk_02_56@0,3,0 melos_tiles_junk_02_57@1,3,0 melos_tiles_junk_02_58@2,3,0
+# Burnt-out metal frame / stall (junk_02): 3 tiles in a row
+place melos_tiles_junk_02_90@0,2,0 melos_tiles_junk_02_92@0,1,0 melos_tiles_junk_02_94@0,0,0
+# Metal trough / bathtub (junk_02): 2 tiles
+place melos_tiles_junk_02_72@0,0,0 melos_tiles_junk_02_73@1,0,0
+# Toppled metal couch, both armrests (junk_02)
+place melos_tiles_junk_02_68@0,0,0 melos_tiles_junk_02_69@1,0,0
+# Toppled metal bench, one armrest (junk_02)
+place melos_tiles_junk_02_70@0,0,0 melos_tiles_junk_02_71@1,0,0
+# Leaning double-door locker (junk_02)
+place melos_tiles_junk_02_36@0,0,0 melos_tiles_junk_02_37@1,0,0
+# Wrecked workbench with hutch (junk_02)
+place melos_tiles_junk_02_38@0,0,0 melos_tiles_junk_02_39@1,0,0
+# Crushed metal mass (junk_02)
+place melos_tiles_junk_02_64@0,0,0 melos_tiles_junk_02_65@1,0,0
+# Bent metal sheet with ridge (junk_02)
+place melos_tiles_junk_02_66@0,0,0 melos_tiles_junk_02_67@1,0,0
+# Long broken metal cabinet (junk_02)
+place melos_tiles_junk_02_80@0,1,0 melos_tiles_junk_02_82@0,0,0
+# Metal ring, two near-identical versions (junk_02)
+item melos_tiles_junk_02_59 melos_tiles_junk_02_60
+# Trash Bin Damaged Metal (junk_01): bin + lid
+place melos_tiles_junk_01_0@0,0,0 melos_tiles_junk_01_1@1,0,0
+# Trash Bin Damaged Green (junk_01): 2 tiles
+place melos_tiles_junk_01_2@0,1,0 melos_tiles_junk_01_3@0,0,0
+# Construction Fence Damaged lying (junk_01): 2x2
+place melos_tiles_junk_01_28@0,1,0 melos_tiles_junk_01_29@0,0,0 melos_tiles_junk_01_30@1,1,0 melos_tiles_junk_01_31@1,0,0
+# Chainlink Fence Damaged lying, version 1 (junk_01): 2x2
+place melos_tiles_junk_01_36@0,1,0 melos_tiles_junk_01_37@0,0,0 melos_tiles_junk_01_38@1,1,0 melos_tiles_junk_01_39@1,0,0
+# Chainlink Fence Damaged lying, version 2 (junk_01): 2x2
+place melos_tiles_junk_01_44@0,1,0 melos_tiles_junk_01_45@0,0,0 melos_tiles_junk_01_46@1,1,0 melos_tiles_junk_01_47@1,0,0
+# Church Bench Damaged, long whole bench S (junk_01): split from 10637
+place melos_tiles_junk_01_48@0,0,0 melos_tiles_junk_01_49@1,0,0 melos_tiles_junk_01_50@2,0,0
+# Church Bench Damaged, broken end bench in E (52,53) and S (62,63) facings: was split over 10637/10639
+item melos_tiles_junk_01_52 melos_tiles_junk_01_53 melos_tiles_junk_01_62 melos_tiles_junk_01_63
+# Junk computer, two facings (junk_01a): split from Monitor/Junk 10651
+item melos_tiles_junk_01a_32 melos_tiles_junk_01a_33
+# Yellow box stack HS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_50@0,0,0 melos_tiles_junk_01a_51@1,0,0
+# Yellow box stack MS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_52@0,0,0 melos_tiles_junk_01a_53@1,0,0
+# Yellow box stack LS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_54@0,0,0 melos_tiles_junk_01a_55@1,0,0
+# Yellow box stack ME (junk_01a): 2 tiles
+place melos_tiles_junk_01a_60@0,1,0 melos_tiles_junk_01a_61@0,0,0
+# Yellow box stack HE (junk_01a): 2 tiles
+place melos_tiles_junk_01a_62@0,1,0 melos_tiles_junk_01a_63@0,0,0
+# Blue box stack HS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_74@0,0,0 melos_tiles_junk_01a_75@1,0,0
+# Blue box stack MS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_76@0,0,0 melos_tiles_junk_01a_77@1,0,0
+# Blue box stack LS (junk_01a): 2 tiles
+place melos_tiles_junk_01a_78@0,0,0 melos_tiles_junk_01a_79@1,0,0
+# Blue box stack ME (junk_01a): 2 tiles
+place melos_tiles_junk_01a_84@0,1,0 melos_tiles_junk_01a_85@0,0,0
+# Blue box stack HE (junk_01a): 2 tiles
+place melos_tiles_junk_01a_86@0,1,0 melos_tiles_junk_01a_87@0,0,0
+# Bathtub Trashed Junk (junk_01a): 2 tiles
+place melos_tiles_junk_01a_104@0,1,0 melos_tiles_junk_01a_105@0,0,0
+# Toppled slide (junk_01b): 4 tiles
+place melos_tiles_junk_01b_16@0,1,0 melos_tiles_junk_01b_17@0,0,0 melos_tiles_junk_01b_18@1,1,0 melos_tiles_junk_01b_19@2,0,0
+# Bed Broken, all four facings (furniture_01): 38,39 are its N half (mis-tagged S), merged from 10692
+item melos_tiles_junk_furniture_01_24 melos_tiles_junk_furniture_01_25 melos_tiles_junk_furniture_01_26 melos_tiles_junk_furniture_01_27 melos_tiles_junk_furniture_01_28 melos_tiles_junk_furniture_01_29 melos_tiles_junk_furniture_01_30 melos_tiles_junk_furniture_01_31 melos_tiles_junk_furniture_01_32 melos_tiles_junk_furniture_01_33 melos_tiles_junk_furniture_01_34 melos_tiles_junk_furniture_01_35 melos_tiles_junk_furniture_01_36 melos_tiles_junk_furniture_01_37 melos_tiles_junk_furniture_01_38 melos_tiles_junk_furniture_01_39
+# Bed Broken Mossy, all four facings (furniture_01): 54,55 are its N half (mis-tagged S), merged from 10694
+item melos_tiles_junk_furniture_01_40 melos_tiles_junk_furniture_01_41 melos_tiles_junk_furniture_01_42 melos_tiles_junk_furniture_01_43 melos_tiles_junk_furniture_01_44 melos_tiles_junk_furniture_01_45 melos_tiles_junk_furniture_01_46 melos_tiles_junk_furniture_01_47 melos_tiles_junk_furniture_01_48 melos_tiles_junk_furniture_01_49 melos_tiles_junk_furniture_01_50 melos_tiles_junk_furniture_01_51 melos_tiles_junk_furniture_01_52 melos_tiles_junk_furniture_01_53 melos_tiles_junk_furniture_01_54 melos_tiles_junk_furniture_01_55
+# Bed Trashed Junk, metal bed (furniture_01): 2 tiles
+place melos_tiles_junk_furniture_01_56@0,1,0 melos_tiles_junk_furniture_01_57@0,0,0
+# Table Trashed Junk (furniture_01): 2 tiles
+place melos_tiles_junk_furniture_01_64@0,0,0 melos_tiles_junk_furniture_01_65@1,0,0
+# Toppled wooden shelf (furniture_02): 9 is the front board (its SpriteGridPos 0,2 is wrong)
+place melos_tiles_junk_furniture_02_8@0,1,0 melos_tiles_junk_furniture_02_9@1,1,0 melos_tiles_junk_furniture_02_10@1,0,0
+# Toppled wooden desk (furniture_02): 2 tiles
+place melos_tiles_junk_furniture_02_16@0,0,0 melos_tiles_junk_furniture_02_17@1,0,0
+# Toppled overgrown bus (overgrown_vehicles_03): 6x2 body + grass/bag strip 16-19 along its side (row dy=2, sheet order)
+place melos_tiles_overgrown_vehicles_03_0@0,0,0 melos_tiles_overgrown_vehicles_03_1@1,0,0 melos_tiles_overgrown_vehicles_03_2@2,0,0 melos_tiles_overgrown_vehicles_03_3@3,0,0 melos_tiles_overgrown_vehicles_03_4@4,0,0 melos_tiles_overgrown_vehicles_03_5@5,0,0 melos_tiles_overgrown_vehicles_03_8@0,1,0 melos_tiles_overgrown_vehicles_03_9@1,1,0 melos_tiles_overgrown_vehicles_03_10@2,1,0 melos_tiles_overgrown_vehicles_03_11@3,1,0 melos_tiles_overgrown_vehicles_03_12@4,1,0 melos_tiles_overgrown_vehicles_03_13@5,1,0 melos_tiles_overgrown_vehicles_03_16@0,2,0 melos_tiles_overgrown_vehicles_03_17@1,2,0 melos_tiles_overgrown_vehicles_03_18@2,2,0 melos_tiles_overgrown_vehicles_03_19@3,2,0
+# final_1: walls_double_window_01_Simon_MD: cream vertical siding double window, N-facing (ids 2,3)
+place walls_double_window_01_Simon_MD_2@0,0,0 walls_double_window_01_Simon_MD_3@1,0,0
+# final_2: walls_double_window_01_Simon_MD: cream vertical siding double window, W-facing (ids 1,0)
+place walls_double_window_01_Simon_MD_1@0,0,0 walls_double_window_01_Simon_MD_0@0,1,0
+# final_3: walls_double_window_01_Simon_MD: blue-grey vertical siding double window, N-facing (ids 6,7)
+place walls_double_window_01_Simon_MD_6@0,0,0 walls_double_window_01_Simon_MD_7@1,0,0
+# final_4: walls_double_window_01_Simon_MD: blue-grey vertical siding double window, W-facing (ids 5,4)
+place walls_double_window_01_Simon_MD_5@0,0,0 walls_double_window_01_Simon_MD_4@0,1,0
+# final_5: walls_double_window_01_Simon_MD: grey-green vertical siding double window, N-facing (ids 10,11)
+place walls_double_window_01_Simon_MD_10@0,0,0 walls_double_window_01_Simon_MD_11@1,0,0
+# final_6: walls_double_window_01_Simon_MD: grey-green vertical siding double window, W-facing (ids 9,8)
+place walls_double_window_01_Simon_MD_9@0,0,0 walls_double_window_01_Simon_MD_8@0,1,0
+# final_7: walls_double_window_01_Simon_MD: dark green vertical siding double window, N-facing (ids 14,15)
+place walls_double_window_01_Simon_MD_14@0,0,0 walls_double_window_01_Simon_MD_15@1,0,0
+# final_8: walls_double_window_01_Simon_MD: dark green vertical siding double window, W-facing (ids 13,12)
+place walls_double_window_01_Simon_MD_13@0,0,0 walls_double_window_01_Simon_MD_12@0,1,0
+# final_9: walls_double_window_01_Simon_MD: two-tone cream brick over beige double window, N-facing (ids 18,19)
+place walls_double_window_01_Simon_MD_18@0,0,0 walls_double_window_01_Simon_MD_19@1,0,0
+# final_10: walls_double_window_01_Simon_MD: two-tone cream brick over beige double window, W-facing (ids 17,16)
+place walls_double_window_01_Simon_MD_17@0,0,0 walls_double_window_01_Simon_MD_16@0,1,0
+# final_11: walls_double_window_01_Simon_MD: brown brick double window, N-facing (ids 22,23)
+place walls_double_window_01_Simon_MD_22@0,0,0 walls_double_window_01_Simon_MD_23@1,0,0
+# final_12: walls_double_window_01_Simon_MD: brown brick double window, W-facing (ids 21,20)
+place walls_double_window_01_Simon_MD_21@0,0,0 walls_double_window_01_Simon_MD_20@0,1,0
+# final_13: walls_double_window_01_Simon_MD: beige brick double window, N-facing (ids 26,27)
+place walls_double_window_01_Simon_MD_26@0,0,0 walls_double_window_01_Simon_MD_27@1,0,0
+# final_14: walls_double_window_01_Simon_MD: beige brick double window, W-facing (ids 25,24)
+place walls_double_window_01_Simon_MD_25@0,0,0 walls_double_window_01_Simon_MD_24@0,1,0
+# final_15: walls_double_window_01_Simon_MD: grey-mauve brick double window, N-facing (ids 30,31)
+place walls_double_window_01_Simon_MD_30@0,0,0 walls_double_window_01_Simon_MD_31@1,0,0
+# final_16: walls_double_window_01_Simon_MD: grey-mauve brick double window, W-facing (ids 29,28)
+place walls_double_window_01_Simon_MD_29@0,0,0 walls_double_window_01_Simon_MD_28@0,1,0
+# final_17: walls_double_window_ddd_01: orange-red brick double window, N-facing (ids 2,3)
+place walls_double_window_ddd_01_2@0,0,0 walls_double_window_ddd_01_3@1,0,0
+# final_18: walls_double_window_ddd_01: orange-red brick double window, W-facing (ids 1,0)
+place walls_double_window_ddd_01_1@0,0,0 walls_double_window_ddd_01_0@0,1,0
+# final_19: walls_double_window_ddd_01: brown wood siding double window, N-facing (ids 6,7)
+place walls_double_window_ddd_01_6@0,0,0 walls_double_window_ddd_01_7@1,0,0
+# final_20: walls_double_window_ddd_01: brown wood siding double window, W-facing (ids 5,4)
+place walls_double_window_ddd_01_5@0,0,0 walls_double_window_ddd_01_4@0,1,0
+# final_21: walls_double_window_ddd_01: white siding double window, N-facing (ids 10,11)
+place walls_double_window_ddd_01_10@0,0,0 walls_double_window_ddd_01_11@1,0,0
+# final_22: walls_double_window_ddd_01: white siding double window, W-facing (ids 9,8)
+place walls_double_window_ddd_01_9@0,0,0 walls_double_window_ddd_01_8@0,1,0
+# final_23: walls_double_window_ddd_01: dark red brick double window, N-facing (ids 14,15)
+place walls_double_window_ddd_01_14@0,0,0 walls_double_window_ddd_01_15@1,0,0
+# final_24: walls_double_window_ddd_01: dark red brick double window, W-facing (ids 13,12)
+place walls_double_window_ddd_01_13@0,0,0 walls_double_window_ddd_01_12@0,1,0
+# final_25: walls_double_window_ddd_01: tan stone double window, N-facing (ids 18,19)
+place walls_double_window_ddd_01_18@0,0,0 walls_double_window_ddd_01_19@1,0,0
+# final_26: walls_double_window_ddd_01: tan stone double window, W-facing (ids 17,16)
+place walls_double_window_ddd_01_17@0,0,0 walls_double_window_ddd_01_16@0,1,0
+# final_27: walls_double_window_ddd_01: grey brick double window, N-facing (ids 22,23)
+place walls_double_window_ddd_01_22@0,0,0 walls_double_window_ddd_01_23@1,0,0
+# final_28: walls_double_window_ddd_01: grey brick double window, W-facing (ids 21,20)
+place walls_double_window_ddd_01_21@0,0,0 walls_double_window_ddd_01_20@0,1,0
+# final_29: walls_double_window_ddd_01: beige brick double window, N-facing (ids 26,27)
+place walls_double_window_ddd_01_26@0,0,0 walls_double_window_ddd_01_27@1,0,0
+# final_30: walls_double_window_ddd_01: beige brick double window, W-facing (ids 25,24)
+place walls_double_window_ddd_01_25@0,0,0 walls_double_window_ddd_01_24@0,1,0
+# final_31: walls_double_window_ddd_01: peach plaster double window, N-facing (ids 30,31)
+place walls_double_window_ddd_01_30@0,0,0 walls_double_window_ddd_01_31@1,0,0
+# final_32: walls_double_window_ddd_01: peach plaster double window, W-facing (ids 29,28)
+place walls_double_window_ddd_01_29@0,0,0 walls_double_window_ddd_01_28@0,1,0
+# final_33: walls_double_window_ddd_01: white plaster double window, N-facing (ids 34,35)
+place walls_double_window_ddd_01_34@0,0,0 walls_double_window_ddd_01_35@1,0,0
+# final_34: walls_double_window_ddd_01: white plaster double window, W-facing (ids 33,32)
+place walls_double_window_ddd_01_33@0,0,0 walls_double_window_ddd_01_32@0,1,0
+# final_35: walls_double_window_ddd_01: blue plaster double window, N-facing (ids 38,39)
+place walls_double_window_ddd_01_38@0,0,0 walls_double_window_ddd_01_39@1,0,0
+# final_36: walls_double_window_ddd_01: blue plaster double window, W-facing (ids 37,36)
+place walls_double_window_ddd_01_37@0,0,0 walls_double_window_ddd_01_36@0,1,0
+# final_37: walls_double_window_ddd_01: green plaster double window, N-facing (ids 42,43)
+place walls_double_window_ddd_01_42@0,0,0 walls_double_window_ddd_01_43@1,0,0
+# final_38: walls_double_window_ddd_01: green plaster double window, W-facing (ids 41,40)
+place walls_double_window_ddd_01_41@0,0,0 walls_double_window_ddd_01_40@0,1,0
+# final_39: walls_double_window_ddd_01: lavender-grey plaster double window, N-facing (ids 46,47)
+place walls_double_window_ddd_01_46@0,0,0 walls_double_window_ddd_01_47@1,0,0
+# final_40: walls_double_window_ddd_01: lavender-grey plaster double window, W-facing (ids 45,44)
+place walls_double_window_ddd_01_45@0,0,0 walls_double_window_ddd_01_44@0,1,0
+# final_41: walls_double_window_ddd_01: speckled pale plaster double window, N-facing (ids 50,51)
+place walls_double_window_ddd_01_50@0,0,0 walls_double_window_ddd_01_51@1,0,0
+# final_42: walls_double_window_ddd_01: speckled pale plaster double window, W-facing (ids 49,48)
+place walls_double_window_ddd_01_49@0,0,0 walls_double_window_ddd_01_48@0,1,0
+# single pieces from the last leads (spare coaster rails and pillar kit, one-off junk props)
+alone melos_tiles_junk_01 105 106 107 108 109 110
+alone melos_tiles_junk_01a 34 35
+alone melos_tiles_junk_02 6 7 14 15 22 23 25 26 27 28 29 30 31 44 45 46 47 52 53 54 55 61 62 76 77 78 79 81 83 88 89 91 93 95
+alone melos_tiles_junk_ruins_01 16 17 18
+alone melos_tiles_overgrown_vehicles_03 64 67 71
+alone theme_park_rollercoaster_01_Simon_MD 18 20 21 22 23 45 80 82 84 85 86 87 109 188 194 195 197
+alone theme_park_rollercoaster_02_Simon_MD 13 37 44 61 67 127 137 156 162 166
