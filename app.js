@@ -27,18 +27,18 @@
 
   // Both views hold every tile, like the Sims 3 catalog: Build sorts it by what a piece is (structure first,
   // then furnishings by function); Rooms sorts it by where it goes (walls & floors, furnishings, then structure).
-  const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "overlays"];
+  const BUILD_ORDER = ["walls", "floors", "doors", "windows", "roofs", "stairs", "fences", "plants", "street", "vehicles", "overlays"];
   const BUY_ORDER = ["seating", "tables", "beds", "storage", "kitchen", "bathroom", "electronics", "lighting", "curtains",
-    "rugs", "paintings", "decor", "signs", "fun", "medical", "crafting", "industrial", "animals"];
+    "rugs", "paintings", "decor", "signs", "shopfit", "fun", "medical", "industrial", "military", "crafting", "clutter", "animals"];
   const ALL_ORDER = [...BUILD_ORDER, ...BUY_ORDER, "other"];
-  const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "doors", "windows", "stairs", "roofs", "fences", "street", "overlays", "other"];
+  const ROOMS_ORDER = ["walls", "floors", ...BUY_ORDER, "plants", "doors", "windows", "stairs", "roofs", "fences", "street", "vehicles", "overlays", "other"];
   const VIEWS = { build: "Build", rooms: "Rooms" };
   const orderFor = (view) => (view === "build" ? ALL_ORDER : ROOMS_ORDER);
   // "Police, Military & Bunker" -> "Police": short names for the icon grid (full name in the tooltip)
   const short = (label) => label.split(/ & |, /)[0].replace(/ Room$/, "");
 
   // ---------- data ----------
-  let CAT, COLS, TYPE_IDX, ROOM_IDX, SUBS_OF;
+  let CAT, COLS, TYPE_IDX, ROOM_IDX, SUBS_OF, HIDDEN_SUB = new Set();
   const TILES = [];          // flat: {name, m, s, pos, p, c, u, r, hay}
   const BY_NAME = new Map(); // sprite name -> tile index
   const SHEETS = [];         // flat: {m, name, file, rows, tiles:[tileIdx]}
@@ -66,6 +66,7 @@
     type: null,      // type (category) index } a type holds subcategories
     sub: null,       // subcategory index     }
     color: null,     // color index (cuts across the rest)
+    style: null,     // style index (cuts across the rest too)
     sheet: null,     // sheet index: "show whole sheet" (ignores the other filters)
     group: null,     // group number: one object / wall pattern opened up to show every piece
     hidden: new Set(store.get("hiddenMods", [])), // mod keys unticked in the Mods checklist
@@ -91,12 +92,16 @@
     TYPE_IDX = Object.fromEntries(CAT.categories.map((c, i) => [c.id, i]));
     ROOM_IDX = Object.fromEntries(CAT.rooms.map((r, i) => [r.id, i]));
     CAT.colors = CAT.colors || [];
+    CAT.styles = CAT.styles || [];
+    CAT.names = CAT.names || [];
     // Doors, windows, roofs etc. belong to no particular room: file them under the house itself, so the Rooms
     // view holds every tile too.
     const STRUCT = CAT.rooms.push({ id: "structure", label: "Structure & Exterior", group: "home" }) - 1;
     ROOM_IDX.structure = STRUCT;
     SUBS_OF = CAT.categories.map(() => []);
     CAT.subs.forEach((s, k) => SUBS_OF[s.type].push(k));
+    // blank tiles, the mods' "placeholder, not used" fillers and mapping helpers (depth masks, notes): only in the whole-sheet view
+    HIDDEN_SUB = new Set(CAT.subs.map((s, k) => (CAT.categories[s.type].id === "other" && ["empty", "placeholder", "markers"].includes(s.id) ? k : -1)).filter((k) => k >= 0));
     CAT.mods.forEach((mod, m) => {
       mod.sheetIdx = [];
       mod.sheets.forEach((sh) => {
@@ -109,9 +114,11 @@
           const c = t.c || 0, r = t.r || 1 << STRUCT, u = t.u == null ? SUBS_OF[c][SUBS_OF[c].length - 1] : t.u;
           const roomLabels = CAT.rooms.filter((_, k) => r & (1 << k)).map((x) => x.label);
           const colorLabels = CAT.colors.filter((_, j) => k & (1 << j)).map((x) => x.label);
-          const hay = [name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...colorLabels]
+          const y = t.y || 0, nm = t.n != null ? CAT.names[t.n] : null;
+          const styleLabels = CAT.styles.filter((_, j) => y & (1 << j)).map((x) => x.label);
+          const hay = [nm, name, p && p.CustomName, p && p.GroupName, mod.title, CAT.categories[c].label, CAT.subs[u].label, ...roomLabels, ...styleLabels, ...colorLabels]
             .filter(Boolean).join(" ").toLowerCase();
-          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, b: t.b, g: t.g || 0, a: t.a || null, hay }) - 1;
+          const idx = TILES.push({ name, m, s: sIdx, pos, p, c, u, r, k, y, nm, b: t.b, g: t.g || 0, a: t.a || null, hay }) - 1;
           entry.tiles.push(idx);
           BY_NAME.set(name, idx);
           if (t.g) { const gm = GROUPS.get(t.g); gm ? gm.push(idx) : GROUPS.set(t.g, [idx]); }
@@ -142,13 +149,16 @@
     const type = ignore === "room" || ignore === "type" ? null : state.type;
     const sub = ignore && ignore !== "color" ? null : state.sub;
     const color = ignore === "color" || state.color == null ? 0 : 1 << state.color;
+    const style = ignore === "style" || state.style == null ? 0 : 1 << state.style;
     const shown = CAT.mods.map((m) => !state.hidden.has(m.key));
     return (t) => {
       if (!shown[t.m]) return false;
+      if (HIDDEN_SUB.has(t.u)) return false;
       if (room != null && !hasRoom(t, room)) return false;
       if (type != null && t.c !== type) return false;
       if (sub != null && t.u !== sub) return false;
       if (color && !(t.k & color)) return false;
+      if (style && !(t.y & style)) return false;
       for (const w of terms) if (!t.hay.includes(w)) return false;
       return true;
     };
@@ -156,18 +166,20 @@
 
   // Counts per room / type / subcategory (for the sidebar grid and the chip rows).
   function facetCounts() {
-    const fr = makeFilter("room"), ft = makeFilter("type"), fu = makeFilter("sub"), fc = makeFilter("color");
+    const fr = makeFilter("room"), ft = makeFilter("type"), fu = makeFilter("sub"), fc = makeFilter("color"), fy = makeFilter("style");
     const types = new Array(CAT.categories.length).fill(0);
     const rooms = new Array(CAT.rooms.length).fill(0);
     const subs = new Array(CAT.subs.length).fill(0);
     const colors = new Array(CAT.colors.length).fill(0);
+    const styles = new Array(CAT.styles.length).fill(0);
     for (const t of TILES) {
       if (t.k && fc(t)) for (let j = 0; j < colors.length; j++) if (t.k & (1 << j)) colors[j]++;
+      if (t.y && fy(t)) for (let j = 0; j < styles.length; j++) if (t.y & (1 << j)) styles[j]++;
       if (ft(t)) types[t.c]++;
       if (fu(t)) subs[t.u]++;
       if (fr(t)) for (let k = 0; k < rooms.length; k++) if (t.r & (1 << k)) rooms[k]++;
     }
-    return { types, rooms, subs, colors };
+    return { types, rooms, subs, colors, styles };
   }
 
   // Groups of tiles to render: headed by type (no type picked) or by subcategory (type picked, no sub),
@@ -291,6 +303,8 @@
   }
   function groupLabel(g) {
     const ms = GROUPS.get(g), t = TILES[ms[0]];
+    const given = ms.map((i) => TILES[i].nm).find(Boolean);
+    if (given) return given;
     const named = ms.map((i) => TILES[i].p).find((q) => q && q.CustomName);
     if (named && !isWallGroup(g)) return [named.GroupName, named.CustomName].filter(Boolean).join(" ");
     if (isAssembled(g) && !named) {
@@ -495,7 +509,7 @@
   function tileEl(idx, opts = {}) {
     const t = TILES[idx];
     const sh = SHEETS[t.s];
-    const label = t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "";
+    const label = t.nm || (t.p && t.p.CustomName ? `${t.p.GroupName ? t.p.GroupName + " " : ""}${t.p.CustomName}` : "");
     return h("button", {
       class: "tile one" + (state.selected === idx ? " sel" : "") + (inReq(t.name) ? " inreq" : "") + (state.brush === idx ? " isbrush" : ""),
       "data-i": idx,
@@ -637,6 +651,7 @@
     if (state.room != null) c.append(sep(), chip(CAT.rooms[state.room].id, CAT.rooms[state.room].label, () => selectRoom(null)));
     if (state.type != null) c.append(sep(), chip(CAT.categories[state.type].id, CAT.categories[state.type].label, () => selectType(null)));
     if (state.sub != null) c.append(sep(), chip(null, CAT.subs[state.sub].label, () => selectSub(null)));
+    if (state.style != null) c.append(sep(), chip("st-" + CAT.styles[state.style].id, CAT.styles[state.style].label, () => selectStyle(null)));
     if (state.color != null) c.append(sep(), h("span", { class: "chip" }, h("span", { class: "dotsw", style: `--sw:${CAT.colors[state.color].hex}` }),
       CAT.colors[state.color].label, h("button", { class: "chipx", "aria-label": "Clear color", onclick: () => selectColor(null) }, "×")));
     if (state.sheet != null) {
@@ -761,14 +776,20 @@
       const idle = "Click a room";
       body.append(h("div", { class: "mini-diagram" }, host, hint(idle, state.room != null ? CAT.rooms[state.room].label : null)));
       wireDiagram(host, "data-room", (id) => selectRoom(ROOM_IDX[id] === state.room ? null : ROOM_IDX[id]), (id) => `${rooms[id].label} · ${fmt(rooms[id].count)}`);
-      const GROUP_LABEL = { home: "Home", lot: "Community lots", style: "Styles" };
-      for (const group of ["home", "lot", "style"]) {
+      const GROUP_LABEL = { home: "Home", lot: "Community lots" };
+      for (const group of ["home", "lot"]) {
         const rows = CAT.rooms.map((r, k) => ({ r, k })).filter(({ r, k }) => r.group === group && counts.rooms[k]);
         if (!rows.length) continue;
         body.append(h("div", { class: "igroup" }, GROUP_LABEL[group]));
         body.append(h("div", { class: "igrid" }, rows.map(({ r, k }) => ibtn(state.room === k, r.id, r.label, counts.rooms[k], () => selectRoom(state.room === k ? null : k)))));
       }
       if (state.room != null) host.querySelectorAll(`[data-room="${CAT.rooms[state.room].id}"]`).forEach((p) => p.classList.add("on"));
+    }
+    // Styles cut across both views: Rustic bedrooms, Retro kitchens, Rundown walls
+    const sty = CAT.styles.map((st, j) => ({ st, j })).filter(({ j }) => counts.styles[j] || state.style === j);
+    if (sty.length) {
+      body.append(h("div", { class: "igroup" }, "Styles"));
+      body.append(h("div", { class: "igrid" }, sty.map(({ st, j }) => ibtn(state.style === j, "st-" + st.id, st.label, counts.styles[j], () => selectStyle(state.style === j ? null : j)))));
     }
     body.scrollTop = scroll;
   }
@@ -803,6 +824,12 @@
     state.sheet = null;
     renderMain();
   }
+  function selectStyle(j) {
+    state.group = null;
+    state.style = j;
+    state.sheet = null;
+    renderMain();
+  }
   function selectRoom(k) {
     state.group = null;
     state.room = k;
@@ -811,7 +838,7 @@
     renderMain();
   }
   function goHome() {
-    Object.assign(state, { type: null, sub: null, room: null, color: null, sheet: null, group: null, query: "" });
+    Object.assign(state, { type: null, sub: null, room: null, color: null, style: null, sheet: null, group: null, query: "" });
     $("#q").value = "";
     renderMain();
   }
@@ -855,7 +882,7 @@
     const big = whole ? h("div", { class: "bigwhole" }, compEl(whole, { whole: true, big: true, label: `${whole.parts.length} pieces` }))
       : h("div", { class: "bigtile",
         style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}");background-size:${192 * COLS}px auto;background-position:${-col * 192}px ${-row * 384}px` });
-    const title = p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : sh.name;
+    const title = (t.g && GROUPS.get(t.g).length > 1 ? groupLabel(t.g) : t.nm) || (p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : sh.name);
     const rows = Object.entries(p).sort(([a], [b]) => a.localeCompare(b));
     const reqBtn = h("button", { class: "btn primary", onclick: () => { toggleReq(t.name); openDetail(idx, false); } },
       inReq(t.name) ? "★ In favorites" : "☆ Add to favorites");
@@ -874,6 +901,9 @@
       h("button", { class: "tag", onclick: () => { state.room = null; state.query = ""; $("#q").value = ""; selectSub(t.u); } }, CAT.subs[t.u].label)];
     CAT.rooms.forEach((r, k) => {
       if (hasRoom(t, k)) tags.push(h("button", { class: "tag", onclick: () => { state.type = null; state.sub = null; state.query = ""; $("#q").value = ""; selectRoom(k); } }, icon(r.id), r.label));
+    });
+    CAT.styles.forEach((st, j) => {
+      if (t.y & (1 << j)) tags.push(h("button", { class: "tag", onclick: () => { state.query = ""; $("#q").value = ""; selectStyle(j); } }, icon("st-" + st.id), st.label));
     });
 
     $("#detailBody").replaceChildren(

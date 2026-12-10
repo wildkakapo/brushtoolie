@@ -1,0 +1,110 @@
+{
+  "about": "Brushtoolie's sorting: what an item is (type > subtype), where it goes (rooms) and how it looks (styles). Every gallery item (one object in all its facings, or one wall/floor pattern) gets one type/subtype, any number of rooms and styles, and a short plain-English name. Labels live in tools/labels/*.tsv; tools/labels.py writes them into data/catalog.json. Ids are stable: never rename one, only add.",
+  "types": [
+    {"id": "walls", "label": "Walls & Trim", "view": "build", "subs": [
+      ["brick", "Brick"], ["wood", "Wood & Siding"], ["painted", "Painted & Plaster"], ["wallpaper", "Wallpaper"], ["tile", "Tiled"],
+      ["stone", "Stone"], ["concrete", "Concrete & Block"], ["metal", "Metal & Corrugated"], ["glass", "Glass & Storefront"],
+      ["trim", "Trim, Columns & Beams"], ["skirting", "Skirting & Foundations"], ["partitions", "Partitions & Cubicles"], ["frames", "Building Frames & Beams"], ["other", "Other Walls"]]},
+    {"id": "floors", "label": "Floors & Ground", "view": "build", "subs": [
+      ["wood", "Wood Floors"], ["tile", "Tile & Linoleum"], ["carpet", "Carpet"], ["stone", "Stone, Marble & Concrete"],
+      ["paving", "Paving, Roads & Sidewalks"], ["natural", "Grass, Dirt & Sand"], ["water", "Water"], ["broken", "Broken & Damaged Floors"], ["other", "Other Floors"]]},
+    {"id": "doors", "label": "Doors & Gates", "view": "build", "subs": [
+      ["single", "Single Doors"], ["double", "Double Doors"], ["glass", "Glass & Sliding"], ["garage", "Garage & Roller"],
+      ["security", "Metal, Cell & Vault"], ["gates", "Gates"], ["frames", "Doorways & Frames"]]},
+    {"id": "windows", "label": "Windows", "view": "build", "subs": [
+      ["standard", "Windows"], ["large", "Large & Storefront"], ["decorative", "Stained, Round & Decorative"],
+      ["frames", "Frames, Sills & Shutters"], ["broken", "Broken & Boarded"]]},
+    {"id": "roofs", "label": "Roofs & Chimneys", "view": "build", "subs": [
+      ["shingles", "Shingles & Tiles"], ["flat", "Flat & Metal"], ["edges", "Edges & Gutters"], ["gables", "Gables & Peaks"],
+      ["chimneys", "Chimneys & Vents"], ["vents", "Roof Vents & AC Units"], ["other", "Other Roofing"]]},
+    {"id": "stairs", "label": "Stairs & Railings", "view": "build", "subs": [
+      ["stairs", "Stairs"], ["railings", "Railings & Balustrades"], ["ladders", "Ladders"], ["ramps", "Ramps"], ["supports", "Supports & Beams"]]},
+    {"id": "fences", "label": "Fences & Barriers", "view": "build", "subs": [
+      ["wood", "Wood & Picket"], ["metal", "Metal & Iron"], ["chainlink", "Chainlink & Wire"], ["masonry", "Brick & Stone Walls"],
+      ["barriers", "Barriers, Bollards & Barricades"], ["other", "Other Fences"]]},
+    {"id": "plants", "label": "Trees & Landscaping", "view": "build", "subs": [
+      ["trees", "Trees"], ["bushes", "Bushes & Hedges"], ["flowers", "Flowers & Garden Beds"], ["potted", "Potted Plants & Planters"],
+      ["grass", "Grass, Vines & Weeds"], ["rocks", "Rocks & Cliffs"], ["crops", "Crops & Farm Plots"]]},
+    {"id": "street", "label": "Street & Outdoor", "view": "build", "subs": [
+      ["traffic", "Traffic & Road Signs"], ["utility", "Poles, Power Lines & Hydrants"], ["furniture", "Bus Stops, Booths & Mailboxes"],
+      ["rail", "Rail Tracks"], ["structures", "Towers, Tanks & Bridges"], ["tents", "Tents, Awnings & Canopies"], ["water", "Pools, Docks & Piers"],
+      ["fuel", "Gas Pumps & Fuel"], ["graves", "Graves & Monuments"], ["markings", "Road Markings & Curbs"], ["wells", "Wells & Water Pumps"], ["other", "Other Outdoor"]]},
+    {"id": "vehicles", "label": "Vehicles", "view": "build", "subs": [
+      ["cars", "Cars & Trucks"], ["wrecks", "Wrecks"], ["boats", "Boats & Ships"], ["aircraft", "Aircraft"],
+      ["rail", "Trains & Rail Cars"], ["parts", "Vehicle Parts & Trailers"], ["bikes", "Motorcycles & Bicycles"], ["other", "Other Vehicles"]]},
+    {"id": "overlays", "label": "Grime & Damage", "view": "build", "subs": [
+      ["grime", "Dirt & Grime"], ["blood", "Blood & Gore"], ["cracks", "Cracks & Damage"], ["peeling", "Peeling Paint & Decay"], ["debris", "Debris & Rubble"],
+      ["snow", "Snow & Ice"], ["vines", "Vines & Moss"], ["effects", "Fog, Smoke & Effects"], ["shadows", "Shadows"], ["graffiti", "Graffiti"], ["patterns", "Wall Patterns & Textures"], ["fire", "Fire & Flames"], ["other", "Other Overlays"]]},
+
+    {"id": "seating", "label": "Seating", "view": "buy", "subs": [
+      ["chairs", "Chairs"], ["sofas", "Sofas & Armchairs"], ["office", "Office Chairs"], ["benches", "Benches"],
+      ["stools", "Stools"], ["booths", "Booths & Pews"], ["bleachers", "Bleachers"], ["other", "Other Seating"]]},
+    {"id": "tables", "label": "Tables & Desks", "view": "buy", "subs": [
+      ["dining", "Dining Tables"], ["coffee", "Coffee & Side Tables"], ["desks", "Desks"], ["workbenches", "Workbenches"],
+      ["outdoor", "Picnic & Patio Tables"], ["other", "Other Tables"]]},
+    {"id": "beds", "label": "Beds", "view": "buy", "subs": [
+      ["beds", "Beds"], ["kids", "Bunk & Kids Beds"], ["cots", "Cots, Mattresses & Bedrolls"], ["bedding", "Bedding & Covers"], ["other", "Other Beds"]]},
+    {"id": "storage", "label": "Storage", "view": "buy", "subs": [
+      ["shelves", "Shelves & Bookcases"], ["cabinets", "Cabinets & Dressers"], ["wardrobes", "Wardrobes & Lockers"],
+      ["crates", "Crates & Boxes"], ["barrels", "Barrels & Drums"], ["bins", "Bins & Dumpsters"], ["safes", "Safes & Filing"], ["other", "Other Storage"]]},
+    {"id": "kitchen", "label": "Kitchen", "view": "buy", "subs": [
+      ["counters", "Counters & Cupboards"], ["stoves", "Stoves & Ovens"], ["fridges", "Fridges & Freezers"], ["sinks", "Sinks"],
+      ["small", "Small Appliances"], ["commercial", "Restaurant Equipment"], ["bbq", "Barbecues & Outdoor Cooking"], ["other", "Other Kitchen"]]},
+    {"id": "bathroom", "label": "Bath & Laundry", "view": "buy", "subs": [
+      ["toilets", "Toilets & Urinals"], ["tubs", "Tubs & Showers"], ["sinks", "Sinks & Vanities"], ["laundry", "Washers & Dryers"],
+      ["other", "Bath Accessories"]]},
+    {"id": "electronics", "label": "Electronics & Appliances", "view": "buy", "subs": [
+      ["tv", "TVs & Screens"], ["computers", "Computers & Office Machines"], ["audio", "Radios, Speakers & Music"],
+      ["climate", "Heating, Fans & Air Con"], ["power", "Fuse Boxes & Generators"], ["meters", "Meters & Utility Boxes"], ["vending", "Vending Machines"], ["other", "Other Electronics"]]},
+    {"id": "lighting", "label": "Lighting", "view": "buy", "subs": [
+      ["ceiling", "Ceiling Lights"], ["lamps", "Floor & Table Lamps"], ["wall", "Wall Lights"], ["outdoor", "Street & Outdoor Lights"],
+      ["neon", "Neon Tubes & Strips"], ["candles", "Candles & Lanterns"], ["glows", "Light Glows & Effects"], ["string", "String & Fairy Lights"], ["other", "Other Lights"]]},
+    {"id": "paintings", "label": "Wall Art", "view": "buy", "subs": [
+      ["paintings", "Paintings"], ["unfinished", "Unfinished Canvases"], ["photos", "Photos & Frames"], ["posters", "Posters"], ["maps", "Maps & Charts"],
+      ["murals", "Murals & Graffiti"], ["boards", "Boards & Notices"]]},
+    {"id": "signs", "label": "Signs", "view": "buy", "subs": [
+      ["shop", "Shop & Business Signs"], ["neon", "Neon Signs"], ["billboards", "Billboards & Ads"], ["road", "Road & Direction Signs"],
+      ["plaques", "Plaques & Notices"], ["letters", "Letters & Numbers"], ["flags", "Flags & Banners"]]},
+    {"id": "decor", "label": "Decor", "view": "buy", "subs": [
+      ["statues", "Statues & Sculptures"], ["clocks", "Clocks & Mirrors"], ["ornaments", "Vases & Ornaments"], ["fountains", "Fountains"], ["party", "Party Decor"],
+      ["books", "Books & Collectibles"], ["holiday", "Holiday Decor"], ["exhibits", "Museum Exhibits"], ["instruments", "Instruments"], ["religious", "Religious"],
+      ["collectibles", "Collectibles & Figurines"], ["unfinished", "Unfinished Sculptures"], ["fireplaces", "Fireplaces & Mantels"], ["cushions", "Cushions & Throws"], ["other", "Other Decor"]]},
+    {"id": "rugs", "label": "Rugs & Mats", "view": "buy", "subs": [["rugs", "Rugs"], ["mats", "Mats"]]},
+    {"id": "curtains", "label": "Curtains & Blinds", "view": "buy", "subs": [["curtains", "Curtains"], ["blinds", "Blinds"]]},
+    {"id": "shopfit", "label": "Shop & Display", "view": "buy", "subs": [
+      ["shelving", "Shop Shelving"], ["racks", "Clothes Racks"], ["cases", "Display Cases & Stands"], ["checkout", "Checkouts & Registers"],
+      ["counters", "Service & Reception Counters"], ["stock", "Shelf Stock & Goods"], ["mannequins", "Mannequins"], ["other", "Other Shop Fittings"]]},
+    {"id": "medical", "label": "Medical", "view": "buy", "subs": [
+      ["beds", "Hospital Beds & Stretchers"], ["equipment", "Medical Equipment"], ["other", "Other Medical"]]},
+    {"id": "fun", "label": "Fun & Games", "view": "buy", "subs": [
+      ["arcade", "Arcade & Pinball"], ["casino", "Casino"], ["rides", "Rides & Coasters"], ["playground", "Playground"],
+      ["sports", "Sports & Gym"], ["music", "Jukeboxes & Stage"], ["toys", "Toys & Games"], ["bar", "Pool Tables & Bar Games"], ["other", "Other Fun"]]},
+    {"id": "industrial", "label": "Industrial & Machinery", "view": "buy", "subs": [
+      ["machines", "Machines"], ["tanks", "Tanks, Pipes & Vents"], ["power", "Power & Electrical"], ["construction", "Construction & Scaffolding"],
+      ["tools", "Tools & Workshop"], ["safety", "Safety & Fire"], ["garden", "Garden Tools & Mowers"], ["other", "Other Industrial"]]},
+    {"id": "military", "label": "Military & Survival", "view": "buy", "subs": [
+      ["defenses", "Sandbags & Defenses"], ["gear", "Weapons & Gear"], ["camp", "Camp & Survival"], ["training", "Training & Targets"], ["other", "Other Military"]]},
+    {"id": "crafting", "label": "Crafting & Workstations", "view": "buy", "subs": [
+      ["stations", "Workstations"], ["forges", "Forges & Kilns"], ["materials", "Materials & Stockpiles"], ["other", "Other Crafting"]]},
+    {"id": "clutter", "label": "Clutter & Junk", "view": "buy", "subs": [
+      ["junk", "Junk Piles"], ["trash", "Trash & Litter"], ["corpses", "Bodies & Corpses"], ["props", "Small Props"], ["other", "Other Clutter"]]},
+    {"id": "animals", "label": "Animals", "view": "buy", "subs": [["animals", "Animals"], ["equipment", "Troughs, Coops & Pens"], ["traps", "Traps & Snares"], ["remains", "Hides & Remains"]]},
+    {"id": "other", "label": "Misc", "view": "buy", "subs": [["other", "Misc"], ["placeholder", "Placeholders"], ["empty", "Empty Tiles"], ["markers", "Map Helpers & Markers"]]}
+  ],
+  "rooms": [
+    ["living", "Living Room", "home"], ["bedroom", "Bedroom", "home"], ["kids", "Kids Room", "home"], ["kitchen", "Kitchen", "home"],
+    ["dining", "Dining Room", "home"], ["bathroom", "Bathroom & Laundry", "home"], ["office", "Office & Study", "home"],
+    ["garage", "Garage & Workshop", "home"], ["garden", "Yard & Garden", "home"],
+    ["shop", "Shops & Stores", "lot"], ["restaurant", "Restaurants & Bars", "lot"], ["hotel", "Hotel & Motel", "lot"],
+    ["medical", "Hospital & Clinic", "lot"], ["public", "School, Library & Civic", "lot"], ["church", "Church & Cemetery", "lot"],
+    ["fun", "Entertainment & Parks", "lot"], ["sports", "Gym & Sports", "lot"], ["pool", "Pool & Beach", "lot"], ["auto", "Gas Station & Auto", "lot"],
+    ["industrial", "Factory & Warehouse", "lot"], ["farm", "Farm & Ranch", "lot"], ["military", "Police, Military & Bunker", "lot"],
+    ["street", "Streets & Parking", "lot"], ["wild", "Camp & Wilderness", "lot"]
+  ],
+  "styles": [
+    ["modern", "Modern"], ["classic", "Classic & Antique"], ["rustic", "Rustic & Country"], ["retro", "Retro"],
+    ["luxury", "Luxury"], ["industrial", "Industrial"], ["cyberpunk", "Cyberpunk & Sci-fi"], ["medieval", "Medieval & Fantasy"],
+    ["soviet", "Soviet & Eastern Bloc"], ["military", "Military"], ["rundown", "Rundown & Overgrown"], ["tropical", "Beach & Tropical"],
+    ["holiday", "Christmas & Holiday"], ["spooky", "Spooky"], ["playful", "Kids & Playful"]
+  ]
+}

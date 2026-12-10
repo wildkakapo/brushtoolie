@@ -1799,7 +1799,6 @@ place blackwood3_48@0,0,0 blackwood3_49@1,0,0
 place blackwood3_50@0,0,0 blackwood3_51@1,0,0 blackwood3_52@2,0,0 blackwood3_53@3,0,0
 place Obs_04_40@0,0,0 Obs_04_41@1,0,0 Obs_04_42@2,0,0 Obs_04_43@3,0,0 Obs_04_44@4,0,0 Obs_04_45@5,0,0
 place Obs_04_48@0,0,0 Obs_04_49@1,0,0 Obs_04_50@2,0,0 Obs_04_51@3,0,0
-place PitStop2_48@0,0,0 PitStop2_49@1,0,0 PitStop2_50@2,0,0 PitStop2_51@3,0,0 PitStop2_52@4,0,0 PitStop2_53@5,0,0 PitStop2_54@6,0,0
 place PitStop1_48@0,3,0 PitStop1_49@0,2,0 PitStop1_50@0,1,0 PitStop1_51@0,0,0
 place PitStop2_0@0,3,0 PitStop2_1@0,2,0 PitStop2_2@0,1,0 PitStop2_3@0,0,0
 place PitStop3_40@0,2,0 PitStop3_41@0,1,0 PitStop3_42@0,0,0
@@ -2233,7 +2232,6 @@ place theme_park_rollercoaster_01_Simon_MD_242@0,0,0 theme_park_rollercoaster_01
 # [24] Elevated track run with red support posts, mirror (facing B) (likely)
 # [25] Track set C: 90-degree corner with curved run-in (157-160) (likely)
 # [28] Track set C: curved run-in bits (low)
-place theme_park_rollercoaster_01_Simon_MD_149@1,1,0 theme_park_rollercoaster_01_Simon_MD_153@1,0,0 theme_park_rollercoaster_01_Simon_MD_178@0,2,0
 # [31] Track set C: symmetric double-curve hump section seen face-on (likely)
 place theme_park_rollercoaster_01_Simon_MD_163@0,2,0 theme_park_rollercoaster_01_Simon_MD_164@1,2,0 theme_park_rollercoaster_01_Simon_MD_165@0,3,0 theme_park_rollercoaster_01_Simon_MD_166@2,0,0 theme_park_rollercoaster_01_Simon_MD_167@1,1,0 theme_park_rollercoaster_01_Simon_MD_168@2,1,0
 # [32] Track set C: long ground run, corner (171/172/182/183) into a sweeping curve (185-191) and second corner (184/192) (likely)
@@ -3492,7 +3490,6 @@ place theme_park_rollercoaster_01_Simon_MD_51@0,5,0 theme_park_rollercoaster_01_
 # [2] Sheet 01: elevated sharp 90-degree corner (front corner, vertex toward viewer) on a concrete pillar. Left leg 63-72 + mirrored right leg 127-136, axis through the pillar cell (72 and 136 share it). REPLACES the separate lines for 63-72 and 127-136. (likely)
 place theme_park_rollercoaster_01_Simon_MD_63@1,4,0 theme_park_rollercoaster_01_Simon_MD_64@4,6,1 theme_park_rollercoaster_01_Simon_MD_65@4,6,0 theme_park_rollercoaster_01_Simon_MD_67@0,5,0 theme_park_rollercoaster_01_Simon_MD_68@0,4,0 theme_park_rollercoaster_01_Simon_MD_69@5,6,0 theme_park_rollercoaster_01_Simon_MD_70@5,6,1 theme_park_rollercoaster_01_Simon_MD_71@5,5,1 theme_park_rollercoaster_01_Simon_MD_72@5,5,0 theme_park_rollercoaster_01_Simon_MD_127@4,1,0 theme_park_rollercoaster_01_Simon_MD_128@6,4,1 theme_park_rollercoaster_01_Simon_MD_129@6,4,0 theme_park_rollercoaster_01_Simon_MD_131@5,0,0 theme_park_rollercoaster_01_Simon_MD_132@4,0,0 theme_park_rollercoaster_01_Simon_MD_133@6,5,0 theme_park_rollercoaster_01_Simon_MD_134@6,5,1 theme_park_rollercoaster_01_Simon_MD_135@5,5,1 theme_park_rollercoaster_01_Simon_MD_136@5,5,0
 # [3] Sheet 01: elevated rounded 90-degree corner (back corner, arch) on red posts. Half 58-62,66,78,79 + mirror 122-126,130,142,143, joined at the left edge of 58 (tall posts 78/142 at the outer ends). REPLACES the separate lines for 58..79 and 122..143. (likely)
-place theme_park_rollercoaster_01_Simon_MD_58@1,0,0 theme_park_rollercoaster_01_Simon_MD_59@4,2,1 theme_park_rollercoaster_01_Simon_MD_60@4,2,0 theme_park_rollercoaster_01_Simon_MD_61@4,1,0 theme_park_rollercoaster_01_Simon_MD_62@4,1,1 theme_park_rollercoaster_01_Simon_MD_66@5,1,1 theme_park_rollercoaster_01_Simon_MD_78@7,2,0 theme_park_rollercoaster_01_Simon_MD_79@5,1,0 theme_park_rollercoaster_01_Simon_MD_122@0,1,0 theme_park_rollercoaster_01_Simon_MD_123@2,4,1 theme_park_rollercoaster_01_Simon_MD_124@2,4,0 theme_park_rollercoaster_01_Simon_MD_125@1,4,0 theme_park_rollercoaster_01_Simon_MD_126@1,4,1 theme_park_rollercoaster_01_Simon_MD_130@1,5,1 theme_park_rollercoaster_01_Simon_MD_142@2,7,0 theme_park_rollercoaster_01_Simon_MD_143@1,5,0
 # [4] Sheet 01: smooth 90-degree corner (front corner, U shape) with a red post stub at the centre. Half 73-77 + mirror 137-141, joined at the left edge of 73. REPLACES the separate lines for 73-77 and 137-141. (likely)
 place theme_park_rollercoaster_01_Simon_MD_73@5,4,0 theme_park_rollercoaster_01_Simon_MD_74@5,3,0 theme_park_rollercoaster_01_Simon_MD_75@5,2,0 theme_park_rollercoaster_01_Simon_MD_76@5,1,0 theme_park_rollercoaster_01_Simon_MD_77@5,0,0 theme_park_rollercoaster_01_Simon_MD_137@4,5,0 theme_park_rollercoaster_01_Simon_MD_138@3,5,0 theme_park_rollercoaster_01_Simon_MD_139@2,5,0 theme_park_rollercoaster_01_Simon_MD_140@1,5,0 theme_park_rollercoaster_01_Simon_MD_141@0,5,0
 # geo 0: fencing_01
@@ -4190,7 +4187,6 @@ place industry_tk_02_54@0,0,0 industry_tk_02_55@1,0,0
 # final_13: location_community_museum_02_Gabester: Seated pharaoh (Ramses) bust on a stone block: block 35-36-37-38 on the ground, bust 28-29-21 on the level above
 place location_community_museum_02_Gabester_35@0,1,0 location_community_museum_02_Gabester_36@1,1,0 location_community_museum_02_Gabester_37@2,1,0 location_community_museum_02_Gabester_38@2,0,0 location_community_museum_02_Gabester_28@2,2,1 location_community_museum_02_Gabester_29@3,2,1 location_community_museum_02_Gabester_21@2,1,1
 # final_14: location_business_distillery_01: Copper pot still: onion pot 25 under the swan neck 11, lyne arm 12 to the column 13 over 29 with side pipes 28 and 30
-place location_business_distillery_01_28@0,1,0 location_business_distillery_01_29@1,1,0 location_business_distillery_01_30@1,0,0 location_business_distillery_01_13@1,1,1 location_business_distillery_01_12@1,2,1 location_business_distillery_01_11@1,3,1 location_business_distillery_01_25@1,3,0
 # final_15: location_community_medical_01: Wide medical cabinet, N facing (back view), 2 tiles along dx
 place location_community_medical_01_238@0,0,0 location_community_medical_01_239@1,0,0
 # final_16: location_community_medical_01: Wide medical cabinet, W facing (back view), 2 tiles along dy
@@ -4558,7 +4554,6 @@ place theme_park_01_Simon_MD_10@1,0,0 theme_park_01_Simon_MD_11@0,1,0
 # [37] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with both run-in stubs: 180 on the left leg, 146 on the right leg. REPLACES the existing place line 171,172,182,183 (Track set C sharp front corner V, post legs 182 and 171) (likely)
 place theme_park_rollercoaster_01_Simon_MD_146@3,0,0 theme_park_rollercoaster_01_Simon_MD_171@3,1,0 theme_park_rollercoaster_01_Simon_MD_172@3,2,0 theme_park_rollercoaster_01_Simon_MD_180@0,3,0 theme_park_rollercoaster_01_Simon_MD_182@1,3,0 theme_park_rollercoaster_01_Simon_MD_183@2,3,0
 # [38] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with rails running on: 156 on the left leg, 170 on the right leg. REPLACES the existing place line 144,145,158,159 (Track set C second sharp front corner V) (likely)
-place theme_park_rollercoaster_01_Simon_MD_144@2,2,0 theme_park_rollercoaster_01_Simon_MD_145@2,1,0 theme_park_rollercoaster_01_Simon_MD_156@0,3,0 theme_park_rollercoaster_01_Simon_MD_158@1,3,0 theme_park_rollercoaster_01_Simon_MD_159@1,3,0 theme_park_rollercoaster_01_Simon_MD_170@2,0,0
 # [39] theme_park_rollercoaster_01_Simon_MD: Steep apex cap plus its two rail brackets 50 + 114 (depth seams -2). REPLACES the existing place line 46-49,110-113 (small steep apex cap) (likely)
 place theme_park_rollercoaster_01_Simon_MD_46@1,2,0 theme_park_rollercoaster_01_Simon_MD_47@1,2,1 theme_park_rollercoaster_01_Simon_MD_48@1,1,0 theme_park_rollercoaster_01_Simon_MD_49@1,1,1 theme_park_rollercoaster_01_Simon_MD_50@1,0,0 theme_park_rollercoaster_01_Simon_MD_110@2,1,0 theme_park_rollercoaster_01_Simon_MD_111@2,1,1 theme_park_rollercoaster_01_Simon_MD_112@1,1,0 theme_park_rollercoaster_01_Simon_MD_113@1,1,1 theme_park_rollercoaster_01_Simon_MD_114@0,1,0
 # [40] theme_park_rollercoaster_02_Simon_MD: Straight track run along y: 183 frame end, 184, 185, 186 frame end, 187 cap spill. REPLACES auto groups 31294 (183+187) and 31295 (185+186) (likely)
@@ -4824,3 +4819,388 @@ reject dungeon_keeper_prison_01_Simon_MD_41 dungeon_keeper_prison_01_Simon_MD_43
 reject fixtures_doors_Simon_MD_41 fixtures_doors_Simon_MD_42
 reject fixtures_doors_Simon_MD_25 fixtures_doors_Simon_MD_26
 reject quarantine_Simon_MD_35 quarantine_Simon_MD_36
+
+# structures reassembled by hand (parallel pass): leads1b leads2b
+# final_1: location_business_distillery_01: Copper pot still (REPLACES existing line 4193): big onion pot 24 (left half, valve wheel) + 25 (front) + 26 (right half) under swan neck 11, lyne arm 12 to column 13 over 29, side pipes 28 and 30; rail 27 shares 28's square and continues its rail to the left
+place location_business_distillery_01_11@1,3,1 location_business_distillery_01_12@1,2,1 location_business_distillery_01_13@1,1,1 location_business_distillery_01_24@0,3,0 location_business_distillery_01_25@1,3,0 location_business_distillery_01_26@1,2,0 location_business_distillery_01_27@0,1,0 location_business_distillery_01_28@0,1,0 location_business_distillery_01_29@1,1,0 location_business_distillery_01_30@1,0,0
+# final_2: location_restaurant_spiffos_03: Spiffo holding a burger, wall figure for the dx-running Spiffo's sign: 6 left half, 7 right half along dx
+place location_restaurant_spiffos_03_6@0,0,0 location_restaurant_spiffos_03_7@1,0,0
+# final_3: location_restaurant_spiffos_03: Spiffo holding a burger, other facing (dy-running sign): 15 right half, 14 left half along dy
+place location_restaurant_spiffos_03_14@0,1,0 location_restaurant_spiffos_03_15@0,0,0
+# final_4: location_restaurant_generic_01: Cantina food counter (Facing E), two rows of pans with sneeze-guard shelf: back end 19 (V end cap), middle 18, front end 17 along dy, front-left end post 16 beside 17
+place location_restaurant_generic_01_16@0,2,0 location_restaurant_generic_01_17@1,2,0 location_restaurant_generic_01_18@1,1,0 location_restaurant_generic_01_19@1,0,0
+# final_5: location_restaurant_generic_01: Cantina food counter (Facing S): back end 20 (V end cap), middle 21, front end 22 along dx, front-right end post 23 behind-right of 22
+place location_restaurant_generic_01_20@0,1,0 location_restaurant_generic_01_21@1,1,0 location_restaurant_generic_01_22@2,1,0 location_restaurant_generic_01_23@2,0,0
+# [1] object_snow_overlay_03: icicles on a standard-pitch (45-degree) gable bargeboard along a W wall: eave/rising 28,29,30, apex 24 one floor up, falling 38,37,36. Replaces auto group 28-30 - likely  [final_1.png]
+place object_snow_overlay_03_24@0,3,1 object_snow_overlay_03_28@0,6,0 object_snow_overlay_03_29@0,5,0 object_snow_overlay_03_30@0,4,0 object_snow_overlay_03_36@0,0,0 object_snow_overlay_03_37@0,1,0 object_snow_overlay_03_38@0,2,0
+# [2] object_snow_overlay_03: icicles on a standard-pitch (45-degree) gable bargeboard along an N wall: rising 14,13,12, apex 34 one floor up, falling 4,5,6. Replaces auto group 4-6 - likely  [final_2.png]
+place object_snow_overlay_03_4@4,0,0 object_snow_overlay_03_5@5,0,0 object_snow_overlay_03_6@6,0,0 object_snow_overlay_03_12@2,0,0 object_snow_overlay_03_13@1,0,0 object_snow_overlay_03_14@0,0,0 object_snow_overlay_03_34@3,0,1
+# [3] theme_park_rollercoaster_01_Simon_MD: elevated rounded back corner (arch) on red posts, as before plus ground posts under the two mid-span stubs: 196 (post + spine bit, near-copy of end post 142) under 125/143, 95 (bare post, notched top) under 61/79. REPLACES line 3495 - likely  [final_3.png]
+place theme_park_rollercoaster_01_Simon_MD_58@1,0,0 theme_park_rollercoaster_01_Simon_MD_59@4,2,1 theme_park_rollercoaster_01_Simon_MD_60@4,2,0 theme_park_rollercoaster_01_Simon_MD_61@4,1,0 theme_park_rollercoaster_01_Simon_MD_62@4,1,1 theme_park_rollercoaster_01_Simon_MD_66@5,1,1 theme_park_rollercoaster_01_Simon_MD_78@7,2,0 theme_park_rollercoaster_01_Simon_MD_79@5,1,0 theme_park_rollercoaster_01_Simon_MD_95@5,2,0 theme_park_rollercoaster_01_Simon_MD_122@0,1,0 theme_park_rollercoaster_01_Simon_MD_123@2,4,1 theme_park_rollercoaster_01_Simon_MD_124@2,4,0 theme_park_rollercoaster_01_Simon_MD_125@1,4,0 theme_park_rollercoaster_01_Simon_MD_126@1,4,1 theme_park_rollercoaster_01_Simon_MD_130@1,5,1 theme_park_rollercoaster_01_Simon_MD_142@2,7,0 theme_park_rollercoaster_01_Simon_MD_143@1,5,0 theme_park_rollercoaster_01_Simon_MD_196@2,5,0
+# [4] theme_park_rollercoaster_01_Simon_MD: set C sharp front V corner with rising run-ins: left 161 (left half of the cell, fits the split 158+159 core with no overlap) mirrors right 170. REPLACES line 4559-[38] (156 moves to [6]) - likely  [final_4.png]
+place theme_park_rollercoaster_01_Simon_MD_144@2,2,0 theme_park_rollercoaster_01_Simon_MD_145@2,1,0 theme_park_rollercoaster_01_Simon_MD_158@1,3,0 theme_park_rollercoaster_01_Simon_MD_159@1,3,0 theme_park_rollercoaster_01_Simon_MD_161@0,3,0 theme_park_rollercoaster_01_Simon_MD_170@2,0,0
+# [5] theme_park_rollercoaster_01_Simon_MD: set C tight curve with outer arc, facing A: 173-177, 179 + foot bracket 178. Replaces auto pair 173/174 and takes 178 from line 2236 - likely  [final_5.png]
+place theme_park_rollercoaster_01_Simon_MD_173@0,0,0 theme_park_rollercoaster_01_Simon_MD_174@0,1,0 theme_park_rollercoaster_01_Simon_MD_175@0,2,0 theme_park_rollercoaster_01_Simon_MD_176@1,2,0 theme_park_rollercoaster_01_Simon_MD_177@1,3,0 theme_park_rollercoaster_01_Simon_MD_178@2,4,0 theme_park_rollercoaster_01_Simon_MD_179@2,3,0
+# [6] theme_park_rollercoaster_01_Simon_MD: same tight curve, facing B (mirror of [5], silhouette IoU 0.97 vs flipped [5]): run-in 160+156, arc top 157, 154, 155, spine 151/152, foot 150, brackets 153, 149. Takes 149/153 from line 2236 (line 2236 is then empty: drop it) and 156 from [38] - likely  [final_6.png]
+place theme_park_rollercoaster_01_Simon_MD_149@4,3,0 theme_park_rollercoaster_01_Simon_MD_150@3,3,0 theme_park_rollercoaster_01_Simon_MD_151@2,2,0 theme_park_rollercoaster_01_Simon_MD_152@3,2,0 theme_park_rollercoaster_01_Simon_MD_153@4,2,0 theme_park_rollercoaster_01_Simon_MD_154@2,1,0 theme_park_rollercoaster_01_Simon_MD_155@3,1,0 theme_park_rollercoaster_01_Simon_MD_156@1,1,0 theme_park_rollercoaster_01_Simon_MD_157@1,0,0 theme_park_rollercoaster_01_Simon_MD_160@0,1,0
+# LS_Painting: pieces.py glued the unframed canvas of one painting to the next painting framed (different pictures)
+reject LS_Painting_10_1_3_19 LS_Painting_10_1_3_20
+reject LS_Painting_10_1_6_49 LS_Painting_10_1_6_50
+reject LS_Painting_2_2_29 LS_Painting_2_2_30
+reject LS_Painting_2_4_19 LS_Painting_2_4_20
+reject LS_Painting_2_7_29 LS_Painting_2_7_30
+reject LS_Painting_4_2_9 LS_Painting_4_2_10
+reject LS_Painting_4_3_50 LS_Painting_4_3_59
+reject LS_Painting_5_1_3_9 LS_Painting_5_1_3_10
+reject LS_Painting_5_1_4_9 LS_Painting_5_1_4_10
+reject LS_Painting_6_1_8_29 LS_Painting_6_1_8_30
+reject LS_Painting_7_1_5_29 LS_Painting_7_1_5_30
+reject LS_Painting_7_1_6_29 LS_Painting_7_1_6_30
+reject LS_Painting_8_1_9_49 LS_Painting_8_1_9_50
+reject LS_Painting_9_1_2_19 LS_Painting_9_1_2_20
+reject LS_Painting_9_1_3_9 LS_Painting_9_1_3_10
+reject LS_Painting_9_1_8_49 LS_Painting_9_1_8_50
+reject LS_Painting_9_1_9_9 LS_Painting_9_1_9_10
+
+# structures reassembled by hand (parallel pass): signs4b
+# 1: DylanPitstopExpItems: PITSTOP '93 CAR SHOW banner between two poles (sure)
+place DylanPitstopExpItems_32@0,7,0 DylanPitstopExpItems_33@0,6,0 DylanPitstopExpItems_34@0,5,0 DylanPitstopExpItems_35@0,4,0 DylanPitstopExpItems_36@0,3,0 DylanPitstopExpItems_37@0,2,0 DylanPitstopExpItems_38@0,1,0 DylanPitstopExpItems_39@0,0,0
+# 2: DylanPitstopExpItems: BUDDY'S RAMEN sign (sure)
+place DylanPitstopExpItems_25@0,0,0 DylanPitstopExpItems_26@1,0,0 DylanPitstopExpItems_27@2,0,0
+# 3: DylanPitstopExpItems: bear silhouette mountain mural (sure)
+place DylanPitstopExpItems_41@0,0,0 DylanPitstopExpItems_42@1,0,0 DylanPitstopExpItems_43@2,0,0 DylanPitstopExpItems_44@3,0,0 DylanPitstopExpItems_45@4,0,0
+# 4: DylanPitstopExpSigns: CHICLETS sign with cupcake (sure)
+place DylanPitstopExpSigns_0@0,3,0 DylanPitstopExpSigns_1@0,2,0 DylanPitstopExpSigns_2@0,1,0 DylanPitstopExpSigns_3@0,0,0
+# 5: DylanPitstopExpSigns: UnknownHost Tattoo Co. sign (sure)
+place DylanPitstopExpSigns_4@0,0,0 DylanPitstopExpSigns_5@1,0,0
+# 6: DylanPitstopExpSigns: Jean Bean sign, N wall (sure)
+place DylanPitstopExpSigns_6@0,0,0 DylanPitstopExpSigns_7@1,0,0
+# 7: DylanPitstopExpSigns: MNDO Art and media sign (sure)
+place DylanPitstopExpSigns_8@0,0,0 DylanPitstopExpSigns_9@1,0,0
+# 8: DylanPitstopExpSigns: Plenty o' Sausage sign (sure)
+place DylanPitstopExpSigns_10@0,0,0 DylanPitstopExpSigns_11@1,0,0 DylanPitstopExpSigns_12@2,0,0
+# 9: DylanPitstopExpSigns: Spudbudz Exotic Bar sign (sure)
+place DylanPitstopExpSigns_13@0,2,0 DylanPitstopExpSigns_14@0,1,0 DylanPitstopExpSigns_15@0,0,0
+# 10: DylanPitstopExpSigns: Lilypad Gas sign (likely)
+place DylanPitstopExpSigns_16@0,3,0 DylanPitstopExpSigns_17@0,2,0 DylanPitstopExpSigns_18@0,1,0 DylanPitstopExpSigns_19@0,0,0
+# 11: DylanPitstopExpSigns: The Pondering Club, Cult-ivating since 1970! (sure)
+place DylanPitstopExpSigns_20@0,2,0 DylanPitstopExpSigns_21@0,1,0 DylanPitstopExpSigns_22@0,0,0
+# 12: DylanPitstopExpSigns: Grimm Funeral Services sign (sure)
+place DylanPitstopExpSigns_24@0,0,0 DylanPitstopExpSigns_25@1,0,0
+# 13: DylanPitstopExpSigns: RUALS Premium Blades sign (sure)
+place DylanPitstopExpSigns_26@0,2,0 DylanPitstopExpSigns_27@0,1,0 DylanPitstopExpSigns_28@0,0,0
+# 14: DylanPitstopExpSigns: BULLET BAIT sign (sure)
+place DylanPitstopExpSigns_29@0,0,0 DylanPitstopExpSigns_30@1,0,0 DylanPitstopExpSigns_31@2,0,0
+# 15: DylanPitstopExpSigns: Let's eat BUGS sign (sure)
+place DylanPitstopExpSigns_32@0,0,0 DylanPitstopExpSigns_33@1,0,0
+# 16: DylanPitstopExpSigns: Jean Bean sign, W wall (sure)
+place DylanPitstopExpSigns_34@0,2,0 DylanPitstopExpSigns_35@0,1,0 DylanPitstopExpSigns_36@0,0,0
+# 17: DylanPitstopExpSigns: Jean Bean menu board (likely)
+place DylanPitstopExpSigns_37@0,1,0 DylanPitstopExpSigns_38@0,0,0
+# 18: DylansBar01: red script Beers sign (sure)
+place DylansBar01_8@0,0,0 DylansBar01_9@1,0,0 DylansBar01_10@2,0,0 DylansBar01_11@3,0,0 DylansBar01_12@4,0,0 DylansBar01_13@5,0,0 DylansBar01_14@6,0,0 DylansBar01_15@7,0,0
+# 19: DylansMusicStore: DJackz Presents MUSIC EMPORIUM sign, W wall (sure)
+place DylansMusicStore_0@0,2,0 DylansMusicStore_1@0,1,0 DylansMusicStore_2@0,0,0
+# 20: Ekron01: BAZZAS TOOLS sign (sure)
+place Ekron01_0@0,2,0 Ekron01_1@0,1,0 Ekron01_2@0,0,0
+# 21: Ekron01: Toddy Tech sign (sure)
+place Ekron01_8@0,4,0 Ekron01_9@0,3,0 Ekron01_10@0,2,0 Ekron01_11@0,1,0 Ekron01_12@0,0,0
+# 22: Ekron01: THE PONDERING PARLOR sign (sure)
+place Ekron01_16@0,0,0 Ekron01_17@1,0,0 Ekron01_18@2,0,0 Ekron01_19@3,0,0
+# 23: Ekron01: ROYALE WITH CHEESE CO. lettering (sure)
+place Ekron01_20@0,0,0 Ekron01_21@1,0,0 Ekron01_22@2,0,0 Ekron01_23@3,0,0
+# 24: Ekron01: Ekron Elementary School lettering (sure)
+place Ekron01_24@0,0,0 Ekron01_25@1,0,0 Ekron01_26@2,0,0 Ekron01_27@3,0,0 Ekron01_28@4,0,0 Ekron01_29@5,0,0 Ekron01_30@6,0,0
+# 25: Ekron01: Jean Bean sign (sure)
+place Ekron01_32@0,2,0 Ekron01_33@0,1,0 Ekron01_34@0,0,0
+# 26: Ekron01: United States Post Office lettering (sure)
+place Ekron01_35@0,1,0 Ekron01_36@0,0,0
+# 27: Ekron01: Ekron Elementary School sign on two posts (sure)
+place Ekron01_37@0,0,0 Ekron01_38@1,0,0
+# 28: Ekron01: Lord of the Moustache wall writing (sure)
+place Ekron01_45@0,1,0 Ekron01_46@0,0,0
+# 29: Ekron01: Shotgun check / car? check! / nerfed? graffiti (sure)
+place Ekron01_52@0,1,0 Ekron01_53@0,0,0
+# 30: Ekron01: EKRON INN billboard on posts (sure)
+place Ekron01_56@0,3,0 Ekron01_57@0,2,0 Ekron01_58@0,1,0 Ekron01_59@0,0,0
+# 31: Ekron02: BEEN TRIPPIN SHOES sign (sure)
+place Ekron02_16@0,0,0 Ekron02_17@1,0,0 Ekron02_18@2,0,0 Ekron02_19@3,0,0 Ekron02_20@4,0,0 Ekron02_21@5,0,0 Ekron02_22@6,0,0
+# 32: PitStop2: Drunk On Life, Cold Classic Bar sign (sure)
+place PitStop2_4@0,2,0 PitStop2_5@0,1,0 PitStop2_6@0,0,0
+# 33: PitStop2: OrangePeach FITNESS sign (sure)
+place PitStop2_8@0,3,0 PitStop2_9@0,2,0 PitStop2_10@0,1,0 PitStop2_11@0,0,0
+# 34: PitStop2: The Peter Ponders Saloon and Barber sign (sure)
+place PitStop2_40@0,2,0 PitStop2_41@0,1,0 PitStop2_42@0,0,0
+# 35: PitStop2: IMPOSSIBLY SWEET BAKERY sign, blank cell 55 is the space (likely); replaces line 1802 (48-54 alone)
+place PitStop2_48@0,0,0 PitStop2_49@1,0,0 PitStop2_50@2,0,0 PitStop2_51@3,0,0 PitStop2_52@4,0,0 PitStop2_53@5,0,0 PitStop2_54@6,0,0 PitStop2_56@8,0,0 PitStop2_57@9,0,0 PitStop2_58@10,0,0 PitStop2_59@11,0,0
+# 36: PitStop2: SPUDBUDZ sign with potato logo (sure)
+place PitStop2_60@0,3,0 PitStop2_61@0,2,0 PitStop2_62@0,1,0 PitStop2_63@0,0,0
+# 37: PitStop3: Tristans Building Tools plaque (sure)
+place PitStop3_0@0,0,0 PitStop3_1@1,0,0 PitStop3_2@2,0,0
+# 38: PitStop3: Roe Jogan's have you ever Tried Therapy plaque (sure)
+place PitStop3_3@0,0,0 PitStop3_4@1,0,0 PitStop3_5@2,0,0
+# 39: PitStop3: Royale with Cheese Dine-in sign (sure)
+place PitStop3_6@0,0,0 PitStop3_7@1,0,0
+# 40: PitStop3: CLEVER RABBITS FABLES sign (sure)
+place PitStop3_8@0,0,0 PitStop3_9@1,0,0 PitStop3_10@2,0,0
+# 41: PitStop3: THREADIES sign (sure)
+place PitStop3_13@0,0,0 PitStop3_14@1,0,0 PitStop3_15@2,0,0
+# 42: PitStop3: Patriale's Pork Store sign (sure)
+place PitStop3_16@0,0,0 PitStop3_17@1,0,0 PitStop3_18@2,0,0 PitStop3_19@3,0,0
+# 43: PitStop3: gas pump (sure)
+place PitStop3_35@0,1,0 PitStop3_36@0,0,0
+# 44: PitStop3: big lily pad floor decal (likely)
+place PitStop3_48@0,1,0 PitStop3_49@0,0,0 PitStop3_50@1,1,0 PitStop3_51@1,0,0
+# 45: PitStop3: lily pad and fuel can wall logo (sure)
+place PitStop3_52@0,1,0 PitStop3_53@0,0,0
+# 46: PitStop3: LILYPAD GAS sign (sure)
+place PitStop3_56@0,4,0 PitStop3_57@0,3,0 PitStop3_58@0,2,0 PitStop3_59@0,1,0 PitStop3_60@0,0,0
+# 47: signs_ddd_01: Sean Bean sign, N wall (sure)
+place signs_ddd_01_0@0,0,0 signs_ddd_01_1@1,0,0 signs_ddd_01_2@2,0,0 signs_ddd_01_3@3,0,0 signs_ddd_01_4@4,0,0
+# 48: signs_ddd_01: TheLine sign, N wall (sure)
+place signs_ddd_01_5@0,0,0 signs_ddd_01_6@1,0,0 signs_ddd_01_7@2,0,0
+# 49: signs_ddd_01: Sean Bean sign, W wall (sure)
+place signs_ddd_01_8@0,4,0 signs_ddd_01_9@0,3,0 signs_ddd_01_10@0,2,0 signs_ddd_01_11@0,1,0 signs_ddd_01_12@0,0,0
+# 50: signs_ddd_01: TheLine sign, W wall (sure)
+place signs_ddd_01_13@0,2,0 signs_ddd_01_14@0,1,0 signs_ddd_01_15@0,0,0
+# 51: signs_ddd_01: WOKE WOK sign, N wall (sure)
+place signs_ddd_01_16@0,0,0 signs_ddd_01_17@1,0,0 signs_ddd_01_18@2,0,0 signs_ddd_01_19@3,0,0
+# 52: signs_ddd_01: WOKE WOK sign, W wall (sure)
+place signs_ddd_01_20@0,3,0 signs_ddd_01_21@0,2,0 signs_ddd_01_22@0,1,0 signs_ddd_01_23@0,0,0
+# 53: signs_ddd_01: tooth sign, W wall (sure)
+place signs_ddd_01_24@0,1,0 signs_ddd_01_25@0,0,0
+# 54: signs_ddd_01: tooth sign, N wall (sure)
+place signs_ddd_01_26@0,0,0 signs_ddd_01_27@1,0,0
+# 55: signs_ddd_01: green face sign, N wall (sure)
+place signs_ddd_01_28@0,0,0 signs_ddd_01_29@1,0,0
+# 56: signs_ddd_01: green face sign, W wall (sure)
+place signs_ddd_01_30@0,1,0 signs_ddd_01_31@0,0,0
+# 57: signs_ddd_01: Los Pollos Hermanos sign, N wall (sure)
+place signs_ddd_01_32@0,0,0 signs_ddd_01_33@1,0,0
+# 58: signs_ddd_01: Los Pollos Hermanos sign, W wall (sure)
+place signs_ddd_01_34@0,1,0 signs_ddd_01_35@0,0,0
+# 59: signs_ddd_01: Tele CORN sign, W wall (sure)
+place signs_ddd_01_40@0,3,0 signs_ddd_01_41@0,2,0 signs_ddd_01_42@0,1,0 signs_ddd_01_43@0,0,0
+# 60: signs_ddd_01: Tele CORN sign, N wall (sure)
+place signs_ddd_01_44@0,0,0 signs_ddd_01_45@1,0,0 signs_ddd_01_46@2,0,0 signs_ddd_01_47@3,0,0
+# 61: signs_ddd_01: large Tele CORN sign, W wall (sure)
+place signs_ddd_01_48@0,5,0 signs_ddd_01_49@0,4,0 signs_ddd_01_50@0,3,0 signs_ddd_01_51@0,2,0 signs_ddd_01_52@0,1,0 signs_ddd_01_53@0,0,0
+# 62: signs_ddd_01: 'n Joy sign (sure)
+place signs_ddd_01_54@0,0,0 signs_ddd_01_55@1,0,0
+# 63: signs_ddd_01: Davey's neon sign (sure)
+place signs_ddd_01_56@0,0,0 signs_ddd_01_57@1,0,0 signs_ddd_01_58@2,0,0 signs_ddd_01_59@3,0,0
+# 64: signs_ddd_01: Drunk on Life neon (sure)
+place signs_ddd_01_72@0,0,0 signs_ddd_01_73@1,0,0
+# signs4: posters glued onto the PitStop3 gas pump
+reject PitStop3_21 PitStop3_22
+
+# structures reassembled by hand (parallel pass): mixed1b
+# [1] melos_tiles_windows_08: extended window, 49+57 (one colour, state and facing)  [final_1.png]
+place melos_tiles_windows_08_49@0,0,0 melos_tiles_windows_08_57@1,0,0
+# [2] melos_tiles_windows_08: extended window, 58+66 (one colour, state and facing)  [final_2.png]
+place melos_tiles_windows_08_58@0,1,0 melos_tiles_windows_08_66@0,0,0
+# [3] melos_tiles_windows_08a: extended window, 3+11 (one colour, state and facing)  [final_3.png]
+place melos_tiles_windows_08a_3@0,0,0 melos_tiles_windows_08a_11@1,0,0
+# [4] melos_tiles_windows_08a: extended window, 8+16 (one colour, state and facing)  [final_4.png]
+place melos_tiles_windows_08a_8@0,1,0 melos_tiles_windows_08a_16@0,0,0
+# [5] melos_tiles_windows_10: extended window, 74+82 (one colour, state and facing)  [final_5.png]
+place melos_tiles_windows_10_74@0,1,0 melos_tiles_windows_10_82@0,0,0
+# [6] melos_tiles_windows_10: extended window, 81+89 (one colour, state and facing)  [final_6.png]
+place melos_tiles_windows_10_81@0,0,0 melos_tiles_windows_10_89@1,0,0
+# [7] melos_tiles_windows_10a: extended window, 57+65 (one colour, state and facing)  [final_7.png]
+place melos_tiles_windows_10a_57@0,0,0 melos_tiles_windows_10a_65@1,0,0
+# [8] melos_tiles_windows_10a: extended window, 84+92 (one colour, state and facing)  [final_8.png]
+place melos_tiles_windows_10a_84@0,1,0 melos_tiles_windows_10a_92@0,0,0
+# [9] melos_tiles_windows_10a: extended window, 78+86 (one colour, state and facing)  [final_9.png]
+place melos_tiles_windows_10a_78@0,1,0 melos_tiles_windows_10a_86@0,0,0
+# [10] melos_tiles_windows_10a: extended window, 81+89 (one colour, state and facing)  [final_10.png]
+place melos_tiles_windows_10a_81@0,0,0 melos_tiles_windows_10a_89@1,0,0
+# [11] melos_tiles_windows_10a: extended window, 105+113 (one colour, state and facing)  [final_11.png]
+place melos_tiles_windows_10a_105@0,0,0 melos_tiles_windows_10a_113@1,0,0
+# [12] melos_tiles_windows_10b: extended window, 57+65 (one colour, state and facing)  [final_12.png]
+place melos_tiles_windows_10b_57@0,0,0 melos_tiles_windows_10b_65@1,0,0
+# [13] melos_tiles_windows_10b: extended window, 72+80 (one colour, state and facing)  [final_13.png]
+place melos_tiles_windows_10b_72@0,1,0 melos_tiles_windows_10b_80@0,0,0
+# [14] melos_tiles_windows_10c: extended window, 9+17 (one colour, state and facing)  [final_14.png]
+place melos_tiles_windows_10c_9@0,0,0 melos_tiles_windows_10c_17@1,0,0
+# [15] melos_tiles_windows_10c: extended window, 57+65 (one colour, state and facing)  [final_15.png]
+place melos_tiles_windows_10c_57@0,0,0 melos_tiles_windows_10c_65@1,0,0
+# [16] melos_tiles_windows_10c: extended window, 72+80 (one colour, state and facing)  [final_16.png]
+place melos_tiles_windows_10c_72@0,1,0 melos_tiles_windows_10c_80@0,0,0
+# [17] melos_tiles_windows_10c: extended window, 81+89 (one colour, state and facing)  [final_17.png]
+place melos_tiles_windows_10c_81@0,0,0 melos_tiles_windows_10c_89@1,0,0
+# [18] melos_tiles_windows_10c: extended window, 82+90 (one colour, state and facing)  [final_18.png]
+place melos_tiles_windows_10c_82@0,1,0 melos_tiles_windows_10c_90@0,0,0
+# [19] melos_tiles_windows_11: extended window, 48+56 (one colour, state and facing)  [final_19.png]
+place melos_tiles_windows_11_48@0,1,0 melos_tiles_windows_11_56@0,0,0
+# [20] melos_tiles_windows_11: extended window, 75+83 (one colour, state and facing)  [final_20.png]
+place melos_tiles_windows_11_75@0,0,0 melos_tiles_windows_11_83@1,0,0
+# [21] melos_tiles_windows_11: extended window, 79+87 (one colour, state and facing)  [final_21.png]
+place melos_tiles_windows_11_79@0,0,0 melos_tiles_windows_11_87@1,0,0
+# [22] melos_tiles_windows_11: extended window, 96+104 (one colour, state and facing)  [final_22.png]
+place melos_tiles_windows_11_96@0,1,0 melos_tiles_windows_11_104@0,0,0
+# [23] melos_tiles_windows_11a: extended window, 73+81 (one colour, state and facing)  [final_23.png]
+place melos_tiles_windows_11a_73@0,0,0 melos_tiles_windows_11a_81@1,0,0
+# [24] melos_tiles_windows_11a: extended window, 96+104 (one colour, state and facing)  [final_24.png]
+place melos_tiles_windows_11a_96@0,1,0 melos_tiles_windows_11a_104@0,0,0
+# [25] melos_tiles_windows_11b: extended window, 53+61 (one colour, state and facing)  [final_25.png]
+place melos_tiles_windows_11b_53@0,0,0 melos_tiles_windows_11b_61@1,0,0
+# [26] melos_tiles_windows_11b: extended window, 72+80 (one colour, state and facing)  [final_26.png]
+place melos_tiles_windows_11b_72@0,1,0 melos_tiles_windows_11b_80@0,0,0
+# [27] melos_tiles_windows_11b: extended window, 86+94 (one colour, state and facing)  [final_27.png]
+place melos_tiles_windows_11b_86@0,1,0 melos_tiles_windows_11b_94@0,0,0
+# [28] melos_tiles_windows_11c: extended window, 5+13 (one colour, state and facing)  [final_28.png]
+place melos_tiles_windows_11c_5@0,0,0 melos_tiles_windows_11c_13@1,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_119@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_187@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_221@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_229@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_243@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_253@0,0,0
+# out of the scrap-bale item: coil spring 119, bin bags 187 221 229, stove 243, pinball machine 253, jukebox 255
+place industry_02_overgrown_Simon_MD_255@0,0,0
+# out of the microwave item (microwaves 210/235 stay): duct cap 29, conveyor corner 132, junk piles 189 218
+place industry_02_overgrown_Simon_MD_29@0,0,0
+# out of the microwave item (microwaves 210/235 stay): duct cap 29, conveyor corner 132, junk piles 189 218
+place industry_02_overgrown_Simon_MD_132@0,0,0
+# out of the microwave item (microwaves 210/235 stay): duct cap 29, conveyor corner 132, junk piles 189 218
+place industry_02_overgrown_Simon_MD_189@0,0,0
+# out of the microwave item (microwaves 210/235 stay): duct cap 29, conveyor corner 132, junk piles 189 218
+place industry_02_overgrown_Simon_MD_218@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_81@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_86@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_203@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_204@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_246@0,0,0
+# out of the conveyor item: silo panels 81 86, CRT TVs 203 246, microwave 204, arcade cabinet 252
+place industry_02_overgrown_Simon_MD_252@0,0,0
+# mixed1: Melos windows/doors with mixed colours or states, overgrown industry stacks
+reject melos_tiles_windows_06_14  # mixes states/colours/facings: 14+20
+reject melos_tiles_windows_06_102  # mixes states/colours/facings: 102+106
+reject melos_tiles_windows_06a_55  # mixes states/colours/facings: 55+61
+reject melos_tiles_windows_06a_62  # mixes states/colours/facings: 62+68
+reject melos_tiles_windows_06a_86  # mixes states/colours/facings: 86+92
+reject melos_tiles_windows_06c_78  # mixes states/colours/facings: 78+82
+reject melos_tiles_windows_08_75  # mixes states/colours/facings: 75+83+85
+reject melos_tiles_windows_08_102  # mixes states/colours/facings: 102+108
+reject melos_tiles_windows_08a_14  # mixes states/colours/facings: 14+20
+reject melos_tiles_windows_08a_55  # mixes states/colours/facings: 55+61
+reject melos_tiles_windows_08a_86  # mixes states/colours/facings: 86+92
+reject melos_tiles_windows_10a_110  # mixes states/colours/facings: 110+114
+reject melos_tiles_windows_10c_38  # mixes states/colours/facings: 38+44
+reject melos_tiles_windows_11b_87  # mixes states/colours/facings: 87+91
+reject melos_tiles_windows_11c_36  # mixes states/colours/facings: 36+42
+reject melos_tiles_doors_01_45  # single door leaves 45+46 are not a pair
+reject melos_tiles_doors_01_53  # single door leaves 53+54 are not a pair
+reject melos_tiles_doors_01_61  # single door leaves 61+62 are not a pair
+reject melos_tiles_doors_01_105  # single door leaves 105+106 are not a pair
+reject melos_tiles_doors_01_109  # single door leaves 109+110 are not a pair
+reject melos_tiles_doors_01_113  # single door leaves 113+114 are not a pair
+reject melos_tiles_doors_01_117  # single door leaves 117+118 are not a pair
+reject melos_tiles_doors_01_121  # single door leaves 121+122 are not a pair
+reject melos_tiles_doors_01_125  # single door leaves 125+126 are not a pair
+reject melos_tiles_doors_02_35  # single door leaves 35+36 are not a pair
+reject melos_tiles_doors_02_38  # single door leaves 38+77 are not a pair
+reject melos_tiles_doors_02_48  # single door leaves 48+51 are not a pair
+reject melos_tiles_doors_02_52  # single door leaves 52+55 are not a pair
+reject melos_tiles_doors_02_61  # single door leaves 61+70 are not a pair
+reject melos_tiles_doors_02_59  # single door leaves 59+60 are not a pair
+reject melos_tiles_doors_02_80  # single door leaves 80+83 are not a pair
+reject melos_tiles_doors_02_91  # single door leaves 91+92 are not a pair
+reject melos_tiles_doors_02_99  # single door leaves 99+100 are not a pair
+reject melos_tiles_doors_02_107  # single door leaves 107+120 are not a pair
+reject melos_tiles_doors_02a_11  # single door leaves 11+12 are not a pair
+reject melos_tiles_doors_02a_27  # single door leaves 27+28 are not a pair
+reject melos_tiles_doors_02a_75  # single door leaves 75+76 are not a pair
+reject melos_tiles_doors_02a_91  # single door leaves 91+92 are not a pair
+reject melos_tiles_doors_04_4  # single door leaves 4+7 are not a pair
+reject melos_tiles_doors_04_28  # single door leaves 28+31 are not a pair
+reject melos_tiles_doors_04_32  # single door leaves 32+35 are not a pair
+reject melos_tiles_doors_04_36  # single door leaves 36+39 are not a pair
+reject melos_tiles_doors_04_43  # single door leaves 43+44 are not a pair
+reject melos_tiles_doors_04_64  # single door leaves 64+67 are not a pair
+reject melos_tiles_doors_04_68  # single door leaves 68+71 are not a pair
+reject melos_tiles_doors_04_72  # single door leaves 72+75 are not a pair
+reject melos_tiles_doors_04_76  # single door leaves 76+79 are not a pair
+reject melos_tiles_doors_04_80  # single door leaves 80+83 are not a pair
+reject melos_tiles_doors_04_87  # single door leaves 87+88 are not a pair
+reject melos_tiles_doors_04_91  # single door leaves 91+92 are not a pair
+reject melos_tiles_doors_04_96  # single door leaves 96+99 are not a pair
+reject melos_tiles_doors_04_100  # single door leaves 100+103 are not a pair
+reject melos_tiles_doors_04_107  # single door leaves 107+108 are not a pair
+reject melos_tiles_doors_04a_3  # single door leaves 3+4 are not a pair
+reject melos_tiles_doors_04a_19  # single door leaves 19+20 are not a pair
+reject melos_tiles_doors_04a_36  # single door leaves 36+39 are not a pair
+reject melos_tiles_doors_04a_51  # single door leaves 51+52 are not a pair
+reject melos_tiles_doors_04a_64  # single door leaves 64+67 are not a pair
+reject melos_tiles_doors_04a_80  # single door leaves 80+83 are not a pair
+reject melos_tiles_doors_04a_99  # single door leaves 99+100 are not a pair
+reject melos_tiles_doors_04a_112  # single door leaves 112+115 are not a pair
+reject melos_tiles_doors_06_11  # single door leaves 11+12 are not a pair
+reject melos_tiles_doors_06_35  # single door leaves 35+36 are not a pair
+reject melos_tiles_doors_06_59  # single door leaves 59+60 are not a pair
+reject melos_tiles_doors_06_83  # single door leaves 83+84 are not a pair
+reject melos_tiles_doors_06_107  # single door leaves 107+108 are not a pair
+reject melos_tiles_doors_06a_11  # single door leaves 11+12 are not a pair
+reject melos_tiles_doors_06a_35  # single door leaves 35+36 are not a pair
+reject melos_tiles_doors_06a_59  # single door leaves 59+60 are not a pair
+reject melos_tiles_doors_06a_83  # single door leaves 83+84 are not a pair
+reject melos_tiles_doors_06a_104  # single door leaves 104+107 are not a pair
+reject melos_tiles_doors_06a_108  # single door leaves 108+111 are not a pair
+reject melos_tiles_doors_locked_01_4  # single door leaves 4+7 are not a pair
+reject melos_tiles_doors_locked_01_9  # single door leaves 9+10 are not a pair
+reject melos_tiles_doors_locked_01_12  # single door leaves 12+15 are not a pair
+reject melos_tiles_doors_locked_01_28  # single door leaves 28+31 are not a pair
+reject melos_tiles_doors_locked_01_32  # single door leaves 32+35 are not a pair
+reject melos_tiles_doors_locked_01_36  # single door leaves 36+39 are not a pair
+reject melos_tiles_doors_locked_01_43  # single door leaves 43+44 are not a pair
+reject melos_tiles_doors_locked_01_48  # single door leaves 48+51 are not a pair
+reject melos_tiles_doors_locked_01_59  # single door leaves 59+60 are not a pair
+reject melos_tiles_doors_locked_01_67  # single door leaves 67+68 are not a pair
+reject melos_tiles_doors_locked_01_69  # single door leaves 69+70 are not a pair
+reject melos_tiles_doors_locked_01_72  # single door leaves 72+75 are not a pair
+reject melos_tiles_doors_locked_01_80  # single door leaves 80+83 are not a pair
+reject melos_tiles_doors_locked_01_91  # single door leaves 91+92 are not a pair
+reject melos_tiles_doors_locked_01_96  # single door leaves 96+99 are not a pair
+reject melos_tiles_doors_locked_01_107  # single door leaves 107+108 are not a pair
+reject melos_tiles_doors_locked_01_112  # single door leaves 112+115 are not a pair
+reject melos_tiles_doors_locked_01b_3  # single door leaves 3+4 are not a pair
+reject melos_tiles_doors_locked_01b_19  # single door leaves 19+20 are not a pair
+reject melos_tiles_doors_locked_01b_36  # single door leaves 36+39 are not a pair
+reject melos_tiles_doors_locked_01b_51  # single door leaves 51+52 are not a pair
+reject melos_tiles_doors_locked_01b_64  # single door leaves 64+67 are not a pair
+reject melos_tiles_doors_locked_01b_80  # single door leaves 80+83 are not a pair
+reject melos_tiles_doors_locked_01b_99  # single door leaves 99+100 are not a pair
+reject melos_tiles_doors_locked_01b_112  # single door leaves 112+115 are not a pair
+reject melos_tiles_doors_special_01_0  # single door leaves 0+11 are not a pair
+reject melos_tiles_doors_special_01_3  # single door leaves 3+8 are not a pair
+reject melos_tiles_doors_special_01_4  # single door leaves 4+7 are not a pair
+reject melos_tiles_doors_special_01_65  # single door leaves 65+66 are not a pair
+reject melos_tiles_doors_special_01_69  # single door leaves 69+70 are not a pair
+reject melos_tiles_doors_special_01_73  # single door leaves 73+74 are not a pair
+reject melos_tiles_doors_special_01_113  # single door leaves 113+114 are not a pair
+reject melos_tiles_doors_special_01_77  # single door leaves 77+78 are not a pair
+reject melos_tiles_doors_special_01_81  # single door leaves 81+82 are not a pair
+reject melos_tiles_doors_special_01_85  # single door leaves 85+86 are not a pair
+reject melos_tiles_doors_special_01_117  # single door leaves 117+118 are not a pair
+reject melos_tiles_doors_special_01_89  # single door leaves 89+90 are not a pair
+reject melos_tiles_doors_special_01_93  # single door leaves 93+94 are not a pair
+reject melos_tiles_doors_special_01_97  # single door leaves 97+98 are not a pair
+reject melos_tiles_doors_special_01_121  # single door leaves 121+122 are not a pair
+reject melos_tiles_doors_special_01_101  # single door leaves 101+102 are not a pair
+reject melos_tiles_doors_special_01_105  # single door leaves 105+106 are not a pair
+reject melos_tiles_doors_special_01_109  # single door leaves 109+110 are not a pair
+reject melos_tiles_doors_special_01_125  # single door leaves 125+126 are not a pair
+reject industry_02_overgrown_Simon_MD_79 industry_02_overgrown_Simon_MD_80 industry_02_overgrown_Simon_MD_81 industry_02_overgrown_Simon_MD_85 industry_02_overgrown_Simon_MD_86 industry_02_overgrown_Simon_MD_87 industry_02_overgrown_Simon_MD_88 industry_02_overgrown_Simon_MD_89 industry_02_overgrown_Simon_MD_105 industry_02_overgrown_Simon_MD_106 industry_02_overgrown_Simon_MD_117 industry_02_overgrown_Simon_MD_118 industry_02_overgrown_Simon_MD_149 industry_02_overgrown_Simon_MD_150 industry_02_overgrown_Simon_MD_179 industry_02_overgrown_Simon_MD_180 industry_02_overgrown_Simon_MD_210 industry_02_overgrown_Simon_MD_235 industry_02_overgrown_Simon_MD_243 
+nopuz industry_02_overgrown_Simon_MD_79 industry_02_overgrown_Simon_MD_80 industry_02_overgrown_Simon_MD_81 industry_02_overgrown_Simon_MD_85 industry_02_overgrown_Simon_MD_86 industry_02_overgrown_Simon_MD_87 industry_02_overgrown_Simon_MD_88 industry_02_overgrown_Simon_MD_89 industry_02_overgrown_Simon_MD_105 industry_02_overgrown_Simon_MD_106 industry_02_overgrown_Simon_MD_117 industry_02_overgrown_Simon_MD_118 industry_02_overgrown_Simon_MD_149 industry_02_overgrown_Simon_MD_150 industry_02_overgrown_Simon_MD_179 industry_02_overgrown_Simon_MD_180 industry_02_overgrown_Simon_MD_210 industry_02_overgrown_Simon_MD_235 industry_02_overgrown_Simon_MD_243 
