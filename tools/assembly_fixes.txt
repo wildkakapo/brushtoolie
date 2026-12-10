@@ -3768,9 +3768,7 @@ place overlays_containers_Simon_MD_24@0,2,0 overlays_containers_Simon_MD_25@0,1,
 # 16: overlays_containers_Simon_MD: container side logo "A-Transport", S-facing side (runs along dx)  [final_16.png]
 place overlays_containers_Simon_MD_28@0,0,0 overlays_containers_Simon_MD_29@1,0,0 overlays_containers_Simon_MD_30@2,0,0
 # 17: overlays_containers_Simon_MD: container side logo "M.A.G.N.T", E-facing side (runs along dy)  [final_17.png]
-place overlays_containers_Simon_MD_32@0,3,0 overlays_containers_Simon_MD_33@0,2,0 overlays_containers_Simon_MD_34@0,1,0 overlays_containers_Simon_MD_35@0,0,0
 # 18: overlays_containers_Simon_MD: container side logo "M.A.G.N.T", S-facing side (runs along dx)  [final_18.png]
-place overlays_containers_Simon_MD_36@0,0,0 overlays_containers_Simon_MD_37@1,0,0 overlays_containers_Simon_MD_38@2,0,0 overlays_containers_Simon_MD_39@3,0,0
 # 19: overlays_containers_Simon_MD: container side logo "MELONI VICE Shipping", E-facing side (runs along dy)  [final_19.png]
 place overlays_containers_Simon_MD_40@0,2,0 overlays_containers_Simon_MD_41@0,1,0 overlays_containers_Simon_MD_42@0,0,0
 # 20: overlays_containers_Simon_MD: container side logo "MELONI VICE Shipping", S-facing side (runs along dx)  [final_20.png]
@@ -6287,9 +6285,7 @@ item DylansRandomFurniture04_6 DylansRandomFurniture04_7
 # 29344 DylansToppledFurniture01 OVER: toppled black fridge alone (16 removed)  [final_15.png]
 place DylansToppledFurniture01_6@0,0,0 DylansToppledFurniture01_7@1,0,0
 # 29344 DylansToppledFurniture01 OVER: toppled wooden shelf, two facings
-item DylansToppledFurniture01_16 DylansToppledFurniture01_17
 # 7816 DylansToppledFurniture01 OVER: low wooden piece (two facings) and wardrobe are separate
-item DylansToppledFurniture01_22 DylansToppledFurniture01_23
 # 29284 LS_Inventions OVER: workbench (two facings) and its clutter overlay (two facings) are separate items
 item LS_Inventions_10 LS_Inventions_11
 item LS_Inventions_8 LS_Inventions_9
@@ -6425,7 +6421,6 @@ place blackwood1_4@0,0,0 blackwood1_5@1,0,0
 # [final_6] g29291 OVER (part 2): toppled red chest freezer, other facing (14+15); was stacked against 4+5
 place blackwood1_14@0,0,0 blackwood1_15@1,0,0
 # g7169 OVER: toppled bookshelf states/facings; 23 (small toppled-shelf piece) was stacked on top of 24 (tall shelf) with a gap. Drop the layout: one item of states
-item blackwood1_16 blackwood1_17 blackwood1_18 blackwood1_19 blackwood1_20 blackwood1_21 blackwood1_22 blackwood1_23 blackwood1_24
 # [final_7] g29294 BIGGER: binco shop sign; 18 'co' was left loose
 place blackwood2_16@0,0,0 blackwood2_17@1,0,0 blackwood2_18@2,0,0
 # [final_8] g29296 BIGGER: IMMATURE cosplay for adults sign; 10 'URE adults' was left loose
@@ -8829,9 +8824,7 @@ place pert_Christmas_02_88@0,0,0 pert_Christmas_02_89@1,0,0 pert_Christmas_02_90
 # 30344 WRONG (pert_Christmas_02): snow floor edge strips 83,84 do not belong to the sign; kept as their own item
 item pert_Christmas_02_83 pert_Christmas_02_84
 # 19030 OVER (pert_advertising_01): poster stand W variants (single, left end, middle, right end) kept as one item without layout
-item pert_advertising_01_0 pert_advertising_01_1 pert_advertising_01_2 pert_advertising_01_3 pert_advertising_01_4 pert_advertising_01_5
 # 19031 OVER (pert_advertising_01): poster stand N variants kept as one item without layout
-item pert_advertising_01_8 pert_advertising_01_9 pert_advertising_01_10 pert_advertising_01_11 pert_advertising_01_12 pert_advertising_01_13
 # 19034 + 30332 BIGGER (pert_advertising_01): billboard 'MAXIMUMLINK - a Map-Jam Tribute Arena', slices 24 (loose) to 31 -> final_21_maximumlink_sign.png
 place pert_advertising_01_24@0,0,0 pert_advertising_01_25@1,0,0 pert_advertising_01_26@2,0,0 pert_advertising_01_27@3,0,0 pert_advertising_01_28@4,0,0 pert_advertising_01_29@5,0,0 pert_advertising_01_30@6,0,0 pert_advertising_01_31@7,0,0
 # 30333 OVER (pert_bar_01): wainscot wall kit (W wall 44, N wall 45, corner 46, post 47); one kit item without layout
@@ -9531,9 +9524,7 @@ place walls_interior_house_27_34@0,0,0 walls_interior_house_27_35@1,0,0
 # final_70: walls_interior_house_27: 29241 WRONG: red double window N, halves swapped
 place walls_interior_house_27_58@0,0,0 walls_interior_house_27_59@1,0,0
 # final_71: walls_special_01_Simon_MD: 31254 BIGGER: framed sunset sky picture, 6 wide on N wall; REPLACES the hand line "place walls_special_01_Simon_MD_1@0,0,0 ..._2@1,0,0 ..._3@2,0,0" (assembly_fixes.txt, currently line 1813)
-place walls_special_01_Simon_MD_1@0,0,0 walls_special_01_Simon_MD_2@1,0,0 walls_special_01_Simon_MD_3@2,0,0 walls_special_01_Simon_MD_4@3,0,0 walls_special_01_Simon_MD_5@4,0,0 walls_special_01_Simon_MD_6@5,0,0
 # final_72: walls_special_01_Simon_MD: 28535 BIGGER: framed memorial photo of Canela the dog, 6 x 2 storeys, with its text plaque 25-30 below
-place walls_special_01_Simon_MD_9@0,0,2 walls_special_01_Simon_MD_10@1,0,2 walls_special_01_Simon_MD_11@2,0,2 walls_special_01_Simon_MD_12@3,0,2 walls_special_01_Simon_MD_13@4,0,2 walls_special_01_Simon_MD_14@5,0,2 walls_special_01_Simon_MD_17@0,0,1 walls_special_01_Simon_MD_18@1,0,1 walls_special_01_Simon_MD_19@2,0,1 walls_special_01_Simon_MD_20@3,0,1 walls_special_01_Simon_MD_21@4,0,1 walls_special_01_Simon_MD_22@5,0,1 walls_special_01_Simon_MD_25@0,0,0 walls_special_01_Simon_MD_26@1,0,0 walls_special_01_Simon_MD_27@2,0,0 walls_special_01_Simon_MD_28@3,0,0 walls_special_01_Simon_MD_29@4,0,0 walls_special_01_Simon_MD_30@5,0,0
 # final_73: yard_deco_tk_01: 29442+29443+29444+29445 BIGGER: round trampoline, 4x4 (corner tiles 0,3,12,15 were loose)
 place yard_deco_tk_01_0@0,3,0 yard_deco_tk_01_1@0,2,0 yard_deco_tk_01_2@0,1,0 yard_deco_tk_01_3@0,0,0 yard_deco_tk_01_4@1,3,0 yard_deco_tk_01_5@1,1,0 yard_deco_tk_01_6@2,1,0 yard_deco_tk_01_7@1,0,0 yard_deco_tk_01_8@2,3,0 yard_deco_tk_01_9@1,2,0 yard_deco_tk_01_10@2,2,0 yard_deco_tk_01_11@2,0,0 yard_deco_tk_01_12@3,3,0 yard_deco_tk_01_13@3,2,0 yard_deco_tk_01_14@3,1,0 yard_deco_tk_01_15@3,0,0
 # final_74: zed_graffiti_01: 30392 OVER: "Its safer out there / trust whats left of us!" text, N wall (13 was loose)
@@ -9571,7 +9562,7 @@ alone DylansToppledFurniture01 24
 alone Obs_01 50 51 52 53 54 55
 alone Obs_03 33
 alone airplane_tiles_05_Simon_MD 206 207
-alone airplane_tiles_C47_02_Simon_MD 48 71 78 86 88 95 112 113 114 146 162 163 176 177 178 198 199 200 201 202
+alone airplane_tiles_C47_02_Simon_MD 48 71 78 86 88 95 112 113 114 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_C47_04_Simon_MD 48 110 112 113 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_Simon_MD 62 72
 alone airport_01_Simon_MD 7 9 10 11 12 13 15 18 19 21
@@ -9683,7 +9674,7 @@ alone location_community_medical_01 145 146
 alone location_community_museum_01_Gabester 49
 alone location_community_museum_02_Gabester 56 57 58 59 60 62 63
 alone location_community_museum_05_Gabester 8 9 10 11 17 22 40 41 42 43
-alone location_community_school_02 30 31
+alone location_community_school_02 31
 alone location_entertainment_theatre_01 137
 alone location_hospitality_sunstarmotel_01 11
 alone location_military_Simon_MD 73 76 79 80
@@ -9754,7 +9745,6 @@ alone pert_Christmas_01 67 71 104 105
 alone pert_cyberdrive_systems_1 10 11
 alone pert_garden_slopes_01 87 88
 alone pert_grime_01 22 24
-alone pert_more_garage_doors 11 12 27 28 43 44 57 58
 alone pert_re-phoenix_1 44 45 46 67 69 70 74 75 79 89 92 95 96 97 99
 alone pert_re-phoenix_3 11
 alone pert_re-phoenix_5 42 43 76 77
@@ -9798,7 +9788,7 @@ alone tiled_cave_Simon_MD 15 16 19 20 22 23 28 32 35 36 68 69 71 72 75 76 78 79 
 alone underground_01 10 11
 alone vegetation_indoor_Simon_MD 118 119 121
 alone walls_02_Simon_MD 104 105 106 107 108 109 112 113 114 115 116 117 121 155
-alone walls_Simon_MD 32 33 40 41 60 61
+alone walls_Simon_MD 32 33 40 41
 alone walls_commercial_03 41 49
 alone walls_decoration_05 129 132
 alone walls_exterior_house_12 88 89 90 91 92 95 96 97 98 99 100 103
@@ -10016,7 +10006,6 @@ item damiao_sign_01_16 damiao_sign_01_19
 # [34] damiao_sign_01: rifles-and-ammo contents overlay for that locker, S 17 / E 18 (drawn on top of 16 / 19 in the same cell; a place line would hide 18 behind 19 because the site draws same-cell pieces in id order) - sure
 item damiao_sign_01_17 damiao_sign_01_18
 # [35] crafted_01: leaf-covered charcoal pit: 124 and 126 are mirror lean-to halves, 125 the full cone; each fits inside one cell and no layout of the three makes one mound, so one item of facings/variants - guess
-item crafted_01_124 crafted_01_125 crafted_01_126
 # [36] construction_Simon_MD: steel girder long diagonal brace across two cells: 90 runs off its right cell edge and 91 picks it up one cell along -y (one straight line). Taken out of the scaffold-kit item 16650 - likely  [final_36.png]
 place construction_Simon_MD_90@0,1,0 construction_Simon_MD_91@0,0,0
 # [37] construction_Simon_MD: steel girder long diagonal brace, other direction: 95 rises to its right cell edge, 96 continues it one cell along +x. Taken out of kit item 16650 - likely  [final_37.png]
@@ -10774,7 +10763,6 @@ place airplane_tiles_04_Simon_MD_76@0,0,0 airplane_tiles_04_Simon_MD_78@0,1,0
 # [2] airplane_tiles_04_Simon_MD: airplane galley counter with overhead lockers, N facing (along x): 77 curved end + 79 middle. Other half of auto group 29930 - sure  [final_2.png]
 place airplane_tiles_04_Simon_MD_77@0,0,0 airplane_tiles_04_Simon_MD_79@1,0,0
 # C-47 wreck (airplane_tiles_C47_02_Simon_MD, MISSING PIECE): broken-off rear fuselage with striped barrel and holed tail fin; adds fin top 147/148 (lv2) that completes the cut-off fin and the green snake marking, as on the C47_04 mirror (line 3094). REPLACES assembly_fixes line 2029; absorbs auto group 30984 (147+148). sure  [final_1.png]
-place airplane_tiles_C47_02_Simon_MD_129@0,0,0 airplane_tiles_C47_02_Simon_MD_130@1,0,0 airplane_tiles_C47_02_Simon_MD_131@2,0,0 airplane_tiles_C47_02_Simon_MD_132@3,0,0 airplane_tiles_C47_02_Simon_MD_133@4,0,0 airplane_tiles_C47_02_Simon_MD_134@5,0,0 airplane_tiles_C47_02_Simon_MD_135@6,0,0 airplane_tiles_C47_02_Simon_MD_136@7,0,0 airplane_tiles_C47_02_Simon_MD_137@0,0,1 airplane_tiles_C47_02_Simon_MD_138@1,0,1 airplane_tiles_C47_02_Simon_MD_139@2,0,1 airplane_tiles_C47_02_Simon_MD_140@3,0,1 airplane_tiles_C47_02_Simon_MD_141@4,0,1 airplane_tiles_C47_02_Simon_MD_142@5,0,1 airplane_tiles_C47_02_Simon_MD_143@6,0,1 airplane_tiles_C47_02_Simon_MD_144@7,0,1 airplane_tiles_C47_02_Simon_MD_145@8,0,1 airplane_tiles_C47_02_Simon_MD_147@7,0,2 airplane_tiles_C47_02_Simon_MD_148@8,0,2
 # Overgrown statue, intact (melos_tiles_overgrown_objects_02, MISSING PIECE + GLUED): two-tile ivy pedestal 32+33 with both legs, coat 36 one floor up, head 37 on top (seen from behind). Splits auto item 10736 (was 33+36 / 40+41 as one item, 32 and 37 unplaced). sure  [final_2.png]
 place melos_tiles_overgrown_objects_02_32@0,0,0 melos_tiles_overgrown_objects_02_33@1,0,0 melos_tiles_overgrown_objects_02_36@1,0,1 melos_tiles_overgrown_objects_02_37@1,0,2
 # Overgrown statue, broken (melos_tiles_overgrown_objects_02, GLUED): two-tile ivy pedestal 40+41 with broken leg stumps; out of auto item 10736. sure  [final_3.png]
@@ -10832,7 +10820,6 @@ item object_snow_overlay_01_180 object_snow_overlay_01_181
 # [13] object_snow_overlay_01 snow on small sandbag pile, 2 facings  [final_13.png]
 item object_snow_overlay_01_182 object_snow_overlay_01_183
 # Ferris wheel (theme_park_ferris_wheel_01_SimonMD), all 16 cabins whole and hanging from the rim. Same as openB/lines.txt wheel line (243 at 2,1,5) plus: 126 1,27,8->1,26,5; 129 1,26,5->0,26,5 (9-o'clock-low cabin = 129|126|120|114 under roof/hanger 127); 136 1,26,8->1,13,1 and 147 1,13,1->1,12,1 (bottom cabin gets its right end; id order 136,137.. and 146,147,148 now runs through each strip). REPLACES assembly_fixes line 9392 and the openB wheel line. [final.png]
-place theme_park_ferris_wheel_01_SimonMD_0@2,18,1 theme_park_ferris_wheel_01_SimonMD_1@2,17,1 theme_park_ferris_wheel_01_SimonMD_2@2,17,2 theme_park_ferris_wheel_01_SimonMD_3@2,16,2 theme_park_ferris_wheel_01_SimonMD_4@2,16,3 theme_park_ferris_wheel_01_SimonMD_5@2,15,3 theme_park_ferris_wheel_01_SimonMD_6@2,15,4 theme_park_ferris_wheel_01_SimonMD_7@2,15,5 theme_park_ferris_wheel_01_SimonMD_8@2,14,4 theme_park_ferris_wheel_01_SimonMD_9@2,14,5 theme_park_ferris_wheel_01_SimonMD_10@2,14,6 theme_park_ferris_wheel_01_SimonMD_11@2,13,5 theme_park_ferris_wheel_01_SimonMD_12@2,13,4 theme_park_ferris_wheel_01_SimonMD_13@3,12,3 theme_park_ferris_wheel_01_SimonMD_14@2,12,3 theme_park_ferris_wheel_01_SimonMD_15@2,12,2 theme_park_ferris_wheel_01_SimonMD_16@2,11,2 theme_park_ferris_wheel_01_SimonMD_17@2,10,1 theme_park_ferris_wheel_01_SimonMD_19@1,14,1 theme_park_ferris_wheel_01_SimonMD_20@1,14,2 theme_park_ferris_wheel_01_SimonMD_21@1,14,3 theme_park_ferris_wheel_01_SimonMD_22@1,14,4 theme_park_ferris_wheel_01_SimonMD_23@1,14,5 theme_park_ferris_wheel_01_SimonMD_24@1,14,6 theme_park_ferris_wheel_01_SimonMD_25@1,14,7 theme_park_ferris_wheel_01_SimonMD_26@1,14,8 theme_park_ferris_wheel_01_SimonMD_27@1,14,9 theme_park_ferris_wheel_01_SimonMD_28@1,14,10 theme_park_ferris_wheel_01_SimonMD_29@1,15,1 theme_park_ferris_wheel_01_SimonMD_30@1,15,2 theme_park_ferris_wheel_01_SimonMD_31@1,15,3 theme_park_ferris_wheel_01_SimonMD_32@1,15,4 theme_park_ferris_wheel_01_SimonMD_33@1,15,5 theme_park_ferris_wheel_01_SimonMD_34@1,15,6 theme_park_ferris_wheel_01_SimonMD_35@1,15,7 theme_park_ferris_wheel_01_SimonMD_36@1,15,8 theme_park_ferris_wheel_01_SimonMD_37@1,15,9 theme_park_ferris_wheel_01_SimonMD_38@1,15,10 theme_park_ferris_wheel_01_SimonMD_39@1,16,2 theme_park_ferris_wheel_01_SimonMD_40@1,16,1 theme_park_ferris_wheel_01_SimonMD_41@1,16,3 theme_park_ferris_wheel_01_SimonMD_42@1,16,4 theme_park_ferris_wheel_01_SimonMD_43@1,16,5 theme_park_ferris_wheel_01_SimonMD_44@1,16,6 theme_park_ferris_wheel_01_SimonMD_45@1,16,7 theme_park_ferris_wheel_01_SimonMD_46@1,16,8 theme_park_ferris_wheel_01_SimonMD_47@1,16,9 theme_park_ferris_wheel_01_SimonMD_48@1,16,10 theme_park_ferris_wheel_01_SimonMD_49@1,17,1 theme_park_ferris_wheel_01_SimonMD_50@1,17,2 theme_park_ferris_wheel_01_SimonMD_51@1,17,3 theme_park_ferris_wheel_01_SimonMD_52@1,17,4 theme_park_ferris_wheel_01_SimonMD_53@1,17,5 theme_park_ferris_wheel_01_SimonMD_54@1,17,6 theme_park_ferris_wheel_01_SimonMD_55@1,17,7 theme_park_ferris_wheel_01_SimonMD_56@1,17,8 theme_park_ferris_wheel_01_SimonMD_57@1,17,9 theme_park_ferris_wheel_01_SimonMD_58@1,17,10 theme_park_ferris_wheel_01_SimonMD_59@1,18,1 theme_park_ferris_wheel_01_SimonMD_60@1,18,2 theme_park_ferris_wheel_01_SimonMD_61@1,18,3 theme_park_ferris_wheel_01_SimonMD_62@1,18,4 theme_park_ferris_wheel_01_SimonMD_63@1,18,5 theme_park_ferris_wheel_01_SimonMD_64@1,18,6 theme_park_ferris_wheel_01_SimonMD_65@1,18,7 theme_park_ferris_wheel_01_SimonMD_66@1,18,8 theme_park_ferris_wheel_01_SimonMD_67@1,18,9 theme_park_ferris_wheel_01_SimonMD_68@1,18,10 theme_park_ferris_wheel_01_SimonMD_69@1,19,1 theme_park_ferris_wheel_01_SimonMD_70@1,19,2 theme_park_ferris_wheel_01_SimonMD_71@1,19,3 theme_park_ferris_wheel_01_SimonMD_72@1,19,4 theme_park_ferris_wheel_01_SimonMD_73@1,19,5 theme_park_ferris_wheel_01_SimonMD_74@1,19,6 theme_park_ferris_wheel_01_SimonMD_75@1,19,7 theme_park_ferris_wheel_01_SimonMD_76@1,19,8 theme_park_ferris_wheel_01_SimonMD_77@1,19,9 theme_park_ferris_wheel_01_SimonMD_78@1,19,10 theme_park_ferris_wheel_01_SimonMD_79@1,20,9 theme_park_ferris_wheel_01_SimonMD_80@1,20,1 theme_park_ferris_wheel_01_SimonMD_81@1,20,2 theme_park_ferris_wheel_01_SimonMD_82@1,20,3 theme_park_ferris_wheel_01_SimonMD_83@1,20,4 theme_park_ferris_wheel_01_SimonMD_84@1,20,5 theme_park_ferris_wheel_01_SimonMD_85@1,20,6 theme_park_ferris_wheel_01_SimonMD_86@1,20,7 theme_park_ferris_wheel_01_SimonMD_87@1,20,8 theme_park_ferris_wheel_01_SimonMD_88@1,21,2 theme_park_ferris_wheel_01_SimonMD_89@1,21,3 theme_park_ferris_wheel_01_SimonMD_90@1,21,4 theme_park_ferris_wheel_01_SimonMD_91@1,21,5 theme_park_ferris_wheel_01_SimonMD_92@1,21,6 theme_park_ferris_wheel_01_SimonMD_93@1,21,7 theme_park_ferris_wheel_01_SimonMD_94@1,21,8 theme_park_ferris_wheel_01_SimonMD_95@1,21,9 theme_park_ferris_wheel_01_SimonMD_96@1,22,2 theme_park_ferris_wheel_01_SimonMD_97@1,22,3 theme_park_ferris_wheel_01_SimonMD_98@1,22,4 theme_park_ferris_wheel_01_SimonMD_99@1,22,5 theme_park_ferris_wheel_01_SimonMD_100@1,22,6 theme_park_ferris_wheel_01_SimonMD_101@1,22,7 theme_park_ferris_wheel_01_SimonMD_102@1,22,8 theme_park_ferris_wheel_01_SimonMD_103@1,22,9 theme_park_ferris_wheel_01_SimonMD_104@1,23,8 theme_park_ferris_wheel_01_SimonMD_105@1,23,2 theme_park_ferris_wheel_01_SimonMD_106@1,23,3 theme_park_ferris_wheel_01_SimonMD_107@1,23,4 theme_park_ferris_wheel_01_SimonMD_108@1,23,5 theme_park_ferris_wheel_01_SimonMD_109@1,23,6 theme_park_ferris_wheel_01_SimonMD_110@1,23,7 theme_park_ferris_wheel_01_SimonMD_111@1,23,9 theme_park_ferris_wheel_01_SimonMD_112@1,24,3 theme_park_ferris_wheel_01_SimonMD_113@1,24,4 theme_park_ferris_wheel_01_SimonMD_114@1,24,5 theme_park_ferris_wheel_01_SimonMD_115@1,24,6 theme_park_ferris_wheel_01_SimonMD_116@1,24,7 theme_park_ferris_wheel_01_SimonMD_117@1,24,8 theme_park_ferris_wheel_01_SimonMD_118@1,25,3 theme_park_ferris_wheel_01_SimonMD_119@1,25,4 theme_park_ferris_wheel_01_SimonMD_120@1,25,5 theme_park_ferris_wheel_01_SimonMD_121@1,25,6 theme_park_ferris_wheel_01_SimonMD_122@1,25,7 theme_park_ferris_wheel_01_SimonMD_123@1,25,8 theme_park_ferris_wheel_01_SimonMD_124@1,26,3 theme_park_ferris_wheel_01_SimonMD_125@1,26,4 theme_park_ferris_wheel_01_SimonMD_126@1,26,5 theme_park_ferris_wheel_01_SimonMD_127@1,26,6 theme_park_ferris_wheel_01_SimonMD_128@1,26,7 theme_park_ferris_wheel_01_SimonMD_129@0,26,5 theme_park_ferris_wheel_01_SimonMD_136@1,13,1 theme_park_ferris_wheel_01_SimonMD_137@1,13,2 theme_park_ferris_wheel_01_SimonMD_138@1,13,3 theme_park_ferris_wheel_01_SimonMD_139@1,13,4 theme_park_ferris_wheel_01_SimonMD_140@1,13,5 theme_park_ferris_wheel_01_SimonMD_141@1,13,6 theme_park_ferris_wheel_01_SimonMD_142@1,13,7 theme_park_ferris_wheel_01_SimonMD_143@1,13,8 theme_park_ferris_wheel_01_SimonMD_144@1,13,9 theme_park_ferris_wheel_01_SimonMD_145@1,13,10 theme_park_ferris_wheel_01_SimonMD_146@1,12,0 theme_park_ferris_wheel_01_SimonMD_147@1,12,1 theme_park_ferris_wheel_01_SimonMD_148@1,12,2 theme_park_ferris_wheel_01_SimonMD_149@1,12,3 theme_park_ferris_wheel_01_SimonMD_150@1,12,4 theme_park_ferris_wheel_01_SimonMD_151@1,12,5 theme_park_ferris_wheel_01_SimonMD_152@1,12,6 theme_park_ferris_wheel_01_SimonMD_153@1,12,7 theme_park_ferris_wheel_01_SimonMD_154@1,12,8 theme_park_ferris_wheel_01_SimonMD_155@1,12,9 theme_park_ferris_wheel_01_SimonMD_156@1,12,10 theme_park_ferris_wheel_01_SimonMD_157@1,11,1 theme_park_ferris_wheel_01_SimonMD_158@1,11,2 theme_park_ferris_wheel_01_SimonMD_159@1,11,3 theme_park_ferris_wheel_01_SimonMD_160@1,11,4 theme_park_ferris_wheel_01_SimonMD_161@1,11,5 theme_park_ferris_wheel_01_SimonMD_162@1,11,6 theme_park_ferris_wheel_01_SimonMD_163@1,11,7 theme_park_ferris_wheel_01_SimonMD_164@1,11,8 theme_park_ferris_wheel_01_SimonMD_165@1,11,9 theme_park_ferris_wheel_01_SimonMD_166@1,11,10 theme_park_ferris_wheel_01_SimonMD_167@1,10,1 theme_park_ferris_wheel_01_SimonMD_168@1,10,2 theme_park_ferris_wheel_01_SimonMD_169@1,10,3 theme_park_ferris_wheel_01_SimonMD_170@1,10,4 theme_park_ferris_wheel_01_SimonMD_171@1,10,5 theme_park_ferris_wheel_01_SimonMD_172@1,10,6 theme_park_ferris_wheel_01_SimonMD_173@1,10,7 theme_park_ferris_wheel_01_SimonMD_174@1,10,8 theme_park_ferris_wheel_01_SimonMD_175@1,10,9 theme_park_ferris_wheel_01_SimonMD_176@1,10,10 theme_park_ferris_wheel_01_SimonMD_177@1,9,1 theme_park_ferris_wheel_01_SimonMD_178@1,9,2 theme_park_ferris_wheel_01_SimonMD_179@1,9,3 theme_park_ferris_wheel_01_SimonMD_180@1,9,4 theme_park_ferris_wheel_01_SimonMD_181@1,9,5 theme_park_ferris_wheel_01_SimonMD_182@1,9,6 theme_park_ferris_wheel_01_SimonMD_183@1,9,7 theme_park_ferris_wheel_01_SimonMD_184@1,9,8 theme_park_ferris_wheel_01_SimonMD_185@1,9,9 theme_park_ferris_wheel_01_SimonMD_186@1,8,1 theme_park_ferris_wheel_01_SimonMD_187@1,8,2 theme_park_ferris_wheel_01_SimonMD_188@1,8,3 theme_park_ferris_wheel_01_SimonMD_189@1,8,4 theme_park_ferris_wheel_01_SimonMD_190@1,8,5 theme_park_ferris_wheel_01_SimonMD_191@1,8,6 theme_park_ferris_wheel_01_SimonMD_192@1,8,7 theme_park_ferris_wheel_01_SimonMD_193@1,8,8 theme_park_ferris_wheel_01_SimonMD_194@1,8,9 theme_park_ferris_wheel_01_SimonMD_195@1,7,1 theme_park_ferris_wheel_01_SimonMD_196@1,7,2 theme_park_ferris_wheel_01_SimonMD_197@1,7,3 theme_park_ferris_wheel_01_SimonMD_198@1,7,4 theme_park_ferris_wheel_01_SimonMD_199@1,7,5 theme_park_ferris_wheel_01_SimonMD_200@1,7,6 theme_park_ferris_wheel_01_SimonMD_201@1,7,7 theme_park_ferris_wheel_01_SimonMD_202@1,7,8 theme_park_ferris_wheel_01_SimonMD_203@1,7,9 theme_park_ferris_wheel_01_SimonMD_204@1,6,2 theme_park_ferris_wheel_01_SimonMD_205@1,6,3 theme_park_ferris_wheel_01_SimonMD_206@1,6,4 theme_park_ferris_wheel_01_SimonMD_207@1,6,5 theme_park_ferris_wheel_01_SimonMD_208@1,6,6 theme_park_ferris_wheel_01_SimonMD_209@1,6,7 theme_park_ferris_wheel_01_SimonMD_210@1,6,8 theme_park_ferris_wheel_01_SimonMD_211@1,6,9 theme_park_ferris_wheel_01_SimonMD_212@1,5,2 theme_park_ferris_wheel_01_SimonMD_213@1,5,3 theme_park_ferris_wheel_01_SimonMD_214@1,5,4 theme_park_ferris_wheel_01_SimonMD_215@1,5,5 theme_park_ferris_wheel_01_SimonMD_216@1,5,6 theme_park_ferris_wheel_01_SimonMD_217@1,5,7 theme_park_ferris_wheel_01_SimonMD_218@1,5,8 theme_park_ferris_wheel_01_SimonMD_219@1,4,2 theme_park_ferris_wheel_01_SimonMD_220@1,4,3 theme_park_ferris_wheel_01_SimonMD_221@1,4,4 theme_park_ferris_wheel_01_SimonMD_222@1,4,5 theme_park_ferris_wheel_01_SimonMD_223@1,4,6 theme_park_ferris_wheel_01_SimonMD_224@1,4,7 theme_park_ferris_wheel_01_SimonMD_225@1,4,8 theme_park_ferris_wheel_01_SimonMD_226@1,3,2 theme_park_ferris_wheel_01_SimonMD_227@1,3,3 theme_park_ferris_wheel_01_SimonMD_228@1,3,4 theme_park_ferris_wheel_01_SimonMD_229@1,3,5 theme_park_ferris_wheel_01_SimonMD_230@1,3,6 theme_park_ferris_wheel_01_SimonMD_231@1,3,7 theme_park_ferris_wheel_01_SimonMD_232@1,3,8 theme_park_ferris_wheel_01_SimonMD_233@1,2,3 theme_park_ferris_wheel_01_SimonMD_234@1,2,4 theme_park_ferris_wheel_01_SimonMD_235@1,2,5 theme_park_ferris_wheel_01_SimonMD_236@1,2,6 theme_park_ferris_wheel_01_SimonMD_237@1,2,7 theme_park_ferris_wheel_01_SimonMD_238@1,1,3 theme_park_ferris_wheel_01_SimonMD_239@1,1,4 theme_park_ferris_wheel_01_SimonMD_240@1,1,5 theme_park_ferris_wheel_01_SimonMD_241@1,1,6 theme_park_ferris_wheel_01_SimonMD_242@1,1,7 theme_park_ferris_wheel_01_SimonMD_243@2,1,5 theme_park_ferris_wheel_01_SimonMD_244@1,0,5 theme_park_ferris_wheel_01_SimonMD_248@0,18,1 theme_park_ferris_wheel_01_SimonMD_249@0,17,1 theme_park_ferris_wheel_01_SimonMD_250@0,17,2 theme_park_ferris_wheel_01_SimonMD_251@0,17,3 theme_park_ferris_wheel_01_SimonMD_252@0,16,2 theme_park_ferris_wheel_01_SimonMD_253@0,16,3 theme_park_ferris_wheel_01_SimonMD_254@0,16,4 theme_park_ferris_wheel_01_SimonMD_255@0,15,3 theme_park_ferris_wheel_01_SimonMD_256@0,15,4 theme_park_ferris_wheel_01_SimonMD_257@0,15,5 theme_park_ferris_wheel_01_SimonMD_258@0,14,5 theme_park_ferris_wheel_01_SimonMD_259@0,14,6 theme_park_ferris_wheel_01_SimonMD_260@0,13,6 theme_park_ferris_wheel_01_SimonMD_261@0,13,5 theme_park_ferris_wheel_01_SimonMD_262@0,13,4 theme_park_ferris_wheel_01_SimonMD_263@0,12,4 theme_park_ferris_wheel_01_SimonMD_264@0,12,3 theme_park_ferris_wheel_01_SimonMD_265@0,11,3 theme_park_ferris_wheel_01_SimonMD_266@0,11,2 theme_park_ferris_wheel_01_SimonMD_267@0,11,1 theme_park_ferris_wheel_01_SimonMD_268@0,10,1
 # [1] Sheet 02: the whole vertical loop as ONE object (123 tiles): ground run 3-10 + post 11, left climb 12-28 on red lattice tower 30-43 (+50,136,144), with 35/36 moved on top of tower column 30-34, bridge 64-70 (64/65 moved into the empty inner-rail column), arc 71-85, top arc 86-112, right side 113-141 (113 moved under 114) + 150, lower right 158-173. REPLACES assembly_fixes lines 2229, 2231, 2233, 2239, 2246, 2248, 2252, 2254, 10060 (45 from 2233 dropped, see report)  [final_1.png] (likely)
 place theme_park_rollercoaster_02_Simon_MD_3@3,19,0 theme_park_rollercoaster_02_Simon_MD_4@3,20,0 theme_park_rollercoaster_02_Simon_MD_5@3,21,0 theme_park_rollercoaster_02_Simon_MD_6@3,22,0 theme_park_rollercoaster_02_Simon_MD_7@3,23,0 theme_park_rollercoaster_02_Simon_MD_8@3,23,1 theme_park_rollercoaster_02_Simon_MD_9@3,24,0 theme_park_rollercoaster_02_Simon_MD_10@3,24,1 theme_park_rollercoaster_02_Simon_MD_11@3,25,0 theme_park_rollercoaster_02_Simon_MD_12@3,25,1 theme_park_rollercoaster_02_Simon_MD_14@3,26,1 theme_park_rollercoaster_02_Simon_MD_15@3,26,2 theme_park_rollercoaster_02_Simon_MD_17@3,27,1 theme_park_rollercoaster_02_Simon_MD_18@3,27,2 theme_park_rollercoaster_02_Simon_MD_19@3,27,3 theme_park_rollercoaster_02_Simon_MD_22@3,28,2 theme_park_rollercoaster_02_Simon_MD_23@3,28,3 theme_park_rollercoaster_02_Simon_MD_24@3,28,4 theme_park_rollercoaster_02_Simon_MD_25@3,28,5 theme_park_rollercoaster_02_Simon_MD_26@3,28,6 theme_park_rollercoaster_02_Simon_MD_27@3,28,7 theme_park_rollercoaster_02_Simon_MD_28@3,28,8 theme_park_rollercoaster_02_Simon_MD_30@0,26,0 theme_park_rollercoaster_02_Simon_MD_31@0,26,1 theme_park_rollercoaster_02_Simon_MD_32@0,26,2 theme_park_rollercoaster_02_Simon_MD_33@0,26,3 theme_park_rollercoaster_02_Simon_MD_34@0,26,4 theme_park_rollercoaster_02_Simon_MD_35@3,29,6 theme_park_rollercoaster_02_Simon_MD_36@3,29,7 theme_park_rollercoaster_02_Simon_MD_38@0,27,0 theme_park_rollercoaster_02_Simon_MD_39@0,27,1 theme_park_rollercoaster_02_Simon_MD_40@0,27,2 theme_park_rollercoaster_02_Simon_MD_41@0,27,3 theme_park_rollercoaster_02_Simon_MD_42@0,27,4 theme_park_rollercoaster_02_Simon_MD_43@0,27,5 theme_park_rollercoaster_02_Simon_MD_50@0,28,1 theme_park_rollercoaster_02_Simon_MD_64@3,27,6 theme_park_rollercoaster_02_Simon_MD_65@3,27,7 theme_park_rollercoaster_02_Simon_MD_66@3,27,8 theme_park_rollercoaster_02_Simon_MD_68@3,26,7 theme_park_rollercoaster_02_Simon_MD_69@3,26,8 theme_park_rollercoaster_02_Simon_MD_70@3,26,9 theme_park_rollercoaster_02_Simon_MD_71@3,25,7 theme_park_rollercoaster_02_Simon_MD_72@3,25,8 theme_park_rollercoaster_02_Simon_MD_73@3,25,9 theme_park_rollercoaster_02_Simon_MD_74@3,24,8 theme_park_rollercoaster_02_Simon_MD_75@3,24,9 theme_park_rollercoaster_02_Simon_MD_76@3,23,8 theme_park_rollercoaster_02_Simon_MD_77@3,23,9 theme_park_rollercoaster_02_Simon_MD_78@3,22,8 theme_park_rollercoaster_02_Simon_MD_79@3,22,9 theme_park_rollercoaster_02_Simon_MD_80@3,22,10 theme_park_rollercoaster_02_Simon_MD_81@3,21,9 theme_park_rollercoaster_02_Simon_MD_82@3,21,10 theme_park_rollercoaster_02_Simon_MD_83@3,20,9 theme_park_rollercoaster_02_Simon_MD_84@3,20,10 theme_park_rollercoaster_02_Simon_MD_85@3,19,9 theme_park_rollercoaster_02_Simon_MD_86@3,19,10 theme_park_rollercoaster_02_Simon_MD_87@3,18,9 theme_park_rollercoaster_02_Simon_MD_88@3,18,10 theme_park_rollercoaster_02_Simon_MD_89@3,17,9 theme_park_rollercoaster_02_Simon_MD_90@3,17,10 theme_park_rollercoaster_02_Simon_MD_91@3,16,9 theme_park_rollercoaster_02_Simon_MD_92@3,16,10 theme_park_rollercoaster_02_Simon_MD_93@3,15,9 theme_park_rollercoaster_02_Simon_MD_94@3,15,10 theme_park_rollercoaster_02_Simon_MD_95@3,14,9 theme_park_rollercoaster_02_Simon_MD_96@3,14,10 theme_park_rollercoaster_02_Simon_MD_97@3,13,9 theme_park_rollercoaster_02_Simon_MD_98@3,13,10 theme_park_rollercoaster_02_Simon_MD_99@3,12,9 theme_park_rollercoaster_02_Simon_MD_100@3,12,10 theme_park_rollercoaster_02_Simon_MD_101@3,11,9 theme_park_rollercoaster_02_Simon_MD_102@3,11,10 theme_park_rollercoaster_02_Simon_MD_103@3,10,9 theme_park_rollercoaster_02_Simon_MD_104@3,10,10 theme_park_rollercoaster_02_Simon_MD_105@3,9,9 theme_park_rollercoaster_02_Simon_MD_106@3,9,10 theme_park_rollercoaster_02_Simon_MD_107@3,8,9 theme_park_rollercoaster_02_Simon_MD_108@3,7,9 theme_park_rollercoaster_02_Simon_MD_109@3,6,8 theme_park_rollercoaster_02_Simon_MD_110@3,6,9 theme_park_rollercoaster_02_Simon_MD_111@3,5,8 theme_park_rollercoaster_02_Simon_MD_112@3,5,9 theme_park_rollercoaster_02_Simon_MD_113@3,4,7 theme_park_rollercoaster_02_Simon_MD_114@3,4,8 theme_park_rollercoaster_02_Simon_MD_115@3,3,8 theme_park_rollercoaster_02_Simon_MD_116@3,3,7 theme_park_rollercoaster_02_Simon_MD_117@3,3,6 theme_park_rollercoaster_02_Simon_MD_118@3,2,7 theme_park_rollercoaster_02_Simon_MD_119@3,2,6 theme_park_rollercoaster_02_Simon_MD_120@3,2,5 theme_park_rollercoaster_02_Simon_MD_121@3,2,4 theme_park_rollercoaster_02_Simon_MD_122@3,2,3 theme_park_rollercoaster_02_Simon_MD_123@3,2,2 theme_park_rollercoaster_02_Simon_MD_124@6,5,2 theme_park_rollercoaster_02_Simon_MD_125@6,5,1 theme_park_rollercoaster_02_Simon_MD_128@3,1,6 theme_park_rollercoaster_02_Simon_MD_129@3,1,5 theme_park_rollercoaster_02_Simon_MD_130@3,1,4 theme_park_rollercoaster_02_Simon_MD_131@3,1,3 theme_park_rollercoaster_02_Simon_MD_132@3,1,2 theme_park_rollercoaster_02_Simon_MD_133@6,4,2 theme_park_rollercoaster_02_Simon_MD_136@1,26,0 theme_park_rollercoaster_02_Simon_MD_138@3,0,5 theme_park_rollercoaster_02_Simon_MD_139@3,0,4 theme_park_rollercoaster_02_Simon_MD_140@3,0,3 theme_park_rollercoaster_02_Simon_MD_141@3,0,2 theme_park_rollercoaster_02_Simon_MD_144@1,25,0 theme_park_rollercoaster_02_Simon_MD_150@6,5,0 theme_park_rollercoaster_02_Simon_MD_158@3,3,3 theme_park_rollercoaster_02_Simon_MD_159@3,3,2 theme_park_rollercoaster_02_Simon_MD_160@3,3,1 theme_park_rollercoaster_02_Simon_MD_161@3,3,0 theme_park_rollercoaster_02_Simon_MD_163@3,4,2 theme_park_rollercoaster_02_Simon_MD_164@3,4,1 theme_park_rollercoaster_02_Simon_MD_165@3,4,0 theme_park_rollercoaster_02_Simon_MD_167@3,5,1 theme_park_rollercoaster_02_Simon_MD_168@3,5,0 theme_park_rollercoaster_02_Simon_MD_169@6,9,0 theme_park_rollercoaster_02_Simon_MD_170@3,6,0 theme_park_rollercoaster_02_Simon_MD_171@3,6,1 theme_park_rollercoaster_02_Simon_MD_173@3,7,0
 # [2] Sheet 02: approach track 172-179 on slanted leg 151/152, ending on pillar 180-182 (31458 + 31459 joined, seam 68 votes, 0 overlap). REPLACES assembly_fixes lines 2258 and 2261  [final_2.png] (likely)
@@ -10840,3 +10827,1300 @@ place theme_park_rollercoaster_02_Simon_MD_151@0,0,0 theme_park_rollercoaster_02
 # single pieces from sweep 2
 alone location_business_office_ddd_01 11
 alone theme_park_rollercoaster_02_Simon_MD 45
+
+# sweep 3, sign halves and pieces shown as variants: signs and murals laid out whole, double door frames and windows, garage doors, toppled furniture, tents, graffiti; mixed items split
+# [final_1] airplane_tiles_C47_02_Simon_MD: C-47 broken-off rear fuselage with striped barrel and holed tail fin. MISSING: 146 (fin edge right of 145) and 149 (fin tip right of 148) close the cut fin edge, mirroring the C47_04 line (146@0,8,1 / 149@1,9,2 there). All coords shifted dy+1. REPLACES assembly_fixes line 10777; also drop 146 from the alone line 9574 (sure)
+place airplane_tiles_C47_02_Simon_MD_129@0,1,0 airplane_tiles_C47_02_Simon_MD_130@1,1,0 airplane_tiles_C47_02_Simon_MD_131@2,1,0 airplane_tiles_C47_02_Simon_MD_132@3,1,0 airplane_tiles_C47_02_Simon_MD_133@4,1,0 airplane_tiles_C47_02_Simon_MD_134@5,1,0 airplane_tiles_C47_02_Simon_MD_135@6,1,0 airplane_tiles_C47_02_Simon_MD_136@7,1,0 airplane_tiles_C47_02_Simon_MD_137@0,1,1 airplane_tiles_C47_02_Simon_MD_138@1,1,1 airplane_tiles_C47_02_Simon_MD_139@2,1,1 airplane_tiles_C47_02_Simon_MD_140@3,1,1 airplane_tiles_C47_02_Simon_MD_141@4,1,1 airplane_tiles_C47_02_Simon_MD_142@5,1,1 airplane_tiles_C47_02_Simon_MD_143@6,1,1 airplane_tiles_C47_02_Simon_MD_144@7,1,1 airplane_tiles_C47_02_Simon_MD_145@8,1,1 airplane_tiles_C47_02_Simon_MD_146@8,0,1 airplane_tiles_C47_02_Simon_MD_147@7,1,2 airplane_tiles_C47_02_Simon_MD_148@8,1,2 airplane_tiles_C47_02_Simon_MD_149@9,1,2
+# [final_5] theme_park_ferris_wheel_01_SimonMD: whole wheel, identical to assembly_fixes line 10835 except: back-right leg sliver 267 0,11,1 -> 2,13,2 (same screen x, 48 px higher; closes the kink where leg 266 meets foot 268) and thin grey ground line 18 added at 1,13,0 (its right end meets the left end of line 146 to the pixel). REPLACES assembly_fixes line 10835 (267: sure; 18: likely)
+place theme_park_ferris_wheel_01_SimonMD_0@2,18,1 theme_park_ferris_wheel_01_SimonMD_1@2,17,1 theme_park_ferris_wheel_01_SimonMD_2@2,17,2 theme_park_ferris_wheel_01_SimonMD_3@2,16,2 theme_park_ferris_wheel_01_SimonMD_4@2,16,3 theme_park_ferris_wheel_01_SimonMD_5@2,15,3 theme_park_ferris_wheel_01_SimonMD_6@2,15,4 theme_park_ferris_wheel_01_SimonMD_7@2,15,5 theme_park_ferris_wheel_01_SimonMD_8@2,14,4 theme_park_ferris_wheel_01_SimonMD_9@2,14,5 theme_park_ferris_wheel_01_SimonMD_10@2,14,6 theme_park_ferris_wheel_01_SimonMD_11@2,13,5 theme_park_ferris_wheel_01_SimonMD_12@2,13,4 theme_park_ferris_wheel_01_SimonMD_13@3,12,3 theme_park_ferris_wheel_01_SimonMD_14@2,12,3 theme_park_ferris_wheel_01_SimonMD_15@2,12,2 theme_park_ferris_wheel_01_SimonMD_16@2,11,2 theme_park_ferris_wheel_01_SimonMD_17@2,10,1 theme_park_ferris_wheel_01_SimonMD_18@1,13,0 theme_park_ferris_wheel_01_SimonMD_19@1,14,1 theme_park_ferris_wheel_01_SimonMD_20@1,14,2 theme_park_ferris_wheel_01_SimonMD_21@1,14,3 theme_park_ferris_wheel_01_SimonMD_22@1,14,4 theme_park_ferris_wheel_01_SimonMD_23@1,14,5 theme_park_ferris_wheel_01_SimonMD_24@1,14,6 theme_park_ferris_wheel_01_SimonMD_25@1,14,7 theme_park_ferris_wheel_01_SimonMD_26@1,14,8 theme_park_ferris_wheel_01_SimonMD_27@1,14,9 theme_park_ferris_wheel_01_SimonMD_28@1,14,10 theme_park_ferris_wheel_01_SimonMD_29@1,15,1 theme_park_ferris_wheel_01_SimonMD_30@1,15,2 theme_park_ferris_wheel_01_SimonMD_31@1,15,3 theme_park_ferris_wheel_01_SimonMD_32@1,15,4 theme_park_ferris_wheel_01_SimonMD_33@1,15,5 theme_park_ferris_wheel_01_SimonMD_34@1,15,6 theme_park_ferris_wheel_01_SimonMD_35@1,15,7 theme_park_ferris_wheel_01_SimonMD_36@1,15,8 theme_park_ferris_wheel_01_SimonMD_37@1,15,9 theme_park_ferris_wheel_01_SimonMD_38@1,15,10 theme_park_ferris_wheel_01_SimonMD_39@1,16,2 theme_park_ferris_wheel_01_SimonMD_40@1,16,1 theme_park_ferris_wheel_01_SimonMD_41@1,16,3 theme_park_ferris_wheel_01_SimonMD_42@1,16,4 theme_park_ferris_wheel_01_SimonMD_43@1,16,5 theme_park_ferris_wheel_01_SimonMD_44@1,16,6 theme_park_ferris_wheel_01_SimonMD_45@1,16,7 theme_park_ferris_wheel_01_SimonMD_46@1,16,8 theme_park_ferris_wheel_01_SimonMD_47@1,16,9 theme_park_ferris_wheel_01_SimonMD_48@1,16,10 theme_park_ferris_wheel_01_SimonMD_49@1,17,1 theme_park_ferris_wheel_01_SimonMD_50@1,17,2 theme_park_ferris_wheel_01_SimonMD_51@1,17,3 theme_park_ferris_wheel_01_SimonMD_52@1,17,4 theme_park_ferris_wheel_01_SimonMD_53@1,17,5 theme_park_ferris_wheel_01_SimonMD_54@1,17,6 theme_park_ferris_wheel_01_SimonMD_55@1,17,7 theme_park_ferris_wheel_01_SimonMD_56@1,17,8 theme_park_ferris_wheel_01_SimonMD_57@1,17,9 theme_park_ferris_wheel_01_SimonMD_58@1,17,10 theme_park_ferris_wheel_01_SimonMD_59@1,18,1 theme_park_ferris_wheel_01_SimonMD_60@1,18,2 theme_park_ferris_wheel_01_SimonMD_61@1,18,3 theme_park_ferris_wheel_01_SimonMD_62@1,18,4 theme_park_ferris_wheel_01_SimonMD_63@1,18,5 theme_park_ferris_wheel_01_SimonMD_64@1,18,6 theme_park_ferris_wheel_01_SimonMD_65@1,18,7 theme_park_ferris_wheel_01_SimonMD_66@1,18,8 theme_park_ferris_wheel_01_SimonMD_67@1,18,9 theme_park_ferris_wheel_01_SimonMD_68@1,18,10 theme_park_ferris_wheel_01_SimonMD_69@1,19,1 theme_park_ferris_wheel_01_SimonMD_70@1,19,2 theme_park_ferris_wheel_01_SimonMD_71@1,19,3 theme_park_ferris_wheel_01_SimonMD_72@1,19,4 theme_park_ferris_wheel_01_SimonMD_73@1,19,5 theme_park_ferris_wheel_01_SimonMD_74@1,19,6 theme_park_ferris_wheel_01_SimonMD_75@1,19,7 theme_park_ferris_wheel_01_SimonMD_76@1,19,8 theme_park_ferris_wheel_01_SimonMD_77@1,19,9 theme_park_ferris_wheel_01_SimonMD_78@1,19,10 theme_park_ferris_wheel_01_SimonMD_79@1,20,9 theme_park_ferris_wheel_01_SimonMD_80@1,20,1 theme_park_ferris_wheel_01_SimonMD_81@1,20,2 theme_park_ferris_wheel_01_SimonMD_82@1,20,3 theme_park_ferris_wheel_01_SimonMD_83@1,20,4 theme_park_ferris_wheel_01_SimonMD_84@1,20,5 theme_park_ferris_wheel_01_SimonMD_85@1,20,6 theme_park_ferris_wheel_01_SimonMD_86@1,20,7 theme_park_ferris_wheel_01_SimonMD_87@1,20,8 theme_park_ferris_wheel_01_SimonMD_88@1,21,2 theme_park_ferris_wheel_01_SimonMD_89@1,21,3 theme_park_ferris_wheel_01_SimonMD_90@1,21,4 theme_park_ferris_wheel_01_SimonMD_91@1,21,5 theme_park_ferris_wheel_01_SimonMD_92@1,21,6 theme_park_ferris_wheel_01_SimonMD_93@1,21,7 theme_park_ferris_wheel_01_SimonMD_94@1,21,8 theme_park_ferris_wheel_01_SimonMD_95@1,21,9 theme_park_ferris_wheel_01_SimonMD_96@1,22,2 theme_park_ferris_wheel_01_SimonMD_97@1,22,3 theme_park_ferris_wheel_01_SimonMD_98@1,22,4 theme_park_ferris_wheel_01_SimonMD_99@1,22,5 theme_park_ferris_wheel_01_SimonMD_100@1,22,6 theme_park_ferris_wheel_01_SimonMD_101@1,22,7 theme_park_ferris_wheel_01_SimonMD_102@1,22,8 theme_park_ferris_wheel_01_SimonMD_103@1,22,9 theme_park_ferris_wheel_01_SimonMD_104@1,23,8 theme_park_ferris_wheel_01_SimonMD_105@1,23,2 theme_park_ferris_wheel_01_SimonMD_106@1,23,3 theme_park_ferris_wheel_01_SimonMD_107@1,23,4 theme_park_ferris_wheel_01_SimonMD_108@1,23,5 theme_park_ferris_wheel_01_SimonMD_109@1,23,6 theme_park_ferris_wheel_01_SimonMD_110@1,23,7 theme_park_ferris_wheel_01_SimonMD_111@1,23,9 theme_park_ferris_wheel_01_SimonMD_112@1,24,3 theme_park_ferris_wheel_01_SimonMD_113@1,24,4 theme_park_ferris_wheel_01_SimonMD_114@1,24,5 theme_park_ferris_wheel_01_SimonMD_115@1,24,6 theme_park_ferris_wheel_01_SimonMD_116@1,24,7 theme_park_ferris_wheel_01_SimonMD_117@1,24,8 theme_park_ferris_wheel_01_SimonMD_118@1,25,3 theme_park_ferris_wheel_01_SimonMD_119@1,25,4 theme_park_ferris_wheel_01_SimonMD_120@1,25,5 theme_park_ferris_wheel_01_SimonMD_121@1,25,6 theme_park_ferris_wheel_01_SimonMD_122@1,25,7 theme_park_ferris_wheel_01_SimonMD_123@1,25,8 theme_park_ferris_wheel_01_SimonMD_124@1,26,3 theme_park_ferris_wheel_01_SimonMD_125@1,26,4 theme_park_ferris_wheel_01_SimonMD_126@1,26,5 theme_park_ferris_wheel_01_SimonMD_127@1,26,6 theme_park_ferris_wheel_01_SimonMD_128@1,26,7 theme_park_ferris_wheel_01_SimonMD_129@0,26,5 theme_park_ferris_wheel_01_SimonMD_136@1,13,1 theme_park_ferris_wheel_01_SimonMD_137@1,13,2 theme_park_ferris_wheel_01_SimonMD_138@1,13,3 theme_park_ferris_wheel_01_SimonMD_139@1,13,4 theme_park_ferris_wheel_01_SimonMD_140@1,13,5 theme_park_ferris_wheel_01_SimonMD_141@1,13,6 theme_park_ferris_wheel_01_SimonMD_142@1,13,7 theme_park_ferris_wheel_01_SimonMD_143@1,13,8 theme_park_ferris_wheel_01_SimonMD_144@1,13,9 theme_park_ferris_wheel_01_SimonMD_145@1,13,10 theme_park_ferris_wheel_01_SimonMD_146@1,12,0 theme_park_ferris_wheel_01_SimonMD_147@1,12,1 theme_park_ferris_wheel_01_SimonMD_148@1,12,2 theme_park_ferris_wheel_01_SimonMD_149@1,12,3 theme_park_ferris_wheel_01_SimonMD_150@1,12,4 theme_park_ferris_wheel_01_SimonMD_151@1,12,5 theme_park_ferris_wheel_01_SimonMD_152@1,12,6 theme_park_ferris_wheel_01_SimonMD_153@1,12,7 theme_park_ferris_wheel_01_SimonMD_154@1,12,8 theme_park_ferris_wheel_01_SimonMD_155@1,12,9 theme_park_ferris_wheel_01_SimonMD_156@1,12,10 theme_park_ferris_wheel_01_SimonMD_157@1,11,1 theme_park_ferris_wheel_01_SimonMD_158@1,11,2 theme_park_ferris_wheel_01_SimonMD_159@1,11,3 theme_park_ferris_wheel_01_SimonMD_160@1,11,4 theme_park_ferris_wheel_01_SimonMD_161@1,11,5 theme_park_ferris_wheel_01_SimonMD_162@1,11,6 theme_park_ferris_wheel_01_SimonMD_163@1,11,7 theme_park_ferris_wheel_01_SimonMD_164@1,11,8 theme_park_ferris_wheel_01_SimonMD_165@1,11,9 theme_park_ferris_wheel_01_SimonMD_166@1,11,10 theme_park_ferris_wheel_01_SimonMD_167@1,10,1 theme_park_ferris_wheel_01_SimonMD_168@1,10,2 theme_park_ferris_wheel_01_SimonMD_169@1,10,3 theme_park_ferris_wheel_01_SimonMD_170@1,10,4 theme_park_ferris_wheel_01_SimonMD_171@1,10,5 theme_park_ferris_wheel_01_SimonMD_172@1,10,6 theme_park_ferris_wheel_01_SimonMD_173@1,10,7 theme_park_ferris_wheel_01_SimonMD_174@1,10,8 theme_park_ferris_wheel_01_SimonMD_175@1,10,9 theme_park_ferris_wheel_01_SimonMD_176@1,10,10 theme_park_ferris_wheel_01_SimonMD_177@1,9,1 theme_park_ferris_wheel_01_SimonMD_178@1,9,2 theme_park_ferris_wheel_01_SimonMD_179@1,9,3 theme_park_ferris_wheel_01_SimonMD_180@1,9,4 theme_park_ferris_wheel_01_SimonMD_181@1,9,5 theme_park_ferris_wheel_01_SimonMD_182@1,9,6 theme_park_ferris_wheel_01_SimonMD_183@1,9,7 theme_park_ferris_wheel_01_SimonMD_184@1,9,8 theme_park_ferris_wheel_01_SimonMD_185@1,9,9 theme_park_ferris_wheel_01_SimonMD_186@1,8,1 theme_park_ferris_wheel_01_SimonMD_187@1,8,2 theme_park_ferris_wheel_01_SimonMD_188@1,8,3 theme_park_ferris_wheel_01_SimonMD_189@1,8,4 theme_park_ferris_wheel_01_SimonMD_190@1,8,5 theme_park_ferris_wheel_01_SimonMD_191@1,8,6 theme_park_ferris_wheel_01_SimonMD_192@1,8,7 theme_park_ferris_wheel_01_SimonMD_193@1,8,8 theme_park_ferris_wheel_01_SimonMD_194@1,8,9 theme_park_ferris_wheel_01_SimonMD_195@1,7,1 theme_park_ferris_wheel_01_SimonMD_196@1,7,2 theme_park_ferris_wheel_01_SimonMD_197@1,7,3 theme_park_ferris_wheel_01_SimonMD_198@1,7,4 theme_park_ferris_wheel_01_SimonMD_199@1,7,5 theme_park_ferris_wheel_01_SimonMD_200@1,7,6 theme_park_ferris_wheel_01_SimonMD_201@1,7,7 theme_park_ferris_wheel_01_SimonMD_202@1,7,8 theme_park_ferris_wheel_01_SimonMD_203@1,7,9 theme_park_ferris_wheel_01_SimonMD_204@1,6,2 theme_park_ferris_wheel_01_SimonMD_205@1,6,3 theme_park_ferris_wheel_01_SimonMD_206@1,6,4 theme_park_ferris_wheel_01_SimonMD_207@1,6,5 theme_park_ferris_wheel_01_SimonMD_208@1,6,6 theme_park_ferris_wheel_01_SimonMD_209@1,6,7 theme_park_ferris_wheel_01_SimonMD_210@1,6,8 theme_park_ferris_wheel_01_SimonMD_211@1,6,9 theme_park_ferris_wheel_01_SimonMD_212@1,5,2 theme_park_ferris_wheel_01_SimonMD_213@1,5,3 theme_park_ferris_wheel_01_SimonMD_214@1,5,4 theme_park_ferris_wheel_01_SimonMD_215@1,5,5 theme_park_ferris_wheel_01_SimonMD_216@1,5,6 theme_park_ferris_wheel_01_SimonMD_217@1,5,7 theme_park_ferris_wheel_01_SimonMD_218@1,5,8 theme_park_ferris_wheel_01_SimonMD_219@1,4,2 theme_park_ferris_wheel_01_SimonMD_220@1,4,3 theme_park_ferris_wheel_01_SimonMD_221@1,4,4 theme_park_ferris_wheel_01_SimonMD_222@1,4,5 theme_park_ferris_wheel_01_SimonMD_223@1,4,6 theme_park_ferris_wheel_01_SimonMD_224@1,4,7 theme_park_ferris_wheel_01_SimonMD_225@1,4,8 theme_park_ferris_wheel_01_SimonMD_226@1,3,2 theme_park_ferris_wheel_01_SimonMD_227@1,3,3 theme_park_ferris_wheel_01_SimonMD_228@1,3,4 theme_park_ferris_wheel_01_SimonMD_229@1,3,5 theme_park_ferris_wheel_01_SimonMD_230@1,3,6 theme_park_ferris_wheel_01_SimonMD_231@1,3,7 theme_park_ferris_wheel_01_SimonMD_232@1,3,8 theme_park_ferris_wheel_01_SimonMD_233@1,2,3 theme_park_ferris_wheel_01_SimonMD_234@1,2,4 theme_park_ferris_wheel_01_SimonMD_235@1,2,5 theme_park_ferris_wheel_01_SimonMD_236@1,2,6 theme_park_ferris_wheel_01_SimonMD_237@1,2,7 theme_park_ferris_wheel_01_SimonMD_238@1,1,3 theme_park_ferris_wheel_01_SimonMD_239@1,1,4 theme_park_ferris_wheel_01_SimonMD_240@1,1,5 theme_park_ferris_wheel_01_SimonMD_241@1,1,6 theme_park_ferris_wheel_01_SimonMD_242@1,1,7 theme_park_ferris_wheel_01_SimonMD_243@2,1,5 theme_park_ferris_wheel_01_SimonMD_244@1,0,5 theme_park_ferris_wheel_01_SimonMD_248@0,18,1 theme_park_ferris_wheel_01_SimonMD_249@0,17,1 theme_park_ferris_wheel_01_SimonMD_250@0,17,2 theme_park_ferris_wheel_01_SimonMD_251@0,17,3 theme_park_ferris_wheel_01_SimonMD_252@0,16,2 theme_park_ferris_wheel_01_SimonMD_253@0,16,3 theme_park_ferris_wheel_01_SimonMD_254@0,16,4 theme_park_ferris_wheel_01_SimonMD_255@0,15,3 theme_park_ferris_wheel_01_SimonMD_256@0,15,4 theme_park_ferris_wheel_01_SimonMD_257@0,15,5 theme_park_ferris_wheel_01_SimonMD_258@0,14,5 theme_park_ferris_wheel_01_SimonMD_259@0,14,6 theme_park_ferris_wheel_01_SimonMD_260@0,13,6 theme_park_ferris_wheel_01_SimonMD_261@0,13,5 theme_park_ferris_wheel_01_SimonMD_262@0,13,4 theme_park_ferris_wheel_01_SimonMD_263@0,12,4 theme_park_ferris_wheel_01_SimonMD_264@0,12,3 theme_park_ferris_wheel_01_SimonMD_265@0,11,3 theme_park_ferris_wheel_01_SimonMD_266@0,11,2 theme_park_ferris_wheel_01_SimonMD_267@2,13,2 theme_park_ferris_wheel_01_SimonMD_268@0,10,1
+# 1. Spirit Halloween "Authentic Z" shield logo with Ghostface, N wall (2 pieces)
+place AuthenticZ_Store_0@0,0,0 AuthenticZ_Store_1@1,0,0
+# 2. Spirit Halloween "Authentic Z" shield logo with Ghostface, W wall (2 pieces)
+place AuthenticZ_Store_2@0,1,0 AuthenticZ_Store_3@0,0,0
+# 3. "SPIRIT / AUTHENTIC Z" lettering, N wall (2 pieces)
+place AuthenticZ_Store_4@0,0,0 AuthenticZ_Store_5@1,0,0
+# 4. "SPIRIT / AUTHENTIC Z" lettering, W wall (2 pieces)
+place AuthenticZ_Store_6@0,1,0 AuthenticZ_Store_7@0,0,0
+# 5. "BOOKIES" lettering with open-book O's, W wall (3 pieces)
+place Bookies_Store_0@0,2,0 Bookies_Store_1@0,1,0 Bookies_Store_2@0,0,0
+# 6. "BOOKIES" lettering with open-book O's, N wall (3 pieces)
+place Bookies_Store_3@0,0,0 Bookies_Store_4@1,0,0 Bookies_Store_5@2,0,0
+# 7. "After The Fall / Grand Prix" lettering, W wall (4 pieces)
+place atf_grandprix_01_8@0,3,0 atf_grandprix_01_9@0,2,0 atf_grandprix_01_10@0,1,0 atf_grandprix_01_11@0,0,0
+# 8. "Lifes A Breeze / NAIL & SPA" framed sign, N wall (4 pieces)
+place green_valley_lake_01_12@0,0,0 green_valley_lake_01_13@1,0,0 green_valley_lake_01_14@2,0,0 green_valley_lake_01_15@3,0,0
+# 9. "HET'S PIZZA HOUSE" framed sign with notched top, N wall (5 pieces; split out of mixed item 19685)
+place green_valley_lake_01_34@0,0,0 green_valley_lake_01_35@1,0,0 green_valley_lake_01_36@2,0,0 green_valley_lake_01_37@3,0,0 green_valley_lake_01_38@4,0,0
+# 10. "FOSSOIL" gas station sign, N wall (FOSS + SOIL)
+place green_valley_lake_01_40@0,0,0 green_valley_lake_01_41@1,0,0
+# 11. "HOT DOGS & SNACKS" sign, N wall (42 from item 19685 + loose 43)
+place green_valley_lake_01_42@0,0,0 green_valley_lake_01_43@1,0,0
+# 12. "BEER CAVE" sign, N wall (BEER + CAVE share one frame; split out of item 19685)
+place green_valley_lake_01_44@0,0,0 green_valley_lake_01_45@1,0,0
+# 13. "PABBIQO LOGGING CO." wall lettering, N wall (8 pieces)
+place green_valley_lake_04_72@0,0,0 green_valley_lake_04_73@1,0,0 green_valley_lake_04_74@2,0,0 green_valley_lake_04_75@3,0,0 green_valley_lake_04_76@4,0,0 green_valley_lake_04_77@5,0,0 green_valley_lake_04_78@6,0,0 green_valley_lake_04_79@7,0,0
+# 14. "The Italian Bowl" neon: arched text + spaghetti with fork + red bowl, W wall (joins items 17949/17950/17951)
+place lighting_Simon_MD_on_42@0,1,0 lighting_Simon_MD_on_43@0,0,0 lighting_Simon_MD_on_44@0,1,0 lighting_Simon_MD_on_45@0,0,0 lighting_Simon_MD_on_46@0,1,0 lighting_Simon_MD_on_47@0,0,0
+# 15. "The Italian Bowl" neon: arched text + spaghetti with fork + red bowl, N wall (joins items 17949/17950/17951)
+place lighting_Simon_MD_on_48@0,0,0 lighting_Simon_MD_on_49@1,0,0 lighting_Simon_MD_on_50@0,0,0 lighting_Simon_MD_on_51@1,0,0 lighting_Simon_MD_on_52@0,0,0 lighting_Simon_MD_on_53@1,0,0
+# 16. Coloured chalk hopscotch 1-10 on the floor, running along y (0 from item 22499, 1 from 22500, 2 from 22501)
+place location_community_school_02_0@0,2,0 location_community_school_02_1@0,1,0 location_community_school_02_2@0,0,0
+# 17. Coloured chalk hopscotch 1-10 on the floor, running along x (5 from item 22499, 4 from 22500, 3 from 22501)
+place location_community_school_02_3@0,0,0 location_community_school_02_4@1,0,0 location_community_school_02_5@2,0,0
+# 18. White chalk hopscotch 1-10 on the floor, running along y (10 from item 22503, 9/8 from 22502)
+place location_community_school_02_8@0,2,0 location_community_school_02_9@0,1,0 location_community_school_02_10@0,0,0
+# 19. White chalk hopscotch 1-10 on the floor, running along x (11 from item 22503, 12/13 from 22502)
+place location_community_school_02_11@0,0,0 location_community_school_02_12@1,0,0 location_community_school_02_13@2,0,0
+# 20. "Pizza Whirled" oval neon sign, N wall (2 pieces)
+place location_restaurant_pizzawhirled_01_on_73@0,0,0 location_restaurant_pizzawhirled_01_on_74@1,0,0
+# 21. "Pizza Whirled" oval neon sign, W wall (3 pieces)
+place location_restaurant_pizzawhirled_01_on_75@0,1,0 location_restaurant_pizzawhirled_01_on_76@0,2,0 location_restaurant_pizzawhirled_01_on_78@0,0,0
+# 22. "SEAHORSE COFFEE" banner, N wall, low mount (neighbour item 22794, not on my list)
+place location_restaurant_seahorse_01_64@0,0,0 location_restaurant_seahorse_01_65@1,0,0 location_restaurant_seahorse_01_66@2,0,0
+# 23. "SEAHORSE COFFEE" banner, W wall, low mount (neighbour item 22794, not on my list)
+place location_restaurant_seahorse_01_67@0,2,0 location_restaurant_seahorse_01_68@0,1,0 location_restaurant_seahorse_01_69@0,0,0
+# 24. "SEAHORSE COFFEE" banner, N wall, high mount (neighbour item 22795, not on my list)
+place location_restaurant_seahorse_01_72@0,0,0 location_restaurant_seahorse_01_73@1,0,0 location_restaurant_seahorse_01_74@2,0,0
+# 25. "SEAHORSE COFFEE" banner, W wall, high mount (neighbour item 22795, not on my list)
+place location_restaurant_seahorse_01_75@0,2,0 location_restaurant_seahorse_01_76@0,1,0 location_restaurant_seahorse_01_77@0,0,0
+# Obs_01 item 8550 is mixed: 27/28 are one scanner machine in two facings; 5 FLUX nameplate, 21 two round buttons, 30 dome lamp are separate
+item Obs_01_27 Obs_01_28
+# dungeon_keeper_02 item 16853 holds three different name plaques: Troll, Skeleton, Salamander (each in two facings)
+item dungeon_keeper_02_Simon_MD_74 dungeon_keeper_02_Simon_MD_75
+item dungeon_keeper_02_Simon_MD_76 dungeon_keeper_02_Simon_MD_77
+item dungeon_keeper_02_Simon_MD_78 dungeon_keeper_02_Simon_MD_79
+# police_01 item 22483: room-name wall labels (Dining, Chapel, Intake ... Unit 1) stay one label kit; 122/123 are a window frame in two facings
+item location_community_police_01_86 location_community_police_01_87 location_community_police_01_88 location_community_police_01_89 location_community_police_01_90 location_community_police_01_91 location_community_police_01_92 location_community_police_01_94 location_community_police_01_95 location_community_police_01_96 location_community_police_01_98 location_community_police_01_99
+item location_community_police_01_122 location_community_police_01_123
+# school_02: leftover chalk drawings paired by drawing (coloured + white versions): butterfly, little house, flower
+item location_community_school_02_16 location_community_school_02_17
+item location_community_school_02_20 location_community_school_02_21
+item location_community_school_02_22 location_community_school_02_23
+# school_02 item 22505 mixed: 29 squirrel cut-out goes with its other facing 30; 37/38 bear cut-out
+item location_community_school_02_29 location_community_school_02_30
+item location_community_school_02_37 location_community_school_02_38
+# 1: location_restaurant_spiffos_02_on: Spiffo's sign with lying Spiffo, W wall (twin of the placed N sign 0-5) (sure)
+place location_restaurant_spiffos_02_on_8@0,5,0 location_restaurant_spiffos_02_on_9@0,4,0 location_restaurant_spiffos_02_on_10@0,3,0 location_restaurant_spiffos_02_on_11@0,2,0 location_restaurant_spiffos_02_on_12@0,1,0 location_restaurant_spiffos_02_on_13@0,0,0
+# 2: location_restaurant_spiffos_02_on: lying Spiffo cut-out, W wall, body + tail (sure)
+place location_restaurant_spiffos_02_on_30@0,1,0 location_restaurant_spiffos_02_on_31@0,0,0
+# 3: location_restaurant_spiffos_02_on: lying Spiffo cut-out, N wall, body + tail tip (sure)
+place location_restaurant_spiffos_02_on_49@0,0,0 location_restaurant_spiffos_02_on_50@1,0,0
+# 4: location_restaurant_spiffos_02_on: lying Spiffo cut-out, W wall, second copy, body + tail tip (sure)
+place location_restaurant_spiffos_02_on_51@0,1,0 location_restaurant_spiffos_02_on_52@0,0,0
+# 5: location_shop_accessories_genericsigns_01: faded painted GUNS & AMMO lettering, W wall (sure)
+place location_shop_accessories_genericsigns_01_14@0,1,0 location_shop_accessories_genericsigns_01_15@0,0,0
+# 6: location_shop_bargNclothes_01: BARG-N-CLOTHES big lettering sign, N wall (2 and 6 were loose) (sure)
+place location_shop_bargNclothes_01_0@0,0,0 location_shop_bargNclothes_01_1@1,0,0 location_shop_bargNclothes_01_2@2,0,0 location_shop_bargNclothes_01_3@3,0,0 location_shop_bargNclothes_01_4@4,0,0 location_shop_bargNclothes_01_5@5,0,0 location_shop_bargNclothes_01_6@6,0,0
+# 7: location_shop_fossoil_01_on: Fossoil dinosaur price sign, N facing (sure)
+place location_shop_fossoil_01_on_48@0,0,0 location_shop_fossoil_01_on_49@1,0,0 location_shop_fossoil_01_on_57@2,0,0
+# 8: location_shop_fossoil_01_on: Fossoil dinosaur price sign, W facing (sure)
+place location_shop_fossoil_01_on_52@0,0,0 location_shop_fossoil_01_on_51@0,1,0 location_shop_fossoil_01_on_50@0,2,0
+# 9: location_shop_gas2go_01: GAS-2-GO fascia lettering, upper, W wall (sure)
+place location_shop_gas2go_01_24@0,4,0 location_shop_gas2go_01_25@0,3,0 location_shop_gas2go_01_26@0,2,0 location_shop_gas2go_01_27@0,1,0 location_shop_gas2go_01_28@0,0,0
+# 10: location_shop_gas2go_01: GAS-2-GO fascia lettering, upper, N wall (sure)
+place location_shop_gas2go_01_33@0,0,0 location_shop_gas2go_01_34@1,0,0 location_shop_gas2go_01_35@2,0,0 location_shop_gas2go_01_36@3,0,0 location_shop_gas2go_01_37@4,0,0
+# 11: location_shop_gas2go_01: GAS-2-GO fascia lettering, lower, W wall (sure)
+place location_shop_gas2go_01_48@0,4,0 location_shop_gas2go_01_49@0,3,0 location_shop_gas2go_01_50@0,2,0 location_shop_gas2go_01_51@0,1,0 location_shop_gas2go_01_52@0,0,0
+# 12: location_shop_gas2go_01: GAS-2-GO fascia lettering, lower, N wall (sure)
+place location_shop_gas2go_01_57@0,0,0 location_shop_gas2go_01_58@1,0,0 location_shop_gas2go_01_59@2,0,0 location_shop_gas2go_01_54@3,0,0 location_shop_gas2go_01_55@4,0,0
+# 13: melos_tiles_shop_signs_03: unlit TREEHORN BOWLING sign with bowling ball, W wall (sure)
+place melos_tiles_shop_signs_03_64@0,7,0 melos_tiles_shop_signs_03_65@0,6,0 melos_tiles_shop_signs_03_66@0,5,0 melos_tiles_shop_signs_03_67@0,4,0 melos_tiles_shop_signs_03_68@0,3,0 melos_tiles_shop_signs_03_69@0,2,0 melos_tiles_shop_signs_03_70@0,1,0 melos_tiles_shop_signs_03_71@0,0,0
+# 14: melos_tiles_shop_signs_03: FUN [bun] BUNS letters, N wall (123 bun was loose) (likely)
+place melos_tiles_shop_signs_03_120@0,0,0 melos_tiles_shop_signs_03_121@1,0,0 melos_tiles_shop_signs_03_122@2,0,0 melos_tiles_shop_signs_03_123@3,0,0 melos_tiles_shop_signs_03_124@4,0,0 melos_tiles_shop_signs_03_125@5,0,0 melos_tiles_shop_signs_03_126@6,0,0 melos_tiles_shop_signs_03_127@7,0,0
+# 15: overlay_messages_wall_01: graffiti, handwritten birthday message, W wall (likely)
+place overlay_messages_wall_01_0@0,2,0 overlay_messages_wall_01_1@0,1,0 overlay_messages_wall_01_2@0,0,0
+# 16: overlay_messages_wall_01: graffiti 'meet me at Spiffo's', W wall (sure)
+place overlay_messages_wall_01_3@0,2,0 overlay_messages_wall_01_4@0,1,0 overlay_messages_wall_01_5@0,0,0
+# 17: overlay_messages_wall_01: graffiti HAVE HOPE, W wall (sure)
+place overlay_messages_wall_01_8@0,2,0 overlay_messages_wall_01_9@0,1,0 overlay_messages_wall_01_10@0,0,0
+# 18: overlay_messages_wall_01: red graffiti KEEP OUT, W wall (sure)
+place overlay_messages_wall_01_6@0,3,0 overlay_messages_wall_01_7@0,2,0 overlay_messages_wall_01_14@0,1,0 overlay_messages_wall_01_15@0,0,0
+# 19: overlay_messages_wall_01: graffiti 'don't trust that FUCKER Jim', N wall (sure)
+place overlay_messages_wall_01_11@0,0,0 overlay_messages_wall_01_12@1,0,0 overlay_messages_wall_01_13@2,0,0
+# 20: overlay_messages_wall_01: graffiti 'I won't become one of them', W wall (sure)
+place overlay_messages_wall_01_16@0,2,0 overlay_messages_wall_01_17@0,1,0 overlay_messages_wall_01_18@0,0,0
+# 21: overlay_messages_wall_01: graffiti THERE IS NO CURE, N wall (sure)
+place overlay_messages_wall_01_19@0,0,0 overlay_messages_wall_01_20@1,0,0 overlay_messages_wall_01_21@2,0,0
+# 22: overlays_containers_Simon_MD: M.A.G.N.U.M. container lettering, W side; adds 27 (final 'M.'); REPLACES assembly_fixes line 3771 (sure)
+place overlays_containers_Simon_MD_32@0,4,0 overlays_containers_Simon_MD_33@0,3,0 overlays_containers_Simon_MD_34@0,2,0 overlays_containers_Simon_MD_35@0,1,0 overlays_containers_Simon_MD_27@0,0,0
+# 23: overlays_containers_Simon_MD: M.A.G.N.U.M. container lettering, N side; adds 31 (final 'M.'); REPLACES assembly_fixes line 3773 (sure)
+place overlays_containers_Simon_MD_36@0,0,0 overlays_containers_Simon_MD_37@1,0,0 overlays_containers_Simon_MD_38@2,0,0 overlays_containers_Simon_MD_39@3,0,0 overlays_containers_Simon_MD_31@4,0,0
+# 24: pert_advertising_01: billboard frame, 6 panels, N facing (sure)
+place pert_advertising_01_0@0,0,0 pert_advertising_01_1@1,0,0 pert_advertising_01_2@2,0,0 pert_advertising_01_3@3,0,0 pert_advertising_01_4@4,0,0 pert_advertising_01_5@5,0,0
+# 25: pert_advertising_01: billboard frame, 6 panels, W facing (sure)
+place pert_advertising_01_8@0,5,0 pert_advertising_01_9@0,4,0 pert_advertising_01_10@0,3,0 pert_advertising_01_11@0,2,0 pert_advertising_01_12@0,1,0 pert_advertising_01_13@0,0,0
+# 26: pert_advertising_01: billboard poster 'As seen on TV / NEW! / Best Bags $19.99', N facing, fits frame 0-5 cell for cell (sure)
+place pert_advertising_01_16@0,0,0 pert_advertising_01_17@1,0,0 pert_advertising_01_18@2,0,0 pert_advertising_01_19@3,0,0 pert_advertising_01_20@4,0,0 pert_advertising_01_21@5,0,0
+# 27: pert_re-phoenix_4: ink-wash landscape triptych, three framed panels, W wall (likely)
+place pert_re-phoenix_4_104@0,2,0 pert_re-phoenix_4_106@0,1,0 pert_re-phoenix_4_108@0,0,0
+# 28: pert_re-phoenix_4: ink-wash landscape triptych, N wall (mirror of the W one) (likely)
+place pert_re-phoenix_4_105@0,0,0 pert_re-phoenix_4_107@1,0,0 pert_re-phoenix_4_109@2,0,0
+# 29: ship_hull_01_Simon_MD: hull number '25', N side (likely)
+place ship_hull_01_Simon_MD_106@0,0,0 ship_hull_01_Simon_MD_107@1,0,0
+# 30: walls_Simon_MD: battle painting mural, 4 wall tiles, W wall (sure)
+place walls_Simon_MD_56@0,3,0 walls_Simon_MD_57@0,2,0 walls_Simon_MD_58@0,1,0 walls_Simon_MD_59@0,0,0
+# 31: walls_Simon_MD: court painting mural around a doorway, N wall (60-62 were loose) (sure)
+place walls_Simon_MD_60@0,0,0 walls_Simon_MD_61@1,0,0 walls_Simon_MD_62@2,0,0
+# 32: walls_special_01_Simon_MD: framed memorial photo of Canela the dog, 6 wide x 4 high incl. sky row and plaque, with frame bars 0,7,8,15,16,23,24,31; REPLACES assembly_fixes lines 9534 and 9536 (sure)
+place walls_special_01_Simon_MD_0@0,0,3 walls_special_01_Simon_MD_1@1,0,3 walls_special_01_Simon_MD_2@2,0,3 walls_special_01_Simon_MD_3@3,0,3 walls_special_01_Simon_MD_4@4,0,3 walls_special_01_Simon_MD_5@5,0,3 walls_special_01_Simon_MD_6@6,0,3 walls_special_01_Simon_MD_7@7,0,3 walls_special_01_Simon_MD_8@0,0,2 walls_special_01_Simon_MD_9@1,0,2 walls_special_01_Simon_MD_10@2,0,2 walls_special_01_Simon_MD_11@3,0,2 walls_special_01_Simon_MD_12@4,0,2 walls_special_01_Simon_MD_13@5,0,2 walls_special_01_Simon_MD_14@6,0,2 walls_special_01_Simon_MD_15@7,0,2 walls_special_01_Simon_MD_16@0,0,1 walls_special_01_Simon_MD_17@1,0,1 walls_special_01_Simon_MD_18@2,0,1 walls_special_01_Simon_MD_19@3,0,1 walls_special_01_Simon_MD_20@4,0,1 walls_special_01_Simon_MD_21@5,0,1 walls_special_01_Simon_MD_22@6,0,1 walls_special_01_Simon_MD_23@7,0,1 walls_special_01_Simon_MD_24@0,0,0 walls_special_01_Simon_MD_25@1,0,0 walls_special_01_Simon_MD_26@2,0,0 walls_special_01_Simon_MD_27@3,0,0 walls_special_01_Simon_MD_28@4,0,0 walls_special_01_Simon_MD_29@5,0,0 walls_special_01_Simon_MD_30@6,0,0 walls_special_01_Simon_MD_31@7,0,0
+# gas2go: plain wide fascia band filler, both heights, W and N (kit)
+item location_shop_gas2go_01_29 location_shop_gas2go_01_32 location_shop_gas2go_01_53 location_shop_gas2go_01_56
+# gas2go: narrow bevelled fascia trim, W/N/corner/end cap, both heights (kit)
+item location_shop_gas2go_01_40 location_shop_gas2go_01_41 location_shop_gas2go_01_42 location_shop_gas2go_01_43 location_shop_gas2go_01_44 location_shop_gas2go_01_45 location_shop_gas2go_01_46 location_shop_gas2go_01_47
+# pert_re-phoenix_3: NOT SELLING OUT! cloth banner, W and N
+item pert_re-phoenix_3_56 pert_re-phoenix_3_57
+# pert_re-phoenix_3: NOT 4 SALE! cloth banner, W and N
+item pert_re-phoenix_3_64 pert_re-phoenix_3_65
+# signs_one-off_08: IRVINGTON street sign, two facings
+item signs_one-off_08_108 signs_one-off_08_109
+# signs_one-off_08: EKRON street sign, two facings
+item signs_one-off_08_110 signs_one-off_08_111
+# walls_decoration_04: movie poster 'The Forgotten Element', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_4 walls_decoration_04_5 walls_decoration_04_12 walls_decoration_04_13
+# walls_decoration_04: movie poster 'The Forgotten Element, COMING SOON banner', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_6 walls_decoration_04_7 walls_decoration_04_14 walls_decoration_04_15
+# walls_decoration_04: movie poster 'Possessed Girl', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_32 walls_decoration_04_33 walls_decoration_04_40 walls_decoration_04_41
+# walls_decoration_04: movie poster 'couple poster (purple night city)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_34 walls_decoration_04_35 walls_decoration_04_42 walls_decoration_04_43
+# walls_decoration_04: movie poster 'Public Enemy', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_36 walls_decoration_04_37 walls_decoration_04_44 walls_decoration_04_45
+# walls_decoration_04: movie poster 'Cosa Nostra', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_38 walls_decoration_04_39 walls_decoration_04_46 walls_decoration_04_47
+# walls_decoration_04: movie poster 'red couple poster with fire', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_48 walls_decoration_04_49 walls_decoration_04_56 walls_decoration_04_57
+# walls_decoration_04: movie poster 'Acrophobe', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_50 walls_decoration_04_51 walls_decoration_04_58 walls_decoration_04_59
+# walls_decoration_04: movie poster 'two faces in the dark', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_52 walls_decoration_04_53 walls_decoration_04_60 walls_decoration_04_61
+# walls_decoration_04: movie poster 'Live Free (action, explosion)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_54 walls_decoration_04_55 walls_decoration_04_62 walls_decoration_04_63
+# walls_decoration_04: movie poster 'western (cowboy, beige)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_64 walls_decoration_04_65 walls_decoration_04_72 walls_decoration_04_73
+# walls_decoration_04: movie poster 'Beyond the Past (sci-fi car)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_66 walls_decoration_04_67 walls_decoration_04_74 walls_decoration_04_75
+# walls_decoration_04: movie poster 'The Don', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_68 walls_decoration_04_69 walls_decoration_04_76 walls_decoration_04_77
+# walls_decoration_04: movie poster 'Let us know... (blue space)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_70 walls_decoration_04_71 walls_decoration_04_78 walls_decoration_04_79
+# walls_decoration_04: movie poster 'Diamonds (red)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_80 walls_decoration_04_81 walls_decoration_04_88 walls_decoration_04_89
+# walls_decoration_04: movie poster 'pink-title woman with gun', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_82 walls_decoration_04_83 walls_decoration_04_90 walls_decoration_04_91
+# walls_decoration_04: movie poster 'Space Crew', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_84 walls_decoration_04_85 walls_decoration_04_92 walls_decoration_04_93
+# walls_decoration_04: movie poster 'Tangier', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_86 walls_decoration_04_87 walls_decoration_04_94 walls_decoration_04_95
+# walls_decoration_04: movie poster 'Filthy Waltzing', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_96 walls_decoration_04_97 walls_decoration_04_104 walls_decoration_04_105
+# walls_decoration_04: movie poster 'Marlin (yellow)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_98 walls_decoration_04_99 walls_decoration_04_106 walls_decoration_04_107
+# walls_decoration_04: movie poster 'All Over Again (clock)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_100 walls_decoration_04_101 walls_decoration_04_108 walls_decoration_04_109
+# walls_decoration_04: movie poster 'Luncheon (teal)', its 4 tiles (two facings x two cuts); the old items mixed different posters
+item walls_decoration_04_102 walls_decoration_04_103 walls_decoration_04_110 walls_decoration_04_111
+# [1] DylansToppledFurniture01: toppled white stove/oven lying on its side, two cells (0 burners end + 1 back end) (sure)
+place DylansToppledFurniture01_0@0,1,0 DylansToppledFurniture01_1@0,0,0
+# [2] DylansToppledFurniture01: toppled grey fridge lying on its side, two cells (sure)
+place DylansToppledFurniture01_2@0,0,0 DylansToppledFurniture01_3@1,0,0
+# [3] DylansToppledFurniture01: toppled black stove lying on its side, two cells (sure)
+place DylansToppledFurniture01_8@0,1,0 DylansToppledFurniture01_9@0,0,0
+# [4] DylansToppledFurniture01: toppled white chest freezer/fridge with glass lid, two cells (sure)
+place DylansToppledFurniture01_10@0,1,0 DylansToppledFurniture01_11@0,0,0
+# [5] DylansToppledFurniture01: toppled wooden shelf unit, two cells (16 end + 17 divided end) (likely)
+place DylansToppledFurniture01_16@0,0,0 DylansToppledFurniture01_17@1,0,0
+# [6] DylansToppledFurniture01: toppled wooden wardrobe lying face down, two cells (likely)
+place DylansToppledFurniture01_22@0,1,0 DylansToppledFurniture01_23@0,0,0
+# [7] blackwood1: toppled white stove/oven lying on its side, two cells (0 burners end + 1 back end) (sure)
+place blackwood1_0@0,1,0 blackwood1_1@0,0,0
+# [8] blackwood1: toppled grey fridge lying on its side, two cells (sure)
+place blackwood1_2@0,0,0 blackwood1_3@1,0,0
+# [9] blackwood1: toppled black stove lying on its side, two cells (sure)
+place blackwood1_8@0,1,0 blackwood1_9@0,0,0
+# [10] blackwood1: toppled white chest freezer/fridge with glass lid, two cells (sure)
+place blackwood1_10@0,1,0 blackwood1_11@0,0,0
+# [11] blackwood1: toppled wooden shelf unit, two cells (16 end + 17 divided end) (likely)
+place blackwood1_16@0,0,0 blackwood1_17@1,0,0
+# [12] blackwood1: toppled wooden wardrobe lying face down, two cells (likely)
+place blackwood1_22@0,1,0 blackwood1_23@0,0,0
+# [13] crafted_02_on: lit fire overlay for the stone kiln crafted_02 24+25 (kiln 24@0,1 25@0,0): arch of embers in two halves (sure)
+place crafted_02_on_24@0,1,0 crafted_02_on_25@0,0,0
+# [14] crafted_02_on: lit fire overlay for the stone kiln crafted_02 26+27 (kiln 26@0,0 27@1,0), other facing (sure)
+place crafted_02_on_26@0,0,0 crafted_02_on_27@1,0,0
+# [15] crafted_01: charcoal earth mound / burnt pit: 124 left slope, 126 right slope, 125 front with the peak (likely)
+place crafted_01_124@0,1,0 crafted_01_125@1,1,0 crafted_01_126@1,0,0
+# MIXED: Bunker_01 group holds a cable winch (108/109, two facings) and an electrical cabinet (110/111, two facings)
+item Bunker_01_108 Bunker_01_109
+item Bunker_01_110 Bunker_01_111
+# MIXED: Bunker_03 group holds a cable winch (41/42) and an electrical cabinet (43/44)
+item Bunker_03_41 Bunker_03_42
+item Bunker_03_43 Bunker_03_44
+# MIXED: DylansOvergrown01 items 44+57 and 56+58 each pair an ivy-covered pole with a junk stack; regroup poles together and junk stacks together
+item DylansOvergrown01_56 DylansOvergrown01_57
+item DylansOvergrown01_44 DylansOvergrown01_58
+# 1: edit_ddd_RUS_RoaStop_01 bus-stop barrel roof, facing along x: 56 + 57 (item #945 showed half a roof) - sure [final_1.png]
+place edit_ddd_RUS_RoaStop_01_56@0,0,0 edit_ddd_RUS_RoaStop_01_57@1,0,0
+# 2: edit_ddd_RUS_RoaStop_01 bus-stop barrel roof, facing along y: 59 + 58 - sure [final_2.png]
+place edit_ddd_RUS_RoaStop_01_58@0,1,0 edit_ddd_RUS_RoaStop_01_59@0,0,0
+# MIXED #1002 edit_ddd_RUS_location_business_machinery_02: tyre-changer machine (6,7) grouped with a small hand tool (8-11); split per object
+item edit_ddd_RUS_location_business_machinery_02_6 edit_ddd_RUS_location_business_machinery_02_7
+item edit_ddd_RUS_location_business_machinery_02_8 edit_ddd_RUS_location_business_machinery_02_9 edit_ddd_RUS_location_business_machinery_02_10 edit_ddd_RUS_location_business_machinery_02_11
+item edit_ddd_RUS_Street_01_18 edit_ddd_RUS_Street_01_19
+# MIXED #1195/#1196 fixtures_windows_ddd_02: white muntin-grid window frame 48 (W) / 49 (N) split into two glass-window items; pair them as their own item
+item fixtures_windows_ddd_02_48 fixtures_windows_ddd_02_49
+# [final_1] #1321/#1322 furniture_Simon_MD: open shipping-container end frame along dy (end 80, middle 81, end 82), same 3-wide shape as the closed doors 72-74 (sure)
+place furniture_Simon_MD_80@0,2,0 furniture_Simon_MD_81@0,1,0 furniture_Simon_MD_82@0,0,0
+# [final_2] #1321/#1322 furniture_Simon_MD: open shipping-container end frame along dx (end 83, middle 84, end 85), same shape as closed doors 75-77 (sure)
+place furniture_Simon_MD_83@0,0,0 furniture_Simon_MD_84@1,0,0 furniture_Simon_MD_85@2,0,0
+# [final_3] #1613/#1614 location_community_medical_01: X-ray table 237 with its arm/table-end piece 236 and stand column 235 (arm meets the column collar) (likely)
+place location_community_medical_01_235@0,1,0 location_community_medical_01_236@0,0,0 location_community_medical_01_237@1,0,0
+# [final_4] location_community_medical_01: X-ray table 241 (other facing) with table extension + detector 240 and stand column 242 (arm meets the column collar) (likely)
+place location_community_medical_01_240@1,1,0 location_community_medical_01_241@0,1,0 location_community_medical_01_242@0,0,0
+# [final_5] #1739/#1740 melos_tiles_church_01: church bell frame, yoke of bell 14 resting in the forks of posts 15 and 12 (13 = swinging-bell state of 14, stays on its own) (likely)
+place melos_tiles_church_01_12@2,0,0 melos_tiles_church_01_14@1,0,0 melos_tiles_church_01_15@0,0,0
+# #1341 industry_01_Simon_MD: large curved tank 136/137 apart from the small tank 138/139
+item industry_01_Simon_MD_136 industry_01_Simon_MD_137
+# #1341 industry_01_Simon_MD: small tank, 2 facings
+item industry_01_Simon_MD_138 industry_01_Simon_MD_139
+# #1343 industry_01_Simon_MD: wall junction box 227 joins its other facing 226 (WallObject); 224/225 stay the floor cabinet
+item industry_01_Simon_MD_226 industry_01_Simon_MD_227
+# #1350 industry_01_overgrown_Simon_MD: small tank, 2 facings (was lumped with cabinets)
+item industry_01_overgrown_Simon_MD_138 industry_01_overgrown_Simon_MD_139
+# #1350 industry_01_overgrown_Simon_MD: floor electrical cabinet, 2 facings
+item industry_01_overgrown_Simon_MD_224 industry_01_overgrown_Simon_MD_225
+# #1350 industry_01_overgrown_Simon_MD: wall junction box, 2 facings (226 was loose)
+item industry_01_overgrown_Simon_MD_226 industry_01_overgrown_Simon_MD_227
+# #1367 industry_02: table saw / machine table, 4 tiles (was lumped with electrical boxes)
+item industry_02_152 industry_02_153 industry_02_154 industry_02_155
+# #1367/#1369 industry_02: wall electrical panel with conduits, 4 facings
+item industry_02_176 industry_02_177 industry_02_178 industry_02_179
+# #1367/#1369/#1370/#1371 industry_02: wall switch boxes with conduit drops (light and small dark boxes, all facings)
+item industry_02_180 industry_02_181 industry_02_182 industry_02_183 industry_02_212 industry_02_213 industry_02_214 industry_02_215 industry_02_220 industry_02_221 industry_02_222 industry_02_223
+# #1369/#1375 industry_02: band saw, 4 facings (265 was with the electrical panels)
+item industry_02_264 industry_02_265 industry_02_266 industry_02_267
+# #1473 industry_overgrown_02_Simon_MD: overgrown orange drum machine, 2 facings
+item industry_overgrown_02_Simon_MD_52 industry_overgrown_02_Simon_MD_53
+# #1473 industry_overgrown_02_Simon_MD: overgrown orange booth, 2 facings
+item industry_overgrown_02_Simon_MD_62 industry_overgrown_02_Simon_MD_63
+# #1474/#1476/#1477 industry_overgrown_02_Simon_MD: table saw / machine table, 4 tiles
+item industry_overgrown_02_Simon_MD_152 industry_overgrown_02_Simon_MD_153 industry_overgrown_02_Simon_MD_154 industry_overgrown_02_Simon_MD_155
+# #1466/#1472/#1476/#1478 industry_overgrown_02_Simon_MD: wall electrical panel, 4 facings
+item industry_overgrown_02_Simon_MD_208 industry_overgrown_02_Simon_MD_209 industry_overgrown_02_Simon_MD_210 industry_overgrown_02_Simon_MD_211
+# #1472/#1474/#1477/#1478 industry_overgrown_02_Simon_MD: wall switch boxes with conduit drops, all facings
+item industry_overgrown_02_Simon_MD_212 industry_overgrown_02_Simon_MD_213 industry_overgrown_02_Simon_MD_214 industry_overgrown_02_Simon_MD_215 industry_overgrown_02_Simon_MD_216 industry_overgrown_02_Simon_MD_217 industry_overgrown_02_Simon_MD_218 industry_overgrown_02_Simon_MD_219 industry_overgrown_02_Simon_MD_224 industry_overgrown_02_Simon_MD_225 industry_overgrown_02_Simon_MD_226 industry_overgrown_02_Simon_MD_227
+# #1433 industry_03_Simon_MD: bare overhead rack beams and uprights (were lumped with loaded pallet racks)
+item industry_03_Simon_MD_8 industry_03_Simon_MD_9 industry_03_Simon_MD_10 industry_03_Simon_MD_11 industry_03_Simon_MD_16 industry_03_Simon_MD_17 industry_03_Simon_MD_18 industry_03_Simon_MD_19 industry_03_Simon_MD_20
+# #1433/#1438 industry_03_Simon_MD: wall pipe/conduit risers 120-123 (120/121 were with the pallet racks)
+item industry_03_Simon_MD_120 industry_03_Simon_MD_121 industry_03_Simon_MD_122 industry_03_Simon_MD_123
+# #1517 industry_tk_02: gooseneck vent pipe, 4 facings (apart from the horizontal pipe stacks and caps)
+item industry_tk_02_13 industry_tk_02_14 industry_tk_02_15 industry_tk_02_16
+# #1576 lighting_outdoor_01: bare black lamp poles, apart from the traffic-light mast arms
+item lighting_outdoor_01_4 lighting_outdoor_01_52 lighting_outdoor_01_55
+# #1580 lighting_outdoor_01: twin-head parking-lot light pole, 2 facings
+item lighting_outdoor_01_18 lighting_outdoor_01_19
+# #1580 lighting_outdoor_01: twin hanging-lamp post, 2 facings (rest of the item = hanging traffic lights)
+item lighting_outdoor_01_53 lighting_outdoor_01_54
+# #1596 lighting_outdoor_tk_01: traffic-light pole, 4 facings
+item lighting_outdoor_tk_01_0 lighting_outdoor_tk_01_1 lighting_outdoor_tk_01_2 lighting_outdoor_tk_01_3
+# #1596 lighting_outdoor_tk_01: twin globe lamp post, 2 facings (8/10 mast arms stay)
+item lighting_outdoor_tk_01_12 lighting_outdoor_tk_01_13
+# #1633 location_community_police_overgrown_01_Simon_MD: barred door frame, 2 facings (apart from the cell doors 4/5)
+item location_community_police_overgrown_01_Simon_MD_10 location_community_police_overgrown_01_Simon_MD_11
+# #1707 location_shop_fossoil_overgrown_Simon_MD: FOSSOIL stripe band trims, apart from the windows 3/58
+item location_shop_fossoil_overgrown_Simon_MD_64 location_shop_fossoil_overgrown_Simon_MD_65
+# ===== scanD (pages p049-p064): PIECES -> place lines =====
+# [1] melos_tiles_gardencenter_03: round Hippie fountain basin, four quarter pieces 2x2 (sure)  [final_1.png]
+place melos_tiles_gardencenter_03_32@0,1,0 melos_tiles_gardencenter_03_33@1,1,0 melos_tiles_gardencenter_03_34@0,0,0 melos_tiles_gardencenter_03_35@1,0,0
+# [2] misc_ddd_01: blue ridge tent, front piece with the door + back piece (door facing down-left) (sure)  [final_2.png]
+place misc_ddd_01_32@0,1,0 misc_ddd_01_33@0,0,0
+# [3] misc_ddd_01: blue ridge tent, front piece with the door + back piece (door facing down-right) (sure)  [final_3.png]
+place misc_ddd_01_34@0,0,0 misc_ddd_01_35@1,0,0
+# [4] misc_ddd_01: tan ridge tent, front piece with the door + back piece (door facing down-left) (sure)  [final_4.png]
+place misc_ddd_01_36@0,1,0 misc_ddd_01_37@0,0,0
+# [5] misc_ddd_01: tan ridge tent, front piece with the door + back piece (door facing down-right) (sure)  [final_5.png]
+place misc_ddd_01_38@0,0,0 misc_ddd_01_39@1,0,0
+# [6] pert_more_dbl_doors_02: green double-wide door frame, W wall (post each end, lintel across) (sure)  [final_6.png]
+place pert_more_dbl_doors_02_0@0,1,0 pert_more_dbl_doors_02_1@0,0,0
+# [7] pert_more_dbl_doors_02: green double-wide door frame, N wall (sure)  [final_7.png]
+place pert_more_dbl_doors_02_2@0,0,0 pert_more_dbl_doors_02_3@1,0,0
+# [8] pert_more_garage_doors: olive closed garage door in its frame, triple-wide, W facing (sure)  [final_8.png]
+place pert_more_garage_doors_0@0,2,0 pert_more_garage_doors_1@0,1,0 pert_more_garage_doors_2@0,0,0
+# [9] pert_more_garage_doors: olive closed garage door in its frame, triple-wide, N facing (sure)  [final_9.png]
+place pert_more_garage_doors_3@0,0,0 pert_more_garage_doors_4@1,0,0 pert_more_garage_doors_5@2,0,0
+# [10] melos_tiles_walls_garage_01: blue closed garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_10.png]
+place melos_tiles_walls_garage_01_0@0,2,0 melos_tiles_walls_garage_01_1@0,1,0 melos_tiles_walls_garage_01_2@0,0,0
+# [11] melos_tiles_walls_garage_01: blue closed garage door in its frame, triple-wide, N facing (sure)  [final_11.png]
+place melos_tiles_walls_garage_01_3@0,0,0 melos_tiles_walls_garage_01_4@1,0,0 melos_tiles_walls_garage_01_5@2,0,0
+# [12] melos_tiles_walls_garage_01: red closed garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_12.png]
+place melos_tiles_walls_garage_01_16@0,2,0 melos_tiles_walls_garage_01_17@0,1,0 melos_tiles_walls_garage_01_18@0,0,0
+# [13] melos_tiles_walls_garage_01: red closed garage door in its frame, triple-wide, N facing (sure)  [final_13.png]
+place melos_tiles_walls_garage_01_19@0,0,0 melos_tiles_walls_garage_01_20@1,0,0 melos_tiles_walls_garage_01_21@2,0,0
+# [14] melos_tiles_walls_garage_01: brown closed garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_14.png]
+place melos_tiles_walls_garage_01_32@0,2,0 melos_tiles_walls_garage_01_33@0,1,0 melos_tiles_walls_garage_01_34@0,0,0
+# [15] melos_tiles_walls_garage_01: brown closed garage door in its frame, triple-wide, N facing (sure)  [final_15.png]
+place melos_tiles_walls_garage_01_35@0,0,0 melos_tiles_walls_garage_01_36@1,0,0 melos_tiles_walls_garage_01_37@2,0,0
+# [16] melos_tiles_walls_garage_01: white closed garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_16.png]
+place melos_tiles_walls_garage_01_48@0,2,0 melos_tiles_walls_garage_01_49@0,1,0 melos_tiles_walls_garage_01_50@0,0,0
+# [17] melos_tiles_walls_garage_01: white closed garage door in its frame, triple-wide, N facing (sure)  [final_17.png]
+place melos_tiles_walls_garage_01_51@0,0,0 melos_tiles_walls_garage_01_52@1,0,0 melos_tiles_walls_garage_01_53@2,0,0
+# [18] melos_tiles_walls_garage_01: metal roller garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_18.png]
+place melos_tiles_walls_garage_01_64@0,2,0 melos_tiles_walls_garage_01_65@0,1,0 melos_tiles_walls_garage_01_66@0,0,0
+# [19] melos_tiles_walls_garage_01: metal roller garage door in its frame, triple-wide, N facing (sure)  [final_19.png]
+place melos_tiles_walls_garage_01_67@0,0,0 melos_tiles_walls_garage_01_68@1,0,0 melos_tiles_walls_garage_01_69@2,0,0
+# [20] melos_tiles_walls_garage_01: yellow roller garage door in its frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_20.png]
+place melos_tiles_walls_garage_01_96@0,2,0 melos_tiles_walls_garage_01_97@0,1,0 melos_tiles_walls_garage_01_98@0,0,0
+# [21] melos_tiles_walls_garage_01: yellow roller garage door in its frame, triple-wide, N facing (sure)  [final_21.png]
+place melos_tiles_walls_garage_01_99@0,0,0 melos_tiles_walls_garage_01_100@1,0,0 melos_tiles_walls_garage_01_101@2,0,0
+# [22] melos_tiles_walls_garage_01: blue garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_22.png]
+place melos_tiles_walls_garage_01_8@0,2,0 melos_tiles_walls_garage_01_9@0,1,0 melos_tiles_walls_garage_01_10@0,0,0
+# [23] melos_tiles_walls_garage_01: blue garage door frame, triple-wide, N facing (sure)  [final_23.png]
+place melos_tiles_walls_garage_01_11@0,0,0 melos_tiles_walls_garage_01_12@1,0,0 melos_tiles_walls_garage_01_13@2,0,0
+# [24] melos_tiles_walls_garage_01: red garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_24.png]
+place melos_tiles_walls_garage_01_24@0,2,0 melos_tiles_walls_garage_01_25@0,1,0 melos_tiles_walls_garage_01_26@0,0,0
+# [25] melos_tiles_walls_garage_01: red garage door frame, triple-wide, N facing (sure)  [final_25.png]
+place melos_tiles_walls_garage_01_27@0,0,0 melos_tiles_walls_garage_01_28@1,0,0 melos_tiles_walls_garage_01_29@2,0,0
+# [26] melos_tiles_walls_garage_01: brown garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_26.png]
+place melos_tiles_walls_garage_01_40@0,2,0 melos_tiles_walls_garage_01_41@0,1,0 melos_tiles_walls_garage_01_42@0,0,0
+# [27] melos_tiles_walls_garage_01: brown garage door frame, triple-wide, N facing (sure)  [final_27.png]
+place melos_tiles_walls_garage_01_43@0,0,0 melos_tiles_walls_garage_01_44@1,0,0 melos_tiles_walls_garage_01_45@2,0,0
+# [28] melos_tiles_walls_garage_01: white garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_28.png]
+place melos_tiles_walls_garage_01_56@0,2,0 melos_tiles_walls_garage_01_57@0,1,0 melos_tiles_walls_garage_01_58@0,0,0
+# [29] melos_tiles_walls_garage_01: white garage door frame, triple-wide, N facing (sure)  [final_29.png]
+place melos_tiles_walls_garage_01_59@0,0,0 melos_tiles_walls_garage_01_60@1,0,0 melos_tiles_walls_garage_01_61@2,0,0
+# [30] melos_tiles_walls_garage_01: metal garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_30.png]
+place melos_tiles_walls_garage_01_72@0,2,0 melos_tiles_walls_garage_01_73@0,1,0 melos_tiles_walls_garage_01_74@0,0,0
+# [31] melos_tiles_walls_garage_01: metal garage door frame, triple-wide, N facing (sure)  [final_31.png]
+place melos_tiles_walls_garage_01_75@0,0,0 melos_tiles_walls_garage_01_76@1,0,0 melos_tiles_walls_garage_01_77@2,0,0
+# [32] melos_tiles_walls_garage_01: yellow garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_32.png]
+place melos_tiles_walls_garage_01_104@0,2,0 melos_tiles_walls_garage_01_105@0,1,0 melos_tiles_walls_garage_01_106@0,0,0
+# [33] melos_tiles_walls_garage_01: yellow garage door frame, triple-wide, N facing (sure)  [final_33.png]
+place melos_tiles_walls_garage_01_107@0,0,0 melos_tiles_walls_garage_01_108@1,0,0 melos_tiles_walls_garage_01_109@2,0,0
+# [34] melos_tiles_walls_garage_01: metal roller door leaf (frameless), triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_34.png]
+place melos_tiles_walls_garage_01_80@0,2,0 melos_tiles_walls_garage_01_81@0,1,0 melos_tiles_walls_garage_01_82@0,0,0
+# [35] melos_tiles_walls_garage_01: metal roller door leaf (frameless), triple-wide, N facing (sure)  [final_35.png]
+place melos_tiles_walls_garage_01_83@0,0,0 melos_tiles_walls_garage_01_84@1,0,0 melos_tiles_walls_garage_01_85@2,0,0
+# [36] melos_tiles_walls_garage_01: thin metal garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_36.png]
+place melos_tiles_walls_garage_01_88@0,2,0 melos_tiles_walls_garage_01_89@0,1,0 melos_tiles_walls_garage_01_90@0,0,0
+# [37] melos_tiles_walls_garage_01: thin metal garage door frame, triple-wide, N facing (sure)  [final_37.png]
+place melos_tiles_walls_garage_01_91@0,0,0 melos_tiles_walls_garage_01_92@1,0,0 melos_tiles_walls_garage_01_93@2,0,0
+# [38] melos_tiles_walls_garage_01: yellow roller door leaf (frameless), triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_38.png]
+place melos_tiles_walls_garage_01_112@0,2,0 melos_tiles_walls_garage_01_113@0,1,0 melos_tiles_walls_garage_01_114@0,0,0
+# [39] melos_tiles_walls_garage_01: yellow roller door leaf (frameless), triple-wide, N facing (sure)  [final_39.png]
+place melos_tiles_walls_garage_01_115@0,0,0 melos_tiles_walls_garage_01_116@1,0,0 melos_tiles_walls_garage_01_117@2,0,0
+# [40] melos_tiles_walls_garage_01: thin yellow-trim garage door frame, triple-wide, W facing (same pattern as walls_garage_02) (sure)  [final_40.png]
+place melos_tiles_walls_garage_01_120@0,2,0 melos_tiles_walls_garage_01_121@0,1,0 melos_tiles_walls_garage_01_122@0,0,0
+# [41] melos_tiles_walls_garage_01: thin yellow-trim garage door frame, triple-wide, N facing (sure)  [final_41.png]
+place melos_tiles_walls_garage_01_123@0,0,0 melos_tiles_walls_garage_01_124@1,0,0 melos_tiles_walls_garage_01_125@2,0,0
+# [42] overlay_graffiti_wall_01: red/orange tag, W wall, slices left to right (sure)  [final_42.png]
+place overlay_graffiti_wall_01_0@0,2,0 overlay_graffiti_wall_01_1@0,1,0 overlay_graffiti_wall_01_2@0,0,0
+# [43] overlay_graffiti_wall_01: orange tag, W wall, slices left to right (sure)  [final_43.png]
+place overlay_graffiti_wall_01_3@0,2,0 overlay_graffiti_wall_01_4@0,1,0 overlay_graffiti_wall_01_5@0,0,0
+# [44] overlay_graffiti_wall_01: blue tag, W wall, slices left to right (sure)  [final_44.png]
+place overlay_graffiti_wall_01_6@0,1,0 overlay_graffiti_wall_01_7@0,0,0
+# [45] overlay_graffiti_wall_01: pink tag, W wall, slices left to right (sure)  [final_45.png]
+place overlay_graffiti_wall_01_8@0,1,0 overlay_graffiti_wall_01_9@0,0,0
+# [46] overlay_graffiti_wall_01: pink 'EZ PICKINS', W wall, slices left to right (sure)  [final_46.png]
+place overlay_graffiti_wall_01_11@0,2,0 overlay_graffiti_wall_01_12@0,1,0 overlay_graffiti_wall_01_13@0,0,0
+# [47] overlay_graffiti_wall_01: red 'NASCO', W wall, slices left to right (sure)  [final_47.png]
+place overlay_graffiti_wall_01_14@0,1,0 overlay_graffiti_wall_01_15@0,0,0
+# [48] overlay_graffiti_wall_01: orange 'TURBO', W wall, slices left to right (sure)  [final_48.png]
+place overlay_graffiti_wall_01_41@0,2,0 overlay_graffiti_wall_01_42@0,1,0 overlay_graffiti_wall_01_43@0,0,0
+# [49] overlay_graffiti_wall_01: green 'XEONYX', W wall, slices left to right (sure)  [final_49.png]
+place overlay_graffiti_wall_01_44@0,2,0 overlay_graffiti_wall_01_45@0,1,0 overlay_graffiti_wall_01_46@0,0,0
+# [50] overlay_graffiti_wall_01: purple tag, W wall, slices left to right (sure)  [final_50.png]
+place overlay_graffiti_wall_01_56@0,2,0 overlay_graffiti_wall_01_57@0,1,0 overlay_graffiti_wall_01_58@0,0,0
+# [51] overlay_graffiti_wall_01: red 'MARK', W wall, slices left to right (sure)  [final_51.png]
+place overlay_graffiti_wall_01_64@0,1,0 overlay_graffiti_wall_01_65@0,0,0
+# [52] overlay_graffiti_wall_01: orange 'AYRO', W wall, slices left to right (sure)  [final_52.png]
+place overlay_graffiti_wall_01_74@0,2,0 overlay_graffiti_wall_01_75@0,1,0 overlay_graffiti_wall_01_76@0,0,0
+# [53] overlay_graffiti_wall_01: black 'GENNIBI', W wall, slices left to right (sure)  [final_53.png]
+place overlay_graffiti_wall_01_82@0,2,0 overlay_graffiti_wall_01_83@0,1,0 overlay_graffiti_wall_01_84@0,0,0
+# [54] overlay_graffiti_wall_01: grey/green bubble letters, W wall, slices left to right (sure)  [final_54.png]
+place overlay_graffiti_wall_01_93@0,2,0 overlay_graffiti_wall_01_94@0,1,0 overlay_graffiti_wall_01_95@0,0,0
+# [55] overlay_graffiti_wall_01: green tag, N wall, slices left to right (sure)  [final_55.png]
+place overlay_graffiti_wall_01_24@0,0,0 overlay_graffiti_wall_01_25@1,0,0 overlay_graffiti_wall_01_26@2,0,0
+# [56] overlay_graffiti_wall_01: olive tag, N wall, slices left to right (sure)  [final_56.png]
+place overlay_graffiti_wall_01_32@0,0,0 overlay_graffiti_wall_01_33@1,0,0 overlay_graffiti_wall_01_34@2,0,0
+# [57] overlay_graffiti_wall_01: pink 'TEA BOYS', N wall, slices left to right (sure)  [final_57.png]
+place overlay_graffiti_wall_01_48@0,0,0 overlay_graffiti_wall_01_49@1,0,0 overlay_graffiti_wall_01_50@2,0,0
+# [58] overlay_graffiti_wall_01: yellow/white 'NITEWORKS' piece, N wall, slices left to right (sure)  [final_58.png]
+place overlay_graffiti_wall_01_68@0,0,0 overlay_graffiti_wall_01_69@1,0,0 overlay_graffiti_wall_01_70@2,0,0 overlay_graffiti_wall_01_71@3,0,0
+# [59] overlay_graffiti_wall_01: red 'Bloodlines Leoric', N wall, slices left to right (sure)  [final_59.png]
+place overlay_graffiti_wall_01_104@0,0,0 overlay_graffiti_wall_01_105@1,0,0 overlay_graffiti_wall_01_106@2,0,0 overlay_graffiti_wall_01_107@3,0,0 overlay_graffiti_wall_01_108@4,0,0
+# [#2330 MIXED] snow on white picket fence pieces
+item object_snow_overlay_01_204 object_snow_overlay_01_205 object_snow_overlay_01_206
+# [#2341 MIXED] snow on gravestones
+item object_snow_overlay_01_128 object_snow_overlay_01_129 object_snow_overlay_01_130 object_snow_overlay_01_131 object_snow_overlay_01_132 object_snow_overlay_01_133 object_snow_overlay_01_136 object_snow_overlay_01_137
+# [#2341 MIXED] snow on weeping-angel statue (two facings)
+item object_snow_overlay_01_141 object_snow_overlay_01_142
+# [#2341 MIXED] snow on stone balustrade pieces
+item object_snow_overlay_01_248 object_snow_overlay_01_249 object_snow_overlay_01_250 object_snow_overlay_01_251
+# [#2345 MIXED] snow on low wrought-iron fence
+item object_snow_overlay_01_201 object_snow_overlay_01_202
+# [#2345 MIXED] snow on tall wrought-iron fence and post
+item object_snow_overlay_01_224 object_snow_overlay_01_227 object_snow_overlay_01_228 object_snow_overlay_01_229
+# [#2357 MIXED] snow on rocks
+item object_snow_overlay_02_9 object_snow_overlay_02_10 object_snow_overlay_02_12 object_snow_overlay_02_17 object_snow_overlay_02_18
+# [#2357 MIXED] snow on dark-framed windows
+item object_snow_overlay_02_96 object_snow_overlay_02_97 object_snow_overlay_02_98 object_snow_overlay_02_99 object_snow_overlay_02_227 object_snow_overlay_02_229 object_snow_overlay_02_231 object_snow_overlay_02_239 object_snow_overlay_02_240 object_snow_overlay_02_241 object_snow_overlay_02_243 object_snow_overlay_02_249 object_snow_overlay_02_253 object_snow_overlay_02_255
+# [#2358 MIXED] snow piles
+item object_snow_overlay_02_11 object_snow_overlay_02_34 object_snow_overlay_02_42 object_snow_overlay_02_47
+# [#2358 MIXED] snow on white window frame (two facings)
+item object_snow_overlay_02_61 object_snow_overlay_02_77
+# [#2359 MIXED] snow on boulders
+item object_snow_overlay_02_13 object_snow_overlay_02_21
+# [#2359 MIXED] snow on dark-framed windows
+item object_snow_overlay_02_48 object_snow_overlay_02_49 object_snow_overlay_02_83 object_snow_overlay_02_100 object_snow_overlay_02_101 object_snow_overlay_02_102 object_snow_overlay_02_103 object_snow_overlay_02_105 object_snow_overlay_02_112 object_snow_overlay_02_113 object_snow_overlay_02_114 object_snow_overlay_02_115 object_snow_overlay_02_267 object_snow_overlay_02_269 object_snow_overlay_02_289 object_snow_overlay_02_293
+# [#2360 MIXED] snow on tall rocks
+item object_snow_overlay_02_16 object_snow_overlay_02_20
+# [#2360 MIXED] snow on brown-framed windows
+item object_snow_overlay_02_88 object_snow_overlay_02_89 object_snow_overlay_02_90 object_snow_overlay_02_91
+# [#2361 MIXED] snow on white window frame (two facings)
+item object_snow_overlay_02_63 object_snow_overlay_02_79
+# [#2363 MIXED] snow on white sash windows
+item object_snow_overlay_02_57 object_snow_overlay_02_59 object_snow_overlay_02_72 object_snow_overlay_02_73 object_snow_overlay_02_75
+# [#2400 MIXED] snow on street lamp posts
+item object_snow_overlay_03_106 object_snow_overlay_03_107 object_snow_overlay_03_108 object_snow_overlay_03_109 object_snow_overlay_03_110 object_snow_overlay_03_111
+# [#2400 MIXED] snow on small globe lamps (not on the posts)
+item object_snow_overlay_03_128 object_snow_overlay_03_129 object_snow_overlay_03_132 object_snow_overlay_03_133
+# [#2401 MIXED] snow on dark storefront windows
+item object_snow_overlay_03_168 object_snow_overlay_03_169 object_snow_overlay_03_170 object_snow_overlay_03_172 object_snow_overlay_03_173 object_snow_overlay_03_174 object_snow_overlay_03_180 object_snow_overlay_03_181 object_snow_overlay_03_182 object_snow_overlay_03_188 object_snow_overlay_03_189 object_snow_overlay_03_190 object_snow_overlay_03_234
+# [#2403 MIXED] snow on wall lanterns
+item object_snow_overlay_03_130 object_snow_overlay_03_131 object_snow_overlay_03_134 object_snow_overlay_03_135
+# [#2403 MIXED] snow on black lamp posts
+item object_snow_overlay_03_140 object_snow_overlay_03_141 object_snow_overlay_03_142 object_snow_overlay_03_143
+# [#2439 MIXED] snow on brown-framed windows
+item object_snow_overlay_04_134 object_snow_overlay_04_144 object_snow_overlay_04_154 object_snow_overlay_04_162 object_snow_overlay_04_168 object_snow_overlay_04_172 object_snow_overlay_04_174
+# [#2439 MIXED] snow on wooden posts / hitching rail
+item object_snow_overlay_04_216 object_snow_overlay_04_217 object_snow_overlay_04_218
+# [#2447 MIXED] snow on wooden bench (two facings)
+item object_snow_overlay_04_210 object_snow_overlay_04_211
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "drips": its two facings (N 0, W 32); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_0 overlay_graffiti_wall_02_32
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "USUK": its two facings (N 1, W 33); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_1 overlay_graffiti_wall_02_33
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "cat": its two facings (N 2, W 34); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_2 overlay_graffiti_wall_02_34
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "peace sign": its two facings (N 3, W 35); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_3 overlay_graffiti_wall_02_35
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "X": its two facings (N 4, W 36); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_4 overlay_graffiti_wall_02_36
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "heart": its two facings (N 5, W 37); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_5 overlay_graffiti_wall_02_37
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "anarchy": its two facings (N 6, W 38); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_6 overlay_graffiti_wall_02_38
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "triangle": its two facings (N 7, W 39); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_7 overlay_graffiti_wall_02_39
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "dog": its two facings (N 8, W 40); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_8 overlay_graffiti_wall_02_40
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "FUBAR": its two facings (N 9, W 41); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_9 overlay_graffiti_wall_02_41
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "zigzag": its two facings (N 10, W 42); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_10 overlay_graffiti_wall_02_42
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "aries": its two facings (N 11, W 43); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_11 overlay_graffiti_wall_02_43
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "cancer": its two facings (N 12, W 44); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_12 overlay_graffiti_wall_02_44
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "capricorn": its two facings (N 13, W 45); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_13 overlay_graffiti_wall_02_45
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "gemini": its two facings (N 14, W 46); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_14 overlay_graffiti_wall_02_46
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "leo": its two facings (N 15, W 47); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_15 overlay_graffiti_wall_02_47
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "libra": its two facings (N 16, W 48); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_16 overlay_graffiti_wall_02_48
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "pisces": its two facings (N 17, W 49); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_17 overlay_graffiti_wall_02_49
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "sagittarius": its two facings (N 18, W 50); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_18 overlay_graffiti_wall_02_50
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "scorpio": its two facings (N 19, W 51); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_19 overlay_graffiti_wall_02_51
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "taurus": its two facings (N 20, W 52); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_20 overlay_graffiti_wall_02_52
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "virgo": its two facings (N 21, W 53); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_21 overlay_graffiti_wall_02_53
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "phi": its two facings (N 22, W 54); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_22 overlay_graffiti_wall_02_54
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "psi": its two facings (N 23, W 55); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_23 overlay_graffiti_wall_02_55
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "pi": its two facings (N 24, W 56); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_24 overlay_graffiti_wall_02_56
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "squiggle": its two facings (N 25, W 57); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_25 overlay_graffiti_wall_02_57
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "poop": its two facings (N 26, W 58); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_26 overlay_graffiti_wall_02_58
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "tongue face": its two facings (N 27, W 59); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_27 overlay_graffiti_wall_02_59
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "angry face": its two facings (N 28, W 60); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_28 overlay_graffiti_wall_02_60
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "stick figure": its two facings (N 29, W 61); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_29 overlay_graffiti_wall_02_61
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "skull face": its two facings (N 30, W 62); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_30 overlay_graffiti_wall_02_62
+# [#2473 MIXED] overlay_graffiti_wall_02 white doodle "grimace face": its two facings (N 31, W 63); the sheet held 32 different doodles in one item
+item overlay_graffiti_wall_02_31 overlay_graffiti_wall_02_63
+# 1: walls_exterior_house_04: double window (two halves), W wall [scan #2962] - sure  [final_1.png]
+place walls_exterior_house_04_0@0,1,0 walls_exterior_house_04_1@0,0,0
+# 2: walls_exterior_house_04: double window (two halves), W wall [scan #2963] - sure  [final_2.png]
+place walls_exterior_house_04_4@0,1,0 walls_exterior_house_04_5@0,0,0
+# 3: walls_exterior_house_04: double window (two halves), W wall [scan #2964] - sure  [final_3.png]
+place walls_exterior_house_04_8@0,1,0 walls_exterior_house_04_9@0,0,0
+# 4: walls_exterior_house_04: double window (two halves), W wall [scan #2965] - sure  [final_4.png]
+place walls_exterior_house_04_12@0,1,0 walls_exterior_house_04_13@0,0,0
+# 5: walls_exterior_house_04: double window (two halves), W wall [scan #2966] - sure  [final_5.png]
+place walls_exterior_house_04_16@0,1,0 walls_exterior_house_04_17@0,0,0
+# 6: walls_exterior_house_04: double window (two halves), W wall [scan #2966] - sure  [final_6.png]
+place walls_exterior_house_04_24@0,1,0 walls_exterior_house_04_25@0,0,0
+# 7: walls_exterior_house_04: double window (two halves), W wall [scan #2967] - sure  [final_7.png]
+place walls_exterior_house_04_20@0,1,0 walls_exterior_house_04_21@0,0,0
+# 8: walls_exterior_house_04: double window (two halves), W wall [scan #2968] - sure  [final_8.png]
+place walls_exterior_house_04_28@0,1,0 walls_exterior_house_04_29@0,0,0
+# 9: walls_exterior_house_04: double window (two halves), N wall [scan #2969] - sure  [final_9.png]
+place walls_exterior_house_04_30@0,0,0 walls_exterior_house_04_31@1,0,0
+# 10: walls_exterior_house_04: double window (two halves), W wall [scan #2970] - sure  [final_10.png]
+place walls_exterior_house_04_32@0,1,0 walls_exterior_house_04_33@0,0,0
+# 11: walls_exterior_house_04: double window (two halves), W wall [scan #2971] - sure  [final_11.png]
+place walls_exterior_house_04_36@0,1,0 walls_exterior_house_04_37@0,0,0
+# 12: walls_exterior_house_04: double window (two halves), W wall [scan #2972] - sure  [final_12.png]
+place walls_exterior_house_04_40@0,1,0 walls_exterior_house_04_41@0,0,0
+# 13: walls_exterior_house_04: double window (two halves), W wall [scan #2973] - sure  [final_13.png]
+place walls_exterior_house_04_44@0,1,0 walls_exterior_house_04_45@0,0,0
+# 14: walls_exterior_house_04: double window (two halves), W wall [scan #2974] - sure  [final_14.png]
+place walls_exterior_house_04_48@0,1,0 walls_exterior_house_04_49@0,0,0
+# 15: walls_exterior_house_04: double window (two halves), W wall [scan #2975] - sure  [final_15.png]
+place walls_exterior_house_04_52@0,1,0 walls_exterior_house_04_53@0,0,0
+# 16: walls_exterior_house_04: double window (two halves), W wall [scan #2976] - sure  [final_16.png]
+place walls_exterior_house_04_56@0,1,0 walls_exterior_house_04_57@0,0,0
+# 17: walls_exterior_house_04: double window (two halves), W wall [scan #2977] - sure  [final_17.png]
+place walls_exterior_house_04_60@0,1,0 walls_exterior_house_04_61@0,0,0
+# 18: walls_exterior_house_04: double window (two halves), W wall [scan #2978] - sure  [final_18.png]
+place walls_exterior_house_04_64@0,1,0 walls_exterior_house_04_65@0,0,0
+# 19: walls_exterior_house_04: double window (two halves), W wall [scan #2979] - sure  [final_19.png]
+place walls_exterior_house_04_68@0,1,0 walls_exterior_house_04_69@0,0,0
+# 20: walls_exterior_house_04: double window (two halves), W wall [scan #2980] - sure  [final_20.png]
+place walls_exterior_house_04_72@0,1,0 walls_exterior_house_04_73@0,0,0
+# 21: walls_exterior_house_04: double window (two halves), W wall [scan #2981] - sure  [final_21.png]
+place walls_exterior_house_04_76@0,1,0 walls_exterior_house_04_77@0,0,0
+# 22: walls_exterior_house_05: double door frame (two halves), W wall [scan #2982] - sure  [final_22.png]
+place walls_exterior_house_05_20@0,1,0 walls_exterior_house_05_22@0,0,0
+# 23: walls_exterior_house_05: double door frame (two halves), N wall [scan #2982] - sure  [final_23.png]
+place walls_exterior_house_05_21@0,0,0 walls_exterior_house_05_23@1,0,0
+# 24: walls_exterior_house_05: double door frame (two halves), W wall [scan #2983] - sure  [final_24.png]
+place walls_exterior_house_05_52@0,1,0 walls_exterior_house_05_54@0,0,0
+# 25: walls_exterior_house_05: double door frame (two halves), N wall [scan #2983] - sure  [final_25.png]
+place walls_exterior_house_05_53@0,0,0 walls_exterior_house_05_55@1,0,0
+# 26: walls_exterior_house_05: double door frame (two halves), W wall [scan #2983] - sure  [final_26.png]
+place walls_exterior_house_05_116@0,1,0 walls_exterior_house_05_118@0,0,0
+# 27: walls_exterior_house_05: double door frame (two halves), N wall [scan #2983] - sure  [final_27.png]
+place walls_exterior_house_05_117@0,0,0 walls_exterior_house_05_119@1,0,0
+# 28: walls_exterior_house_05: double door frame (two halves), W wall [scan #2984] - sure  [final_28.png]
+place walls_exterior_house_05_84@0,1,0 walls_exterior_house_05_86@0,0,0
+# 29: walls_exterior_house_05: double door frame (two halves), N wall [scan #2984] - sure  [final_29.png]
+place walls_exterior_house_05_85@0,0,0 walls_exterior_house_05_87@1,0,0
+# 30: walls_exterior_house_06: double door frame (two halves), N wall [scan #2985] - sure  [final_30.png]
+place walls_exterior_house_06_21@0,0,0 walls_exterior_house_06_23@1,0,0
+# 31: walls_exterior_house_06: double door frame (two halves), W wall [scan #2985] - sure  [final_31.png]
+place walls_exterior_house_06_20@0,1,0 walls_exterior_house_06_22@0,0,0
+# 32: walls_exterior_house_06: double door frame (two halves), N wall [scan #2986] - sure  [final_32.png]
+place walls_exterior_house_06_53@0,0,0 walls_exterior_house_06_55@1,0,0
+# 33: walls_exterior_house_06: double door frame (two halves), W wall [scan #2986] - sure  [final_33.png]
+place walls_exterior_house_06_52@0,1,0 walls_exterior_house_06_54@0,0,0
+# 34: walls_exterior_house_06: double door frame (two halves), W wall [scan #2986,2988] - sure  [final_34.png]
+place walls_exterior_house_06_116@0,1,0 walls_exterior_house_06_118@0,0,0
+# 35: walls_exterior_house_06: double door frame (two halves), W wall [scan #2987] - sure  [final_35.png]
+place walls_exterior_house_06_84@0,1,0 walls_exterior_house_06_86@0,0,0
+# 36: walls_exterior_house_06: double door frame (two halves), N wall [scan #2987] - sure  [final_36.png]
+place walls_exterior_house_06_85@0,0,0 walls_exterior_house_06_87@1,0,0
+# 37: walls_exterior_house_06: double door frame (two halves), N wall [scan #2988] - sure  [final_37.png]
+place walls_exterior_house_06_117@0,0,0 walls_exterior_house_06_119@1,0,0
+# 38: walls_exterior_house_07: double door frame (two halves), N wall [scan #2989] - sure  [final_38.png]
+place walls_exterior_house_07_21@0,0,0 walls_exterior_house_07_23@1,0,0
+# 39: walls_exterior_house_07: double door frame (two halves), W wall [scan #2989] - sure  [final_39.png]
+place walls_exterior_house_07_20@0,1,0 walls_exterior_house_07_22@0,0,0
+# 40: walls_exterior_house_07: double door frame (two halves), W wall [scan #2990] - sure  [final_40.png]
+place walls_exterior_house_07_52@0,1,0 walls_exterior_house_07_54@0,0,0
+# 41: walls_exterior_house_07: double door frame (two halves), N wall [scan #2990] - sure  [final_41.png]
+place walls_exterior_house_07_53@0,0,0 walls_exterior_house_07_55@1,0,0
+# 42: walls_exterior_house_07: double door frame (two halves), W wall [scan #2991] - sure  [final_42.png]
+place walls_exterior_house_07_84@0,1,0 walls_exterior_house_07_86@0,0,0
+# 43: walls_exterior_house_07: double door frame (two halves), N wall [scan #2991] - sure  [final_43.png]
+place walls_exterior_house_07_85@0,0,0 walls_exterior_house_07_87@1,0,0
+# 44: walls_exterior_house_07: double door frame (two halves), W wall [scan #2992,2993] - sure  [final_44.png]
+place walls_exterior_house_07_116@0,1,0 walls_exterior_house_07_118@0,0,0
+# 45: walls_exterior_house_07: double door frame (two halves), N wall [scan #2992,2993] - sure  [final_45.png]
+place walls_exterior_house_07_117@0,0,0 walls_exterior_house_07_119@1,0,0
+# 46: walls_exterior_house_08: double door frame (two halves), W wall [scan #2994] - sure  [final_46.png]
+place walls_exterior_house_08_20@0,1,0 walls_exterior_house_08_22@0,0,0
+# 47: walls_exterior_house_08: double door frame (two halves), N wall [scan #2994] - sure  [final_47.png]
+place walls_exterior_house_08_21@0,0,0 walls_exterior_house_08_23@1,0,0
+# 48: walls_exterior_house_08: double door frame (two halves), W wall [scan #2995] - sure  [final_48.png]
+place walls_exterior_house_08_52@0,1,0 walls_exterior_house_08_54@0,0,0
+# 49: walls_exterior_house_08: double door frame (two halves), N wall [scan #2995] - sure  [final_49.png]
+place walls_exterior_house_08_53@0,0,0 walls_exterior_house_08_55@1,0,0
+# 50: walls_exterior_house_08: double door frame (two halves), W wall [scan #2996] - sure  [final_50.png]
+place walls_exterior_house_08_84@0,1,0 walls_exterior_house_08_86@0,0,0
+# 51: walls_exterior_house_08: double door frame (two halves), N wall [scan #2996] - sure  [final_51.png]
+place walls_exterior_house_08_85@0,0,0 walls_exterior_house_08_87@1,0,0
+# 52: walls_exterior_house_08: double door frame (two halves), W wall [scan #2997] - sure  [final_52.png]
+place walls_exterior_house_08_116@0,1,0 walls_exterior_house_08_118@0,0,0
+# 53: walls_exterior_house_08: double door frame (two halves), N wall [scan #2997] - sure  [final_53.png]
+place walls_exterior_house_08_117@0,0,0 walls_exterior_house_08_119@1,0,0
+# 54: walls_exterior_house_09: double door frame (two halves), W wall [scan #2998] - sure  [final_54.png]
+place walls_exterior_house_09_20@0,1,0 walls_exterior_house_09_22@0,0,0
+# 55: walls_exterior_house_09: double door frame (two halves), N wall [scan #2998] - sure  [final_55.png]
+place walls_exterior_house_09_21@0,0,0 walls_exterior_house_09_23@1,0,0
+# 56: walls_exterior_house_09: double door frame (two halves), W wall [scan #2999] - sure  [final_56.png]
+place walls_exterior_house_09_52@0,1,0 walls_exterior_house_09_54@0,0,0
+# 57: walls_exterior_house_09: double door frame (two halves), N wall [scan #2999] - sure  [final_57.png]
+place walls_exterior_house_09_53@0,0,0 walls_exterior_house_09_55@1,0,0
+# 58: walls_exterior_house_09: double door frame (two halves), W wall [scan #3000] - sure  [final_58.png]
+place walls_exterior_house_09_84@0,1,0 walls_exterior_house_09_86@0,0,0
+# 59: walls_exterior_house_09: double door frame (two halves), N wall [scan #3000] - sure  [final_59.png]
+place walls_exterior_house_09_85@0,0,0 walls_exterior_house_09_87@1,0,0
+# 60: walls_exterior_house_09: double door frame (two halves), W wall [scan #3001] - sure  [final_60.png]
+place walls_exterior_house_09_116@0,1,0 walls_exterior_house_09_118@0,0,0
+# 61: walls_exterior_house_09: double door frame (two halves), N wall [scan #3001] - sure  [final_61.png]
+place walls_exterior_house_09_117@0,0,0 walls_exterior_house_09_119@1,0,0
+# 62: walls_exterior_house_10: double door frame (two halves), W wall [scan #3002,3003] - sure  [final_62.png]
+place walls_exterior_house_10_20@0,1,0 walls_exterior_house_10_22@0,0,0
+# 63: walls_exterior_house_10: double door frame (two halves), N wall [scan #3002,3003] - sure  [final_63.png]
+place walls_exterior_house_10_21@0,0,0 walls_exterior_house_10_23@1,0,0
+# 64: walls_exterior_house_10: double door frame (two halves), W wall [scan #3004] - sure  [final_64.png]
+place walls_exterior_house_10_52@0,1,0 walls_exterior_house_10_54@0,0,0
+# 65: walls_exterior_house_10: double door frame (two halves), N wall [scan #3004] - sure  [final_65.png]
+place walls_exterior_house_10_53@0,0,0 walls_exterior_house_10_55@1,0,0
+# 66: walls_exterior_house_10: double door frame (two halves), W wall [scan #3005,3006] - sure  [final_66.png]
+place walls_exterior_house_10_84@0,1,0 walls_exterior_house_10_86@0,0,0
+# 67: walls_exterior_house_10: double door frame (two halves), N wall [scan #3005,3006] - sure  [final_67.png]
+place walls_exterior_house_10_85@0,0,0 walls_exterior_house_10_87@1,0,0
+# 68: walls_exterior_house_10: double door frame (two halves), W wall [scan #3007] - sure  [final_68.png]
+place walls_exterior_house_10_116@0,1,0 walls_exterior_house_10_118@0,0,0
+# 69: walls_exterior_house_10: double door frame (two halves), N wall [scan #3007] - sure  [final_69.png]
+place walls_exterior_house_10_117@0,0,0 walls_exterior_house_10_119@1,0,0
+# 70: walls_exterior_house_11: double door frame (two halves), W wall [scan #3008] - sure  [final_70.png]
+place walls_exterior_house_11_20@0,1,0 walls_exterior_house_11_22@0,0,0
+# 71: walls_exterior_house_11: double door frame (two halves), N wall [scan #3008] - sure  [final_71.png]
+place walls_exterior_house_11_21@0,0,0 walls_exterior_house_11_23@1,0,0
+# 72: walls_exterior_house_11: double door frame (two halves), W wall [scan #3009,3010] - sure  [final_72.png]
+place walls_exterior_house_11_52@0,1,0 walls_exterior_house_11_54@0,0,0
+# 73: walls_exterior_house_11: double door frame (two halves), N wall [scan #3009,3010] - sure  [final_73.png]
+place walls_exterior_house_11_53@0,0,0 walls_exterior_house_11_55@1,0,0
+# 74: walls_exterior_house_11: double door frame (two halves), W wall [scan #3011] - sure  [final_74.png]
+place walls_exterior_house_11_84@0,1,0 walls_exterior_house_11_86@0,0,0
+# 75: walls_exterior_house_11: double door frame (two halves), N wall [scan #3011] - sure  [final_75.png]
+place walls_exterior_house_11_85@0,0,0 walls_exterior_house_11_87@1,0,0
+# 76: walls_exterior_house_11: double door frame (two halves), W wall [scan #3012] - sure  [final_76.png]
+place walls_exterior_house_11_116@0,1,0 walls_exterior_house_11_118@0,0,0
+# 77: walls_exterior_house_11: double door frame (two halves), N wall [scan #3012] - sure  [final_77.png]
+place walls_exterior_house_11_117@0,0,0 walls_exterior_house_11_119@1,0,0
+# 78: walls_exterior_house_12: double door frame (two halves), W wall [scan #3013] - sure  [final_78.png]
+place walls_exterior_house_12_20@0,1,0 walls_exterior_house_12_22@0,0,0
+# 79: walls_exterior_house_12: double door frame (two halves), N wall [scan #3013] - sure  [final_79.png]
+place walls_exterior_house_12_21@0,0,0 walls_exterior_house_12_23@1,0,0
+# 80: walls_exterior_house_12: double door frame (two halves), W wall [scan #3014] - sure  [final_80.png]
+place walls_exterior_house_12_52@0,1,0 walls_exterior_house_12_54@0,0,0
+# 81: walls_exterior_house_12: double door frame (two halves), N wall [scan #3014] - sure  [final_81.png]
+place walls_exterior_house_12_53@0,0,0 walls_exterior_house_12_55@1,0,0
+# 82: walls_exterior_house_12: double door frame (two halves), W wall [scan #3015] - sure  [final_82.png]
+place walls_exterior_house_12_84@0,1,0 walls_exterior_house_12_86@0,0,0
+# 83: walls_exterior_house_12: double door frame (two halves), N wall [scan #3015] - sure  [final_83.png]
+place walls_exterior_house_12_85@0,0,0 walls_exterior_house_12_87@1,0,0
+# 84: walls_exterior_house_12: double door frame (two halves), W wall [scan #3017] - sure  [final_84.png]
+place walls_exterior_house_12_116@0,1,0 walls_exterior_house_12_118@0,0,0
+# 85: walls_exterior_house_12: double door frame (two halves), N wall [scan #3017] - sure  [final_85.png]
+place walls_exterior_house_12_117@0,0,0 walls_exterior_house_12_119@1,0,0
+# 86: walls_exterior_house_13: double door frame (two halves), W wall [scan #3018] - sure  [final_86.png]
+place walls_exterior_house_13_20@0,1,0 walls_exterior_house_13_22@0,0,0
+# 87: walls_exterior_house_13: double door frame (two halves), N wall [scan #3018] - sure  [final_87.png]
+place walls_exterior_house_13_21@0,0,0 walls_exterior_house_13_23@1,0,0
+# 88: walls_exterior_house_13: double door frame (two halves), W wall [scan #3019] - sure  [final_88.png]
+place walls_exterior_house_13_52@0,1,0 walls_exterior_house_13_54@0,0,0
+# 89: walls_exterior_house_13: double door frame (two halves), N wall [scan #3019] - sure  [final_89.png]
+place walls_exterior_house_13_53@0,0,0 walls_exterior_house_13_55@1,0,0
+# 90: walls_exterior_house_13: double door frame (two halves), W wall [scan #3020] - sure  [final_90.png]
+place walls_exterior_house_13_84@0,1,0 walls_exterior_house_13_86@0,0,0
+# 91: walls_exterior_house_13: double door frame (two halves), N wall [scan #3020] - sure  [final_91.png]
+place walls_exterior_house_13_85@0,0,0 walls_exterior_house_13_87@1,0,0
+# 92: walls_exterior_house_13: double door frame (two halves), W wall [scan #3021,3022] - sure  [final_92.png]
+place walls_exterior_house_13_116@0,1,0 walls_exterior_house_13_118@0,0,0
+# 93: walls_exterior_house_13: double door frame (two halves), N wall [scan #3021,3022] - sure  [final_93.png]
+place walls_exterior_house_13_117@0,0,0 walls_exterior_house_13_119@1,0,0
+# 94: walls_exterior_wooden_01: double door frame (two halves), W wall [scan #3026] - sure  [final_94.png]
+place walls_exterior_wooden_01_4@0,1,0 walls_exterior_wooden_01_5@0,0,0
+# 95: walls_exterior_wooden_01: double door frame (two halves), N wall [scan #3027] - sure  [final_95.png]
+place walls_exterior_wooden_01_6@0,0,0 walls_exterior_wooden_01_7@1,0,0
+# 96: walls_exterior_wooden_02: double window (two halves), W wall [scan #3030] - sure  [final_96.png]
+place walls_exterior_wooden_02_4@0,1,0 walls_exterior_wooden_02_5@0,0,0
+# 97: walls_exterior_wooden_02: double window (two halves), W wall [scan #3031] - sure  [final_97.png]
+place walls_exterior_wooden_02_12@0,1,0 walls_exterior_wooden_02_13@0,0,0
+# 98: walls_interior_house_06: double window (two halves), W wall [scan #3106] - sure  [final_98.png]
+place walls_interior_house_06_0@0,1,0 walls_interior_house_06_1@0,0,0
+# 99: walls_interior_house_06: double window (two halves), W wall [scan #3107] - sure  [final_99.png]
+place walls_interior_house_06_4@0,1,0 walls_interior_house_06_5@0,0,0
+# 100: walls_interior_house_06: double window (two halves), W wall [scan #3108] - sure  [final_100.png]
+place walls_interior_house_06_8@0,1,0 walls_interior_house_06_9@0,0,0
+# 101: walls_interior_house_06: double window (two halves), W wall [scan #3109] - sure  [final_101.png]
+place walls_interior_house_06_12@0,1,0 walls_interior_house_06_13@0,0,0
+# 102: walls_interior_house_06: double window (two halves), W wall [scan #3110] - sure  [final_102.png]
+place walls_interior_house_06_16@0,1,0 walls_interior_house_06_17@0,0,0
+# 103: walls_interior_house_06: double window (two halves), W wall [scan #3111] - sure  [final_103.png]
+place walls_interior_house_06_20@0,1,0 walls_interior_house_06_21@0,0,0
+# 104: walls_interior_house_06: double window (two halves), W wall [scan #3111] - sure  [final_104.png]
+place walls_interior_house_06_80@0,1,0 walls_interior_house_06_81@0,0,0
+# 105: walls_interior_house_06: double window (two halves), W wall [scan #3112] - sure  [final_105.png]
+place walls_interior_house_06_24@0,1,0 walls_interior_house_06_25@0,0,0
+# 106: walls_interior_house_06: double window (two halves), W wall [scan #3113] - sure  [final_106.png]
+place walls_interior_house_06_28@0,1,0 walls_interior_house_06_29@0,0,0
+# 107: walls_interior_house_06: double window (two halves), W wall [scan #3114] - sure  [final_107.png]
+place walls_interior_house_06_32@0,1,0 walls_interior_house_06_33@0,0,0
+# 108: walls_interior_house_06: double window (two halves), W wall [scan #3115] - sure  [final_108.png]
+place walls_interior_house_06_36@0,1,0 walls_interior_house_06_37@0,0,0
+# 109: walls_interior_house_06: double window (two halves), W wall [scan #3116] - sure  [final_109.png]
+place walls_interior_house_06_40@0,1,0 walls_interior_house_06_41@0,0,0
+# 110: walls_interior_house_06: double window (two halves), W wall [scan #3117] - sure  [final_110.png]
+place walls_interior_house_06_44@0,1,0 walls_interior_house_06_45@0,0,0
+# 111: walls_interior_house_06: double window (two halves), W wall [scan #3118] - sure  [final_111.png]
+place walls_interior_house_06_48@0,1,0 walls_interior_house_06_49@0,0,0
+# 112: walls_interior_house_06: double window (two halves), W wall [scan #3119] - sure  [final_112.png]
+place walls_interior_house_06_52@0,1,0 walls_interior_house_06_53@0,0,0
+# 113: walls_interior_house_06: double window (two halves), W wall [scan #3120] - sure  [final_113.png]
+place walls_interior_house_06_56@0,1,0 walls_interior_house_06_57@0,0,0
+# 114: walls_interior_house_06: double window (two halves), W wall [scan #3121] - sure  [final_114.png]
+place walls_interior_house_06_60@0,1,0 walls_interior_house_06_61@0,0,0
+# 115: walls_interior_house_06: double window (two halves), W wall [scan #3122] - sure  [final_115.png]
+place walls_interior_house_06_64@0,1,0 walls_interior_house_06_65@0,0,0
+# 116: walls_interior_house_06: double window (two halves), W wall [scan #3123] - sure  [final_116.png]
+place walls_interior_house_06_68@0,1,0 walls_interior_house_06_69@0,0,0
+# 117: walls_interior_house_06: double window (two halves), W wall [scan #3124] - sure  [final_117.png]
+place walls_interior_house_06_72@0,1,0 walls_interior_house_06_73@0,0,0
+# 118: walls_interior_house_06: double window (two halves), W wall [scan #3125] - sure  [final_118.png]
+place walls_interior_house_06_76@0,1,0 walls_interior_house_06_77@0,0,0
+# 119: walls_interior_house_06: double window (two halves), W wall [scan #3126] - sure  [final_119.png]
+place walls_interior_house_06_84@0,1,0 walls_interior_house_06_85@0,0,0
+# 120: walls_interior_house_06: double window (two halves), W wall [scan #3127] - sure  [final_120.png]
+place walls_interior_house_06_88@0,1,0 walls_interior_house_06_89@0,0,0
+# 121: walls_interior_house_06: double window (two halves), W wall [scan #3128] - sure  [final_121.png]
+place walls_interior_house_06_92@0,1,0 walls_interior_house_06_93@0,0,0
+# 122: walls_interior_house_06: double window (two halves), W wall [scan #3129] - sure  [final_122.png]
+place walls_interior_house_06_96@0,1,0 walls_interior_house_06_97@0,0,0
+# 123: walls_interior_house_06: double window (two halves), W wall [scan #3130] - sure  [final_123.png]
+place walls_interior_house_06_100@0,1,0 walls_interior_house_06_101@0,0,0
+# 124: walls_interior_house_06: double window (two halves), W wall [scan #3131] - sure  [final_124.png]
+place walls_interior_house_06_104@0,1,0 walls_interior_house_06_105@0,0,0
+# 125: walls_interior_house_06: double window (two halves), W wall [scan #3132] - sure  [final_125.png]
+place walls_interior_house_06_108@0,1,0 walls_interior_house_06_109@0,0,0
+# 126: walls_interior_house_06: double window (two halves), W wall [scan #3133] - sure  [final_126.png]
+place walls_interior_house_06_112@0,1,0 walls_interior_house_06_113@0,0,0
+# 127: walls_interior_house_06: double window (two halves), W wall [scan #3134] - sure  [final_127.png]
+place walls_interior_house_06_116@0,1,0 walls_interior_house_06_117@0,0,0
+# 128: walls_interior_house_06: double window (two halves), W wall [scan #3135] - sure  [final_128.png]
+place walls_interior_house_06_120@0,1,0 walls_interior_house_06_121@0,0,0
+# 129: walls_interior_house_06: double window (two halves), W wall [scan #3136] - sure  [final_129.png]
+place walls_interior_house_06_124@0,1,0 walls_interior_house_06_125@0,0,0
+# 130: walls_interior_house_06: double window (two halves), W wall [scan #3137] - sure  [final_130.png]
+place walls_interior_house_06_132@0,1,0 walls_interior_house_06_133@0,0,0
+# 131: walls_interior_house_06: double window (two halves), W wall [scan #3138] - sure  [final_131.png]
+place walls_interior_house_06_140@0,1,0 walls_interior_house_06_141@0,0,0
+# 132: walls_interior_house_07: double door frame (two halves), W wall [scan #3139] - sure  [final_132.png]
+place walls_interior_house_07_20@0,1,0 walls_interior_house_07_22@0,0,0
+# 133: walls_interior_house_07: double door frame (two halves), N wall [scan #3139] - sure  [final_133.png]
+place walls_interior_house_07_21@0,0,0 walls_interior_house_07_23@1,0,0
+# 134: walls_interior_house_07: double door frame (two halves), W wall [scan #3140] - sure  [final_134.png]
+place walls_interior_house_07_52@0,1,0 walls_interior_house_07_54@0,0,0
+# 135: walls_interior_house_07: double door frame (two halves), N wall [scan #3140] - sure  [final_135.png]
+place walls_interior_house_07_53@0,0,0 walls_interior_house_07_55@1,0,0
+# 136: walls_interior_house_07: double door frame (two halves), W wall [scan #3141] - sure  [final_136.png]
+place walls_interior_house_07_84@0,1,0 walls_interior_house_07_86@0,0,0
+# 137: walls_interior_house_07: double door frame (two halves), N wall [scan #3141] - sure  [final_137.png]
+place walls_interior_house_07_85@0,0,0 walls_interior_house_07_87@1,0,0
+# 138: walls_interior_house_07: double door frame (two halves), W wall [scan #3142] - sure  [final_138.png]
+place walls_interior_house_07_116@0,1,0 walls_interior_house_07_118@0,0,0
+# 139: walls_interior_house_07: double door frame (two halves), N wall [scan #3142] - sure  [final_139.png]
+place walls_interior_house_07_117@0,0,0 walls_interior_house_07_119@1,0,0
+# 140: walls_interior_house_08: double door frame (two halves), W wall [scan #3143] - sure  [final_140.png]
+place walls_interior_house_08_20@0,1,0 walls_interior_house_08_22@0,0,0
+# 141: walls_interior_house_08: double door frame (two halves), N wall [scan #3143] - sure  [final_141.png]
+place walls_interior_house_08_21@0,0,0 walls_interior_house_08_23@1,0,0
+# 142: walls_interior_house_08: double door frame (two halves), W wall [scan #3144] - sure  [final_142.png]
+place walls_interior_house_08_52@0,1,0 walls_interior_house_08_54@0,0,0
+# 143: walls_interior_house_08: double door frame (two halves), N wall [scan #3144] - sure  [final_143.png]
+place walls_interior_house_08_53@0,0,0 walls_interior_house_08_55@1,0,0
+# 144: walls_interior_house_08: double door frame (two halves), W wall [scan #3145] - sure  [final_144.png]
+place walls_interior_house_08_84@0,1,0 walls_interior_house_08_86@0,0,0
+# 145: walls_interior_house_08: double door frame (two halves), N wall [scan #3145] - sure  [final_145.png]
+place walls_interior_house_08_85@0,0,0 walls_interior_house_08_87@1,0,0
+# 146: walls_interior_house_08: double door frame (two halves), W wall [scan #3146] - sure  [final_146.png]
+place walls_interior_house_08_116@0,1,0 walls_interior_house_08_118@0,0,0
+# 147: walls_interior_house_08: double door frame (two halves), N wall [scan #3146] - sure  [final_147.png]
+place walls_interior_house_08_117@0,0,0 walls_interior_house_08_119@1,0,0
+# 148: walls_interior_house_09: double door frame (two halves), W wall [scan #3147,3148] - sure  [final_148.png]
+place walls_interior_house_09_20@0,1,0 walls_interior_house_09_22@0,0,0
+# 149: walls_interior_house_09: double door frame (two halves), N wall [scan #3147,3148] - sure  [final_149.png]
+place walls_interior_house_09_21@0,0,0 walls_interior_house_09_23@1,0,0
+# 150: walls_interior_house_09: double door frame (two halves), W wall [scan #3149] - sure  [final_150.png]
+place walls_interior_house_09_52@0,1,0 walls_interior_house_09_54@0,0,0
+# 151: walls_interior_house_09: double door frame (two halves), N wall [scan #3149] - sure  [final_151.png]
+place walls_interior_house_09_53@0,0,0 walls_interior_house_09_55@1,0,0
+# 152: walls_interior_house_09: double door frame (two halves), W wall [scan #3150] - sure  [final_152.png]
+place walls_interior_house_09_84@0,1,0 walls_interior_house_09_86@0,0,0
+# 153: walls_interior_house_09: double door frame (two halves), N wall [scan #3150] - sure  [final_153.png]
+place walls_interior_house_09_85@0,0,0 walls_interior_house_09_87@1,0,0
+# 154: walls_interior_house_09: double door frame (two halves), W wall [scan #3151] - sure  [final_154.png]
+place walls_interior_house_09_116@0,1,0 walls_interior_house_09_118@0,0,0
+# 155: walls_interior_house_09: double door frame (two halves), N wall [scan #3151] - sure  [final_155.png]
+place walls_interior_house_09_117@0,0,0 walls_interior_house_09_119@1,0,0
+# 156: walls_interior_house_10: double door frame (two halves), N wall [scan #3152] - sure  [final_156.png]
+place walls_interior_house_10_21@0,0,0 walls_interior_house_10_23@1,0,0
+# 157: walls_interior_house_10: double door frame (two halves), W wall [scan #3152] - sure  [final_157.png]
+place walls_interior_house_10_20@0,1,0 walls_interior_house_10_22@0,0,0
+# 158: walls_interior_house_10: double door frame (two halves), W wall [scan #3153] - sure  [final_158.png]
+place walls_interior_house_10_52@0,1,0 walls_interior_house_10_54@0,0,0
+# 159: walls_interior_house_10: double door frame (two halves), N wall [scan #3153] - sure  [final_159.png]
+place walls_interior_house_10_53@0,0,0 walls_interior_house_10_55@1,0,0
+# 160: walls_interior_house_10: double door frame (two halves), W wall [scan #3154] - sure  [final_160.png]
+place walls_interior_house_10_84@0,1,0 walls_interior_house_10_86@0,0,0
+# 161: walls_interior_house_10: double door frame (two halves), N wall [scan #3154] - sure  [final_161.png]
+place walls_interior_house_10_85@0,0,0 walls_interior_house_10_87@1,0,0
+# 162: walls_interior_house_10: double door frame (two halves), W wall [scan #3155] - sure  [final_162.png]
+place walls_interior_house_10_116@0,1,0 walls_interior_house_10_118@0,0,0
+# 163: walls_interior_house_10: double door frame (two halves), N wall [scan #3155] - sure  [final_163.png]
+place walls_interior_house_10_117@0,0,0 walls_interior_house_10_119@1,0,0
+# 164: walls_interior_house_11: double door frame (two halves), W wall [scan #3156] - sure  [final_164.png]
+place walls_interior_house_11_20@0,1,0 walls_interior_house_11_22@0,0,0
+# 165: walls_interior_house_11: double door frame (two halves), N wall [scan #3156] - sure  [final_165.png]
+place walls_interior_house_11_21@0,0,0 walls_interior_house_11_23@1,0,0
+# 166: walls_interior_house_11: double door frame (two halves), W wall [scan #3157] - sure  [final_166.png]
+place walls_interior_house_11_52@0,1,0 walls_interior_house_11_54@0,0,0
+# 167: walls_interior_house_11: double door frame (two halves), N wall [scan #3157] - sure  [final_167.png]
+place walls_interior_house_11_53@0,0,0 walls_interior_house_11_55@1,0,0
+# 168: walls_interior_house_11: double door frame (two halves), W wall [scan #3158] - sure  [final_168.png]
+place walls_interior_house_11_84@0,1,0 walls_interior_house_11_86@0,0,0
+# 169: walls_interior_house_11: double door frame (two halves), N wall [scan #3158] - sure  [final_169.png]
+place walls_interior_house_11_85@0,0,0 walls_interior_house_11_87@1,0,0
+# 170: walls_interior_house_11: double door frame (two halves), W wall [scan #3159] - sure  [final_170.png]
+place walls_interior_house_11_116@0,1,0 walls_interior_house_11_118@0,0,0
+# 171: walls_interior_house_11: double door frame (two halves), N wall [scan #3159] - sure  [final_171.png]
+place walls_interior_house_11_117@0,0,0 walls_interior_house_11_119@1,0,0
+# 172: walls_interior_house_12: double door frame (two halves), W wall [scan #3160] - sure  [final_172.png]
+place walls_interior_house_12_20@0,1,0 walls_interior_house_12_22@0,0,0
+# 173: walls_interior_house_12: double door frame (two halves), N wall [scan #3160] - sure  [final_173.png]
+place walls_interior_house_12_21@0,0,0 walls_interior_house_12_23@1,0,0
+# 174: walls_interior_house_12: double door frame (two halves), W wall [scan #3161] - sure  [final_174.png]
+place walls_interior_house_12_52@0,1,0 walls_interior_house_12_54@0,0,0
+# 175: walls_interior_house_12: double door frame (two halves), N wall [scan #3161] - sure  [final_175.png]
+place walls_interior_house_12_53@0,0,0 walls_interior_house_12_55@1,0,0
+# 176: walls_interior_house_12: double door frame (two halves), W wall [scan #3162] - sure  [final_176.png]
+place walls_interior_house_12_84@0,1,0 walls_interior_house_12_86@0,0,0
+# 177: walls_interior_house_12: double door frame (two halves), N wall [scan #3162] - sure  [final_177.png]
+place walls_interior_house_12_85@0,0,0 walls_interior_house_12_87@1,0,0
+# 178: walls_interior_house_12: double door frame (two halves), W wall [scan #3163] - sure  [final_178.png]
+place walls_interior_house_12_116@0,1,0 walls_interior_house_12_118@0,0,0
+# 179: walls_interior_house_12: double door frame (two halves), N wall [scan #3163] - sure  [final_179.png]
+place walls_interior_house_12_117@0,0,0 walls_interior_house_12_119@1,0,0
+# 180: walls_interior_house_13: double door frame (two halves), W wall [scan #3164] - sure  [final_180.png]
+place walls_interior_house_13_20@0,1,0 walls_interior_house_13_22@0,0,0
+# 181: walls_interior_house_13: double door frame (two halves), N wall [scan #3164] - sure  [final_181.png]
+place walls_interior_house_13_21@0,0,0 walls_interior_house_13_23@1,0,0
+# 182: walls_interior_house_13: double door frame (two halves), W wall [scan #3165] - sure  [final_182.png]
+place walls_interior_house_13_52@0,1,0 walls_interior_house_13_54@0,0,0
+# 183: walls_interior_house_13: double door frame (two halves), N wall [scan #3165] - sure  [final_183.png]
+place walls_interior_house_13_53@0,0,0 walls_interior_house_13_55@1,0,0
+# 184: walls_interior_house_13: double door frame (two halves), W wall [scan #3166] - sure  [final_184.png]
+place walls_interior_house_13_84@0,1,0 walls_interior_house_13_86@0,0,0
+# 185: walls_interior_house_13: double door frame (two halves), N wall [scan #3166] - sure  [final_185.png]
+place walls_interior_house_13_85@0,0,0 walls_interior_house_13_87@1,0,0
+# 186: walls_interior_house_13: double door frame (two halves), W wall [scan #3167] - sure  [final_186.png]
+place walls_interior_house_13_116@0,1,0 walls_interior_house_13_118@0,0,0
+# 187: walls_interior_house_13: double door frame (two halves), N wall [scan #3167] - sure  [final_187.png]
+place walls_interior_house_13_117@0,0,0 walls_interior_house_13_119@1,0,0
+# 188: walls_interior_house_14: double door frame (two halves), W wall [scan #3168] - sure  [final_188.png]
+place walls_interior_house_14_20@0,1,0 walls_interior_house_14_22@0,0,0
+# 189: walls_interior_house_14: double door frame (two halves), N wall [scan #3168] - sure  [final_189.png]
+place walls_interior_house_14_21@0,0,0 walls_interior_house_14_23@1,0,0
+# 190: walls_interior_house_14: double door frame (two halves), W wall [scan #3169] - sure  [final_190.png]
+place walls_interior_house_14_52@0,1,0 walls_interior_house_14_54@0,0,0
+# 191: walls_interior_house_14: double door frame (two halves), N wall [scan #3169] - sure  [final_191.png]
+place walls_interior_house_14_53@0,0,0 walls_interior_house_14_55@1,0,0
+# 192: walls_interior_house_14: double door frame (two halves), W wall [scan #3170] - sure  [final_192.png]
+place walls_interior_house_14_84@0,1,0 walls_interior_house_14_86@0,0,0
+# 193: walls_interior_house_14: double door frame (two halves), N wall [scan #3170] - sure  [final_193.png]
+place walls_interior_house_14_85@0,0,0 walls_interior_house_14_87@1,0,0
+# 194: walls_interior_house_14: double door frame (two halves), W wall [scan #3171] - sure  [final_194.png]
+place walls_interior_house_14_116@0,1,0 walls_interior_house_14_118@0,0,0
+# 195: walls_interior_house_14: double door frame (two halves), N wall [scan #3171] - sure  [final_195.png]
+place walls_interior_house_14_117@0,0,0 walls_interior_house_14_119@1,0,0
+# 196: walls_interior_house_15: double door frame (two halves), W wall [scan #3172] - sure  [final_196.png]
+place walls_interior_house_15_20@0,1,0 walls_interior_house_15_22@0,0,0
+# 197: walls_interior_house_15: double door frame (two halves), N wall [scan #3172] - sure  [final_197.png]
+place walls_interior_house_15_21@0,0,0 walls_interior_house_15_23@1,0,0
+# 198: walls_interior_house_15: double door frame (two halves), W wall [scan #3173] - sure  [final_198.png]
+place walls_interior_house_15_52@0,1,0 walls_interior_house_15_54@0,0,0
+# 199: walls_interior_house_15: double door frame (two halves), N wall [scan #3173] - sure  [final_199.png]
+place walls_interior_house_15_53@0,0,0 walls_interior_house_15_55@1,0,0
+# 200: walls_interior_house_15: double door frame (two halves), W wall [scan #3174] - sure  [final_200.png]
+place walls_interior_house_15_84@0,1,0 walls_interior_house_15_86@0,0,0
+# 201: walls_interior_house_15: double door frame (two halves), N wall [scan #3174] - sure  [final_201.png]
+place walls_interior_house_15_85@0,0,0 walls_interior_house_15_87@1,0,0
+# 202: walls_interior_house_15: double door frame (two halves), W wall [scan #3175,3176] - sure  [final_202.png]
+place walls_interior_house_15_116@0,1,0 walls_interior_house_15_118@0,0,0
+# 203: walls_interior_house_15: double door frame (two halves), N wall [scan #3175,3176] - sure  [final_203.png]
+place walls_interior_house_15_117@0,0,0 walls_interior_house_15_119@1,0,0
+# 204: walls_interior_house_16: double door frame (two halves), W wall [scan #3177] - sure  [final_204.png]
+place walls_interior_house_16_20@0,1,0 walls_interior_house_16_22@0,0,0
+# 205: walls_interior_house_16: double door frame (two halves), N wall [scan #3177] - sure  [final_205.png]
+place walls_interior_house_16_21@0,0,0 walls_interior_house_16_23@1,0,0
+# 206: walls_interior_house_16: double door frame (two halves), W wall [scan #3177,3179] - sure  [final_206.png]
+place walls_interior_house_16_84@0,1,0 walls_interior_house_16_86@0,0,0
+# 207: walls_interior_house_16: double door frame (two halves), N wall [scan #3177,3179] - sure  [final_207.png]
+place walls_interior_house_16_85@0,0,0 walls_interior_house_16_87@1,0,0
+# 208: walls_interior_house_16: double door frame (two halves), W wall [scan #3178] - sure  [final_208.png]
+place walls_interior_house_16_52@0,1,0 walls_interior_house_16_54@0,0,0
+# 209: walls_interior_house_16: double door frame (two halves), N wall [scan #3178] - sure  [final_209.png]
+place walls_interior_house_16_53@0,0,0 walls_interior_house_16_55@1,0,0
+# 210: walls_interior_house_16: double door frame (two halves), W wall [scan #3180] - sure  [final_210.png]
+place walls_interior_house_16_116@0,1,0 walls_interior_house_16_118@0,0,0
+# 211: walls_interior_house_16: double door frame (two halves), N wall [scan #3180] - sure  [final_211.png]
+place walls_interior_house_16_117@0,0,0 walls_interior_house_16_119@1,0,0
+# 212: walls_interior_house_17: double door frame (two halves), W wall [scan #3182,3183] - sure  [final_212.png]
+place walls_interior_house_17_20@0,1,0 walls_interior_house_17_22@0,0,0
+# 213: walls_interior_house_17: double door frame (two halves), N wall [scan #3182,3183] - sure  [final_213.png]
+place walls_interior_house_17_21@0,0,0 walls_interior_house_17_23@1,0,0
+# 214: walls_interior_house_17: double door frame (two halves), W wall [scan #3184,3185] - sure  [final_214.png]
+place walls_interior_house_17_52@0,1,0 walls_interior_house_17_54@0,0,0
+# 215: walls_interior_house_17: double door frame (two halves), N wall [scan #3184,3185] - sure  [final_215.png]
+place walls_interior_house_17_53@0,0,0 walls_interior_house_17_55@1,0,0
+# 216: walls_interior_house_17: double door frame (two halves), W wall [scan #3186] - sure  [final_216.png]
+place walls_interior_house_17_84@0,1,0 walls_interior_house_17_86@0,0,0
+# 217: walls_interior_house_17: double door frame (two halves), N wall [scan #3186] - sure  [final_217.png]
+place walls_interior_house_17_85@0,0,0 walls_interior_house_17_87@1,0,0
+# 218: walls_interior_house_17: double door frame (two halves), W wall [scan #3187] - sure  [final_218.png]
+place walls_interior_house_17_116@0,1,0 walls_interior_house_17_118@0,0,0
+# 219: walls_interior_house_17: double door frame (two halves), N wall [scan #3187] - sure  [final_219.png]
+place walls_interior_house_17_117@0,0,0 walls_interior_house_17_119@1,0,0
+# 220: walls_interior_house_18: double door frame (two halves), W wall [scan #3188] - sure  [final_220.png]
+place walls_interior_house_18_20@0,1,0 walls_interior_house_18_22@0,0,0
+# 221: walls_interior_house_18: double door frame (two halves), N wall [scan #3188] - sure  [final_221.png]
+place walls_interior_house_18_21@0,0,0 walls_interior_house_18_23@1,0,0
+# 222: walls_interior_house_18: double door frame (two halves), W wall [scan #3189] - sure  [final_222.png]
+place walls_interior_house_18_52@0,1,0 walls_interior_house_18_54@0,0,0
+# 223: walls_interior_house_18: double door frame (two halves), N wall [scan #3189] - sure  [final_223.png]
+place walls_interior_house_18_53@0,0,0 walls_interior_house_18_55@1,0,0
+# 224: walls_interior_house_18: double door frame (two halves), N wall [scan #3190] - sure  [final_224.png]
+place walls_interior_house_18_85@0,0,0 walls_interior_house_18_87@1,0,0
+# 225: walls_interior_house_18: double door frame (two halves), W wall [scan #3190] - sure  [final_225.png]
+place walls_interior_house_18_84@0,1,0 walls_interior_house_18_86@0,0,0
+# 226: walls_interior_house_18: double door frame (two halves), W wall [scan #3191] - sure  [final_226.png]
+place walls_interior_house_18_116@0,1,0 walls_interior_house_18_118@0,0,0
+# 227: walls_interior_house_18: double door frame (two halves), N wall [scan #3191] - sure  [final_227.png]
+place walls_interior_house_18_117@0,0,0 walls_interior_house_18_119@1,0,0
+# 228: walls_interior_house_19: double door frame (two halves), W wall [scan #3192,3193] - sure  [final_228.png]
+place walls_interior_house_19_20@0,1,0 walls_interior_house_19_22@0,0,0
+# 229: walls_interior_house_19: double door frame (two halves), N wall [scan #3192,3193] - sure  [final_229.png]
+place walls_interior_house_19_21@0,0,0 walls_interior_house_19_23@1,0,0
+# 230: walls_interior_house_19: double door frame (two halves), W wall [scan #3194] - sure  [final_230.png]
+place walls_interior_house_19_52@0,1,0 walls_interior_house_19_54@0,0,0
+# 231: walls_interior_house_19: double door frame (two halves), N wall [scan #3194] - sure  [final_231.png]
+place walls_interior_house_19_53@0,0,0 walls_interior_house_19_55@1,0,0
+# 232: walls_interior_house_19: double door frame (two halves), W wall [scan #3195] - sure  [final_232.png]
+place walls_interior_house_19_84@0,1,0 walls_interior_house_19_86@0,0,0
+# 233: walls_interior_house_19: double door frame (two halves), N wall [scan #3195] - sure  [final_233.png]
+place walls_interior_house_19_85@0,0,0 walls_interior_house_19_87@1,0,0
+# 234: walls_interior_house_19: double door frame (two halves), W wall [scan #3196] - sure  [final_234.png]
+place walls_interior_house_19_116@0,1,0 walls_interior_house_19_118@0,0,0
+# 235: walls_interior_house_19: double door frame (two halves), N wall [scan #3196] - sure  [final_235.png]
+place walls_interior_house_19_117@0,0,0 walls_interior_house_19_119@1,0,0
+# 236: walls_interior_house_20: double door frame (two halves), W wall [scan #3197] - sure  [final_236.png]
+place walls_interior_house_20_20@0,1,0 walls_interior_house_20_22@0,0,0
+# 237: walls_interior_house_20: double door frame (two halves), N wall [scan #3197] - sure  [final_237.png]
+place walls_interior_house_20_21@0,0,0 walls_interior_house_20_23@1,0,0
+# 238: walls_interior_house_20: double door frame (two halves), W wall [scan #3198] - sure  [final_238.png]
+place walls_interior_house_20_52@0,1,0 walls_interior_house_20_54@0,0,0
+# 239: walls_interior_house_20: double door frame (two halves), N wall [scan #3198] - sure  [final_239.png]
+place walls_interior_house_20_53@0,0,0 walls_interior_house_20_55@1,0,0
+# 240: walls_interior_house_20: double door frame (two halves), W wall [scan #3199] - sure  [final_240.png]
+place walls_interior_house_20_84@0,1,0 walls_interior_house_20_86@0,0,0
+# 241: walls_interior_house_20: double door frame (two halves), N wall [scan #3199] - sure  [final_241.png]
+place walls_interior_house_20_85@0,0,0 walls_interior_house_20_87@1,0,0
+# 242: walls_interior_house_20: double door frame (two halves), W wall [scan #3200] - sure  [final_242.png]
+place walls_interior_house_20_116@0,1,0 walls_interior_house_20_118@0,0,0
+# 243: walls_interior_house_20: double door frame (two halves), N wall [scan #3200] - sure  [final_243.png]
+place walls_interior_house_20_117@0,0,0 walls_interior_house_20_119@1,0,0
+# 244: walls_interior_house_21: double door frame (two halves), W wall [scan #3201] - sure  [final_244.png]
+place walls_interior_house_21_20@0,1,0 walls_interior_house_21_22@0,0,0
+# 245: walls_interior_house_21: double door frame (two halves), N wall [scan #3201] - sure  [final_245.png]
+place walls_interior_house_21_21@0,0,0 walls_interior_house_21_23@1,0,0
+# 246: walls_interior_house_21: double door frame (two halves), W wall [scan #3203] - sure  [final_246.png]
+place walls_interior_house_21_52@0,1,0 walls_interior_house_21_54@0,0,0
+# 247: walls_interior_house_21: double door frame (two halves), N wall [scan #3203] - sure  [final_247.png]
+place walls_interior_house_21_53@0,0,0 walls_interior_house_21_55@1,0,0
+# 248: walls_interior_house_21: double door frame (two halves), W wall [scan #3203,3204] - sure  [final_248.png]
+place walls_interior_house_21_84@0,1,0 walls_interior_house_21_86@0,0,0
+# 249: walls_interior_house_21: double door frame (two halves), W wall [scan #3203] - sure  [final_249.png]
+place walls_interior_house_21_116@0,1,0 walls_interior_house_21_118@0,0,0
+# 250: walls_interior_house_21: double door frame (two halves), N wall [scan #3203] - sure  [final_250.png]
+place walls_interior_house_21_117@0,0,0 walls_interior_house_21_119@1,0,0
+# 251: walls_interior_house_21: double door frame (two halves), N wall [scan #3204] - sure  [final_251.png]
+place walls_interior_house_21_85@0,0,0 walls_interior_house_21_87@1,0,0
+# 252: walls_interior_house_22: double door frame (two halves), W wall [scan #3205] - sure  [final_252.png]
+place walls_interior_house_22_20@0,1,0 walls_interior_house_22_22@0,0,0
+# 253: walls_interior_house_22: double door frame (two halves), N wall [scan #3205] - sure  [final_253.png]
+place walls_interior_house_22_21@0,0,0 walls_interior_house_22_23@1,0,0
+# 254: walls_interior_house_22: double door frame (two halves), W wall [scan #3206] - sure  [final_254.png]
+place walls_interior_house_22_52@0,1,0 walls_interior_house_22_54@0,0,0
+# 255: walls_interior_house_22: double door frame (two halves), N wall [scan #3206] - sure  [final_255.png]
+place walls_interior_house_22_53@0,0,0 walls_interior_house_22_55@1,0,0
+# 256: walls_interior_house_23: double door frame (two halves), W wall [scan #3208] - sure  [final_256.png]
+place walls_interior_house_23_20@0,1,0 walls_interior_house_23_22@0,0,0
+# 257: walls_interior_house_23: double door frame (two halves), N wall [scan #3208] - sure  [final_257.png]
+place walls_interior_house_23_21@0,0,0 walls_interior_house_23_23@1,0,0
+# 258: walls_interior_house_23: double door frame (two halves), W wall [scan #3210] - sure  [final_258.png]
+place walls_interior_house_23_52@0,1,0 walls_interior_house_23_54@0,0,0
+# 259: walls_interior_house_23: double door frame (two halves), N wall [scan #3210] - sure  [final_259.png]
+place walls_interior_house_23_53@0,0,0 walls_interior_house_23_55@1,0,0
+# 260: walls_interior_house_23: double door frame (two halves), W wall [scan #3212] - sure  [final_260.png]
+place walls_interior_house_23_84@0,1,0 walls_interior_house_23_86@0,0,0
+# 261: walls_interior_house_23: double door frame (two halves), N wall [scan #3212] - sure  [final_261.png]
+place walls_interior_house_23_85@0,0,0 walls_interior_house_23_87@1,0,0
+# 262: walls_interior_house_23: double door frame (two halves), W wall [scan #3214] - sure  [final_262.png]
+place walls_interior_house_23_116@0,1,0 walls_interior_house_23_118@0,0,0
+# 263: walls_interior_house_23: double door frame (two halves), N wall [scan #3214] - sure  [final_263.png]
+place walls_interior_house_23_117@0,0,0 walls_interior_house_23_119@1,0,0
+# 264: walls_interior_house_24: double door frame (two halves), W wall [scan #3215] - sure  [final_264.png]
+place walls_interior_house_24_20@0,1,0 walls_interior_house_24_22@0,0,0
+# 265: walls_interior_house_24: double door frame (two halves), N wall [scan #3215] - sure  [final_265.png]
+place walls_interior_house_24_21@0,0,0 walls_interior_house_24_23@1,0,0
+# 266: walls_interior_house_24: double door frame (two halves), W wall [scan #3217] - sure  [final_266.png]
+place walls_interior_house_24_52@0,1,0 walls_interior_house_24_54@0,0,0
+# 267: walls_interior_house_24: double door frame (two halves), N wall [scan #3217] - sure  [final_267.png]
+place walls_interior_house_24_53@0,0,0 walls_interior_house_24_55@1,0,0
+# 268: walls_interior_house_24: double door frame (two halves), W wall [scan #3219] - sure  [final_268.png]
+place walls_interior_house_24_84@0,1,0 walls_interior_house_24_86@0,0,0
+# 269: walls_interior_house_24: double door frame (two halves), N wall [scan #3219] - sure  [final_269.png]
+place walls_interior_house_24_85@0,0,0 walls_interior_house_24_87@1,0,0
+# 270: walls_interior_house_25: double door frame (two halves), W wall [scan #3220] - sure  [final_270.png]
+place walls_interior_house_25_20@0,1,0 walls_interior_house_25_22@0,0,0
+# 271: walls_interior_house_25: double door frame (two halves), N wall [scan #3220] - sure  [final_271.png]
+place walls_interior_house_25_21@0,0,0 walls_interior_house_25_23@1,0,0
+# 272: walls_interior_house_25: double door frame (two halves), W wall [scan #3221] - sure  [final_272.png]
+place walls_interior_house_25_52@0,1,0 walls_interior_house_25_54@0,0,0
+# 273: walls_interior_house_25: double door frame (two halves), N wall [scan #3221] - sure  [final_273.png]
+place walls_interior_house_25_53@0,0,0 walls_interior_house_25_55@1,0,0
+# 274: walls_interior_house_25: double door frame (two halves), W wall [scan #3222] - sure  [final_274.png]
+place walls_interior_house_25_84@0,1,0 walls_interior_house_25_86@0,0,0
+# 275: walls_interior_house_25: double door frame (two halves), N wall [scan #3222] - sure  [final_275.png]
+place walls_interior_house_25_85@0,0,0 walls_interior_house_25_87@1,0,0
+# 276: walls_interior_house_25: double door frame (two halves), W wall [scan #3223] - sure  [final_276.png]
+place walls_interior_house_25_116@0,1,0 walls_interior_house_25_118@0,0,0
+# 277: walls_interior_house_25: double door frame (two halves), N wall [scan #3223] - sure  [final_277.png]
+place walls_interior_house_25_117@0,0,0 walls_interior_house_25_119@1,0,0
+# 278: walls_interior_house_26: double door frame (two halves), W wall [scan #3224] - sure  [final_278.png]
+place walls_interior_house_26_20@0,1,0 walls_interior_house_26_22@0,0,0
+# 279: walls_interior_house_26: double door frame (two halves), N wall [scan #3224] - sure  [final_279.png]
+place walls_interior_house_26_21@0,0,0 walls_interior_house_26_23@1,0,0
+# 280: walls_interior_house_26: double door frame (two halves), W wall [scan #3225] - sure  [final_280.png]
+place walls_interior_house_26_52@0,1,0 walls_interior_house_26_54@0,0,0
+# 281: walls_interior_house_26: double door frame (two halves), N wall [scan #3225] - sure  [final_281.png]
+place walls_interior_house_26_53@0,0,0 walls_interior_house_26_55@1,0,0
+# 282: walls_interior_house_26: double door frame (two halves), W wall [scan #3226] - sure  [final_282.png]
+place walls_interior_house_26_84@0,1,0 walls_interior_house_26_86@0,0,0
+# 283: walls_interior_house_26: double door frame (two halves), N wall [scan #3226] - sure  [final_283.png]
+place walls_interior_house_26_85@0,0,0 walls_interior_house_26_87@1,0,0
+# 284: walls_interior_house_26: double door frame (two halves), W wall [scan #3227] - sure  [final_284.png]
+place walls_interior_house_26_116@0,1,0 walls_interior_house_26_118@0,0,0
+# 285: walls_interior_house_26: double door frame (two halves), N wall [scan #3227] - sure  [final_285.png]
+place walls_interior_house_26_117@0,0,0 walls_interior_house_26_119@1,0,0
+# 286: walls_interior_house_27: double window (two halves), W wall [scan #3228] - sure  [final_286.png]
+place walls_interior_house_27_0@0,1,0 walls_interior_house_27_1@0,0,0
+# 287: walls_interior_house_27: double window (two halves), W wall [scan #3229] - sure  [final_287.png]
+place walls_interior_house_27_4@0,1,0 walls_interior_house_27_5@0,0,0
+# 288: walls_interior_house_27: double window (two halves), W wall [scan #3230] - sure  [final_288.png]
+place walls_interior_house_27_8@0,1,0 walls_interior_house_27_9@0,0,0
+# 289: walls_interior_house_27: double window (two halves), W wall [scan #3230,3248] - sure  [final_289.png]
+place walls_interior_house_27_100@0,1,0 walls_interior_house_27_101@0,0,0
+# 290: walls_interior_house_27: double window (two halves), W wall [scan #3231] - sure  [final_290.png]
+place walls_interior_house_27_12@0,1,0 walls_interior_house_27_13@0,0,0
+# 291: walls_interior_house_27: double window (two halves), W wall [scan #3232] - sure  [final_291.png]
+place walls_interior_house_27_16@0,1,0 walls_interior_house_27_17@0,0,0
+# 292: walls_interior_house_27: double window (two halves), W wall [scan #3233] - sure  [final_292.png]
+place walls_interior_house_27_20@0,1,0 walls_interior_house_27_21@0,0,0
+# 293: walls_interior_house_27: double window (two halves), W wall [scan #3234] - sure  [final_293.png]
+place walls_interior_house_27_24@0,1,0 walls_interior_house_27_25@0,0,0
+# 294: walls_interior_house_27: double window (two halves), W wall [scan #3235] - sure  [final_294.png]
+place walls_interior_house_27_32@0,1,0 walls_interior_house_27_33@0,0,0
+# 295: walls_interior_house_27: double window (two halves), W wall [scan #3235] - sure  [final_295.png]
+place walls_interior_house_27_48@0,1,0 walls_interior_house_27_49@0,0,0
+# 296: walls_interior_house_27: double window (two halves), W wall [scan #3236] - sure  [final_296.png]
+place walls_interior_house_27_36@0,1,0 walls_interior_house_27_37@0,0,0
+# 297: walls_interior_house_27: double window (two halves), W wall [scan #3237] - sure  [final_297.png]
+place walls_interior_house_27_40@0,1,0 walls_interior_house_27_41@0,0,0
+# 298: walls_interior_house_27: double window (two halves), W wall [scan #3237] - sure  [final_298.png]
+place walls_interior_house_27_56@0,1,0 walls_interior_house_27_57@0,0,0
+# 299: walls_interior_house_27: double window (two halves), W wall [scan #3238] - sure  [final_299.png]
+place walls_interior_house_27_44@0,1,0 walls_interior_house_27_45@0,0,0
+# 300: walls_interior_house_27: double window (two halves), W wall [scan #3238] - sure  [final_300.png]
+place walls_interior_house_27_60@0,1,0 walls_interior_house_27_61@0,0,0
+# 301: walls_interior_house_27: double window (two halves), W wall [scan #3239] - sure  [final_301.png]
+place walls_interior_house_27_52@0,1,0 walls_interior_house_27_53@0,0,0
+# 302: walls_interior_house_27: double window (two halves), W wall [scan #3240] - sure  [final_302.png]
+place walls_interior_house_27_64@0,1,0 walls_interior_house_27_65@0,0,0
+# 303: walls_interior_house_27: double window (two halves), W wall [scan #3241] - sure  [final_303.png]
+place walls_interior_house_27_68@0,1,0 walls_interior_house_27_69@0,0,0
+# 304: walls_interior_house_27: double window (two halves), W wall [scan #3242] - sure  [final_304.png]
+place walls_interior_house_27_72@0,1,0 walls_interior_house_27_73@0,0,0
+# 305: walls_interior_house_27: double window (two halves), W wall [scan #3243] - sure  [final_305.png]
+place walls_interior_house_27_76@0,1,0 walls_interior_house_27_77@0,0,0
+# 306: walls_interior_house_27: double window (two halves), W wall [scan #3243] - sure  [final_306.png]
+place walls_interior_house_27_80@0,1,0 walls_interior_house_27_81@0,0,0
+# 307: walls_interior_house_27: double window (two halves), W wall [scan #3244] - sure  [final_307.png]
+place walls_interior_house_27_84@0,1,0 walls_interior_house_27_85@0,0,0
+# 308: walls_interior_house_27: double window (two halves), W wall [scan #3245] - sure  [final_308.png]
+place walls_interior_house_27_88@0,1,0 walls_interior_house_27_89@0,0,0
+# 309: walls_interior_house_27: double window (two halves), W wall [scan #3246] - sure  [final_309.png]
+place walls_interior_house_27_92@0,1,0 walls_interior_house_27_93@0,0,0
+# 310: walls_interior_house_27: double window (two halves), W wall [scan #3247] - sure  [final_310.png]
+place walls_interior_house_27_96@0,1,0 walls_interior_house_27_97@0,0,0
+# 311: walls_interior_house_27: double window (two halves), N wall [scan #3248] - sure  [final_311.png]
+place walls_interior_house_27_102@0,0,0 walls_interior_house_27_103@1,0,0
+# 312: walls_interior_house_27: double window (two halves), W wall [scan #3249] - sure  [final_312.png]
+place walls_interior_house_27_104@0,1,0 walls_interior_house_27_105@0,0,0
+# 313: walls_exterior_house_12: wide window, thin frame, 3 pieces (end, middle, end), W wall [scan #3016] - sure  [final_313.png]
+place walls_exterior_house_12_104@0,1,0 walls_exterior_house_12_106@0,2,0 walls_exterior_house_12_108@0,0,0
+# 314: walls_exterior_house_12: wide window, thin frame, 3 pieces, N wall [scan #3016] - sure  [final_314.png]
+place walls_exterior_house_12_105@1,0,0 walls_exterior_house_12_107@0,0,0 walls_exterior_house_12_109@2,0,0
+# 315: walls_exterior_house_12: wide window, deep frame, 3 pieces, W wall [scan #3016] - sure  [final_315.png]
+place walls_exterior_house_12_120@0,2,0 walls_exterior_house_12_122@0,1,0 walls_exterior_house_12_124@0,0,0
+# 316: walls_exterior_house_12: wide window, deep frame, 3 pieces, N wall [scan #3016] - sure  [final_316.png]
+place walls_exterior_house_12_121@0,0,0 walls_exterior_house_12_123@1,0,0 walls_exterior_house_12_125@2,0,0
+# 317: walls_interior_house_23: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 11] - sure  [final_317.png]
+place walls_interior_house_23_9@1,0,0 walls_interior_house_23_11@0,0,0 walls_interior_house_23_13@2,0,0
+# 318: walls_interior_house_23: same wide window, W wall (pieces were in the big mixed group) - sure  [final_318.png]
+place walls_interior_house_23_8@0,1,0 walls_interior_house_23_10@0,2,0 walls_interior_house_23_12@0,0,0
+# 319: walls_interior_house_23: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 43] - sure  [final_319.png]
+place walls_interior_house_23_41@1,0,0 walls_interior_house_23_43@0,0,0 walls_interior_house_23_45@2,0,0
+# 320: walls_interior_house_23: same wide window, W wall (pieces were in the big mixed group) - sure  [final_320.png]
+place walls_interior_house_23_40@0,1,0 walls_interior_house_23_42@0,2,0 walls_interior_house_23_44@0,0,0
+# 321: walls_interior_house_23: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 75] - sure  [final_321.png]
+place walls_interior_house_23_73@1,0,0 walls_interior_house_23_75@0,0,0 walls_interior_house_23_77@2,0,0
+# 322: walls_interior_house_23: same wide window, W wall (pieces were in the big mixed group) - sure  [final_322.png]
+place walls_interior_house_23_72@0,1,0 walls_interior_house_23_74@0,2,0 walls_interior_house_23_76@0,0,0
+# 323: walls_interior_house_23: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 107] - sure  [final_323.png]
+place walls_interior_house_23_105@1,0,0 walls_interior_house_23_107@0,0,0 walls_interior_house_23_109@2,0,0
+# 324: walls_interior_house_23: same wide window, W wall (pieces were in the big mixed group) - sure  [final_324.png]
+place walls_interior_house_23_104@0,1,0 walls_interior_house_23_106@0,2,0 walls_interior_house_23_108@0,0,0
+# 325: walls_interior_house_24: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 43] - sure  [final_325.png]
+place walls_interior_house_24_41@1,0,0 walls_interior_house_24_43@0,0,0 walls_interior_house_24_45@2,0,0
+# 326: walls_interior_house_24: same wide window, W wall (pieces were in the big mixed group) - sure  [final_326.png]
+place walls_interior_house_24_40@0,1,0 walls_interior_house_24_42@0,2,0 walls_interior_house_24_44@0,0,0
+# 327: walls_interior_house_24: wide window, 3 pieces (end, middle, end), N wall [scan entry holding 75] - sure  [final_327.png]
+place walls_interior_house_24_73@1,0,0 walls_interior_house_24_75@0,0,0 walls_interior_house_24_77@2,0,0
+# 328: walls_interior_house_24: same wide window, W wall (pieces were in the big mixed group) - sure  [final_328.png]
+place walls_interior_house_24_72@0,1,0 walls_interior_house_24_74@0,2,0 walls_interior_house_24_76@0,0,0
+# 329: walls_interior_house_23: blue wide arched window, 2 halves, N wall [scan #3211] - sure  [final_329.png]
+place walls_interior_house_23_65@0,0,0 walls_interior_house_23_67@1,0,0
+# 330: walls_interior_house_23: blue wide arched window, 2 halves, W wall - sure  [final_330.png]
+place walls_interior_house_23_64@0,1,0 walls_interior_house_23_66@0,0,0
+# 331: pert_more_garage_doors: teal garage door, 3 panels, W wall [scan #2600/2601] - sure  [final_331.png]
+place pert_more_garage_doors_16@0,2,0 pert_more_garage_doors_17@0,1,0 pert_more_garage_doors_18@0,0,0
+# 332: pert_more_garage_doors: teal garage door, 3 panels, N wall - sure  [final_332.png]
+place pert_more_garage_doors_19@0,0,0 pert_more_garage_doors_20@1,0,0 pert_more_garage_doors_21@2,0,0
+# 333: pert_more_garage_doors: brown garage door, 3 panels, W wall [scan #2602/2603] - sure  [final_333.png]
+place pert_more_garage_doors_32@0,2,0 pert_more_garage_doors_33@0,1,0 pert_more_garage_doors_34@0,0,0
+# 334: pert_more_garage_doors: brown garage door, 3 panels, N wall - sure  [final_334.png]
+place pert_more_garage_doors_35@0,0,0 pert_more_garage_doors_36@1,0,0 pert_more_garage_doors_37@2,0,0
+# 335: pert_more_garage_doors: white garage door, 3 panels, W wall [scan #2604] - sure  [final_335.png]
+place pert_more_garage_doors_48@0,2,0 pert_more_garage_doors_49@0,1,0 pert_more_garage_doors_50@0,0,0
+# 336: pert_more_garage_doors: white garage door, 3 panels, N wall - sure  [final_336.png]
+place pert_more_garage_doors_51@0,0,0 pert_more_garage_doors_52@1,0,0 pert_more_garage_doors_53@2,0,0
+# 337: pert_more_garage_doors: yellow garage door frame: post, header, post, W wall [scan #2605] - sure  [final_337.png]
+place pert_more_garage_doors_8@0,2,0 pert_more_garage_doors_9@0,1,0 pert_more_garage_doors_10@0,0,0
+# 338: pert_more_garage_doors: yellow garage door frame: post, header, post, N wall - sure  [final_338.png]
+place pert_more_garage_doors_11@0,0,0 pert_more_garage_doors_12@1,0,0 pert_more_garage_doors_13@2,0,0
+# 339: pert_more_garage_doors: teal garage door frame: post, header, post, W wall [scan #2606] - sure  [final_339.png]
+place pert_more_garage_doors_24@0,2,0 pert_more_garage_doors_25@0,1,0 pert_more_garage_doors_26@0,0,0
+# 340: pert_more_garage_doors: teal garage door frame: post, header, post, N wall - sure  [final_340.png]
+place pert_more_garage_doors_27@0,0,0 pert_more_garage_doors_28@1,0,0 pert_more_garage_doors_29@2,0,0
+# 341: pert_more_garage_doors: brown garage door frame: post, header, post, W wall [scan #2607] - sure  [final_341.png]
+place pert_more_garage_doors_40@0,2,0 pert_more_garage_doors_41@0,1,0 pert_more_garage_doors_42@0,0,0
+# 342: pert_more_garage_doors: brown garage door frame: post, header, post, N wall - sure  [final_342.png]
+place pert_more_garage_doors_43@0,0,0 pert_more_garage_doors_44@1,0,0 pert_more_garage_doors_45@2,0,0
+# 343: pert_more_garage_doors: white garage door frame: post, header, post, W wall [scan #2608] - sure  [final_343.png]
+place pert_more_garage_doors_56@0,2,0 pert_more_garage_doors_57@0,1,0 pert_more_garage_doors_58@0,0,0
+# 344: pert_more_garage_doors: white garage door frame: post, header, post, N wall - sure  [final_344.png]
+place pert_more_garage_doors_59@0,0,0 pert_more_garage_doors_60@1,0,0 pert_more_garage_doors_61@2,0,0
+# 345: pert_re-phoenix_2: road marking "ONE WAY" in two words over 3x2 floor tiles, rotation 1 [scan #2618] - sure  [final_345.png]
+place pert_re-phoenix_2_24@0,1,0 pert_re-phoenix_2_25@1,1,0 pert_re-phoenix_2_26@2,1,0 pert_re-phoenix_2_27@0,0,0 pert_re-phoenix_2_28@1,0,0 pert_re-phoenix_2_29@2,0,0
+# 346: pert_re-phoenix_2: road marking "ONE WAY", rotation 2 - sure  [final_346.png]
+place pert_re-phoenix_2_33@0,2,0 pert_re-phoenix_2_34@0,1,0 pert_re-phoenix_2_35@0,0,0 pert_re-phoenix_2_36@1,2,0 pert_re-phoenix_2_37@1,1,0 pert_re-phoenix_2_38@1,0,0
+# 347: pert_re-phoenix_2: road marking "ONE WAY", rotation 3 - likely  [final_347.png]
+place pert_re-phoenix_2_40@0,2,0 pert_re-phoenix_2_41@0,1,0 pert_re-phoenix_2_42@0,0,0 pert_re-phoenix_2_43@1,2,0 pert_re-phoenix_2_44@1,1,0 pert_re-phoenix_2_45@1,0,0
+# 348: pert_re-phoenix_2: road marking "ONE WAY", rotation 4 - likely  [final_348.png]
+place pert_re-phoenix_2_49@0,1,0 pert_re-phoenix_2_50@1,1,0 pert_re-phoenix_2_51@2,1,0 pert_re-phoenix_2_52@0,0,0 pert_re-phoenix_2_53@1,0,0 pert_re-phoenix_2_54@2,0,0
+# 349: zed_graffiti_01: graffiti "THESE ARE / THEIR HOMES", 2 tiles, N wall [scan #3262/#3263] - sure  [final_349.png]
+place zed_graffiti_01_20@0,0,0 zed_graffiti_01_21@1,0,0
+# 350: zed_graffiti_01: graffiti "THESE ARE / THEIR HOMES", 2 tiles, W wall - sure  [final_350.png]
+place zed_graffiti_01_22@0,1,0 zed_graffiti_01_23@0,0,0
+# 351: recreational_sports_01: white goal frame: post+corner, crossbar, post+corner, W [scan #2735/#2736/#2737] - sure  [final_351.png]
+place recreational_sports_01_16@0,2,0 recreational_sports_01_17@0,1,0 recreational_sports_01_18@0,0,0
+# 352: recreational_sports_01: white goal frame, N - sure  [final_352.png]
+place recreational_sports_01_19@0,0,0 recreational_sports_01_20@1,0,0 recreational_sports_01_21@2,0,0
+# 353: walls_commercial_02: white double door frame, 2 halves, W wall [scan #2941] - sure  [final_353.png]
+place walls_commercial_02_84@0,1,0 walls_commercial_02_85@0,0,0
+# 354: walls_commercial_02: white double door frame, 2 halves, N wall [scan #2942] - sure  [final_354.png]
+place walls_commercial_02_86@0,0,0 walls_commercial_02_87@1,0,0
+# 355: walls_garage_01: cream panel garage door, 3 panels, W wall [scan #3032] - sure  [final_355.png]
+place walls_garage_01_0@0,2,0 walls_garage_01_1@0,1,0 walls_garage_01_2@0,0,0
+# 356: walls_garage_01: cream panel garage door, 3 panels, N wall [scan #3032] - sure  [final_356.png]
+place walls_garage_01_3@0,0,0 walls_garage_01_4@1,0,0 walls_garage_01_5@2,0,0
+# 357: walls_garage_01_vanilla_add_melos_add_Simon_MD: double door frame, 2 halves, W [scan #3034] - sure  [final_357.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_12@0,1,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_13@0,0,0
+# 358: walls_garage_01_vanilla_add_melos_add_Simon_MD: double door frame, 2 halves, N [scan #3034] - sure  [final_358.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_14@0,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_15@1,0,0
+# 359: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide window, 3 pieces, W [scan #3034] - sure  [final_359.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_24@0,2,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_25@0,1,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_26@0,0,0
+# 360: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide window, 3 pieces, N [scan #3034] - sure  [final_360.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_27@0,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_28@1,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_29@2,0,0
+# 361: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide doorway frame, grey, 3 pieces, W [scan #3034] - sure  [final_361.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_64@0,2,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_65@0,1,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_66@0,0,0
+# 362: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide doorway frame, grey, 3 pieces, N [scan #3034] - sure  [final_362.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_67@0,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_68@1,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_69@2,0,0
+# 363: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide doorway frame, dark, 3 pieces, W [scan #3034] - sure  [final_363.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_192@0,2,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_193@0,1,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_194@0,0,0
+# 364: walls_garage_01_vanilla_add_melos_add_Simon_MD: wide doorway frame, dark, 3 pieces, N [scan #3034] - sure  [final_364.png]
+place walls_garage_01_vanilla_add_melos_add_Simon_MD_195@0,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_196@1,0,0 walls_garage_01_vanilla_add_melos_add_Simon_MD_197@2,0,0
+# walls_exterior_house_12: rest of #3016 split per window type (each N+W facing): rectangle, arch, round - sure
+item walls_exterior_house_12_112 walls_exterior_house_12_113
+item walls_exterior_house_12_114 walls_exterior_house_12_115
+item walls_exterior_house_12_126 walls_exterior_house_12_127
+# pert_re-phoenix_2: rest of #2618: one-tile "ONE WAY" with arrow (4 rotations) and plain arrows (4 rotations) - sure
+item pert_re-phoenix_2_16 pert_re-phoenix_2_17 pert_re-phoenix_2_18 pert_re-phoenix_2_19
+item pert_re-phoenix_2_30 pert_re-phoenix_2_32 pert_re-phoenix_2_46 pert_re-phoenix_2_48
+# zed_graffiti_01: #3259 split per graffiti (N+W each): "FUCK THESE CURBS", "STAY INSIDE", "TACOS NEEDED", "WE BUILT DIFF" - sure
+item zed_graffiti_01_8 zed_graffiti_01_9
+item zed_graffiti_01_10 zed_graffiti_01_11
+item zed_graffiti_01_26 zed_graffiti_01_27
+item zed_graffiti_01_64 zed_graffiti_01_65
+# zed_graffiti_01: #3265 split: "SMS=DEAD" (N+W) and "REDRUM" on its own - sure
+item zed_graffiti_01_30 zed_graffiti_01_31
+# walls_commercial_02: single door frame left over from #2941/#2942 (W+N) - sure
+item walls_commercial_02_82 walls_commercial_02_83
+# walls_garage_01_vanilla_add_melos_add_Simon_MD: rest of #3034 split: door frame, window, dark door frame (W+N each); gable triangles stay together - sure
+item walls_garage_01_vanilla_add_melos_add_Simon_MD_10 walls_garage_01_vanilla_add_melos_add_Simon_MD_11
+item walls_garage_01_vanilla_add_melos_add_Simon_MD_22 walls_garage_01_vanilla_add_melos_add_Simon_MD_23
+item walls_garage_01_vanilla_add_melos_add_Simon_MD_138 walls_garage_01_vanilla_add_melos_add_Simon_MD_139
+# Spitfire/5 sign: 46 is the N-wall (S) facing, both tiles were tagged E
+face green_valley_lake_01_46 S 0,0
+# blackwood1: tilting bookshelf, standing and leaning, two facings (as on the Dylans twin sheet)
+item blackwood1_18 blackwood1_19 blackwood1_20 blackwood1_21
+# single pieces from sweep 3
+alone LS_Sculptures_lighting01 0 1
+alone Obs_01 5 21 30
+alone Obs_03 52
+alone blackwood1 24
+alone edit_ddd_RUS_Street_01 6 13 16 73
+alone furniture_storage_ddd_01 12
+alone object_snow_overlay_01 38
+alone object_snow_overlay_02 19 45
+alone object_snow_overlay_03 121
+alone object_snow_overlay_04 209
+alone signs_one-off_08 264 358
+alone zed_graffiti_01 39
