@@ -318,7 +318,6 @@ reject airplane_tiles_C47_03_Simon_MD_95  # objects4
 reject airport_01_Simon_MD_140  # objects4
 reject appliances_television_01_1  # objects4
 reject appliances_television_overgrown_01_Simon_MD_4  # objects4
-reject atf_coalfields_items_01_0  # objects4
 reject construction_Simon_MD_112  # objects4
 reject construction_Simon_MD_56  # objects4
 reject d_doors_02_73  # objects4
@@ -409,7 +408,6 @@ reject theme_park_rollercoaster_02_Simon_MD_3  # objects4
 reject vegetation_indoor_Simon_MD_70  # objects4
 reject walls_decoration_01_119  # objects4
 reject walls_ruins_04_Simon_MD_80  # objects4
-reject water_tank_0  # objects4
 reject yard_deco_tk_01_0  # objects4
 reject yard_deco_tk_01_17  # objects4
 reject yard_deco_tk_01_24  # objects4
@@ -542,10 +540,6 @@ reject melos_tiles_shop_signs_03_32  # signs3
 reject melos_tiles_shop_signs_03_4  # signs3
 reject melos_tiles_shop_signs_03_40  # signs
 reject melos_tiles_shop_signs_03_41  # signs3
-reject melos_tiles_shop_signs_04_20  # signs3
-reject melos_tiles_shop_signs_04_242  # signs3
-reject melos_tiles_shop_signs_04_8  # signs3
-reject melos_tiles_shop_signs_04_94  # signs3
 reject melos_tiles_shop_signs_05_119  # signs3
 reject melos_tiles_shop_signs_05_178  # signs3
 reject melos_tiles_shop_signs_05_66  # signs3
@@ -584,7 +578,6 @@ reject pert_re-phoenix_3_16  # signs3
 reject pert_re-phoenix_4_120  # signs3
 reject pert_re-phoenix_4_16  # signs3
 reject pert_re-phoenix_4_32  # signs3
-reject pert_re-phoenix_4_72  # signs3
 reject pert_signs_01_38  # signs3
 reject pineville_signs_03_24  # signs3
 reject pineville_signs_03_42  # signs3
@@ -640,8 +633,6 @@ reject signs_one-off_08_64  # signs3
 reject signs_one-off_08_77  # signs3
 reject signs_one-off_08_88  # signs3
 reject signs_one-off_09_313  # signs3
-reject signs_one-off_09_on_122  # signs
-reject signs_one-off_09_on_127  # signs3
 reject signs_one-off_lights_01_3  # signs3
 grow airplane_tiles_02_Simon_MD_100  # floors
 grow airplane_tiles_02_Simon_MD_2  # floors
@@ -976,11 +967,7 @@ grow melos_tiles_shop_signs_02_20  # signs3
 grow melos_tiles_shop_signs_02_40  # signs3
 grow melos_tiles_shop_signs_03_27  # signs3
 grow melos_tiles_shop_signs_03_89  # signs3
-grow melos_tiles_shop_signs_04_105  # signs3
-grow melos_tiles_shop_signs_04_16  # signs3
-grow melos_tiles_shop_signs_04_169  # signs3
 grow melos_tiles_shop_signs_04_228  # signs3
-grow melos_tiles_shop_signs_04_25  # signs3
 grow melos_tiles_shop_signs_05_108  # signs3
 grow melos_tiles_shop_signs_05_112  # signs3
 grow melos_tiles_shop_signs_05_125  # signs3
@@ -1310,7 +1297,6 @@ norow melos_tiles_shop_signs_04_194 melos_tiles_shop_signs_04_195 melos_tiles_sh
 norow melos_tiles_shop_signs_04_196 melos_tiles_shop_signs_04_197 melos_tiles_shop_signs_04_204 melos_tiles_shop_signs_04_205 melos_tiles_shop_signs_04_206
 norow signs_ddd_01_65 signs_ddd_01_66 signs_ddd_01_67 signs_ddd_01_68 signs_ddd_01_69 signs_ddd_01_70
 norow signs_one-off_08_120 signs_one-off_08_121 signs_one-off_08_122 signs_one-off_08_123 signs_one-off_08_124
-norow signs_one-off_08_133 signs_one-off_08_134 signs_one-off_08_135
 norow signs_one-off_08_340 signs_one-off_08_341 signs_one-off_08_342
 norow signs_one-off_09_291 signs_one-off_09_292
 norow signs_one-off_09_336 signs_one-off_09_337
@@ -1515,7 +1501,6 @@ nopuz industry_01_Simon_MD_182 industry_01_Simon_MD_183  # silo panels / chimney
 nopuz industry_01_Simon_MD_198 industry_01_Simon_MD_203  # silo panels / chimney kit
 nopuz industry_01_Simon_MD_214 industry_01_Simon_MD_216  # silo panels / chimney kit
 nopuz industry_02_Simon_MD_79 industry_02_Simon_MD_80 industry_02_Simon_MD_81 industry_02_Simon_MD_87 industry_02_Simon_MD_89 industry_02_Simon_MD_93 industry_02_Simon_MD_95  # silo panels / chimney kit
-nopuz signs_one-off_06_138 signs_one-off_06_149  # sign scraps
 nopuz theme_park_rollercoaster_01_Simon_MD_27 theme_park_rollercoaster_01_Simon_MD_28  # track tangles
 nopuz theme_park_rollercoaster_01_Simon_MD_33 theme_park_rollercoaster_01_Simon_MD_35 theme_park_rollercoaster_01_Simon_MD_36 theme_park_rollercoaster_01_Simon_MD_38 theme_park_rollercoaster_01_Simon_MD_39 theme_park_rollercoaster_01_Simon_MD_42 theme_park_rollercoaster_01_Simon_MD_43 theme_park_rollercoaster_01_Simon_MD_45  # track tangles
 nopuz theme_park_rollercoaster_01_Simon_MD_93 theme_park_rollercoaster_01_Simon_MD_94 theme_park_rollercoaster_01_Simon_MD_96 theme_park_rollercoaster_01_Simon_MD_97 theme_park_rollercoaster_01_Simon_MD_98 theme_park_rollercoaster_01_Simon_MD_99 theme_park_rollercoaster_01_Simon_MD_100 theme_park_rollercoaster_01_Simon_MD_102 theme_park_rollercoaster_01_Simon_MD_103 theme_park_rollercoaster_01_Simon_MD_107 theme_park_rollercoaster_01_Simon_MD_110  # track tangles
@@ -2999,7 +2984,6 @@ nopuz walls_decoration_01_116 walls_decoration_01_117 walls_decoration_01_124 wa
 # [1] Sheet 01: steep pointed track arch (Λ). Left leg = old facing-A curve 24-34 plus steep run 33-44; right leg = mirror 88-108; legs meet at a pointed apex (42/106, 43/107, 44/108 share cells). REPLACES assembly_fixes lines 2255 (24..41) and 2257 (88..105). (likely)
 place theme_park_rollercoaster_01_Simon_MD_24@0,10,0 theme_park_rollercoaster_01_Simon_MD_25@0,9,0 theme_park_rollercoaster_01_Simon_MD_26@0,8,0 theme_park_rollercoaster_01_Simon_MD_27@0,7,0 theme_park_rollercoaster_01_Simon_MD_28@0,6,0 theme_park_rollercoaster_01_Simon_MD_29@0,5,0 theme_park_rollercoaster_01_Simon_MD_30@0,5,1 theme_park_rollercoaster_01_Simon_MD_32@0,4,0 theme_park_rollercoaster_01_Simon_MD_33@0,4,1 theme_park_rollercoaster_01_Simon_MD_34@0,3,0 theme_park_rollercoaster_01_Simon_MD_35@0,3,1 theme_park_rollercoaster_01_Simon_MD_36@1,3,1 theme_park_rollercoaster_01_Simon_MD_37@0,3,2 theme_park_rollercoaster_01_Simon_MD_38@0,2,1 theme_park_rollercoaster_01_Simon_MD_39@0,2,2 theme_park_rollercoaster_01_Simon_MD_40@0,1,1 theme_park_rollercoaster_01_Simon_MD_41@0,1,2 theme_park_rollercoaster_01_Simon_MD_42@0,0,1 theme_park_rollercoaster_01_Simon_MD_43@0,0,2 theme_park_rollercoaster_01_Simon_MD_44@0,0,3 theme_park_rollercoaster_01_Simon_MD_88@10,0,0 theme_park_rollercoaster_01_Simon_MD_89@9,0,0 theme_park_rollercoaster_01_Simon_MD_90@8,0,0 theme_park_rollercoaster_01_Simon_MD_91@7,0,0 theme_park_rollercoaster_01_Simon_MD_92@6,0,0 theme_park_rollercoaster_01_Simon_MD_93@5,0,0 theme_park_rollercoaster_01_Simon_MD_94@5,0,1 theme_park_rollercoaster_01_Simon_MD_96@4,0,0 theme_park_rollercoaster_01_Simon_MD_97@4,0,1 theme_park_rollercoaster_01_Simon_MD_98@3,0,0 theme_park_rollercoaster_01_Simon_MD_99@3,0,1 theme_park_rollercoaster_01_Simon_MD_100@3,1,1 theme_park_rollercoaster_01_Simon_MD_101@3,0,2 theme_park_rollercoaster_01_Simon_MD_102@2,0,1 theme_park_rollercoaster_01_Simon_MD_103@2,0,2 theme_park_rollercoaster_01_Simon_MD_104@1,0,1 theme_park_rollercoaster_01_Simon_MD_105@1,0,2 theme_park_rollercoaster_01_Simon_MD_106@0,0,1 theme_park_rollercoaster_01_Simon_MD_107@0,0,2 theme_park_rollercoaster_01_Simon_MD_108@0,0,3
 # [2] Sheet 01: small steep apex cap, left half 46-49 + right half 110-113 (likely)
-place theme_park_rollercoaster_01_Simon_MD_46@0,1,0 theme_park_rollercoaster_01_Simon_MD_47@0,1,1 theme_park_rollercoaster_01_Simon_MD_48@0,0,0 theme_park_rollercoaster_01_Simon_MD_49@0,0,1 theme_park_rollercoaster_01_Simon_MD_110@1,0,0 theme_park_rollercoaster_01_Simon_MD_111@1,0,1 theme_park_rollercoaster_01_Simon_MD_112@0,0,0 theme_park_rollercoaster_01_Simon_MD_113@0,0,1
 # [5] Sheet 02: long top arc of the loop track = old lines 2307 (86-92) + 2309 (97-108) joined, plus unplaced 93-96 and 109-112. REPLACES assembly_fixes lines 2307 and 2309 (86/88 and 108 moved by a view-equivalent shift so depth is consistent). (likely)
 place theme_park_rollercoaster_02_Simon_MD_86@0,14,2 theme_park_rollercoaster_02_Simon_MD_88@0,13,2 theme_park_rollercoaster_02_Simon_MD_89@0,12,1 theme_park_rollercoaster_02_Simon_MD_90@0,12,2 theme_park_rollercoaster_02_Simon_MD_91@0,11,1 theme_park_rollercoaster_02_Simon_MD_92@0,11,2 theme_park_rollercoaster_02_Simon_MD_93@0,10,1 theme_park_rollercoaster_02_Simon_MD_94@0,10,2 theme_park_rollercoaster_02_Simon_MD_95@0,9,1 theme_park_rollercoaster_02_Simon_MD_96@0,9,2 theme_park_rollercoaster_02_Simon_MD_97@0,8,1 theme_park_rollercoaster_02_Simon_MD_98@0,8,2 theme_park_rollercoaster_02_Simon_MD_99@0,7,1 theme_park_rollercoaster_02_Simon_MD_100@0,7,2 theme_park_rollercoaster_02_Simon_MD_101@0,6,1 theme_park_rollercoaster_02_Simon_MD_102@0,6,2 theme_park_rollercoaster_02_Simon_MD_103@0,5,1 theme_park_rollercoaster_02_Simon_MD_104@0,5,2 theme_park_rollercoaster_02_Simon_MD_105@0,4,1 theme_park_rollercoaster_02_Simon_MD_106@0,4,2 theme_park_rollercoaster_02_Simon_MD_107@0,3,1 theme_park_rollercoaster_02_Simon_MD_108@0,2,1 theme_park_rollercoaster_02_Simon_MD_109@0,1,0 theme_park_rollercoaster_02_Simon_MD_110@0,1,1 theme_park_rollercoaster_02_Simon_MD_111@0,0,0 theme_park_rollercoaster_02_Simon_MD_112@0,0,1
 
@@ -3590,10 +3574,6 @@ place fears_nemford_0@0,0,0 fears_nemford_1@1,0,0 fears_nemford_2@2,0,0 fears_ne
 place fears_nemford_8@0,3,0 fears_nemford_9@0,2,0 fears_nemford_10@0,1,0 fears_nemford_11@0,0,0
 # geo 73: theme_park_ghost_ride_02_Simon_MD
 place theme_park_ghost_ride_02_Simon_MD_47@0,1,0 theme_park_ghost_ride_02_Simon_MD_93@0,0,0
-# geo 76: dungeon_keeper_02_Simon_MD
-place dungeon_keeper_02_Simon_MD_20@1,0,0 dungeon_keeper_02_Simon_MD_21@0,1,0
-# geo 77: dungeon_keeper_02_Simon_MD
-place dungeon_keeper_02_Simon_MD_22@1,0,0 dungeon_keeper_02_Simon_MD_23@0,1,0
 # geo 78: dungeon_keeper_02_Simon_MD
 place dungeon_keeper_02_Simon_MD_53@0,1,0 dungeon_keeper_02_Simon_MD_54@0,0,0
 # geo 79: dungeon_keeper_02_Simon_MD
@@ -3732,9 +3712,7 @@ place LS_Painting_Frames_Large_B_46@0,0,0 LS_Painting_Frames_Large_B_47@1,0,0
 # [1] Track set C: smooth ground-level 90-degree front curve (U), dx leg 184-186, centre cell 187+189, dy leg 190-192. REPLACES assembly_fixes line 2264 (with [2] below). (sure)
 place theme_park_rollercoaster_01_Simon_MD_184@0,4,0 theme_park_rollercoaster_01_Simon_MD_185@1,4,0 theme_park_rollercoaster_01_Simon_MD_186@2,4,0 theme_park_rollercoaster_01_Simon_MD_187@3,3,0 theme_park_rollercoaster_01_Simon_MD_189@3,3,0 theme_park_rollercoaster_01_Simon_MD_190@4,2,0 theme_park_rollercoaster_01_Simon_MD_191@4,1,0 theme_park_rollercoaster_01_Simon_MD_192@4,0,0
 # [2] Track set C: sharp ground-level 90-degree front corner (V), post legs 182 and 171, vertex 183|172. Together with [1] REPLACES line 2264. (sure)
-place theme_park_rollercoaster_01_Simon_MD_171@2,0,0 theme_park_rollercoaster_01_Simon_MD_172@2,1,0 theme_park_rollercoaster_01_Simon_MD_182@0,2,0 theme_park_rollercoaster_01_Simon_MD_183@1,2,0
 # [3] Track set C: second sharp front corner (V), same design split differently: left post 159 shares the cell with 158, vertex 158|144, right post 145. REPLACES line 2258 (150, 157, 160 left out). (likely)
-place theme_park_rollercoaster_01_Simon_MD_144@1,1,0 theme_park_rollercoaster_01_Simon_MD_145@1,0,0 theme_park_rollercoaster_01_Simon_MD_158@0,2,0 theme_park_rollercoaster_01_Simon_MD_159@0,2,0
 
 # structures reassembled by hand (parallel pass): rus2 simon1 winsnowb
 # [1] edit_ddd_RUS_industry_crane_01: overhead lattice truss along y: end 82, middle 81, end 80 (LVHarbor map: 82,81..81,80 in a y-row) - sure
@@ -4190,3 +4168,465 @@ reject melos_tiles_windows_triple_large_yellow_brick_01_87 melos_tiles_windows_t
 reject object_snow_overlay_01_64 object_snow_overlay_01_67 object_snow_overlay_01_152 object_snow_overlay_01_154 object_snow_overlay_01_208 object_snow_overlay_01_209 object_snow_overlay_01_210 object_snow_overlay_01_211 object_snow_overlay_01_216 object_snow_overlay_01_220 object_snow_overlay_01_253 object_snow_overlay_01_254
 reject object_snow_overlay_03_216 object_snow_overlay_03_224 object_snow_overlay_03_220 object_snow_overlay_03_228
 reject object_snow_overlay_04_20 object_snow_overlay_04_22 object_snow_overlay_04_26 object_snow_overlay_04_30 object_snow_overlay_04_94 object_snow_overlay_04_102 object_snow_overlay_04_111 object_snow_overlay_04_127
+
+# structures reassembled by hand (parallel pass): vanilla snowbaseb fix4
+# final_1: lighting_indoor_03_on: Bowl crystal chandelier (lit), left and right halves
+place lighting_indoor_03_on_0@0,1,0 lighting_indoor_03_on_1@1,0,0
+# final_2: lighting_indoor_03_on: Tiered crystal chandelier (lit), left and right halves
+place lighting_indoor_03_on_2@0,1,0 lighting_indoor_03_on_3@1,0,0
+# final_3: location_business_office_ddd_01: Office desk with drawer pedestal on the left end, along dx
+place location_business_office_ddd_01_5@0,0,0 location_business_office_ddd_01_6@1,0,0
+# final_4: location_business_office_ddd_01: Closed-front office desk, along dx
+place location_business_office_ddd_01_9@0,0,0 location_business_office_ddd_01_10@1,0,0
+# final_5: location_business_office_ddd_01: L-shaped closed-front office desk, corner leg at the front
+place location_business_office_ddd_01_8@0,1,0 location_business_office_ddd_01_11@1,1,0 location_business_office_ddd_01_12@1,0,0
+# final_6: industry_tk_02: CNC machine, 2 tiles along dy
+place industry_tk_02_39@0,0,0 industry_tk_02_38@0,1,0
+# final_7: industry_tk_02: CNC machine (other facing), 2 tiles along dx
+place industry_tk_02_46@0,0,0 industry_tk_02_47@1,0,0
+# final_8: industry_tk_02: CNC lathe, E facing, 3 tiles along dy (mirror of 45-44-43)
+place industry_tk_02_42@0,0,0 industry_tk_02_41@0,1,0 industry_tk_02_40@0,2,0
+# final_9: industry_tk_02: Gasoline tank on stand, E facing
+place industry_tk_02_49@0,0,0 industry_tk_02_48@0,1,0
+# final_10: industry_tk_02: Gasoline tank on stand, S facing
+place industry_tk_02_50@0,0,0 industry_tk_02_51@1,0,0
+# final_11: industry_tk_02: Gasoline tank on stand, W facing
+place industry_tk_02_53@0,0,0 industry_tk_02_52@0,1,0
+# final_12: industry_tk_02: Gasoline tank on stand, N facing
+place industry_tk_02_54@0,0,0 industry_tk_02_55@1,0,0
+# final_13: location_community_museum_02_Gabester: Seated pharaoh (Ramses) bust on a stone block: block 35-36-37-38 on the ground, bust 28-29-21 on the level above
+place location_community_museum_02_Gabester_35@0,1,0 location_community_museum_02_Gabester_36@1,1,0 location_community_museum_02_Gabester_37@2,1,0 location_community_museum_02_Gabester_38@2,0,0 location_community_museum_02_Gabester_28@2,2,1 location_community_museum_02_Gabester_29@3,2,1 location_community_museum_02_Gabester_21@2,1,1
+# final_14: location_business_distillery_01: Copper pot still: onion pot 25 under the swan neck 11, lyne arm 12 to the column 13 over 29 with side pipes 28 and 30
+place location_business_distillery_01_28@0,1,0 location_business_distillery_01_29@1,1,0 location_business_distillery_01_30@1,0,0 location_business_distillery_01_13@1,1,1 location_business_distillery_01_12@1,2,1 location_business_distillery_01_11@1,3,1 location_business_distillery_01_25@1,3,0
+# final_15: location_community_medical_01: Wide medical cabinet, N facing (back view), 2 tiles along dx
+place location_community_medical_01_238@0,0,0 location_community_medical_01_239@1,0,0
+# final_16: location_community_medical_01: Wide medical cabinet, W facing (back view), 2 tiles along dy
+place location_community_medical_01_247@0,0,0 location_community_medical_01_246@0,1,0
+# final_17: location_shop_generic_01: Magazine stand, W facing, 2 tiles along dy
+place location_shop_generic_01_105@0,0,0 location_shop_generic_01_104@0,1,0
+# final_18: location_shop_generic_01: Magazine stand, N facing, 2 tiles along dx
+place location_shop_generic_01_106@0,0,0 location_shop_generic_01_107@1,0,0
+# final_19: city_works_tk_01: Pad-mounted power transformer, 2 tiles along dy
+place city_works_tk_01_1@0,0,0 city_works_tk_01_0@0,1,0
+# final_20: city_works_tk_01: Pad-mounted power transformer (other facing), 2 tiles along dx
+place city_works_tk_01_2@0,0,0 city_works_tk_01_3@1,0,0
+# final_21: location_community_medical_ddd_01: MRI scanner: ring 44 (front, bore) and 47 (back), patient table 43-42 running into the bore, base 46, shadow 45 under the ring
+place location_community_medical_ddd_01_44@0,0,0 location_community_medical_ddd_01_45@0,0,0 location_community_medical_ddd_01_47@1,0,0 location_community_medical_ddd_01_43@0,1,0 location_community_medical_ddd_01_46@1,1,0 location_community_medical_ddd_01_42@0,2,0
+# final_22: location_community_museum_03_Gabester: T-Rex skeleton on an oval base: tail 27-32-33-34-35-36-37 running up-left from the hips, base and legs 43-44-45, body 46, skull 47 (replaces the auto group 45-46-47)
+place location_community_museum_03_Gabester_27@0,0,0 location_community_museum_03_Gabester_32@1,0,0 location_community_museum_03_Gabester_33@2,0,0 location_community_museum_03_Gabester_34@3,0,0 location_community_museum_03_Gabester_35@4,0,0 location_community_museum_03_Gabester_36@5,0,0 location_community_museum_03_Gabester_37@6,0,0 location_community_museum_03_Gabester_43@5,1,0 location_community_museum_03_Gabester_44@6,1,0 location_community_museum_03_Gabester_45@7,1,0 location_community_museum_03_Gabester_46@7,0,0 location_community_museum_03_Gabester_47@8,0,0
+# final_23: location_community_museum_04_Gabester: Aero engine on a display stand (front 26, rear end and back legs 27)
+place location_community_museum_04_Gabester_27@0,0,0 location_community_museum_04_Gabester_26@0,1,0
+# final_24: location_community_museum_07_Gabester: Indominus Rex: head 64, body and legs 65-66-67-68, back pieces 60 and 58 (and speck 59) on the squares behind, tail 69-70-62-63 rising up-right from the hips (replaces the auto group 64-65-66)
+place location_community_museum_07_Gabester_64@1,7,0 location_community_museum_07_Gabester_65@1,6,0 location_community_museum_07_Gabester_66@2,6,0 location_community_museum_07_Gabester_67@2,5,0 location_community_museum_07_Gabester_68@3,5,0 location_community_museum_07_Gabester_60@1,5,0 location_community_museum_07_Gabester_58@1,4,0 location_community_museum_07_Gabester_59@1,4,0 location_community_museum_07_Gabester_69@2,4,0 location_community_museum_07_Gabester_70@2,3,0 location_community_museum_07_Gabester_62@2,2,0 location_community_museum_07_Gabester_63@2,1,0
+# final_25: location_restaurant_pileocrepe_01_on: Pile o' Crepe Pancake House neon sign, S facing, 4 tiles along dx (adds the missing 16 to the auto group 17-18-19)
+place location_restaurant_pileocrepe_01_on_16@0,0,0 location_restaurant_pileocrepe_01_on_17@1,0,0 location_restaurant_pileocrepe_01_on_18@2,0,0 location_restaurant_pileocrepe_01_on_19@3,0,0
+# final_26: location_restaurant_pileocrepe_01_on: Pile o' Crepe Pancake House neon sign, E facing, 4 tiles along dy (adds the missing 22 and 23 to the auto group 20-21)
+place location_restaurant_pileocrepe_01_on_23@0,0,0 location_restaurant_pileocrepe_01_on_22@0,1,0 location_restaurant_pileocrepe_01_on_21@0,2,0 location_restaurant_pileocrepe_01_on_20@0,3,0
+# final_27: location_community_park_01: Playground swing set, S facing: A-frame legs 0 and 1 at the left end, top bar 4, two swings 2 and 3
+place location_community_park_01_0@0,1,0 location_community_park_01_1@0,0,0 location_community_park_01_4@1,0,0 location_community_park_01_2@2,0,0 location_community_park_01_3@3,0,0
+# final_28: location_community_park_01: Playground swing set, E facing: A-frame legs 13 and 14, top bar 10, two swings 12 and 11
+place location_community_park_01_13@0,0,0 location_community_park_01_14@1,0,0 location_community_park_01_10@0,1,0 location_community_park_01_12@0,2,0 location_community_park_01_11@0,3,0
+# final_29: walls_logs: Log gate, 2 tiles along dx (same build as the auto pair 94-95 along dy)
+place walls_logs_92@0,0,0 walls_logs_93@1,0,0
+# final_30: industry_03: Metal lathe, 2 tiles along dx (bed 8, tailstock end 9)
+place industry_03_8@0,0,0 industry_03_9@1,0,0
+# [85] location_entertainment_gallery_02: Lying Horse Statue (facing S) - has snow cap; laid out by eye to match its snow cap (base id = overlay id - 192) (sure)  [final_85.png]
+place location_entertainment_gallery_02_80@0,1,1 location_entertainment_gallery_02_81@1,1,1 location_entertainment_gallery_02_82@2,1,1 location_entertainment_gallery_02_83@3,1,1 location_entertainment_gallery_02_88@0,1,0 location_entertainment_gallery_02_89@1,1,0 location_entertainment_gallery_02_90@2,1,0 location_entertainment_gallery_02_91@3,1,0 location_entertainment_gallery_02_92@0,0,0 location_entertainment_gallery_02_93@1,0,0 location_entertainment_gallery_02_94@2,0,0 location_entertainment_gallery_02_95@3,0,0
+# [86] industry_01: Steel Truss (facing y) - has snow cap; laid out by eye to match its snow cap (base id = overlay id - 192) (likely)  [final_86.png]
+place industry_01_50@0,2,0 industry_01_51@0,1,0 industry_01_52@0,0,0
+# [87] industry_01: Steel Truss (facing x) - has snow cap; laid out by eye to match its snow cap (base id = overlay id - 192) (likely)  [final_87.png]
+place industry_01_53@0,0,0 industry_01_54@1,0,0 industry_01_55@2,0,0
+# crafted_02 log stairs 96-98 without the separate stool 94 that was glued onto them
+place crafted_02_98@0,0,0 crafted_02_97@0,1,0 crafted_02_96@0,2,0
+# vanilla: two facings of one menu board joined; two different boards joined; kiln joined to canopy pieces; W and N frame facings joined
+reject location_restaurant_spiffos_03_32 location_restaurant_spiffos_03_36 location_restaurant_spiffos_03_33 location_restaurant_spiffos_03_37 location_restaurant_spiffos_03_34 location_restaurant_spiffos_03_39 location_restaurant_spiffos_03_35 location_restaurant_spiffos_03_38 location_restaurant_spiffos_03_40 location_restaurant_spiffos_03_43 location_restaurant_spiffos_03_41 location_restaurant_spiffos_03_42
+reject location_restaurant_spiffos_03_on_33 location_restaurant_spiffos_03_on_34
+reject crafted_02_27 crafted_02_36 crafted_02_37
+reject carpentry_03_70 carpentry_03_71
+# snowbase: the E and W chairs, the S and N bins and a separate stool were glued together as one picture
+reject furniture_seating_outdoor_01_16 furniture_seating_outdoor_01_19
+reject trashcontainers_01_0 trashcontainers_01_2
+reject crafted_02_94
+
+# structures reassembled by hand (parallel pass): melosb
+# 1: overgrown yellow loader/truck: cab, bed and engine box (34+35) (overgrown_vehicles_01)
+place melos_tiles_overgrown_vehicles_01_34@1,3,0 melos_tiles_overgrown_vehicles_01_35@1,2,0 melos_tiles_overgrown_vehicles_01_40@0,4,0 melos_tiles_overgrown_vehicles_01_41@1,4,0 melos_tiles_overgrown_vehicles_01_42@2,4,0 melos_tiles_overgrown_vehicles_01_43@2,3,0 melos_tiles_overgrown_vehicles_01_44@2,2,0 melos_tiles_overgrown_vehicles_01_45@2,1,0 melos_tiles_overgrown_vehicles_01_46@2,0,0
+# 2: overgrown wrecked boat: two hull strips, ground pieces, crane with rope, stern post (overgrown_vehicles_02)
+place melos_tiles_overgrown_vehicles_02_0@0,12,0 melos_tiles_overgrown_vehicles_02_1@1,12,0 melos_tiles_overgrown_vehicles_02_2@3,8,0 melos_tiles_overgrown_vehicles_02_3@3,7,0 melos_tiles_overgrown_vehicles_02_4@3,6,0 melos_tiles_overgrown_vehicles_02_5@3,5,0 melos_tiles_overgrown_vehicles_02_6@3,4,0 melos_tiles_overgrown_vehicles_02_7@3,3,0 melos_tiles_overgrown_vehicles_02_8@3,2,0 melos_tiles_overgrown_vehicles_02_9@3,1,0 melos_tiles_overgrown_vehicles_02_10@0,11,0 melos_tiles_overgrown_vehicles_02_11@1,11,0 melos_tiles_overgrown_vehicles_02_12@2,11,0 melos_tiles_overgrown_vehicles_02_13@2,10,0 melos_tiles_overgrown_vehicles_02_14@2,9,0 melos_tiles_overgrown_vehicles_02_15@2,8,0 melos_tiles_overgrown_vehicles_02_16@2,7,0 melos_tiles_overgrown_vehicles_02_17@2,6,0 melos_tiles_overgrown_vehicles_02_18@2,5,0 melos_tiles_overgrown_vehicles_02_19@2,4,0 melos_tiles_overgrown_vehicles_02_20@2,3,0 melos_tiles_overgrown_vehicles_02_21@2,2,0 melos_tiles_overgrown_vehicles_02_22@2,1,0 melos_tiles_overgrown_vehicles_02_23@2,0,0 melos_tiles_overgrown_vehicles_02_24@0,10,0 melos_tiles_overgrown_vehicles_02_25@0,9,0 melos_tiles_overgrown_vehicles_02_26@0,8,0 melos_tiles_overgrown_vehicles_02_27@0,7,0 melos_tiles_overgrown_vehicles_02_28@0,6,0 melos_tiles_overgrown_vehicles_02_29@0,5,0 melos_tiles_overgrown_vehicles_02_30@0,4,0 melos_tiles_overgrown_vehicles_02_31@0,3,0 melos_tiles_overgrown_vehicles_02_32@0,2,0 melos_tiles_overgrown_vehicles_02_33@0,1,0 melos_tiles_overgrown_vehicles_02_34@0,0,0 melos_tiles_overgrown_vehicles_02_35@0,9,1 melos_tiles_overgrown_vehicles_02_36@4,2,0 melos_tiles_overgrown_vehicles_02_37@4,0,0 melos_tiles_overgrown_vehicles_02_38@0,6,1 melos_tiles_overgrown_vehicles_02_39@3,0,0 melos_tiles_overgrown_vehicles_02_40@0,8,1 melos_tiles_overgrown_vehicles_02_41@1,7,1 melos_tiles_overgrown_vehicles_02_42@1,6,1 melos_tiles_overgrown_vehicles_02_43@2,6,0 melos_tiles_overgrown_vehicles_02_44@3,5,0 melos_tiles_overgrown_vehicles_02_45@4,4,0
+# 3: overgrown blue Dodge "For Sale" car: front, plant, cabin, rear wheel (overgrown_vehicles_03)
+place melos_tiles_overgrown_vehicles_03_65@0,3,0 melos_tiles_overgrown_vehicles_03_66@1,3,0 melos_tiles_overgrown_vehicles_03_68@0,2,0 melos_tiles_overgrown_vehicles_03_69@1,2,0 melos_tiles_overgrown_vehicles_03_70@1,1,0 melos_tiles_overgrown_vehicles_03_76@2,0,0
+# 4: Dodge "For Sale" ground sheet with sign, bin bags and plant (overgrown_vehicles_03)
+place melos_tiles_overgrown_vehicles_03_72@0,2,0 melos_tiles_overgrown_vehicles_03_73@1,2,0 melos_tiles_overgrown_vehicles_03_74@1,1,0 melos_tiles_overgrown_vehicles_03_75@2,1,0 melos_tiles_overgrown_vehicles_03_77@2,0,0 melos_tiles_overgrown_vehicles_03_78@3,0,0
+# 6: overgrown table-tennis table, 2x3 (same layout as sports_01 64-69) (overgrown_objects_02)
+place melos_tiles_overgrown_objects_02_90@0,2,0 melos_tiles_overgrown_objects_02_91@1,2,0 melos_tiles_overgrown_objects_02_92@0,1,0 melos_tiles_overgrown_objects_02_93@1,1,0 melos_tiles_overgrown_objects_02_94@0,0,0 melos_tiles_overgrown_objects_02_95@1,0,0
+# 7: beam stub, two halves (detailing_exterior_01b)
+place melos_tiles_detailing_exterior_01b_8@0,1,0 melos_tiles_detailing_exterior_01b_9@1,0,0
+# 8: industrial tank, clean (woodframe SpriteGridPos order) (industry_01)
+place melos_tiles_industry_01_8@0,2,0 melos_tiles_industry_01_9@1,2,0 melos_tiles_industry_01_10@2,2,0 melos_tiles_industry_01_11@2,1,0 melos_tiles_industry_01_12@2,0,0 melos_tiles_industry_01_13@0,1,0 melos_tiles_industry_01_14@0,0,0 melos_tiles_industry_01_15@1,0,0
+# 9: industrial tank, overgrown (same layout as the clean one) (industry_01)
+place melos_tiles_industry_01_24@0,2,0 melos_tiles_industry_01_25@1,2,0 melos_tiles_industry_01_26@2,2,0 melos_tiles_industry_01_27@2,1,0 melos_tiles_industry_01_28@2,0,0 melos_tiles_industry_01_29@0,1,0 melos_tiles_industry_01_30@0,0,0 melos_tiles_industry_01_31@1,0,0
+# 10: soccer goal A (facing E), frame, net and shadow (random_props_sports_01)
+place melos_tiles_random_props_sports_01_0@0,4,0 melos_tiles_random_props_sports_01_1@0,3,0 melos_tiles_random_props_sports_01_2@0,2,0 melos_tiles_random_props_sports_01_3@0,1,0 melos_tiles_random_props_sports_01_4@1,4,0 melos_tiles_random_props_sports_01_5@1,3,0 melos_tiles_random_props_sports_01_6@1,2,0 melos_tiles_random_props_sports_01_7@1,1,0 melos_tiles_random_props_sports_01_8@1,4,1 melos_tiles_random_props_sports_01_9@1,3,1 melos_tiles_random_props_sports_01_10@1,2,1 melos_tiles_random_props_sports_01_11@1,1,1
+# 11: soccer goal B (facing S), frame, net and shadow (random_props_sports_01)
+place melos_tiles_random_props_sports_01_32@1,1,0 melos_tiles_random_props_sports_01_33@2,1,0 melos_tiles_random_props_sports_01_34@3,1,0 melos_tiles_random_props_sports_01_35@4,1,0 melos_tiles_random_props_sports_01_36@1,0,0 melos_tiles_random_props_sports_01_37@2,0,0 melos_tiles_random_props_sports_01_38@3,0,0 melos_tiles_random_props_sports_01_39@4,0,0 melos_tiles_random_props_sports_01_44@1,1,1 melos_tiles_random_props_sports_01_45@2,1,1 melos_tiles_random_props_sports_01_46@3,1,1 melos_tiles_random_props_sports_01_47@4,1,1
+# 12: soccer goal C, back view (E) (random_props_sports_01)
+place melos_tiles_random_props_sports_01_16@1,4,0 melos_tiles_random_props_sports_01_17@2,4,0 melos_tiles_random_props_sports_01_18@2,3,0 melos_tiles_random_props_sports_01_19@2,2,0 melos_tiles_random_props_sports_01_20@2,1,0 melos_tiles_random_props_sports_01_24@1,4,1 melos_tiles_random_props_sports_01_25@1,3,1 melos_tiles_random_props_sports_01_26@1,2,1 melos_tiles_random_props_sports_01_27@1,1,1
+# 13: soccer goal D, back view (S) (random_props_sports_01)
+place melos_tiles_random_props_sports_01_51@1,2,0 melos_tiles_random_props_sports_01_52@2,2,0 melos_tiles_random_props_sports_01_53@3,2,0 melos_tiles_random_props_sports_01_54@4,2,0 melos_tiles_random_props_sports_01_55@4,1,0 melos_tiles_random_props_sports_01_60@1,1,1 melos_tiles_random_props_sports_01_61@2,1,1 melos_tiles_random_props_sports_01_62@3,1,1 melos_tiles_random_props_sports_01_63@4,1,1
+# 14: Soviet star monument (random_props_stalker_01)
+place melos_tiles_random_props_stalker_01_48@1,2,0 melos_tiles_random_props_stalker_01_50@2,1,0 melos_tiles_random_props_stalker_01_51@0,2,0 melos_tiles_random_props_stalker_01_52@1,1,0 melos_tiles_random_props_stalker_01_53@2,0,0
+# 15: stalker sign board, E facing (random_props_stalker_01)
+place melos_tiles_random_props_stalker_01_80@0,2,0 melos_tiles_random_props_stalker_01_81@0,1,0 melos_tiles_random_props_stalker_01_82@0,0,0
+# 16: stalker sign board, S facing (random_props_stalker_01)
+place melos_tiles_random_props_stalker_01_83@0,0,0 melos_tiles_random_props_stalker_01_84@1,0,0 melos_tiles_random_props_stalker_01_85@2,0,0
+# 17: small stalker sign, S facing (random_props_stalker_01)
+place melos_tiles_random_props_stalker_01_70@0,0,0 melos_tiles_random_props_stalker_01_71@1,0,0
+# 18: Hotel Polissya rooftop letters, 19 tiles in a row (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_16@0,0,0 melos_tiles_random_props_stalker_signs_01_17@1,0,0 melos_tiles_random_props_stalker_signs_01_18@2,0,0 melos_tiles_random_props_stalker_signs_01_19@3,0,0 melos_tiles_random_props_stalker_signs_01_20@4,0,0 melos_tiles_random_props_stalker_signs_01_21@5,0,0 melos_tiles_random_props_stalker_signs_01_22@6,0,0 melos_tiles_random_props_stalker_signs_01_23@7,0,0 melos_tiles_random_props_stalker_signs_01_24@8,0,0 melos_tiles_random_props_stalker_signs_01_25@9,0,0 melos_tiles_random_props_stalker_signs_01_26@10,0,0 melos_tiles_random_props_stalker_signs_01_27@11,0,0 melos_tiles_random_props_stalker_signs_01_28@12,0,0 melos_tiles_random_props_stalker_signs_01_29@13,0,0 melos_tiles_random_props_stalker_signs_01_30@14,0,0 melos_tiles_random_props_stalker_signs_01_31@15,0,0 melos_tiles_random_props_stalker_signs_01_32@16,0,0 melos_tiles_random_props_stalker_signs_01_33@17,0,0 melos_tiles_random_props_stalker_signs_01_34@18,0,0
+# 19: hammer and sickle sign, E facing, two levels (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_56@0,4,1 melos_tiles_random_props_stalker_signs_01_57@0,3,1 melos_tiles_random_props_stalker_signs_01_58@0,2,1 melos_tiles_random_props_stalker_signs_01_59@0,1,1 melos_tiles_random_props_stalker_signs_01_60@0,0,1 melos_tiles_random_props_stalker_signs_01_64@0,4,0 melos_tiles_random_props_stalker_signs_01_65@0,3,0 melos_tiles_random_props_stalker_signs_01_66@0,2,0 melos_tiles_random_props_stalker_signs_01_67@0,1,0 melos_tiles_random_props_stalker_signs_01_68@0,0,0
+# 20: hammer and sickle sign, S facing, two levels (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_72@0,0,1 melos_tiles_random_props_stalker_signs_01_73@1,0,1 melos_tiles_random_props_stalker_signs_01_74@2,0,1 melos_tiles_random_props_stalker_signs_01_75@3,0,1 melos_tiles_random_props_stalker_signs_01_76@4,0,1 melos_tiles_random_props_stalker_signs_01_80@0,0,0 melos_tiles_random_props_stalker_signs_01_81@1,0,0 melos_tiles_random_props_stalker_signs_01_82@2,0,0 melos_tiles_random_props_stalker_signs_01_83@3,0,0 melos_tiles_random_props_stalker_signs_01_84@4,0,0
+# 21: road sign "Yantar", E facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_78@0,1,0 melos_tiles_random_props_stalker_signs_01_79@0,0,0
+# 22: road sign "Yantar", S facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_86@0,0,0 melos_tiles_random_props_stalker_signs_01_87@1,0,0
+# 23: road sign "Agroprom", E facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_92@0,1,0 melos_tiles_random_props_stalker_signs_01_93@0,0,0
+# 24: road sign "Agroprom", S facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_100@0,0,0 melos_tiles_random_props_stalker_signs_01_101@1,0,0
+# 25: road sign "Lymansk", E facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_94@0,1,0 melos_tiles_random_props_stalker_signs_01_95@0,0,0
+# 26: road sign "Lymansk", S facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_102@0,0,0 melos_tiles_random_props_stalker_signs_01_103@1,0,0
+# 27: road sign "Rostok", E facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_108@0,1,0 melos_tiles_random_props_stalker_signs_01_109@0,0,0
+# 28: road sign "Rostok", S facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_116@0,0,0 melos_tiles_random_props_stalker_signs_01_117@1,0,0
+# 29: road sign "Kordon", E facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_110@0,1,0 melos_tiles_random_props_stalker_signs_01_111@0,0,0
+# 30: road sign "Kordon", S facing (random_props_stalker_signs_01)
+place melos_tiles_random_props_stalker_signs_01_118@0,0,0 melos_tiles_random_props_stalker_signs_01_119@1,0,0
+# 31: Roadhouse advert board, E facing (shop_signs_04)
+place melos_tiles_shop_signs_04_48@0,2,0 melos_tiles_shop_signs_04_49@0,1,0 melos_tiles_shop_signs_04_50@0,0,0
+# 32: Roadhouse advert board, S facing (shop_signs_04)
+place melos_tiles_shop_signs_04_51@0,0,0 melos_tiles_shop_signs_04_52@1,0,0 melos_tiles_shop_signs_04_53@2,0,0
+# 33: Roadhouse wall sign, E facing (shop_signs_04)
+place melos_tiles_shop_signs_04_56@0,3,0 melos_tiles_shop_signs_04_57@0,2,0 melos_tiles_shop_signs_04_58@0,1,0 melos_tiles_shop_signs_04_59@0,0,0
+# 34: Roadhouse wall sign, S facing (shop_signs_04)
+place melos_tiles_shop_signs_04_60@0,0,0 melos_tiles_shop_signs_04_61@1,0,0 melos_tiles_shop_signs_04_62@2,0,0 melos_tiles_shop_signs_04_63@3,0,0
+# 35: blue graffiti "OKAY", E wall (like 77-79 and 93-95) (wall_deco_graffiti_03)
+place melos_tiles_wall_deco_graffiti_03_109@0,2,0 melos_tiles_wall_deco_graffiti_03_110@0,1,0 melos_tiles_wall_deco_graffiti_03_111@0,0,0
+
+# structures reassembled by hand (parallel pass): misc2
+# AMZSTEL big 3D letters with struts (sure); replaces groups 31257/31258 and strays 145/148 [signs_one-off_06]
+place signs_one-off_06_138@0,0,0 signs_one-off_06_139@1,0,0 signs_one-off_06_140@2,0,0 signs_one-off_06_141@3,0,0 signs_one-off_06_142@4,0,0 signs_one-off_06_144@5,0,0 signs_one-off_06_145@6,0,0 signs_one-off_06_146@7,0,0 signs_one-off_06_147@8,0,0 signs_one-off_06_148@9,0,0 signs_one-off_06_149@10,0,0 signs_one-off_06_150@11,0,0 signs_one-off_06_151@12,0,0
+# marquee, lit twin of signs_one-off_09 line 3502 (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_0@0,4,0 signs_one-off_09_on_1@1,4,0 signs_one-off_09_on_2@1,3,0 signs_one-off_09_on_3@1,2,0 signs_one-off_09_on_4@1,1,0 signs_one-off_09_on_5@1,0,0
+# BOUQUETS lit, twin of 3504 (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_122@0,0,0 signs_one-off_09_on_123@1,0,0 signs_one-off_09_on_124@2,0,0 signs_one-off_09_on_125@3,0,0 signs_one-off_09_on_126@4,0,0 signs_one-off_09_on_127@5,0,0
+# Melos Records lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_60@0,0,0 signs_one-off_09_on_61@1,0,0 signs_one-off_09_on_62@2,0,0 signs_one-off_09_on_63@3,0,0
+# Woodrose Diner lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_128@0,0,0 signs_one-off_09_on_129@1,0,0 signs_one-off_09_on_130@2,0,0 signs_one-off_09_on_131@3,0,0
+# Tuesday sign lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_152@0,2,0 signs_one-off_09_on_153@0,1,0 signs_one-off_09_on_154@0,0,0
+# Little Gas Stop lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_32@0,5,0 signs_one-off_09_on_33@0,4,0 signs_one-off_09_on_34@0,3,0 signs_one-off_09_on_35@0,2,0 signs_one-off_09_on_36@0,1,0 signs_one-off_09_on_37@0,0,0
+# Bulletin County lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_48@0,0,0 signs_one-off_09_on_49@1,0,0 signs_one-off_09_on_50@2,0,0 signs_one-off_09_on_51@3,0,0
+# Peaceful Hands lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_56@0,0,0 signs_one-off_09_on_57@1,0,0 signs_one-off_09_on_58@2,0,0 signs_one-off_09_on_59@3,0,0
+# Rosewood Dental lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_66@0,0,0 signs_one-off_09_on_67@1,0,0 signs_one-off_09_on_68@2,0,0 signs_one-off_09_on_69@3,0,0 signs_one-off_09_on_70@4,0,0 signs_one-off_09_on_71@5,0,0
+# Starburst lit, same frame as base 3648 (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_75@2,0,3 signs_one-off_09_on_76@0,0,4 signs_one-off_09_on_77@1,0,4 signs_one-off_09_on_78@2,0,4 signs_one-off_09_on_79@3,0,4
+# Music School lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_80@0,0,0 signs_one-off_09_on_81@1,0,0 signs_one-off_09_on_82@2,0,0 signs_one-off_09_on_83@3,0,0
+# Short Rest MOTEL lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_96@0,4,0 signs_one-off_09_on_97@0,3,0 signs_one-off_09_on_98@0,2,0 signs_one-off_09_on_99@0,1,0 signs_one-off_09_on_100@0,0,0
+# Senior Living lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_132@0,3,0 signs_one-off_09_on_133@0,2,0 signs_one-off_09_on_134@0,1,0 signs_one-off_09_on_135@0,0,0
+# Fields Motel lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_136@0,4,1 signs_one-off_09_on_137@0,3,1 signs_one-off_09_on_138@0,2,1 signs_one-off_09_on_139@0,1,1 signs_one-off_09_on_140@0,0,1 signs_one-off_09_on_144@0,4,0 signs_one-off_09_on_145@0,3,0 signs_one-off_09_on_146@0,2,0 signs_one-off_09_on_147@0,1,0 signs_one-off_09_on_148@0,0,0
+# BINGO lit (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_155@0,4,0 signs_one-off_09_on_156@0,3,0 signs_one-off_09_on_157@0,2,0 signs_one-off_09_on_158@0,1,0 signs_one-off_09_on_159@0,0,0
+# BOLT CLAIM lit, base group g24 layout (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_24@0,5,0 signs_one-off_09_on_25@0,4,0 signs_one-off_09_on_26@0,3,0 signs_one-off_09_on_27@0,2,0 signs_one-off_09_on_28@0,1,0 signs_one-off_09_on_29@0,0,0
+# MOTEL vertical lit, base group g64 layout (sure) [signs_one-off_09_on]
+place signs_one-off_09_on_64@0,0,0 signs_one-off_09_on_65@0,0,1
+# marquee bulb string, same frame as marquee 0-5 (likely) [signs_one-off_09_on]
+place signs_one-off_09_on_8@0,4,0 signs_one-off_09_on_9@1,4,0 signs_one-off_09_on_10@1,3,0 signs_one-off_09_on_11@1,2,0 signs_one-off_09_on_12@1,1,0 signs_one-off_09_on_13@1,0,0 signs_one-off_09_on_14@0,0,0
+# water tank clean body, map-confirmed (sure); replaces 31304/31305/25826 [water_tank]
+place water_tank_16@0,2,0 water_tank_18@1,2,0 water_tank_20@2,0,0 water_tank_19@2,1,0 water_tank_17@2,2,0 water_tank_8@0,2,1 water_tank_9@1,1,1 water_tank_10@2,0,1 water_tank_40@1,2,1 water_tank_41@2,1,1 water_tank_0@0,2,2 water_tank_1@1,1,2 water_tank_3@1,2,2 water_tank_2@2,0,2 water_tank_4@2,1,2 water_tank_44@2,2,2
+# water tank rust overlay, same frame as clean body (sure) [water_tank]
+place water_tank_21@1,2,0 water_tank_22@2,1,0 water_tank_23@0,2,0 water_tank_33@2,2,0 water_tank_14@2,0,0 water_tank_24@0,2,1 water_tank_25@1,1,1 water_tank_26@2,0,1 water_tank_29@0,2,2 water_tank_30@1,1,2 water_tank_31@2,0,2 water_tank_27@1,2,2 water_tank_28@2,1,2 water_tank_45@2,2,2 water_tank_42@1,2,1 water_tank_43@2,1,1
+# KNOX tank label decal (sure) [water_tank]
+place water_tank_6@0,1,0 water_tank_7@1,0,0
+# FOSSOIL tank label decal (sure) [water_tank]
+place water_tank_11@0,2,0 water_tank_12@1,1,0 water_tank_13@2,0,0
+# paddle wheel A along dx (likely); replaces 31281/31280 [steamboat]
+place steamboat_8@0,0,0 steamboat_9@1,0,0 steamboat_10@2,0,0 steamboat_11@3,0,0 steamboat_12@4,0,0 steamboat_13@5,0,0 steamboat_0@0,0,1 steamboat_1@1,0,1 steamboat_2@2,0,1 steamboat_3@3,0,1 steamboat_4@4,0,1 steamboat_5@5,0,1 steamboat_6@6,0,1
+# paddle wheel B along dy (likely); replaces 31282 [steamboat]
+place steamboat_32@0,5,0 steamboat_33@0,4,0 steamboat_34@0,3,0 steamboat_35@0,2,0 steamboat_36@0,1,0 steamboat_37@0,0,0 steamboat_24@0,5,1 steamboat_25@0,4,1 steamboat_26@0,3,1 steamboat_27@0,2,1 steamboat_28@0,1,1 steamboat_29@0,0,1
+# GAINS 3D letters (sure); replaces 31217/31218 [pert_big-gym_01]
+place pert_big-gym_01_57@1,1,0 pert_big-gym_01_58@2,1,0 pert_big-gym_01_59@3,1,0 pert_big-gym_01_60@4,1,0 pert_big-gym_01_61@5,1,0 pert_big-gym_01_62@6,1,0 pert_big-gym_01_63@7,1,0 pert_big-gym_01_48@0,0,1 pert_big-gym_01_49@1,0,1 pert_big-gym_01_50@2,0,1 pert_big-gym_01_51@3,0,1 pert_big-gym_01_52@4,0,1 pert_big-gym_01_53@5,0,1 pert_big-gym_01_54@6,0,1 pert_big-gym_01_55@7,0,1
+# 2-tile desk (sure) [pert_cyberdrive_systems_1]
+place pert_cyberdrive_systems_1_8@0,0,0 pert_cyberdrive_systems_1_9@1,0,0
+# 2-tile desk (sure); replaces 13+14 group 30409 [pert_cyberdrive_systems_1]
+place pert_cyberdrive_systems_1_14@0,0,0 pert_cyberdrive_systems_1_12@0,1,0
+# 2-tile desk (sure) [pert_cyberdrive_systems_1]
+place pert_cyberdrive_systems_1_5@0,0,0 pert_cyberdrive_systems_1_6@1,0,0
+# 2-tile desk, map-confirmed (sure); fixes group 30408 [pert_cyberdrive_systems_1]
+place pert_cyberdrive_systems_1_1@0,0,0 pert_cyberdrive_systems_1_0@0,1,0
+# DANK STUDIO sign (likely) [DylansMusicStore]
+place DylansMusicStore_38@0,1,0 DylansMusicStore_39@0,0,0
+# SEATS AND TABLES sign (sure); overrides norow 133-135 [signs_one-off_08]
+place signs_one-off_08_132@0,3,0 signs_one-off_08_133@0,2,0 signs_one-off_08_134@0,1,0 signs_one-off_08_135@0,0,0
+# HARBOR STEAKHOUSE sign (sure); replaces 30990 part/24173/30992 [signs_one-off_08]
+place signs_one-off_08_345@0,8,0 signs_one-off_08_346@0,7,0 signs_one-off_08_347@0,6,0 signs_one-off_08_348@0,5,0 signs_one-off_08_349@0,4,0 signs_one-off_08_350@0,3,0 signs_one-off_08_351@0,2,0 signs_one-off_08_352@0,1,0 signs_one-off_08_353@0,0,0
+# HYPE SUCKS sign (sure) [blackwood7]
+place blackwood7_19@0,1,0 blackwood7_20@0,0,0
+# PLENTY TOOLS sign (sure) [blackwood7]
+place blackwood7_12@0,1,0 blackwood7_13@0,0,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_36@0,0,0 DylansRandomFurniture03_37@1,0,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_39@0,0,0 DylansRandomFurniture03_38@0,1,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_44@0,0,0 DylansRandomFurniture03_45@1,0,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_47@0,0,0 DylansRandomFurniture03_46@0,1,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_48@0,0,0 DylansRandomFurniture03_49@1,0,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_51@0,0,0 DylansRandomFurniture03_50@0,1,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_57@0,0,0 DylansRandomFurniture03_56@0,1,0
+# 2-tile lab unit (sure) [DylansRandomFurniture03]
+place DylansRandomFurniture03_58@0,0,0 DylansRandomFurniture03_59@1,0,0
+# FLUX OBSERVATORY small sign (sure) [Obs_01]
+place Obs_01_12@0,1,0 Obs_01_13@0,0,0
+# FLUX OBSERVATORY sign (sure) [Obs_01]
+place Obs_01_38@0,1,0 Obs_01_39@0,0,0
+# filthy pool 4x7, map-confirmed (sure); replaces 8 auto groups [pert_filthy-pools01]
+place pert_filthy-pools01_0@3,6,0 pert_filthy-pools01_1@2,6,0 pert_filthy-pools01_2@1,6,0 pert_filthy-pools01_3@0,6,0 pert_filthy-pools01_4@3,5,0 pert_filthy-pools01_5@2,5,0 pert_filthy-pools01_6@1,5,0 pert_filthy-pools01_7@0,5,0 pert_filthy-pools01_8@3,4,0 pert_filthy-pools01_9@2,4,0 pert_filthy-pools01_10@1,4,0 pert_filthy-pools01_11@0,4,0 pert_filthy-pools01_12@3,3,0 pert_filthy-pools01_13@2,3,0 pert_filthy-pools01_14@1,3,0 pert_filthy-pools01_15@0,3,0 pert_filthy-pools01_16@3,2,0 pert_filthy-pools01_17@2,2,0 pert_filthy-pools01_18@1,2,0 pert_filthy-pools01_19@0,2,0 pert_filthy-pools01_20@3,1,0 pert_filthy-pools01_21@2,1,0 pert_filthy-pools01_22@1,1,0 pert_filthy-pools01_23@0,1,0 pert_filthy-pools01_24@3,0,0 pert_filthy-pools01_25@2,0,0 pert_filthy-pools01_26@1,0,0 pert_filthy-pools01_27@0,0,0
+# round blue above-ground pool 3x4 (sure); replaces 30415 [pert_filthy-pools01]
+place pert_filthy-pools01_43@0,0,0 pert_filthy-pools01_39@1,0,0 pert_filthy-pools01_35@2,0,0 pert_filthy-pools01_42@0,1,0 pert_filthy-pools01_38@1,1,0 pert_filthy-pools01_34@2,1,0 pert_filthy-pools01_41@0,2,0 pert_filthy-pools01_37@1,2,0 pert_filthy-pools01_33@2,2,0 pert_filthy-pools01_40@0,3,0 pert_filthy-pools01_36@1,3,0 pert_filthy-pools01_32@2,3,0
+# guillotine (sure) [pert_halloween_01]
+place pert_halloween_01_21@0,1,0 pert_halloween_01_22@1,0,0
+# OUTSIDE THE BOX sign (sure) [pert_re-phoenix_3]
+place pert_re-phoenix_3_72@0,1,0 pert_re-phoenix_3_73@0,0,0
+# OUTSIDE THE BOX sign other facing (sure) [pert_re-phoenix_3]
+place pert_re-phoenix_3_74@0,0,0 pert_re-phoenix_3_75@1,0,0 pert_re-phoenix_3_76@2,0,0 pert_re-phoenix_3_77@3,0,0
+# pallet rack, 2 layers per cell (likely); replaces 30448 [pert_re-phoenix_5]
+place pert_re-phoenix_5_92@0,0,0 pert_re-phoenix_5_90@0,0,0 pert_re-phoenix_5_91@1,0,0 pert_re-phoenix_5_93@1,0,0
+# covered wagon (sure); overrides reject _0 [atf_coalfields_items_01]
+place atf_coalfields_items_01_0@0,3,0 atf_coalfields_items_01_1@0,2,0 atf_coalfields_items_01_2@0,1,0 atf_coalfields_items_01_3@0,0,0
+# cannon A (sure) [atf_coalfields_items_01]
+place atf_coalfields_items_01_8@0,1,0 atf_coalfields_items_01_9@0,0,0
+# cannon B (sure) [atf_coalfields_items_01]
+place atf_coalfields_items_01_12@0,0,0 atf_coalfields_items_01_13@1,0,0
+# yellow US Navy biplane: fuselage 16-22 (sure), wings 24-27/33-36 (likely), far lower wingtip 32 (guess) [DylansBigItems01]
+place DylansBigItems01_16@4,6,0 DylansBigItems01_17@4,5,0 DylansBigItems01_18@4,4,0 DylansBigItems01_19@4,3,0 DylansBigItems01_20@4,2,0 DylansBigItems01_21@4,1,0 DylansBigItems01_22@4,0,0 DylansBigItems01_24@0,6,0 DylansBigItems01_25@1,6,0 DylansBigItems01_26@2,6,0 DylansBigItems01_27@3,6,0 DylansBigItems01_33@5,5,0 DylansBigItems01_34@6,5,0 DylansBigItems01_35@7,5,0 DylansBigItems01_36@8,5,0 DylansBigItems01_32@1,7,0
+# overgrown closed dumpster 2-tile (likely) [DylansOvergrown01]
+place DylansOvergrown01_48@0,1,0 DylansOvergrown01_51@0,0,0
+# overgrown open-lid dumpster 2-tile (likely) [DylansOvergrown01]
+place DylansOvergrown01_49@0,0,0 DylansOvergrown01_50@1,0,0
+# KISS MY ASS poster, map-confirmed (sure) [damiao_tile_05]
+place damiao_tile_05_7@0,0,0 damiao_tile_05_6@0,1,0
+# arched double gate (sure) [pert_gates_01]
+place pert_gates_01_0@0,0,0 pert_gates_01_1@1,0,0
+# arched double gate other facing (sure) [pert_gates_01]
+place pert_gates_01_3@0,1,0 pert_gates_01_2@0,0,0
+# GUNCORP plaque (sure); overrides reject _72 [pert_re-phoenix_4]
+place pert_re-phoenix_4_72@0,2,0 pert_re-phoenix_4_73@0,1,0 pert_re-phoenix_4_74@0,0,0
+# Ciggy City sign (sure); replaces 19525 [pert_signs_01]
+place pert_signs_01_0@0,0,0 pert_signs_01_1@1,0,0 pert_signs_01_2@2,0,0
+# Ciggy City neon overlay (sure); replaces 19526 [pert_signs_01]
+place pert_signs_01_3@0,0,0 pert_signs_01_4@1,0,0 pert_signs_01_5@2,0,0
+# SAFETY FIRST sign (sure); replaces 30450 [pert_signs_01]
+place pert_signs_01_8@0,0,0 pert_signs_01_9@1,0,0 pert_signs_01_10@2,0,0 pert_signs_01_11@3,0,0
+# FURY ROAD sign (sure); replaces 30451 [pert_signs_01]
+place pert_signs_01_12@0,0,0 pert_signs_01_13@1,0,0 pert_signs_01_14@2,0,0 pert_signs_01_15@3,0,0
+# pin-up splash sign (sure); replaces 30452 [pert_signs_01]
+place pert_signs_01_32@0,0,0 pert_signs_01_33@1,0,0 pert_signs_01_34@2,0,0 pert_signs_01_35@3,0,0 pert_signs_01_36@4,0,0 pert_signs_01_37@5,0,0
+# HOLE IN THE WALL coin sign (sure); replaces 19537 (52 is the small complete copy) [pert_signs_01]
+place pert_signs_01_48@0,1,0 pert_signs_01_49@0,0,0
+# HOLE IN THE WALL coin sign other facing (sure) [pert_signs_01]
+place pert_signs_01_51@0,0,0 pert_signs_01_50@1,0,0
+# Little Bog Frogs Gardening goods (sure) [PitStop1]
+place PitStop1_0@0,0,0 PitStop1_1@1,0,0 PitStop1_2@2,0,0
+# PARANAUTIC Mexican Seafood (sure) [PitStop1]
+place PitStop1_4@0,0,0 PitStop1_5@1,0,0 PitStop1_6@2,0,0 PitStop1_7@3,0,0
+# Throttle Repairs (sure) [PitStop1]
+place PitStop1_10@0,2,0 PitStop1_11@0,1,0 PitStop1_12@0,0,0
+# Sugar Shack big (sure) [PitStop1]
+place PitStop1_14@0,1,0 PitStop1_15@0,0,0
+# Sequisha's Ol' Rusty Cars (sure) [PitStop1]
+place PitStop1_16@0,0,0 PitStop1_17@1,0,0 PitStop1_18@2,0,0 PitStop1_19@3,0,0
+# Nofaxu Portugues (sure) [PitStop1]
+place PitStop1_20@0,2,0 PitStop1_21@0,1,0 PitStop1_22@0,0,0
+# BakeB's with hot dog (likely) [PitStop1]
+place PitStop1_23@0,0,0 PitStop1_24@1,0,0 PitStop1_25@2,0,0
+# GHULS HARD LIQUOR (sure) [PitStop1]
+place PitStop1_26@0,3,0 PitStop1_27@0,2,0 PitStop1_28@0,1,0 PitStop1_29@0,0,0
+# Aether Water (sure) [PitStop1]
+place PitStop1_30@0,1,0 PitStop1_31@0,0,0
+# Homeware Simple (sure) [PitStop1]
+place PitStop1_32@0,3,0 PitStop1_33@0,2,0 PitStop1_34@0,1,0 PitStop1_35@0,0,0
+# CHADS big (sure) [PitStop1]
+place PitStop1_37@0,1,0 PitStop1_38@0,0,0
+# Commander Records with disc (sure) [PitStop1]
+place PitStop1_40@0,0,0 PitStop1_41@1,0,0 PitStop1_42@2,0,0 PitStop1_43@3,0,0 PitStop1_44@4,0,0 PitStop1_45@5,0,0
+# ROYALE WITH CHEESE (sure) [PitStop1]
+place PitStop1_46@0,1,0 PitStop1_47@0,0,0
+# DJACK ARCADE (sure) [PitStop1]
+place PitStop1_52@0,0,0 PitStop1_53@1,0,0 PitStop1_54@2,0,0
+# RICKYS pet care (sure) [PitStop1]
+place PitStop1_56@0,2,0 PitStop1_57@0,1,0 PitStop1_58@0,0,0
+
+# structures reassembled by hand (parallel pass): fix5
+# signs_one-off_09 marquee bulb string, same layout as its lit twin
+place signs_one-off_09_8@0,4,0 signs_one-off_09_9@1,4,0 signs_one-off_09_10@1,3,0 signs_one-off_09_11@1,2,0 signs_one-off_09_12@1,1,0 signs_one-off_09_13@1,0,0 signs_one-off_09_14@0,0,0
+
+# structures reassembled by hand (parallel pass): simon2 shopsigns
+# [1] stadium_Simon_MD: Stadium seating stand, 3 rows (mirror of 8-10): 2 top, 1 middle, 0 bottom end block (sure)
+place stadium_Simon_MD_0@2,0,0 stadium_Simon_MD_1@1,0,0 stadium_Simon_MD_2@0,0,0
+# [2] mineshaft_01_Simon_MD: Mine entrance open post frame, front (V) corner: 11 left wall + 10 right wall. REPLACES auto group 7+10 (cart+frame) (likely)
+place mineshaft_01_Simon_MD_10@1,0,0 mineshaft_01_Simon_MD_11@0,1,0
+# [3] boat_Simon_MD: Rowing boat along y (0 bow .. 3 stern). REPLACES auto group 16601, which overlaps all four boats (sure)
+place boat_Simon_MD_0@0,3,0 boat_Simon_MD_1@0,2,0 boat_Simon_MD_2@0,1,0 boat_Simon_MD_3@0,0,0
+# [4] boat_Simon_MD: Rowing boat along y, other facing (sure)
+place boat_Simon_MD_4@0,3,0 boat_Simon_MD_5@0,2,0 boat_Simon_MD_6@0,1,0 boat_Simon_MD_7@0,0,0
+# [5] boat_Simon_MD: Rowing boat along x (adds the missing middle 10) (sure)
+place boat_Simon_MD_8@0,0,0 boat_Simon_MD_9@1,0,0 boat_Simon_MD_10@2,0,0 boat_Simon_MD_11@3,0,0
+# [6] boat_Simon_MD: Rowing boat along x, other facing (sure)
+place boat_Simon_MD_12@0,0,0 boat_Simon_MD_13@1,0,0 boat_Simon_MD_14@2,0,0 boat_Simon_MD_15@3,0,0
+# [7] dungeon_keeper_torture_chamber_01_Simon_MD: Torture wheel with prisoner, facing A: 16 left half + 17 right half (sure)
+place dungeon_keeper_torture_chamber_01_Simon_MD_16@0,0,0 dungeon_keeper_torture_chamber_01_Simon_MD_17@1,0,0
+# [8] dungeon_keeper_torture_chamber_01_Simon_MD: Torture wheel with prisoner, facing B: 36 left half + 37 right half (sure)
+place dungeon_keeper_torture_chamber_01_Simon_MD_36@0,1,0 dungeon_keeper_torture_chamber_01_Simon_MD_37@0,0,0
+# [9] dungeon_keeper_temple_01_Simon_MD: Temple arch pair (M): pillar 24 + mirrored pillar 29, half-arches meet in the middle (likely)
+place dungeon_keeper_temple_01_Simon_MD_24@0,1,0 dungeon_keeper_temple_01_Simon_MD_29@1,0,0
+# [10] dungeon_keeper_temple_01_Simon_MD: Temple arch pair (M): pillar 25 + mirrored pillar 28 (likely)
+place dungeon_keeper_temple_01_Simon_MD_25@0,1,0 dungeon_keeper_temple_01_Simon_MD_28@1,0,0
+# [11] dungeon_keeper_dungeon_heart_01_Simon_MD: Dungeon heart claw arch: base pillar 54, left arc 52, top arc 53, right arc 55, right hook 56. REPLACES auto group 30106 (52+54) (sure)
+place dungeon_keeper_dungeon_heart_01_Simon_MD_52@0,3,1 dungeon_keeper_dungeon_heart_01_Simon_MD_53@2,3,1 dungeon_keeper_dungeon_heart_01_Simon_MD_54@0,3,0 dungeon_keeper_dungeon_heart_01_Simon_MD_55@0,1,0 dungeon_keeper_dungeon_heart_01_Simon_MD_56@0,0,0
+# [12] dungeon_keeper_01_Simon_MD: Wall face sculpture on an inner corner: W half 95 + N half 92 in one cell (likely)
+place dungeon_keeper_01_Simon_MD_92@0,0,0 dungeon_keeper_01_Simon_MD_95@0,0,0
+# [13] dungeon_keeper_01_Simon_MD: Wall face sculpture on an outer (front) corner: 93 left + 94 right (likely)
+place dungeon_keeper_01_Simon_MD_93@0,1,0 dungeon_keeper_01_Simon_MD_94@1,0,0
+# [14] dungeon_keeper_01_Simon_MD: Horned Reaper statue in flames: wing 158, body 157, head/left arm 156, staff 155 (geo 155/156) (sure)
+place dungeon_keeper_01_Simon_MD_155@0,3,0 dungeon_keeper_01_Simon_MD_156@0,2,0 dungeon_keeper_01_Simon_MD_157@0,1,0 dungeon_keeper_01_Simon_MD_158@0,0,0
+# [15] dungeon_keeper_01_Simon_MD: Dungeon Keeper 2 logo on an inner corner: 178 W half + 181 N half in one cell (likely)
+place dungeon_keeper_01_Simon_MD_178@0,0,0 dungeon_keeper_01_Simon_MD_181@0,0,0
+# [16] dungeon_keeper_01_Simon_MD: Dungeon Keeper 2 logo on an outer corner: 180 left + 179 right (likely)
+place dungeon_keeper_01_Simon_MD_179@1,0,0 dungeon_keeper_01_Simon_MD_180@0,1,0
+# [17] airplane_tiles_02_Simon_MD: Cabin wall run with four windows and the roof fillet band, 200 to 203 along x (likely)
+place airplane_tiles_02_Simon_MD_200@0,0,0 airplane_tiles_02_Simon_MD_201@1,0,0 airplane_tiles_02_Simon_MD_202@2,0,0 airplane_tiles_02_Simon_MD_203@3,0,0
+# [18] airplane_tiles_03_Simon_MD: Curved ceiling panel split over two cells: 39 + 40 (likely)
+place airplane_tiles_03_Simon_MD_39@0,0,0 airplane_tiles_03_Simon_MD_40@2,0,0
+# [19] airplane_tiles_06_Simon_MD: Curved ceiling panel split over two cells: 39 + 40 (mirror sheet) (likely)
+place airplane_tiles_06_Simon_MD_39@0,0,0 airplane_tiles_06_Simon_MD_40@0,2,0
+# [20] airplane_tiles_Simon_MD: Two-seat passenger row: 24 + 25 (same as 26+27) (sure)
+place airplane_tiles_Simon_MD_24@0,1,0 airplane_tiles_Simon_MD_25@0,0,0
+# [21] airplane_tiles_04_Simon_MD: Two-seat passenger row: 26 + 27 (same as 24+25) (sure)
+place airplane_tiles_04_Simon_MD_26@0,0,0 airplane_tiles_04_Simon_MD_27@1,0,0
+# [22] airplane_tiles_C47_04_Simon_MD: C-47 cockpit bulkhead: curved interior wall 64 (window) > 73 > 72 > 70 curling end (likely)
+place airplane_tiles_C47_04_Simon_MD_64@0,3,0 airplane_tiles_C47_04_Simon_MD_70@1,0,0 airplane_tiles_C47_04_Simon_MD_72@0,1,0 airplane_tiles_C47_04_Simon_MD_73@0,2,0
+# [23] airplane_tiles_C47_02_Simon_MD: C-47 cockpit bulkhead, mirror of sheet 04: 70 > 72 > 73 > 64. REPLACES auto group 31053 (73+77) (likely)
+place airplane_tiles_C47_02_Simon_MD_64@3,0,0 airplane_tiles_C47_02_Simon_MD_70@0,1,0 airplane_tiles_C47_02_Simon_MD_72@1,0,0 airplane_tiles_C47_02_Simon_MD_73@2,0,0
+# [24] airplane_tiles_C47_02_Simon_MD: C-47 damaged nose panels (mirror of sheet 04 line 3144): 90 torn tip, 91 cockpit frame, 93/94 holed walls (likely)
+place airplane_tiles_C47_02_Simon_MD_90@0,0,0 airplane_tiles_C47_02_Simon_MD_91@1,0,0 airplane_tiles_C47_02_Simon_MD_93@2,0,0 airplane_tiles_C47_02_Simon_MD_94@3,0,0
+# [25] airport_01_Simon_MD: Luggage trailer along y: 51 open end + 50 closed end (mirror of 52+53) (sure)
+place airport_01_Simon_MD_50@0,1,0 airport_01_Simon_MD_51@0,0,0
+# [26] airport_01_Simon_MD: Luggage trolley, facing S (SpriteGridPos 0,0 / 1,0): handle 100 + base 101 (sure)
+place airport_01_Simon_MD_100@0,0,0 airport_01_Simon_MD_101@1,0,0
+# [27] airport_01_Simon_MD: Luggage trolley, facing E: handle 103 + base 102 (sure)
+place airport_01_Simon_MD_102@0,1,0 airport_01_Simon_MD_103@0,0,0
+# [28] airport_01_Simon_MD: Nested trolley stack: 105 stack + 104 front handle (catalog group 16471) (likely)
+place airport_01_Simon_MD_104@0,1,0 airport_01_Simon_MD_105@0,0,0
+# [29] airport_01_Simon_MD: Nested trolley stack, mirror: 108 stack + 109 front handle (likely)
+place airport_01_Simon_MD_108@0,0,0 airport_01_Simon_MD_109@1,0,0
+# [30] airport_01_Simon_MD: Trolley corner pair sharing a sign (V): 107 + 106 (catalog group 16472) (likely)
+place airport_01_Simon_MD_106@1,0,0 airport_01_Simon_MD_107@0,1,0
+# [31] theme_park_01_Simon_MD: Can-knockdown corner booth (V), cans: 0 + 1 (likely)
+place theme_park_01_Simon_MD_0@0,1,0 theme_park_01_Simon_MD_1@1,0,0
+# [32] theme_park_01_Simon_MD: Corner booth (V), empty: 4 + 5 (likely)
+place theme_park_01_Simon_MD_4@0,1,0 theme_park_01_Simon_MD_5@1,0,0
+# [33] theme_park_01_Simon_MD: Corner booth (V), cans variant: 8 + 9 (likely)
+place theme_park_01_Simon_MD_8@0,1,0 theme_park_01_Simon_MD_9@1,0,0
+# [34] theme_park_01_Simon_MD: Corner booth, back corner, cans: 3 + 2 (likely)
+place theme_park_01_Simon_MD_2@1,0,0 theme_park_01_Simon_MD_3@0,1,0
+# [35] theme_park_01_Simon_MD: Corner booth, back corner, empty: 7 + 6 (likely)
+place theme_park_01_Simon_MD_6@1,0,0 theme_park_01_Simon_MD_7@0,1,0
+# [36] theme_park_01_Simon_MD: Corner booth, back corner, cans variant: 11 + 10 (likely)
+place theme_park_01_Simon_MD_10@1,0,0 theme_park_01_Simon_MD_11@0,1,0
+# [37] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with both run-in stubs: 180 on the left leg, 146 on the right leg. REPLACES the existing place line 171,172,182,183 (Track set C sharp front corner V, post legs 182 and 171) (likely)
+place theme_park_rollercoaster_01_Simon_MD_146@3,0,0 theme_park_rollercoaster_01_Simon_MD_171@3,1,0 theme_park_rollercoaster_01_Simon_MD_172@3,2,0 theme_park_rollercoaster_01_Simon_MD_180@0,3,0 theme_park_rollercoaster_01_Simon_MD_182@1,3,0 theme_park_rollercoaster_01_Simon_MD_183@2,3,0
+# [38] theme_park_rollercoaster_01_Simon_MD: Set C sharp front V corner with rails running on: 156 on the left leg, 170 on the right leg. REPLACES the existing place line 144,145,158,159 (Track set C second sharp front corner V) (likely)
+place theme_park_rollercoaster_01_Simon_MD_144@2,2,0 theme_park_rollercoaster_01_Simon_MD_145@2,1,0 theme_park_rollercoaster_01_Simon_MD_156@0,3,0 theme_park_rollercoaster_01_Simon_MD_158@1,3,0 theme_park_rollercoaster_01_Simon_MD_159@1,3,0 theme_park_rollercoaster_01_Simon_MD_170@2,0,0
+# [39] theme_park_rollercoaster_01_Simon_MD: Steep apex cap plus its two rail brackets 50 + 114 (depth seams -2). REPLACES the existing place line 46-49,110-113 (small steep apex cap) (likely)
+place theme_park_rollercoaster_01_Simon_MD_46@1,2,0 theme_park_rollercoaster_01_Simon_MD_47@1,2,1 theme_park_rollercoaster_01_Simon_MD_48@1,1,0 theme_park_rollercoaster_01_Simon_MD_49@1,1,1 theme_park_rollercoaster_01_Simon_MD_50@1,0,0 theme_park_rollercoaster_01_Simon_MD_110@2,1,0 theme_park_rollercoaster_01_Simon_MD_111@2,1,1 theme_park_rollercoaster_01_Simon_MD_112@1,1,0 theme_park_rollercoaster_01_Simon_MD_113@1,1,1 theme_park_rollercoaster_01_Simon_MD_114@0,1,0
+# [40] theme_park_rollercoaster_02_Simon_MD: Straight track run along y: 183 frame end, 184, 185, 186 frame end, 187 cap spill. REPLACES auto groups 31294 (183+187) and 31295 (185+186) (likely)
+place theme_park_rollercoaster_02_Simon_MD_183@0,0,0 theme_park_rollercoaster_02_Simon_MD_184@0,1,0 theme_park_rollercoaster_02_Simon_MD_185@0,2,0 theme_park_rollercoaster_02_Simon_MD_186@0,3,0 theme_park_rollercoaster_02_Simon_MD_187@0,4,0
+# [41] theme_park_rollercoaster_02_Simon_MD: Slanted red support leg on concrete base: base 147 + upper leg 149 (likely)
+place theme_park_rollercoaster_02_Simon_MD_147@2,0,0 theme_park_rollercoaster_02_Simon_MD_149@0,0,0
+# 1. The River - Fine Food & Wine, Restaurant & Bar (S facing)
+place melos_tiles_shop_signs_04_0@0,7,0 melos_tiles_shop_signs_04_1@0,6,0 melos_tiles_shop_signs_04_2@0,5,0 melos_tiles_shop_signs_04_3@0,4,0 melos_tiles_shop_signs_04_4@0,3,0 melos_tiles_shop_signs_04_5@0,2,0 melos_tiles_shop_signs_04_6@0,1,0 melos_tiles_shop_signs_04_7@0,0,0
+# 2. The River - Fine Food & Wine, Restaurant & Bar (E facing)
+place melos_tiles_shop_signs_04_8@0,0,0 melos_tiles_shop_signs_04_9@1,0,0 melos_tiles_shop_signs_04_10@2,0,0 melos_tiles_shop_signs_04_11@3,0,0 melos_tiles_shop_signs_04_12@4,0,0 melos_tiles_shop_signs_04_13@5,0,0 melos_tiles_shop_signs_04_14@6,0,0 melos_tiles_shop_signs_04_15@7,0,0
+# 3. AIM America Gun Store (S facing)
+place melos_tiles_shop_signs_04_16@0,7,0 melos_tiles_shop_signs_04_17@0,6,0 melos_tiles_shop_signs_04_18@0,5,0 melos_tiles_shop_signs_04_19@0,4,0 melos_tiles_shop_signs_04_20@0,3,0 melos_tiles_shop_signs_04_21@0,2,0 melos_tiles_shop_signs_04_22@0,1,0 melos_tiles_shop_signs_04_23@0,0,0
+# 4. AIM America Gun Store (E facing)
+place melos_tiles_shop_signs_04_24@0,0,0 melos_tiles_shop_signs_04_25@1,0,0 melos_tiles_shop_signs_04_26@2,0,0 melos_tiles_shop_signs_04_27@3,0,0 melos_tiles_shop_signs_04_28@4,0,0 melos_tiles_shop_signs_04_29@5,0,0 melos_tiles_shop_signs_04_30@6,0,0 melos_tiles_shop_signs_04_31@7,0,0
+# 5. Shortrest County High School lettering (S facing)
+place melos_tiles_shop_signs_04_64@0,11,0 melos_tiles_shop_signs_04_65@0,10,0 melos_tiles_shop_signs_04_66@0,9,0 melos_tiles_shop_signs_04_67@0,8,0 melos_tiles_shop_signs_04_68@0,7,0 melos_tiles_shop_signs_04_69@0,6,0 melos_tiles_shop_signs_04_70@0,5,0 melos_tiles_shop_signs_04_71@0,4,0 melos_tiles_shop_signs_04_72@0,3,0 melos_tiles_shop_signs_04_73@0,2,0 melos_tiles_shop_signs_04_74@0,1,0 melos_tiles_shop_signs_04_75@0,0,0
+# 6. Shortrest County High School lettering (E facing)
+place melos_tiles_shop_signs_04_76@0,0,0 melos_tiles_shop_signs_04_77@1,0,0 melos_tiles_shop_signs_04_78@2,0,0 melos_tiles_shop_signs_04_79@3,0,0 melos_tiles_shop_signs_04_80@4,0,0 melos_tiles_shop_signs_04_81@5,0,0 melos_tiles_shop_signs_04_82@6,0,0 melos_tiles_shop_signs_04_83@7,0,0 melos_tiles_shop_signs_04_84@8,0,0 melos_tiles_shop_signs_04_85@9,0,0 melos_tiles_shop_signs_04_86@10,0,0 melos_tiles_shop_signs_04_87@11,0,0
+# 7. Poole vertical hanging sign (facing A)
+place melos_tiles_shop_signs_04_94@0,0,1 melos_tiles_shop_signs_04_102@0,0,0
+# 8. Poole vertical hanging sign (facing B)
+place melos_tiles_shop_signs_04_95@0,0,1 melos_tiles_shop_signs_04_103@0,0,0
+# 9. Equinox small logo (E facing)
+place melos_tiles_shop_signs_04_104@0,0,0 melos_tiles_shop_signs_04_105@1,0,0 melos_tiles_shop_signs_04_106@2,0,0 melos_tiles_shop_signs_04_107@3,0,0
+# 10. Equinox small logo (S facing)
+place melos_tiles_shop_signs_04_108@0,3,0 melos_tiles_shop_signs_04_109@0,2,0 melos_tiles_shop_signs_04_110@0,1,0 melos_tiles_shop_signs_04_111@0,0,0
+# 11. Second Chance two-line lettering (S facing)
+place melos_tiles_shop_signs_04_128@0,3,0 melos_tiles_shop_signs_04_129@0,2,0 melos_tiles_shop_signs_04_130@0,1,0 melos_tiles_shop_signs_04_131@0,0,0
+# 12. Second Chance two-line lettering (E facing)
+place melos_tiles_shop_signs_04_132@0,0,0 melos_tiles_shop_signs_04_133@1,0,0 melos_tiles_shop_signs_04_134@2,0,0 melos_tiles_shop_signs_04_135@3,0,0
+# 13. Sally's Hairstyles lettering (S facing; only one facing on the sheet)
+place melos_tiles_shop_signs_04_136@0,5,0 melos_tiles_shop_signs_04_137@0,4,0 melos_tiles_shop_signs_04_138@0,3,0 melos_tiles_shop_signs_04_139@0,2,0 melos_tiles_shop_signs_04_140@0,1,0 melos_tiles_shop_signs_04_141@0,0,0
+# 14. Salvado's Outlet teal neon (E facing), script top at lv1
+place melos_tiles_shop_signs_04_145@1,0,1 melos_tiles_shop_signs_04_146@2,0,1 melos_tiles_shop_signs_04_147@3,0,1 melos_tiles_shop_signs_04_148@4,0,1 melos_tiles_shop_signs_04_152@0,0,0 melos_tiles_shop_signs_04_153@1,0,0 melos_tiles_shop_signs_04_154@2,0,0 melos_tiles_shop_signs_04_155@3,0,0 melos_tiles_shop_signs_04_156@4,0,0 melos_tiles_shop_signs_04_157@5,0,0
+# 15. Salvado's Outlet blue neon (S facing), script top at lv1
+place melos_tiles_shop_signs_04_161@0,4,1 melos_tiles_shop_signs_04_162@0,3,1 melos_tiles_shop_signs_04_163@0,2,1 melos_tiles_shop_signs_04_164@0,1,1 melos_tiles_shop_signs_04_168@0,5,0 melos_tiles_shop_signs_04_169@0,4,0 melos_tiles_shop_signs_04_170@0,3,0 melos_tiles_shop_signs_04_171@0,2,0 melos_tiles_shop_signs_04_172@0,1,0 melos_tiles_shop_signs_04_173@0,0,0
+# 16. Shortrest Police Department lettering (E facing)
+place melos_tiles_shop_signs_04_176@0,0,0 melos_tiles_shop_signs_04_177@1,0,0 melos_tiles_shop_signs_04_178@2,0,0 melos_tiles_shop_signs_04_179@3,0,0 melos_tiles_shop_signs_04_180@4,0,0 melos_tiles_shop_signs_04_181@5,0,0 melos_tiles_shop_signs_04_182@6,0,0 melos_tiles_shop_signs_04_183@7,0,0 melos_tiles_shop_signs_04_184@8,0,0 melos_tiles_shop_signs_04_185@9,0,0 melos_tiles_shop_signs_04_186@10,0,0 melos_tiles_shop_signs_04_187@11,0,0 melos_tiles_shop_signs_04_188@12,0,0 melos_tiles_shop_signs_04_189@13,0,0 melos_tiles_shop_signs_04_190@14,0,0 melos_tiles_shop_signs_04_191@15,0,0
+# 17. Shortrest Police Department lettering (S facing)
+place melos_tiles_shop_signs_04_192@0,15,0 melos_tiles_shop_signs_04_193@0,14,0 melos_tiles_shop_signs_04_194@0,13,0 melos_tiles_shop_signs_04_195@0,12,0 melos_tiles_shop_signs_04_196@0,11,0 melos_tiles_shop_signs_04_197@0,10,0 melos_tiles_shop_signs_04_198@0,9,0 melos_tiles_shop_signs_04_199@0,8,0 melos_tiles_shop_signs_04_200@0,7,0 melos_tiles_shop_signs_04_201@0,6,0 melos_tiles_shop_signs_04_202@0,5,0 melos_tiles_shop_signs_04_203@0,4,0 melos_tiles_shop_signs_04_204@0,3,0 melos_tiles_shop_signs_04_205@0,2,0 melos_tiles_shop_signs_04_206@0,1,0 melos_tiles_shop_signs_04_207@0,0,0
+# 18. T.A.L.L. Toretto's Auto Loans & Leasing (S facing)
+place melos_tiles_shop_signs_04_208@0,3,0 melos_tiles_shop_signs_04_209@0,2,0 melos_tiles_shop_signs_04_210@0,1,0 melos_tiles_shop_signs_04_211@0,0,0
+# 19. T.A.L.L. Toretto's Auto Loans & Leasing (E facing)
+place melos_tiles_shop_signs_04_212@0,0,0 melos_tiles_shop_signs_04_213@1,0,0 melos_tiles_shop_signs_04_214@2,0,0 melos_tiles_shop_signs_04_215@3,0,0
+# 20. Clock Service (S facing)
+place melos_tiles_shop_signs_04_216@0,3,0 melos_tiles_shop_signs_04_217@0,2,0 melos_tiles_shop_signs_04_218@0,1,0 melos_tiles_shop_signs_04_219@0,0,0
+# 21. Clock Service (E facing)
+place melos_tiles_shop_signs_04_220@0,0,0 melos_tiles_shop_signs_04_221@1,0,0 melos_tiles_shop_signs_04_222@2,0,0 melos_tiles_shop_signs_04_223@3,0,0
+# 22. Pet Doc lettering with dog (E facing)
+place melos_tiles_shop_signs_04_232@0,0,0 melos_tiles_shop_signs_04_233@1,0,0 melos_tiles_shop_signs_04_234@2,0,0 melos_tiles_shop_signs_04_235@3,0,0 melos_tiles_shop_signs_04_236@4,0,0
+# 23. Pet Doc lettering with dog (S facing)
+place melos_tiles_shop_signs_04_240@0,4,0 melos_tiles_shop_signs_04_241@0,3,0 melos_tiles_shop_signs_04_242@0,2,0 melos_tiles_shop_signs_04_243@0,1,0 melos_tiles_shop_signs_04_244@0,0,0
+# 24. Moon Yoga round brick sign, small (E facing): 237-239 top, 245-247 bottom
+place melos_tiles_shop_signs_04_237@0,0,1 melos_tiles_shop_signs_04_238@1,0,1 melos_tiles_shop_signs_04_239@2,0,1 melos_tiles_shop_signs_04_245@0,0,0 melos_tiles_shop_signs_04_246@1,0,0 melos_tiles_shop_signs_04_247@2,0,0
+# 25. Moon Yoga round brick sign, large with reiki/singing bowl text (S facing): 248-251 top, 252-255 bottom
+place melos_tiles_shop_signs_04_248@0,3,1 melos_tiles_shop_signs_04_249@0,2,1 melos_tiles_shop_signs_04_250@0,1,1 melos_tiles_shop_signs_04_251@0,0,1 melos_tiles_shop_signs_04_252@0,3,0 melos_tiles_shop_signs_04_253@0,2,0 melos_tiles_shop_signs_04_254@0,1,0 melos_tiles_shop_signs_04_255@0,0,0
+# simon2: two states of one door paired as one picture
+reject dungeon_keeper_prison_01_Simon_MD_41 dungeon_keeper_prison_01_Simon_MD_43
+reject airplane_tiles_C47_02_Simon_MD_60 airplane_tiles_C47_02_Simon_MD_61 airplane_tiles_C47_02_Simon_MD_62 airplane_tiles_C47_02_Simon_MD_63
+# melos_tiles_doors_01: each pair is one single door's closed (N) and open pictures, same leaf and same handle side; not a double door
+reject melos_tiles_doors_01_25 melos_tiles_doors_01_26
+reject melos_tiles_doors_01_29 melos_tiles_doors_01_30
+reject melos_tiles_doors_01_37 melos_tiles_doors_01_38
