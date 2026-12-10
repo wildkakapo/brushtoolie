@@ -6502,7 +6502,6 @@ item crafted_05_40 crafted_05_41 crafted_05_42 crafted_05_43
 item crafted_05_56 crafted_05_57 crafted_05_58 crafted_05_59
 item crafted_05_60 crafted_05_61 crafted_05_62 crafted_05_63
 # g30466 OVER: deer-skin drying rack, two facings side by side; one item of its 4 rotations
-item crafted_skins_drying_01_0 crafted_skins_drying_01_1 crafted_skins_drying_01_2 crafted_skins_drying_01_3
 # g7305 OVER: single doors (each = W/N closed + W/N open) shown as a fake double door; one item per door
 item d_doors_01_0 d_doors_01_1 d_doors_01_2 d_doors_01_3
 item d_doors_01_4 d_doors_01_5 d_doors_01_6 d_doors_01_7
@@ -7022,11 +7021,8 @@ item location_military_generic_01_6 location_military_generic_01_7
 # g22663 OVER: dark green barrel, N/S facings, no layout
 item location_military_generic_01_14 location_military_generic_01_15
 # g22671 OVER: obstacle-frame kit, no layout
-item location_military_generic_01_32 location_military_generic_01_33 location_military_generic_01_34 location_military_generic_01_35 location_military_generic_01_36 location_military_generic_01_37 location_military_generic_01_38 location_military_generic_01_39 location_military_generic_01_40 location_military_generic_01_41 location_military_generic_01_42 location_military_generic_01_43 location_military_generic_01_44 location_military_generic_01_45 location_military_generic_01_46 location_military_generic_01_47 location_military_generic_01_53 location_military_generic_01_55 location_military_generic_01_63
 # g22672 OVER: cargo-net frame kit, no layout
-item location_military_generic_01_48 location_military_generic_01_49 location_military_generic_01_50 location_military_generic_01_51 location_military_generic_01_54 location_military_generic_01_56
 # g30556 OVER: big cargo-net wall kit, no layout
-item location_military_generic_01_57 location_military_generic_01_58 location_military_generic_01_59
 # g22679 OVER: flat cap slabs, no layout
 item location_military_knox_01_16 location_military_knox_01_17 location_military_knox_01_18 location_military_knox_01_19
 # g22687 OVER: tent kit pieces, no layout
@@ -9557,16 +9553,13 @@ alone DylansBar01 24 26 27 30 32 34 35 38
 alone DylansJunkstacks01 10 12
 alone DylansJunkstacks02 25 33
 alone DylansOvergrown01 10 15
-alone DylansPolice01 22 23
 alone DylansToppledFurniture01 24
-alone Obs_01 50 51 52 53 54 55
 alone Obs_03 33
 alone airplane_tiles_05_Simon_MD 206 207
 alone airplane_tiles_C47_02_Simon_MD 48 71 78 86 88 95 112 113 114 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_C47_04_Simon_MD 48 110 112 113 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_Simon_MD 62 72
 alone airport_01_Simon_MD 7 9 10 11 12 13 15 18 19 21
-alone appliances_refrigeration_01_on 20 21
 alone atf_grandprix_02 2 3
 alone blends_natural_01 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 41 42 43 44 45 46 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127
 alone blends_natural_ddd_01 16 17 18 19 21 22 23 32 38 39 41 42 43 44 45 48 54 55 56 57 58 61 62
@@ -9660,9 +9653,7 @@ alone furniture_02_Simon_MD 178 183
 alone furniture_shelving_overgrown_Simon_MD 8
 alone grime_ddd_01 1 15 24 36
 alone industry_01 37 38 39 46
-alone industry_01_Simon_MD 83 84 85
-alone industry_01_overgrown_Simon_MD 83 84 85 116 117
-alone industry_03 87
+alone industry_01_overgrown_Simon_MD 116 117
 alone industry_overgrown_01_Simon_MD 9 11 60 61 62
 alone industry_railroad_01 3 4 18 19 20 27 28 35 36 60 61
 alone industry_railroad_02 4 5 6 17 18 45 46
@@ -9674,7 +9665,6 @@ alone location_community_medical_01 145 146
 alone location_community_museum_01_Gabester 49
 alone location_community_museum_02_Gabester 56 57 58 59 60 62 63
 alone location_community_museum_05_Gabester 8 9 10 11 17 22 40 41 42 43
-alone location_community_school_02 31
 alone location_entertainment_theatre_01 137
 alone location_hospitality_sunstarmotel_01 11
 alone location_military_Simon_MD 73 76 79 80
@@ -9695,7 +9685,6 @@ alone melos_tiles_overgrown_ruins_overlay_broken_tiles_01 20 21 32 33 34 35
 alone melos_tiles_overlays_01 19 45 90 91 94 95
 alone melos_tiles_overlays_02 39 47
 alone melos_tiles_random_props_01 57 58
-alone melos_tiles_random_props_01a 16 17
 alone melos_tiles_random_props_industry_02 4 5 9 11 25 29
 alone melos_tiles_random_props_pool_01 0 1 3 4 8 9 10 11 12 13 16 17 20 24 32 33 34 35
 alone melos_tiles_random_props_pool_02 1 2 3 5 6 7 9 10 11 13 14 15
@@ -9740,7 +9729,6 @@ alone melos_tiles_walls_overlays_decayed_05_window_wide 3 4 5 6 11 12 14 17 19 2
 alone melos_tiles_walls_overlays_decayed_05_window_wide_long 2 3 4 6 10 11 12 13 14 19 20 21 22 26 27 28 29 34 35 37 38 39 42 43 44 45 46 47 49 50 51 52 53 54 57 58 59 60 61 65 66 67 68 69 70 71 73 74 75 76 77 78 81 82 83 84 85 86 88 89 90 91 92 93 94 96 97 98 99 100 101 102 103 106 107 108 109 110 111 113 114 115 116 117 118 121 122 123 124 125 131 132 134 138 139 140 141 142 147 148 149 150 153 155 156 157 162 163 165 166 167 170 171 172 173 174 175 177 179 180 181 182 185 187 188 189
 alone melos_tiles_walls_triple_arch_vanilla_add_01 53 61 109
 alone melos_tiles_walls_triple_arch_vanilla_add_01a 0 1 8 9 16 17 24 25 32 33 40 41 48 49 56 57 64 65 72 73 80 81 96 97 104 105
-alone ornamental_ddd_01 11 12
 alone pert_Christmas_01 67 71 104 105
 alone pert_cyberdrive_systems_1 10 11
 alone pert_garden_slopes_01 87 88
@@ -11075,7 +11063,6 @@ place furniture_Simon_MD_83@0,0,0 furniture_Simon_MD_84@1,0,0 furniture_Simon_MD
 # [final_3] #1613/#1614 location_community_medical_01: X-ray table 237 with its arm/table-end piece 236 and stand column 235 (arm meets the column collar) (likely)
 place location_community_medical_01_235@0,1,0 location_community_medical_01_236@0,0,0 location_community_medical_01_237@1,0,0
 # [final_4] location_community_medical_01: X-ray table 241 (other facing) with table extension + detector 240 and stand column 242 (arm meets the column collar) (likely)
-place location_community_medical_01_240@1,1,0 location_community_medical_01_241@0,1,0 location_community_medical_01_242@0,0,0
 # [final_5] #1739/#1740 melos_tiles_church_01: church bell frame, yoke of bell 14 resting in the forks of posts 15 and 12 (13 = swinging-bell state of 14, stays on its own) (likely)
 place melos_tiles_church_01_12@2,0,0 melos_tiles_church_01_14@1,0,0 melos_tiles_church_01_15@0,0,0
 # #1341 industry_01_Simon_MD: large curved tank 136/137 apart from the small tank 138/139
@@ -11284,7 +11271,6 @@ item object_snow_overlay_03_106 object_snow_overlay_03_107 object_snow_overlay_0
 # [#2400 MIXED] snow on small globe lamps (not on the posts)
 item object_snow_overlay_03_128 object_snow_overlay_03_129 object_snow_overlay_03_132 object_snow_overlay_03_133
 # [#2401 MIXED] snow on dark storefront windows
-item object_snow_overlay_03_168 object_snow_overlay_03_169 object_snow_overlay_03_170 object_snow_overlay_03_172 object_snow_overlay_03_173 object_snow_overlay_03_174 object_snow_overlay_03_180 object_snow_overlay_03_181 object_snow_overlay_03_182 object_snow_overlay_03_188 object_snow_overlay_03_189 object_snow_overlay_03_190 object_snow_overlay_03_234
 # [#2403 MIXED] snow on wall lanterns
 item object_snow_overlay_03_130 object_snow_overlay_03_131 object_snow_overlay_03_134 object_snow_overlay_03_135
 # [#2403 MIXED] snow on black lamp posts
@@ -12124,3 +12110,627 @@ alone object_snow_overlay_03 121
 alone object_snow_overlay_04 209
 alone signs_one-off_08 264 358
 alone zed_graffiti_01 39
+
+# sweep 4, halves split across separate items: drying hides, sofas and beds, dome and fire-station signs, corpses, vents, MRI and X-ray tables, ammo crates, crane plates, snow French doors
+# Block_Trasher: white magazine rack, 2 tiles along dx (61 open end, 60 end cap); was split 61+63 / 60+62 by facing (sure) [#5]
+place Block_Trasher_61@0,0,0 Block_Trasher_60@1,0,0
+# Block_Trasher: white magazine rack, other facing, 2 tiles along dy (sure) [#6]
+place Block_Trasher_63@0,0,0 Block_Trasher_62@0,1,0
+# Bookies_Store: oak shop shelf S facing, 2 tiles (12 left end, 13 right end); 12 was loose, 13 paired with 14 (sure) [#7]
+place Bookies_Store_12@0,0,0 Bookies_Store_13@1,0,0
+# Bookies_Store: oak shop shelf E facing, 2 tiles; 15 was paired with bookcase 22, 14 with 13 (sure) [#7]
+place Bookies_Store_15@0,0,0 Bookies_Store_14@0,1,0
+# Bookies_Store: grey shop shelf S facing, 2 tiles; 44 was with 43, 45 with 46 (sure) [#11]
+place Bookies_Store_44@0,0,0 Bookies_Store_45@1,0,0
+# Bookies_Store: grey shop shelf E facing, 2 tiles; 47 was with 60 (sure) [#12]
+place Bookies_Store_47@0,0,0 Bookies_Store_46@0,1,0
+# Bookies_Store: single-tile objects left over from the cross-paired items, each with its own two facings (S, E)
+# brown bookcase
+item Bookies_Store_22 Bookies_Store_23
+# cardboard book display stand
+item Bookies_Store_26 Bookies_Store_27
+# cardboard box
+item Bookies_Store_30 Bookies_Store_31
+# blue bin
+item Bookies_Store_38 Bookies_Store_39
+# low wooden table
+item Bookies_Store_42 Bookies_Store_43
+# grey single shelf
+item Bookies_Store_60 Bookies_Store_61
+# DarthGunStore: oak shop shelf, 2 tiles (38 left end, 39 right end), both were loose (sure) [#21]
+place DarthGunStore_38@0,0,0 DarthGunStore_39@1,0,0
+# DylansRandomFurniture03: whiteboard on stand E facing, 2 tiles; was split 41+42 / 40+43 by facing (sure) [#44]
+place DylansRandomFurniture03_41@0,0,0 DylansRandomFurniture03_40@0,1,0
+# DylansRandomFurniture03: whiteboard on stand S facing, 2 tiles (sure) [#45]
+place DylansRandomFurniture03_42@0,0,0 DylansRandomFurniture03_43@1,0,0
+# Obs_01: crew poster, one wide poster in two halves with the badge in the middle (9 left, 10 right); 9 was in item with graffiti 4 (sure) [#69]
+place Obs_01_9@0,0,0 Obs_01_10@1,0,0
+# Obs_01: UFO toy shop shelf, 2 tiles along dy (16 alien end panel, 17 other end) (sure) [#70]
+place Obs_01_17@0,0,0 Obs_01_16@0,1,0
+# Obs_01: wall whiteboard with UFO sketch, 2 halves along dx (sure) [#71]
+place Obs_01_25@0,0,0 Obs_01_26@1,0,0
+# Obs_04: FLUX SPACE PARK / Sponsors of SPACE FORCE sign, 3 slices along dy (sure) [#75]
+place Obs_04_16@0,2,0 Obs_04_17@0,1,0 Obs_04_18@0,0,0
+# Obs_04: The SHUTTLE SHACK sign, 2 halves along dx, both loose (same sheet as #75) (sure)
+place Obs_04_21@0,0,0 Obs_04_22@1,0,0
+# appliances_refrigeration_01_on: lit glass doors of the large 2-door fridge, E facing (SpriteGridPos 0,0 / 0,1 as on the base sheet); was cross-paired 17+18 / 16+19 (sure) [#108]
+place appliances_refrigeration_01_on_17@0,0,0 appliances_refrigeration_01_on_16@0,1,0
+# appliances_refrigeration_01_on: lit glass doors of the large 2-door fridge, S facing (sure) [#108]
+place appliances_refrigeration_01_on_18@0,0,0 appliances_refrigeration_01_on_19@1,0,0
+# appliances_refrigeration_01_on: lit lids of the 2-tile ICE popsicle freezer, E facing (base sheet 20/21 SpriteGridPos 0,1 / 0,0) (sure) [#109]
+place appliances_refrigeration_01_on_21@0,0,0 appliances_refrigeration_01_on_20@0,1,0
+# crafted_02: half-round metal grate table on two legs, 2 quarters along dy, flat side to the wall (likely) [#191]
+place crafted_02_35@0,0,0 crafted_02_34@0,1,0
+# crafted_02: same half-round grate table, other facing, 2 quarters along dx (likely) [#192, other facing of #191]
+place crafted_02_36@0,0,0 crafted_02_37@1,0,0
+# PitStop3: green-cap girl poster, 2 halves along dx, both loose (sure) [#76]
+place PitStop3_21@0,0,0 PitStop3_22@1,0,0
+# DylansPolice01: evidence board, red strings run from 22 into the top photo of 23; 2 halves along dy (sure) [#40]  NEEDS line 9560 "alone DylansPolice01 22 23" removed
+place DylansPolice01_23@0,0,0 DylansPolice01_22@0,1,0
+# DylansPolice01: Sheriff's Department lettering on the W wall, 3 slices along dy, all loose (sure, same sheet as #40)
+place DylansPolice01_0@0,2,0 DylansPolice01_1@0,1,0 DylansPolice01_2@0,0,0
+# DylansPolice01: Sheriff's Department lettering on the N wall, 3 slices along dx (item 7750 had them unlaid) (sure)
+place DylansPolice01_3@0,0,0 DylansPolice01_4@1,0,0 DylansPolice01_5@2,0,0
+# DylansFutureRoom01: black sofa S facing, 2 halves (40 left arm, 41 right arm); was cross-paired 40+43 / 41+42 (sure)
+place DylansFutureRoom01_40@0,0,0 DylansFutureRoom01_41@1,0,0
+# DylansFutureRoom01: black sofa E facing, 2 halves (sure)
+place DylansFutureRoom01_43@0,0,0 DylansFutureRoom01_42@0,1,0
+# DylansFutureRoom01: black sofa seen from behind, W facing, 2 halves; was cross-paired 44+47 / 45+46 (sure)
+place DylansFutureRoom01_45@0,0,0 DylansFutureRoom01_44@0,1,0
+# DylansFutureRoom01: black sofa seen from behind, N facing, 2 halves (sure)
+place DylansFutureRoom01_46@0,0,0 DylansFutureRoom01_47@1,0,0
+# DylansFutureRoom01: low futuristic bed along dy (1 open front-left edge, 0 end); was cross-paired 0+3 / 1+2 (sure)
+place DylansFutureRoom01_1@0,0,0 DylansFutureRoom01_0@0,1,0
+# DylansFutureRoom01: low futuristic bed along dx (sure)
+place DylansFutureRoom01_2@0,0,0 DylansFutureRoom01_3@1,0,0
+# DylansFutureRoom01: black reclining medical chair, 2 tiles along dx (headrest 10, seat and base 11), both loose (sure)
+place DylansFutureRoom01_10@0,0,0 DylansFutureRoom01_11@1,0,0
+# DylansOvergrown01: overgrown brick dumpster (mirror of placed 52+53); its item 7737 also held unrelated vending machine 9, so lay it out on its own (sure)
+place DylansOvergrown01_54@0,0,0 DylansOvergrown01_55@1,0,0
+# [final_1] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (0+1) (sure)
+place crafted_horse&foal_02_0@0,0,0 crafted_horse&foal_02_1@1,0,0
+# [final_2] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (3+2) (sure)
+place crafted_horse&foal_02_3@0,0,0 crafted_horse&foal_02_2@0,1,0
+# [final_3] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (4+5) (sure)
+place crafted_horse&foal_02_4@0,0,0 crafted_horse&foal_02_5@1,0,0
+# [final_4] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (7+6) (sure)
+place crafted_horse&foal_02_7@0,0,0 crafted_horse&foal_02_6@0,1,0
+# [final_5] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (8+9) (sure)
+place crafted_horse&foal_02_8@0,0,0 crafted_horse&foal_02_9@1,0,0
+# [final_6] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (11+10) (sure)
+place crafted_horse&foal_02_11@0,0,0 crafted_horse&foal_02_10@0,1,0
+# [final_7] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (12+13) (sure)
+place crafted_horse&foal_02_12@0,0,0 crafted_horse&foal_02_13@1,0,0
+# [final_8] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (15+14) (sure)
+place crafted_horse&foal_02_15@0,0,0 crafted_horse&foal_02_14@0,1,0
+# [final_9] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (16+17) (sure)
+place crafted_horse&foal_02_16@0,0,0 crafted_horse&foal_02_17@1,0,0
+# [final_10] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (19+18) (sure)
+place crafted_horse&foal_02_19@0,0,0 crafted_horse&foal_02_18@0,1,0
+# [final_11] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (20+21) (sure)
+place crafted_horse&foal_02_20@0,0,0 crafted_horse&foal_02_21@1,0,0
+# [final_12] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (23+22) (sure)
+place crafted_horse&foal_02_23@0,0,0 crafted_horse&foal_02_22@0,1,0
+# [final_13] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (24+25) (sure)
+place crafted_horse&foal_02_24@0,0,0 crafted_horse&foal_02_25@1,0,0
+# [final_14] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (27+26) (sure)
+place crafted_horse&foal_02_27@0,0,0 crafted_horse&foal_02_26@0,1,0
+# [final_15] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (28+29) (sure)
+place crafted_horse&foal_02_28@0,0,0 crafted_horse&foal_02_29@1,0,0
+# [final_16] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (31+30) (sure)
+place crafted_horse&foal_02_31@0,0,0 crafted_horse&foal_02_30@0,1,0
+# [final_17] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (32+33) (sure)
+place crafted_horse&foal_02_32@0,0,0 crafted_horse&foal_02_33@1,0,0
+# [final_18] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (35+34) (sure)
+place crafted_horse&foal_02_35@0,0,0 crafted_horse&foal_02_34@0,1,0
+# [final_19] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (36+37) (sure)
+place crafted_horse&foal_02_36@0,0,0 crafted_horse&foal_02_37@1,0,0
+# [final_20] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (39+38) (sure)
+place crafted_horse&foal_02_39@0,0,0 crafted_horse&foal_02_38@0,1,0
+# [final_21] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (40+41) (sure)
+place crafted_horse&foal_02_40@0,0,0 crafted_horse&foal_02_41@1,0,0
+# [final_22] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (43+42) (sure)
+place crafted_horse&foal_02_43@0,0,0 crafted_horse&foal_02_42@0,1,0
+# [final_23] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (44+45) (sure)
+place crafted_horse&foal_02_44@0,0,0 crafted_horse&foal_02_45@1,0,0
+# [final_24] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (47+46) (sure)
+place crafted_horse&foal_02_47@0,0,0 crafted_horse&foal_02_46@0,1,0
+# [final_25] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (48+49) (sure)
+place crafted_horse&foal_02_48@0,0,0 crafted_horse&foal_02_49@1,0,0
+# [final_26] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (51+50) (sure)
+place crafted_horse&foal_02_51@0,0,0 crafted_horse&foal_02_50@0,1,0
+# [final_27] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (52+53) (sure)
+place crafted_horse&foal_02_52@0,0,0 crafted_horse&foal_02_53@1,0,0
+# [final_28] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (55+54) (sure)
+place crafted_horse&foal_02_55@0,0,0 crafted_horse&foal_02_54@0,1,0
+# [final_29] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (56+57) (sure)
+place crafted_horse&foal_02_56@0,0,0 crafted_horse&foal_02_57@1,0,0
+# [final_30] crafted_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (59+58) (sure)
+place crafted_horse&foal_02_59@0,0,0 crafted_horse&foal_02_58@0,1,0
+# [final_31] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (60+61) (sure)
+place crafted_horse&foal_02_60@0,0,0 crafted_horse&foal_02_61@1,0,0
+# [final_32] crafted_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (63+62) (sure)
+place crafted_horse&foal_02_63@0,0,0 crafted_horse&foal_02_62@0,1,0
+# [final_33] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (0+1) (sure)
+place crafted_horse&foal_0@0,0,0 crafted_horse&foal_1@1,0,0
+# [final_34] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (3+2) (sure)
+place crafted_horse&foal_3@0,0,0 crafted_horse&foal_2@0,1,0
+# [final_35] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (4+5) (sure)
+place crafted_horse&foal_4@0,0,0 crafted_horse&foal_5@1,0,0
+# [final_36] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (7+6) (sure)
+place crafted_horse&foal_7@0,0,0 crafted_horse&foal_6@0,1,0
+# [final_37] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (8+9) (sure)
+place crafted_horse&foal_8@0,0,0 crafted_horse&foal_9@1,0,0
+# [final_38] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (11+10) (sure)
+place crafted_horse&foal_11@0,0,0 crafted_horse&foal_10@0,1,0
+# [final_39] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (12+13) (sure)
+place crafted_horse&foal_12@0,0,0 crafted_horse&foal_13@1,0,0
+# [final_40] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (15+14) (sure)
+place crafted_horse&foal_15@0,0,0 crafted_horse&foal_14@0,1,0
+# [final_41] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (16+17) (sure)
+place crafted_horse&foal_16@0,0,0 crafted_horse&foal_17@1,0,0
+# [final_42] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (19+18) (sure)
+place crafted_horse&foal_19@0,0,0 crafted_horse&foal_18@0,1,0
+# [final_43] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (20+21) (sure)
+place crafted_horse&foal_20@0,0,0 crafted_horse&foal_21@1,0,0
+# [final_44] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (23+22) (sure)
+place crafted_horse&foal_23@0,0,0 crafted_horse&foal_22@0,1,0
+# [final_45] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (24+25) (sure)
+place crafted_horse&foal_24@0,0,0 crafted_horse&foal_25@1,0,0
+# [final_46] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (27+26) (sure)
+place crafted_horse&foal_27@0,0,0 crafted_horse&foal_26@0,1,0
+# [final_47] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (28+29) (sure)
+place crafted_horse&foal_28@0,0,0 crafted_horse&foal_29@1,0,0
+# [final_48] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (31+30) (sure)
+place crafted_horse&foal_31@0,0,0 crafted_horse&foal_30@0,1,0
+# [final_49] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (32+33) (sure)
+place crafted_horse&foal_32@0,0,0 crafted_horse&foal_33@1,0,0
+# [final_50] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (35+34) (sure)
+place crafted_horse&foal_35@0,0,0 crafted_horse&foal_34@0,1,0
+# [final_51] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (36+37) (sure)
+place crafted_horse&foal_36@0,0,0 crafted_horse&foal_37@1,0,0
+# [final_52] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (39+38) (sure)
+place crafted_horse&foal_39@0,0,0 crafted_horse&foal_38@0,1,0
+# [final_53] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (40+41) (sure)
+place crafted_horse&foal_40@0,0,0 crafted_horse&foal_41@1,0,0
+# [final_54] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (43+42) (sure)
+place crafted_horse&foal_43@0,0,0 crafted_horse&foal_42@0,1,0
+# [final_55] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (44+45) (sure)
+place crafted_horse&foal_44@0,0,0 crafted_horse&foal_45@1,0,0
+# [final_56] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (47+46) (sure)
+place crafted_horse&foal_47@0,0,0 crafted_horse&foal_46@0,1,0
+# [final_57] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (48+49) (sure)
+place crafted_horse&foal_48@0,0,0 crafted_horse&foal_49@1,0,0
+# [final_58] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (51+50) (sure)
+place crafted_horse&foal_51@0,0,0 crafted_horse&foal_50@0,1,0
+# [final_59] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (52+53) (sure)
+place crafted_horse&foal_52@0,0,0 crafted_horse&foal_53@1,0,0
+# [final_60] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (55+54) (sure)
+place crafted_horse&foal_55@0,0,0 crafted_horse&foal_54@0,1,0
+# [final_61] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along x (56+57) (sure)
+place crafted_horse&foal_56@0,0,0 crafted_horse&foal_57@1,0,0
+# [final_62] crafted_horse&foal: large hide stretched on its drying frame, 2 tiles along y (59+58) (sure)
+place crafted_horse&foal_59@0,0,0 crafted_horse&foal_58@0,1,0
+# [final_63] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along x (60+61) (sure)
+place crafted_horse&foal_60@0,0,0 crafted_horse&foal_61@1,0,0
+# [final_64] crafted_horse&foal: small hide stretched on its drying frame, 2 tiles along y (63+62) (sure)
+place crafted_horse&foal_63@0,0,0 crafted_horse&foal_62@0,1,0
+# [final_65] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (0+1) (sure)
+place crafted_skins_drying_horse&foal_02_0@0,0,0 crafted_skins_drying_horse&foal_02_1@1,0,0
+# [final_66] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (3+2) (sure)
+place crafted_skins_drying_horse&foal_02_3@0,0,0 crafted_skins_drying_horse&foal_02_2@0,1,0
+# [final_67] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (4+5) (sure)
+place crafted_skins_drying_horse&foal_02_4@0,0,0 crafted_skins_drying_horse&foal_02_5@1,0,0
+# [final_68] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (7+6) (sure)
+place crafted_skins_drying_horse&foal_02_7@0,0,0 crafted_skins_drying_horse&foal_02_6@0,1,0
+# [final_69] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (8+9) (sure)
+place crafted_skins_drying_horse&foal_02_8@0,0,0 crafted_skins_drying_horse&foal_02_9@1,0,0
+# [final_70] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (11+10) (sure)
+place crafted_skins_drying_horse&foal_02_11@0,0,0 crafted_skins_drying_horse&foal_02_10@0,1,0
+# [final_71] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (12+13) (sure)
+place crafted_skins_drying_horse&foal_02_12@0,0,0 crafted_skins_drying_horse&foal_02_13@1,0,0
+# [final_72] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (15+14) (sure)
+place crafted_skins_drying_horse&foal_02_15@0,0,0 crafted_skins_drying_horse&foal_02_14@0,1,0
+# [final_73] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (16+17) (sure)
+place crafted_skins_drying_horse&foal_02_16@0,0,0 crafted_skins_drying_horse&foal_02_17@1,0,0
+# [final_74] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (19+18) (sure)
+place crafted_skins_drying_horse&foal_02_19@0,0,0 crafted_skins_drying_horse&foal_02_18@0,1,0
+# [final_75] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (20+21) (sure)
+place crafted_skins_drying_horse&foal_02_20@0,0,0 crafted_skins_drying_horse&foal_02_21@1,0,0
+# [final_76] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (23+22) (sure)
+place crafted_skins_drying_horse&foal_02_23@0,0,0 crafted_skins_drying_horse&foal_02_22@0,1,0
+# [final_77] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (24+25) (sure)
+place crafted_skins_drying_horse&foal_02_24@0,0,0 crafted_skins_drying_horse&foal_02_25@1,0,0
+# [final_78] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (27+26) (sure)
+place crafted_skins_drying_horse&foal_02_27@0,0,0 crafted_skins_drying_horse&foal_02_26@0,1,0
+# [final_79] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (28+29) (sure)
+place crafted_skins_drying_horse&foal_02_28@0,0,0 crafted_skins_drying_horse&foal_02_29@1,0,0
+# [final_80] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (31+30) (sure)
+place crafted_skins_drying_horse&foal_02_31@0,0,0 crafted_skins_drying_horse&foal_02_30@0,1,0
+# [final_81] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (32+33) (sure)
+place crafted_skins_drying_horse&foal_02_32@0,0,0 crafted_skins_drying_horse&foal_02_33@1,0,0
+# [final_82] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (35+34) (sure)
+place crafted_skins_drying_horse&foal_02_35@0,0,0 crafted_skins_drying_horse&foal_02_34@0,1,0
+# [final_83] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (36+37) (sure)
+place crafted_skins_drying_horse&foal_02_36@0,0,0 crafted_skins_drying_horse&foal_02_37@1,0,0
+# [final_84] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (39+38) (sure)
+place crafted_skins_drying_horse&foal_02_39@0,0,0 crafted_skins_drying_horse&foal_02_38@0,1,0
+# [final_85] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (40+41) (sure)
+place crafted_skins_drying_horse&foal_02_40@0,0,0 crafted_skins_drying_horse&foal_02_41@1,0,0
+# [final_86] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (43+42) (sure)
+place crafted_skins_drying_horse&foal_02_43@0,0,0 crafted_skins_drying_horse&foal_02_42@0,1,0
+# [final_87] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (44+45) (sure)
+place crafted_skins_drying_horse&foal_02_44@0,0,0 crafted_skins_drying_horse&foal_02_45@1,0,0
+# [final_88] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (47+46) (sure)
+place crafted_skins_drying_horse&foal_02_47@0,0,0 crafted_skins_drying_horse&foal_02_46@0,1,0
+# [final_89] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (48+49) (sure)
+place crafted_skins_drying_horse&foal_02_48@0,0,0 crafted_skins_drying_horse&foal_02_49@1,0,0
+# [final_90] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (51+50) (sure)
+place crafted_skins_drying_horse&foal_02_51@0,0,0 crafted_skins_drying_horse&foal_02_50@0,1,0
+# [final_91] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (52+53) (sure)
+place crafted_skins_drying_horse&foal_02_52@0,0,0 crafted_skins_drying_horse&foal_02_53@1,0,0
+# [final_92] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (55+54) (sure)
+place crafted_skins_drying_horse&foal_02_55@0,0,0 crafted_skins_drying_horse&foal_02_54@0,1,0
+# [final_93] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (56+57) (sure)
+place crafted_skins_drying_horse&foal_02_56@0,0,0 crafted_skins_drying_horse&foal_02_57@1,0,0
+# [final_94] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (59+58) (sure)
+place crafted_skins_drying_horse&foal_02_59@0,0,0 crafted_skins_drying_horse&foal_02_58@0,1,0
+# [final_95] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (60+61) (sure)
+place crafted_skins_drying_horse&foal_02_60@0,0,0 crafted_skins_drying_horse&foal_02_61@1,0,0
+# [final_96] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (63+62) (sure)
+place crafted_skins_drying_horse&foal_02_63@0,0,0 crafted_skins_drying_horse&foal_02_62@0,1,0
+# [final_97] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (64+65) (sure)
+place crafted_skins_drying_horse&foal_02_64@0,0,0 crafted_skins_drying_horse&foal_02_65@1,0,0
+# [final_98] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (67+66) (sure)
+place crafted_skins_drying_horse&foal_02_67@0,0,0 crafted_skins_drying_horse&foal_02_66@0,1,0
+# [final_99] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (68+69) (sure)
+place crafted_skins_drying_horse&foal_02_68@0,0,0 crafted_skins_drying_horse&foal_02_69@1,0,0
+# [final_100] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (71+70) (sure)
+place crafted_skins_drying_horse&foal_02_71@0,0,0 crafted_skins_drying_horse&foal_02_70@0,1,0
+# [final_101] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (72+73) (sure)
+place crafted_skins_drying_horse&foal_02_72@0,0,0 crafted_skins_drying_horse&foal_02_73@1,0,0
+# [final_102] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (75+74) (sure)
+place crafted_skins_drying_horse&foal_02_75@0,0,0 crafted_skins_drying_horse&foal_02_74@0,1,0
+# [final_103] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (76+77) (sure)
+place crafted_skins_drying_horse&foal_02_76@0,0,0 crafted_skins_drying_horse&foal_02_77@1,0,0
+# [final_104] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (79+78) (sure)
+place crafted_skins_drying_horse&foal_02_79@0,0,0 crafted_skins_drying_horse&foal_02_78@0,1,0
+# [final_105] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (80+81) (sure)
+place crafted_skins_drying_horse&foal_02_80@0,0,0 crafted_skins_drying_horse&foal_02_81@1,0,0
+# [final_106] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (83+82) (sure)
+place crafted_skins_drying_horse&foal_02_83@0,0,0 crafted_skins_drying_horse&foal_02_82@0,1,0
+# [final_107] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (84+85) (sure)
+place crafted_skins_drying_horse&foal_02_84@0,0,0 crafted_skins_drying_horse&foal_02_85@1,0,0
+# [final_108] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (87+86) (sure)
+place crafted_skins_drying_horse&foal_02_87@0,0,0 crafted_skins_drying_horse&foal_02_86@0,1,0
+# [final_109] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (88+89) (sure)
+place crafted_skins_drying_horse&foal_02_88@0,0,0 crafted_skins_drying_horse&foal_02_89@1,0,0
+# [final_110] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (91+90) (sure)
+place crafted_skins_drying_horse&foal_02_91@0,0,0 crafted_skins_drying_horse&foal_02_90@0,1,0
+# [final_111] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (92+93) (sure)
+place crafted_skins_drying_horse&foal_02_92@0,0,0 crafted_skins_drying_horse&foal_02_93@1,0,0
+# [final_112] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (95+94) (sure)
+place crafted_skins_drying_horse&foal_02_95@0,0,0 crafted_skins_drying_horse&foal_02_94@0,1,0
+# [final_113] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (96+97) (sure)
+place crafted_skins_drying_horse&foal_02_96@0,0,0 crafted_skins_drying_horse&foal_02_97@1,0,0
+# [final_114] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (99+98) (sure)
+place crafted_skins_drying_horse&foal_02_99@0,0,0 crafted_skins_drying_horse&foal_02_98@0,1,0
+# [final_115] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (100+101) (sure)
+place crafted_skins_drying_horse&foal_02_100@0,0,0 crafted_skins_drying_horse&foal_02_101@1,0,0
+# [final_116] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (103+102) (sure)
+place crafted_skins_drying_horse&foal_02_103@0,0,0 crafted_skins_drying_horse&foal_02_102@0,1,0
+# [final_117] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (104+105) (sure)
+place crafted_skins_drying_horse&foal_02_104@0,0,0 crafted_skins_drying_horse&foal_02_105@1,0,0
+# [final_118] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (107+106) (sure)
+place crafted_skins_drying_horse&foal_02_107@0,0,0 crafted_skins_drying_horse&foal_02_106@0,1,0
+# [final_119] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (108+109) (sure)
+place crafted_skins_drying_horse&foal_02_108@0,0,0 crafted_skins_drying_horse&foal_02_109@1,0,0
+# [final_120] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (111+110) (sure)
+place crafted_skins_drying_horse&foal_02_111@0,0,0 crafted_skins_drying_horse&foal_02_110@0,1,0
+# [final_121] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (112+113) (sure)
+place crafted_skins_drying_horse&foal_02_112@0,0,0 crafted_skins_drying_horse&foal_02_113@1,0,0
+# [final_122] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (115+114) (sure)
+place crafted_skins_drying_horse&foal_02_115@0,0,0 crafted_skins_drying_horse&foal_02_114@0,1,0
+# [final_123] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (116+117) (sure)
+place crafted_skins_drying_horse&foal_02_116@0,0,0 crafted_skins_drying_horse&foal_02_117@1,0,0
+# [final_124] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (119+118) (sure)
+place crafted_skins_drying_horse&foal_02_119@0,0,0 crafted_skins_drying_horse&foal_02_118@0,1,0
+# [final_125] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along x (120+121) (sure)
+place crafted_skins_drying_horse&foal_02_120@0,0,0 crafted_skins_drying_horse&foal_02_121@1,0,0
+# [final_126] crafted_skins_drying_horse&foal_02: large hide stretched on its drying frame, 2 tiles along y (123+122) (sure)
+place crafted_skins_drying_horse&foal_02_123@0,0,0 crafted_skins_drying_horse&foal_02_122@0,1,0
+# [final_127] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along x (124+125) (sure)
+place crafted_skins_drying_horse&foal_02_124@0,0,0 crafted_skins_drying_horse&foal_02_125@1,0,0
+# [final_128] crafted_skins_drying_horse&foal_02: small hide stretched on its drying frame, 2 tiles along y (127+126) (sure)
+place crafted_skins_drying_horse&foal_02_127@0,0,0 crafted_skins_drying_horse&foal_02_126@0,1,0
+# [final_129] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (0+1) (sure)
+place crafted_skins_drying_01_0@0,0,0 crafted_skins_drying_01_1@1,0,0
+# [final_130] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (3+2) (sure)
+place crafted_skins_drying_01_3@0,0,0 crafted_skins_drying_01_2@0,1,0
+# [final_131] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (4+5) (sure)
+place crafted_skins_drying_01_4@0,0,0 crafted_skins_drying_01_5@1,0,0
+# [final_132] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (7+6) (sure)
+place crafted_skins_drying_01_7@0,0,0 crafted_skins_drying_01_6@0,1,0
+# [final_133] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (8+9) (sure)
+place crafted_skins_drying_01_8@0,0,0 crafted_skins_drying_01_9@1,0,0
+# [final_134] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (11+10) (sure)
+place crafted_skins_drying_01_11@0,0,0 crafted_skins_drying_01_10@0,1,0
+# [final_135] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (12+13) (sure)
+place crafted_skins_drying_01_12@0,0,0 crafted_skins_drying_01_13@1,0,0
+# [final_136] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (15+14) (sure)
+place crafted_skins_drying_01_15@0,0,0 crafted_skins_drying_01_14@0,1,0
+# [final_137] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (16+17) (sure)
+place crafted_skins_drying_01_16@0,0,0 crafted_skins_drying_01_17@1,0,0
+# [final_138] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (19+18) (sure)
+place crafted_skins_drying_01_19@0,0,0 crafted_skins_drying_01_18@0,1,0
+# [final_139] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (20+21) (sure)
+place crafted_skins_drying_01_20@0,0,0 crafted_skins_drying_01_21@1,0,0
+# [final_140] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (23+22) (sure)
+place crafted_skins_drying_01_23@0,0,0 crafted_skins_drying_01_22@0,1,0
+# [final_141] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (24+25) (sure)
+place crafted_skins_drying_01_24@0,0,0 crafted_skins_drying_01_25@1,0,0
+# [final_142] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (27+26) (sure)
+place crafted_skins_drying_01_27@0,0,0 crafted_skins_drying_01_26@0,1,0
+# [final_143] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (28+29) (sure)
+place crafted_skins_drying_01_28@0,0,0 crafted_skins_drying_01_29@1,0,0
+# [final_144] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (31+30) (sure)
+place crafted_skins_drying_01_31@0,0,0 crafted_skins_drying_01_30@0,1,0
+# [final_145] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (32+33) (sure)
+place crafted_skins_drying_01_32@0,0,0 crafted_skins_drying_01_33@1,0,0
+# [final_146] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (35+34) (sure)
+place crafted_skins_drying_01_35@0,0,0 crafted_skins_drying_01_34@0,1,0
+# [final_147] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (36+37) (sure)
+place crafted_skins_drying_01_36@0,0,0 crafted_skins_drying_01_37@1,0,0
+# [final_148] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (39+38) (sure)
+place crafted_skins_drying_01_39@0,0,0 crafted_skins_drying_01_38@0,1,0
+# [final_149] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (48+49) (sure)
+place crafted_skins_drying_01_48@0,0,0 crafted_skins_drying_01_49@1,0,0
+# [final_150] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (51+50) (sure)
+place crafted_skins_drying_01_51@0,0,0 crafted_skins_drying_01_50@0,1,0
+# [final_151] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (52+53) (sure)
+place crafted_skins_drying_01_52@0,0,0 crafted_skins_drying_01_53@1,0,0
+# [final_152] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (55+54) (sure)
+place crafted_skins_drying_01_55@0,0,0 crafted_skins_drying_01_54@0,1,0
+# [final_153] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (56+57) (sure)
+place crafted_skins_drying_01_56@0,0,0 crafted_skins_drying_01_57@1,0,0
+# [final_154] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (59+58) (sure)
+place crafted_skins_drying_01_59@0,0,0 crafted_skins_drying_01_58@0,1,0
+# [final_155] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (60+61) (sure)
+place crafted_skins_drying_01_60@0,0,0 crafted_skins_drying_01_61@1,0,0
+# [final_156] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (63+62) (sure)
+place crafted_skins_drying_01_63@0,0,0 crafted_skins_drying_01_62@0,1,0
+# [final_157] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along x (64+65) (sure)
+place crafted_skins_drying_01_64@0,0,0 crafted_skins_drying_01_65@1,0,0
+# [final_158] crafted_skins_drying_01: large hide stretched on its drying frame, 2 tiles along y (67+66) (sure)
+place crafted_skins_drying_01_67@0,0,0 crafted_skins_drying_01_66@0,1,0
+# [final_159] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (68+69) (sure)
+place crafted_skins_drying_01_68@0,0,0 crafted_skins_drying_01_69@1,0,0
+# [final_160] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (71+70) (sure)
+place crafted_skins_drying_01_71@0,0,0 crafted_skins_drying_01_70@0,1,0
+# [final_161] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (72+73) (sure)
+place crafted_skins_drying_01_72@0,0,0 crafted_skins_drying_01_73@1,0,0
+# [final_162] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (75+74) (sure)
+place crafted_skins_drying_01_75@0,0,0 crafted_skins_drying_01_74@0,1,0
+# [final_163] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (76+77) (sure)
+place crafted_skins_drying_01_76@0,0,0 crafted_skins_drying_01_77@1,0,0
+# [final_164] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (79+78) (sure)
+place crafted_skins_drying_01_79@0,0,0 crafted_skins_drying_01_78@0,1,0
+# [final_165] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (80+81) (sure)
+place crafted_skins_drying_01_80@0,0,0 crafted_skins_drying_01_81@1,0,0
+# [final_166] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (83+82) (sure)
+place crafted_skins_drying_01_83@0,0,0 crafted_skins_drying_01_82@0,1,0
+# [final_167] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along x (84+85) (sure)
+place crafted_skins_drying_01_84@0,0,0 crafted_skins_drying_01_85@1,0,0
+# [final_168] crafted_skins_drying_01: small hide stretched on its drying frame, 2 tiles along y (87+86) (sure)
+place crafted_skins_drying_01_87@0,0,0 crafted_skins_drying_01_86@0,1,0
+# [final_169] crafted_05: large hide stretched on its drying frame, 2 tiles along x (88+89) (sure)
+place crafted_05_88@0,0,0 crafted_05_89@1,0,0
+# [final_170] crafted_05: large hide stretched on its drying frame, 2 tiles along y (91+90) (sure)
+place crafted_05_91@0,0,0 crafted_05_90@0,1,0
+# [final_171] crafted_05: large hide stretched on its drying frame, 2 tiles along x (92+93) (sure)
+place crafted_05_92@0,0,0 crafted_05_93@1,0,0
+# [final_172] crafted_05: large hide stretched on its drying frame, 2 tiles along y (95+94) (sure)
+place crafted_05_95@0,0,0 crafted_05_94@0,1,0
+# [final_173] crafted_05: large hide stretched on its drying frame, 2 tiles along x (96+97) (sure)
+place crafted_05_96@0,0,0 crafted_05_97@1,0,0
+# [final_174] crafted_05: large hide stretched on its drying frame, 2 tiles along y (99+98) (sure)
+place crafted_05_99@0,0,0 crafted_05_98@0,1,0
+# [final_175] crafted_05: large hide stretched on its drying frame, 2 tiles along x (100+101) (sure)
+place crafted_05_100@0,0,0 crafted_05_101@1,0,0
+# [final_176] crafted_05: large hide stretched on its drying frame, 2 tiles along y (103+102) (sure)
+place crafted_05_103@0,0,0 crafted_05_102@0,1,0
+# [final_177] crafted_05: large hide stretched on its drying frame, 2 tiles along x (104+105) (sure)
+place crafted_05_104@0,0,0 crafted_05_105@1,0,0
+# [final_178] crafted_05: large hide stretched on its drying frame, 2 tiles along y (107+106) (sure)
+place crafted_05_107@0,0,0 crafted_05_106@0,1,0
+# [final_179] crafted_05: small hide stretched on its drying frame, 2 tiles along x (112+113) (sure)
+place crafted_05_112@0,0,0 crafted_05_113@1,0,0
+# [final_180] crafted_05: small hide stretched on its drying frame, 2 tiles along y (115+114) (sure)
+place crafted_05_115@0,0,0 crafted_05_114@0,1,0
+# [final_181] crafted_05: small hide stretched on its drying frame, 2 tiles along x (116+117) (sure)
+place crafted_05_116@0,0,0 crafted_05_117@1,0,0
+# [final_182] crafted_05: small hide stretched on its drying frame, 2 tiles along y (119+118) (sure)
+place crafted_05_119@0,0,0 crafted_05_118@0,1,0
+# [final_183] crafted_05: small hide stretched on its drying frame, 2 tiles along x (120+121) (sure)
+place crafted_05_120@0,0,0 crafted_05_121@1,0,0
+# [final_184] crafted_05: small hide stretched on its drying frame, 2 tiles along y (123+122) (sure)
+place crafted_05_123@0,0,0 crafted_05_122@0,1,0
+# [final_185] crafted_05: small hide stretched on its drying frame, 2 tiles along x (124+125) (sure)
+place crafted_05_124@0,0,0 crafted_05_125@1,0,0
+# [final_186] crafted_05: small hide stretched on its drying frame, 2 tiles along y (127+126) (sure)
+place crafted_05_127@0,0,0 crafted_05_126@0,1,0
+# [final_187] crafted_05: small hide stretched on its drying frame, 2 tiles along x (144+145) (sure)
+place crafted_05_144@0,0,0 crafted_05_145@1,0,0
+# [final_188] crafted_05: small hide stretched on its drying frame, 2 tiles along y (147+146) (sure)
+place crafted_05_147@0,0,0 crafted_05_146@0,1,0
+# [final_189] green_valley_lake_01: half-dome pine-tree sign, left half 32 + right half 33 (sure)
+place green_valley_lake_01_32@0,0,0 green_valley_lake_01_33@1,0,0
+# [final_190] furniture_02_Simon_MD: red/white double-sided store gondola, 2 tiles along x with an end cap on each end (225+224) (sure)
+place furniture_02_Simon_MD_225@0,0,0 furniture_02_Simon_MD_224@1,0,0
+# [final_191] furniture_02_Simon_MD: red/white double-sided store gondola, 2 tiles along y (227+226) (sure)
+place furniture_02_Simon_MD_227@0,0,0 furniture_02_Simon_MD_226@0,1,0
+# [final_192] industry_01_Simon_MD: above-ground pipe arch: elbow 83, straight with valve 84, elbow 85 (likely)
+place industry_01_Simon_MD_83@0,0,0 industry_01_Simon_MD_84@1,0,0 industry_01_Simon_MD_85@2,0,0
+# [final_193] industry_01_overgrown_Simon_MD: rusty above-ground pipe arch: elbow 83, straight with valve 84, elbow 85 (likely)
+place industry_01_overgrown_Simon_MD_83@0,0,0 industry_01_overgrown_Simon_MD_84@1,0,0 industry_01_overgrown_Simon_MD_85@2,0,0
+# [final_1] industry_tk_02: #410 green metal lathe, facing along dy: headstock 69, tailstock/bed 68 (sure)
+place industry_tk_02_69@0,0,0 industry_tk_02_68@0,1,0
+# [final_2] industry_tk_02: #410 green metal lathe, other facing along dx: 70 tailstock end, 71 headstock (sure)
+place industry_tk_02_70@0,0,0 industry_tk_02_71@1,0,0
+# [final_3] location_restaurant_spiffos_03: #478/#479 Spiffo statue holding a burger on green Spiffo's plinth: 16 left, 17 front, 18 tail side (sure)
+place location_restaurant_spiffos_03_18@1,0,0 location_restaurant_spiffos_03_16@0,1,0 location_restaurant_spiffos_03_17@1,1,0
+# [final_4] location_restaurant_spiffos_03: #480/#481 Spiffo statue holding a burger, no plinth: 19 left, 20 front, 21 tail (sure)
+place location_restaurant_spiffos_03_21@1,0,0 location_restaurant_spiffos_03_19@0,1,0 location_restaurant_spiffos_03_20@1,1,0
+# [final_5] location_restaurant_spiffos_03: Spiffo flat cutout (green outline), 4 strips along dx: tail 24 .. burger 27 (sure; same sheet, was ungrouped)
+place location_restaurant_spiffos_03_24@0,0,0 location_restaurant_spiffos_03_25@1,0,0 location_restaurant_spiffos_03_26@2,0,0 location_restaurant_spiffos_03_27@3,0,0
+# [final_6] location_restaurant_spiffos_03: Spiffo flat cutout (green outline), other facing, 4 strips along dy: tail 31 .. burger 28 (sure; same sheet, was ungrouped)
+place location_restaurant_spiffos_03_31@0,0,0 location_restaurant_spiffos_03_30@0,1,0 location_restaurant_spiffos_03_29@0,2,0 location_restaurant_spiffos_03_28@0,3,0
+# [final_7] location_shop_fossoil_01: #484 Fossoil fuel storage tank, 4x2 along dx: front row 80-83, back row 84-87 (same shape as grouped 88-95) (sure)
+place location_shop_fossoil_01_84@0,0,0 location_shop_fossoil_01_85@1,0,0 location_shop_fossoil_01_86@2,0,0 location_shop_fossoil_01_87@3,0,0 location_shop_fossoil_01_80@0,1,0 location_shop_fossoil_01_81@1,1,0 location_shop_fossoil_01_82@2,1,0 location_shop_fossoil_01_83@3,1,0
+# [final_8] location_community_medical_01: MRI patient table, along dx: 197 end, 198 pedestal (sure)
+place location_community_medical_01_197@0,0,0 location_community_medical_01_198@1,0,0
+# [final_9] location_community_medical_01: #432 MRI patient table, along dy: 214 end, 213 pedestal (sure)
+place location_community_medical_01_214@0,0,0 location_community_medical_01_213@0,1,0
+# [final_10] location_community_medical_01: #431 MRI patient table, along dx: 224 end, 225 pedestal (sure)
+place location_community_medical_01_224@0,0,0 location_community_medical_01_225@1,0,0
+# [final_11] location_community_medical_01: #426 MRI patient table, along dy: 129 end, 128 pedestal (sure)
+place location_community_medical_01_129@0,0,0 location_community_medical_01_128@0,1,0
+# [final_12] location_community_medical_01: #433 X-ray machine, mirror of placed 235-237: arm corner 233, column 234, table+tube head 232 (sure)
+place location_community_medical_01_233@0,0,0 location_community_medical_01_234@1,0,0 location_community_medical_01_232@0,1,0
+# [final_13] location_community_medical_01: X-ray machine, back view: column 141, detector bracket + table end 143, table + tube head 142 (sure)
+place location_community_medical_01_141@0,0,0 location_community_medical_01_143@1,0,0 location_community_medical_01_142@1,1,0
+# [final_14] location_community_medical_01: X-ray machine, back view other side: 240 (table end + detector bracket) now joins the tube head of 241 and extends its table; REPLACES assembly_fixes.txt line 11078 (sure)
+place location_community_medical_01_242@1,0,0 location_community_medical_01_240@0,1,0 location_community_medical_01_241@1,1,0
+# [final_15] industry_03: #389 blue workbench with vises, along dx (pairs like grouped 82+83) (sure)
+place industry_03_86@0,0,0 industry_03_87@1,0,0
+# [final_16] location_entertainment_gallery_02: #468 stepped stack of brick pallets, 3 steps over 2 tiles along dx (sure)
+place location_entertainment_gallery_02_61@0,0,0 location_entertainment_gallery_02_62@1,0,0
+# [final_17] location_shop_generic_01: #495 white board/panel rack (tan bands), 2 tiles along dx (sure)
+place location_shop_generic_01_25@0,0,0 location_shop_generic_01_24@1,0,0
+# [final_18] location_shop_generic_01: #496 white board/panel rack (tan bands), 2 tiles along dy (sure)
+place location_shop_generic_01_27@0,0,0 location_shop_generic_01_26@0,1,0
+# [final_19] location_shop_generic_ddd_01: #498 white board/panel rack (pink bands), 2 tiles along dx (sure)
+place location_shop_generic_ddd_01_25@0,0,0 location_shop_generic_ddd_01_24@1,0,0
+# [final_20] location_shop_generic_ddd_01: #499 white board/panel rack (pink bands), 2 tiles along dy (sure)
+place location_shop_generic_ddd_01_27@0,0,0 location_shop_generic_ddd_01_26@0,1,0
+# [final_21] location_military_generic_01: #471/#472/#473 military cargo-net climbing wall, 4 wide along dy x 2 floors: top 48-51 (beam), bottom 56-59 (net + posts); pulls these out of item lines 7027/7029 (sure)
+place location_military_generic_01_59@0,0,0 location_military_generic_01_58@0,1,0 location_military_generic_01_57@0,2,0 location_military_generic_01_56@0,3,0 location_military_generic_01_51@0,0,1 location_military_generic_01_50@0,1,1 location_military_generic_01_49@0,2,1 location_military_generic_01_48@0,3,1
+# [final_22] location_military_generic_01: military rope-climb frame, 4 wide along dy x 2 floors: beam 52-55 with two ropes, ropes/posts 60,62,63; pulls 53,55,63 out of item line 7025 and 54 out of 7027 (sure)
+place location_military_generic_01_63@0,0,0 location_military_generic_01_62@0,1,0 location_military_generic_01_60@0,3,0 location_military_generic_01_55@0,0,1 location_military_generic_01_54@0,1,1 location_military_generic_01_53@0,2,1 location_military_generic_01_52@0,3,1
+# [final_23] location_military_generic_01: "U.S. ARMY PROPERTY NO TRESPASSING" sign, 2 halves along dx (sure)
+place location_military_generic_01_16@0,0,0 location_military_generic_01_17@1,0,0
+# [final_24] location_military_generic_01: "WARNING RESTRICTED AREA" sign, 2 halves along dx (sure)
+place location_military_generic_01_19@0,0,0 location_military_generic_01_20@1,0,0
+# [final_25] location_military_generic_01: "U.S. ARMY PROPERTY NO TRESPASSING" sign, 2 halves along dy (sure)
+place location_military_generic_01_25@0,0,0 location_military_generic_01_24@0,1,0
+# [final_26] location_military_generic_01: "WARNING RESTRICTED AREA" sign, 2 halves along dy (sure)
+place location_military_generic_01_28@0,0,0 location_military_generic_01_27@0,1,0
+# [final_27] location_military_Simon_MD: long ammo crate, 2 halves along dx (sure)
+place location_military_Simon_MD_48@0,0,0 location_military_Simon_MD_49@1,0,0
+# [final_28] location_military_Simon_MD: long ammo crate (higher variant), 2 halves along dx (sure)
+place location_military_Simon_MD_50@0,0,0 location_military_Simon_MD_51@1,0,0
+# [final_29] location_military_Simon_MD: long ammo crate (big variant), 2 halves along dx (sure)
+place location_military_Simon_MD_52@0,0,0 location_military_Simon_MD_53@1,0,0
+# [final_30] location_military_Simon_MD: long ammo crate, 2 halves along dy (sure)
+place location_military_Simon_MD_55@0,0,0 location_military_Simon_MD_54@0,1,0
+# [final_31] location_military_Simon_MD: long ammo crate (big variant), 2 halves along dy (sure)
+place location_military_Simon_MD_57@0,0,0 location_military_Simon_MD_56@0,1,0
+# [final_32] location_military_Simon_MD: long ammo crate (higher variant), 2 halves along dy (sure)
+place location_military_Simon_MD_59@0,0,0 location_military_Simon_MD_58@0,1,0
+# [final_33] location_military_Simon_MD: long ammo crate, 2 halves along dx (sure)
+place location_military_Simon_MD_64@0,0,0 location_military_Simon_MD_65@1,0,0
+# [final_34] location_military_Simon_MD: long ammo crate, 2 halves along dy (sure)
+place location_military_Simon_MD_67@0,0,0 location_military_Simon_MD_66@0,1,0
+# [1] melos_tiles_random_props_corpses_01: Deer corpse lying down: hindquarters 8 + head and neck 9 at dx+1 (scan #605/#606)  [final_1.png]
+place melos_tiles_random_props_corpses_01_8@0,0,0 melos_tiles_random_props_corpses_01_9@1,0,0
+# [2] melos_tiles_random_props_corpses_01: Deer corpse, bloody: body with ribs 10 + head 11 at dx+1 (scan #605/#606)  [final_2.png]
+place melos_tiles_random_props_corpses_01_10@0,0,0 melos_tiles_random_props_corpses_01_11@1,0,0
+# [3] melos_tiles_random_props_corpses_01: Bear corpse, 2x2: body 17, head 16 at dy+1, hind legs 19 at dx+1, front paw tip 18 (was ungrouped) (scan #607-#612)  [final_3.png]
+place melos_tiles_random_props_corpses_01_17@0,0,0 melos_tiles_random_props_corpses_01_16@0,1,0 melos_tiles_random_props_corpses_01_19@1,0,0 melos_tiles_random_props_corpses_01_18@1,1,0
+# [4] melos_tiles_random_props_corpses_01: Bear corpse, bloody, 2x2: body with ribs 21, head 20, hind legs 22, paw and gore 23 (was ungrouped) (scan #607-#612)  [final_4.png]
+place melos_tiles_random_props_corpses_01_21@0,0,0 melos_tiles_random_props_corpses_01_20@0,1,0 melos_tiles_random_props_corpses_01_22@1,0,0 melos_tiles_random_props_corpses_01_23@1,1,0
+# [5] melos_tiles_random_props_corpses_02: Human corpse on its back: torso and head 33 + bent legs 32 at dy+1 (both ungrouped) (scan #613)  [final_5.png]
+place melos_tiles_random_props_corpses_02_33@0,0,0 melos_tiles_random_props_corpses_02_32@0,1,0
+# [6] melos_tiles_random_props_01a: Carrera Small slot-car set: figure-8 with loop, back half 17 + front half 16 at dy+1 (both ungrouped) (scan #604)  [final_6.png]
+place melos_tiles_random_props_01a_17@0,0,0 melos_tiles_random_props_01a_16@0,1,0
+# [7] melos_tiles_random_props_01a: Carrera Large slot-car set: closed circuit with loop, crossover and hairpin, 5 pieces (was variant item 10982)  [final_7.png]
+place melos_tiles_random_props_01a_22@0,0,0 melos_tiles_random_props_01a_20@0,1,0 melos_tiles_random_props_01a_23@1,0,0 melos_tiles_random_props_01a_21@1,1,0 melos_tiles_random_props_01a_19@0,2,0
+# [8] melos_tiles_random_props_industry_04: Vent Broken 2x2: fan disc cap 18, base 17, left shell 16, right shell 19 (same 2x2 as Vent Large 28-31; replaces the leads4 item line) (scan #619)  [final_8.png]
+place melos_tiles_random_props_industry_04_18@0,0,0 melos_tiles_random_props_industry_04_17@1,1,0 melos_tiles_random_props_industry_04_16@0,1,0 melos_tiles_random_props_industry_04_19@1,0,0
+# [9] melos_tiles_random_props_industry_04: Vent Large Broken 2x2: grille cap 22, body 21, left shell 20, right shell 23 (scan #619/#620)  [final_9.png]
+place melos_tiles_random_props_industry_04_22@0,0,0 melos_tiles_random_props_industry_04_21@1,1,0 melos_tiles_random_props_industry_04_20@0,1,0 melos_tiles_random_props_industry_04_23@1,0,0
+# [10] melos_tiles_random_props_industry_04: Vent Large 2x2: cap 31, fan body 29, left pipe shell 28, right shell 30 (scan #621)  [final_10.png]
+place melos_tiles_random_props_industry_04_31@0,0,0 melos_tiles_random_props_industry_04_29@1,1,0 melos_tiles_random_props_industry_04_28@0,1,0 melos_tiles_random_props_industry_04_30@1,0,0
+# [11] melos_tiles_random_props_sports_01: Giant bowling pin, two floors: body 100 + neck and head 101 one level up (both ungrouped) (scan #622)  [final_11.png]
+place melos_tiles_random_props_sports_01_100@0,0,0 melos_tiles_random_props_sports_01_101@0,0,1
+# [12] melos_tiles_random_props_sports_01: Giant bowling ball 2x2: top cap 98, front 97, left crescent 96, right crescent with finger holes 99 (was variant item 11186)  [final_12.png]
+place melos_tiles_random_props_sports_01_98@0,0,0 melos_tiles_random_props_sports_01_97@1,1,0 melos_tiles_random_props_sports_01_96@0,1,0 melos_tiles_random_props_sports_01_99@1,0,0
+# [13] melos_tiles_random_props_stalker_01: Standing portrait on a wedge stand: left half 24 + right half 25 at dx+1 (both ungrouped) (scan #623)  [final_13.png]
+place melos_tiles_random_props_stalker_01_24@0,0,0 melos_tiles_random_props_stalker_01_25@1,0,0
+# [14] ornamental_ddd_01: Stone fortune-teller statue: hooded figure on throne 11 + table with crystal ball 12 at dx+1, robe continues across (both ungrouped) (scan #626)  [final_14.png]
+place ornamental_ddd_01_11@0,0,0 ornamental_ddd_01_12@1,0,0
+# [15] pert_halloween_02: Dead nun lying on the floor: robe and feet 40 + hooded torso with pentagram card 41 at dx+1 (scan #637)  [final_15.png]
+place pert_halloween_02_40@0,0,0 pert_halloween_02_41@1,0,0
+# [16] pert_halloween_02: Dead robed man lying on the floor: robe and feet 43 + head and torso 42 at dy+1  [final_16.png]
+place pert_halloween_02_43@0,0,0 pert_halloween_02_42@0,1,0
+# [17] pert_halloween_02: Dead man in a coat lying on the floor: torso and head 45 + legs with red shoes 44 at dy+1 (scan #638)  [final_17.png]
+place pert_halloween_02_45@0,0,0 pert_halloween_02_44@0,1,0
+# [18] pert_re-phoenix_2: TV test-pattern screen on a W wall: bars white-to-green 136 + magenta-red-blue 137 (scan #643)  [final_18.png]
+place pert_re-phoenix_2_137@0,0,0 pert_re-phoenix_2_136@0,1,0
+# [19] pert_re-phoenix_2: TV test-pattern screen on an N wall: blue-red-magenta 138 + green-to-white 139 at dx+1 (scan #644)  [final_19.png]
+place pert_re-phoenix_2_138@0,0,0 pert_re-phoenix_2_139@1,0,0
+# [20] recreational_overgrown_01_Simon_MD: Overgrown grand piano, keyboard to the SW: 40 + 41 at dx+1 (40 was ungrouped) (scan #674)  [final_20.png]
+place recreational_overgrown_01_Simon_MD_40@0,0,0 recreational_overgrown_01_Simon_MD_41@1,0,0
+# [21] recreational_overgrown_01_Simon_MD: Overgrown grand piano, other facing: 49 + 48 at dy+1 (49 was ungrouped) (scan #675)  [final_21.png]
+place recreational_overgrown_01_Simon_MD_49@0,0,0 recreational_overgrown_01_Simon_MD_48@0,1,0
+# [1] edit_ddd_RUS_industry_crane_01: crane trolley coupling plate, second variant for the x-facing trolley (24-27): flat plate 29 behind, upright plate 31 in front; sits where 28/30 sit, so it is its own piece - likely  [final_1.png]
+place edit_ddd_RUS_industry_crane_01_29@0,0,0 edit_ddd_RUS_industry_crane_01_31@0,1,0
+# [2] edit_ddd_RUS_industry_crane_01: crane trolley coupling plate, second variant for the y-facing trolley (36-39): flat plate 34, upright plate 32 (mirror of 29/31) - likely  [final_2.png]
+place edit_ddd_RUS_industry_crane_01_34@0,0,0 edit_ddd_RUS_industry_crane_01_32@1,0,0
+# [3] edit_ddd_RUS_industry_crane_01_Simon_MD: same coupling plate 29/31 as [1] - likely  [final_3.png]
+place edit_ddd_RUS_industry_crane_01_Simon_MD_29@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_31@0,1,0
+# [4] edit_ddd_RUS_industry_crane_01_Simon_MD: same coupling plate 34/32 as [2] - likely  [final_4.png]
+place edit_ddd_RUS_industry_crane_01_Simon_MD_34@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_32@1,0,0
+# [6] airplane_tiles_03_Simon_MD: V-shaped grey ceiling trim panel (bolted version), left arm 43 + right arm 44 meeting at the front corner - sure pairing  [final_6.png]
+place airplane_tiles_03_Simon_MD_43@0,1,0 airplane_tiles_03_Simon_MD_44@1,0,0
+# [7] airplane_tiles_03_Simon_MD: V-shaped grey ceiling trim panel (plain version), left arm 42 + right arm 45 - likely  [final_7.png]
+place airplane_tiles_03_Simon_MD_42@0,1,0 airplane_tiles_03_Simon_MD_45@1,0,0
+# [8] airplane_tiles_06_Simon_MD: V-shaped grey ceiling trim panel (bolted version), left arm 44 + right arm 43 (mirror sheet of 03) - sure pairing  [final_8.png]
+place airplane_tiles_06_Simon_MD_44@0,1,0 airplane_tiles_06_Simon_MD_43@1,0,0
+# [9] airplane_tiles_06_Simon_MD: V-shaped grey ceiling trim panel (plain version), left arm 45 + right arm 42 - likely  [final_9.png]
+place airplane_tiles_06_Simon_MD_45@0,1,0 airplane_tiles_06_Simon_MD_42@1,0,0
+# [10] object_snow_overlay_03: snow on the white French glass doors, N wall, 3 wide: end 240, middle 241, end 242 - likely  [final_10.png]
+place object_snow_overlay_03_240@0,0,0 object_snow_overlay_03_241@1,0,0 object_snow_overlay_03_242@2,0,0
+# [11] object_snow_overlay_03: snow on the white French glass doors, W wall, 3 wide: end 243, middle 244, end 245 - likely  [final_11.png]
+place object_snow_overlay_03_243@0,2,0 object_snow_overlay_03_244@0,1,0 object_snow_overlay_03_245@0,0,0
+# [12] object_snow_overlay_03: snow on the broken French glass doors, N wall, 3 wide: 248, 249, 250 - likely  [final_12.png]
+place object_snow_overlay_03_248@0,0,0 object_snow_overlay_03_249@1,0,0 object_snow_overlay_03_250@2,0,0
+# [13] object_snow_overlay_03: snow on the broken French glass doors, W wall, 3 wide: 251, 252, 253 - likely  [final_13.png]
+place object_snow_overlay_03_251@0,2,0 object_snow_overlay_03_252@0,1,0 object_snow_overlay_03_253@0,0,0
+# [14] object_snow_overlay_03: snow on the single narrow French door (framed both sides), N 246 + W 247, intact
+item object_snow_overlay_03_246 object_snow_overlay_03_247
+# [15] object_snow_overlay_03: snow on the single narrow French door, N 254 + W 255, broken
+item object_snow_overlay_03_254 object_snow_overlay_03_255
+# [16] object_snow_overlay_03: dark storefront window with black wainscot W 232, N 233, corner 234 (234 matches 232/233 best by pixels; it was put in the #2401 item of line 11287 by mistake - drop 234 from that line)
+item object_snow_overlay_03_232 object_snow_overlay_03_233 object_snow_overlay_03_234
+# [17] green_valley_lake_01: Knox County Fire Department, Green Vly Lk Station 95 sign, two halves along x: 24 left, 25 right with the badge - sure  [final_17.png]
+place green_valley_lake_01_24@0,0,0 green_valley_lake_01_25@1,0,0
+# [19] location_community_school_02: chalk drawings and wall pictures are whole single tiles; pair each with its other facing like 16/17, 29/30, 37/38 already are
+item location_community_school_02_6 location_community_school_02_14
+item location_community_school_02_7 location_community_school_02_15
+item location_community_school_02_31 location_community_school_02_39
+item location_community_school_02_24 location_community_school_02_36
+item location_community_school_02_25 location_community_school_02_35
+item location_community_school_02_26 location_community_school_02_34
+item location_community_school_02_27 location_community_school_02_33
+item location_community_school_02_28 location_community_school_02_32
+item location_community_school_02_44 location_community_school_02_45
+item location_community_school_02_46 location_community_school_02_47
+# [final_1] Obs_01: black steel truss along x: end cap 53, middle 54, end cap 55 (same art and layout as industry_01 53-55, assembly_fixes line 4238) (sure)
+place Obs_01_53@0,0,0 Obs_01_54@1,0,0 Obs_01_55@2,0,0
+# [final_2] Obs_01: black steel truss along y: end cap 52, middle 51, end cap 50 (same as industry_01 50-52, line 4236) (sure)
+place Obs_01_52@0,0,0 Obs_01_51@0,1,0 Obs_01_50@0,2,0
+# leftovers of old line 7025 (g22671 OVER: obstacle-frame kit, no layout)
+item location_military_generic_01_32 location_military_generic_01_33 location_military_generic_01_34 location_military_generic_01_35 location_military_generic_01_36 location_military_generic_01_37 location_military_generic_01_38 location_military_generic_01_39 location_military_generic_01_40 location_military_generic_01_41 location_military_generic_01_42 location_military_generic_01_43 location_military_generic_01_44 location_military_generic_01_45 location_military_generic_01_46 location_military_generic_01_47
+# leftovers of old line 11287 ([#2401 MIXED] snow on dark storefront windows)
+item object_snow_overlay_03_168 object_snow_overlay_03_169 object_snow_overlay_03_170 object_snow_overlay_03_172 object_snow_overlay_03_173 object_snow_overlay_03_174 object_snow_overlay_03_180 object_snow_overlay_03_181 object_snow_overlay_03_182 object_snow_overlay_03_188 object_snow_overlay_03_189 object_snow_overlay_03_190
