@@ -676,26 +676,6 @@ industry_02_overgrown_Simon_MD_16	industrial/tanks	industrial	rundown	Rusty open
 industry_02_overgrown_Simon_MD_17	industrial/tanks	industrial	rundown	Rusty open cylinder tank
 industry_02_overgrown_Simon_MD_18	industrial/tanks	industrial	rundown	Rusty open cylinder tank
 industry_02_overgrown_Simon_MD_19	industrial/tanks	industrial	rundown	Rusty open cylinder tank
-industry_02_overgrown_Simon_MD_20	industrial/tanks	industrial	rundown	Rusty tank with twin pipes
-industry_02_overgrown_Simon_MD_28	industrial/tanks	industrial	rundown	Rusty tank with twin pipes
-industry_02_overgrown_Simon_MD_30	industrial/tanks	industrial	rundown	Rusty tank with twin pipes
-industry_02_overgrown_Simon_MD_104	industrial/tanks	industrial	rundown	Rusty tank with twin pipes
-industry_02_overgrown_Simon_MD_21	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_22	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_23	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_24	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_25	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_26	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_27	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_107	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_108	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_109	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_110	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_111	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_112	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_113	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_115	stairs/ladders	industrial	rundown	Rusty metal ladder
-industry_02_overgrown_Simon_MD_122	stairs/ladders	industrial	rundown	Rusty metal ladder
 industry_02_overgrown_Simon_MD_29	industrial/machines	industrial	rundown	Conveyor belt pieces with scrap
 industry_02_overgrown_Simon_MD_132	industrial/machines	industrial	rundown	Conveyor belt pieces with scrap
 industry_02_overgrown_Simon_MD_189	industrial/machines	industrial	rundown	Conveyor belt pieces with scrap
@@ -746,18 +726,6 @@ industry_02_overgrown_Simon_MD_68	industrial/tanks	industrial	industrial,rundown
 industry_02_overgrown_Simon_MD_69	industrial/tanks	industrial	industrial,rundown	Riveted half-cylinder metal duct
 industry_02_overgrown_Simon_MD_70	industrial/tanks	industrial	industrial,rundown	Riveted half-cylinder metal duct
 industry_02_overgrown_Simon_MD_71	industrial/tanks	industrial	industrial,rundown	Riveted half-cylinder metal duct
-industry_02_overgrown_Simon_MD_72	walls/metal	industrial	industrial,rundown	Riveted metal wall with machinery
-industry_02_overgrown_Simon_MD_79	walls/metal	industrial	industrial,rundown	Riveted metal wall with machinery
-industry_02_overgrown_Simon_MD_80	walls/metal	industrial	industrial,rundown	Riveted metal wall with machinery
-industry_02_overgrown_Simon_MD_87	walls/metal	industrial	industrial,rundown	Riveted metal wall with machinery
-industry_02_overgrown_Simon_MD_89	walls/metal	industrial	industrial,rundown	Riveted metal wall with machinery
-industry_02_overgrown_Simon_MD_73	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_88	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_94	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_149	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_150	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_151	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
-industry_02_overgrown_Simon_MD_212	walls/trim	industrial	industrial,rundown	Riveted steel wall pillar
 industry_02_overgrown_Simon_MD_78	walls/metal	industrial	industrial,rundown	Riveted metal wall panel
 industry_02_overgrown_Simon_MD_241	walls/metal	industrial	industrial,rundown	Riveted metal wall panel
 industry_02_overgrown_Simon_MD_81	walls/metal	industrial	industrial,rundown	Riveted metal wall panel
@@ -773,10 +741,7 @@ industry_02_overgrown_Simon_MD_101	electronics/tv	military,industrial	rundown	Se
 industry_02_overgrown_Simon_MD_102	electronics/tv	military,industrial	rundown	Security monitor wall
 industry_02_overgrown_Simon_MD_103	electronics/tv	military,industrial	rundown	Security monitor wall
 industry_02_overgrown_Simon_MD_105	stairs/supports	industrial	rundown	Thin metal pole
-industry_02_overgrown_Simon_MD_117	stairs/supports	industrial	rundown	Thin metal pole
 industry_02_overgrown_Simon_MD_106	stairs/supports	industrial	rundown	Thin metal pole
-industry_02_overgrown_Simon_MD_116	stairs/supports	industrial	rundown	Thin metal pole
-industry_02_overgrown_Simon_MD_118	stairs/supports	industrial	rundown	Thin metal pole
 industry_02_overgrown_Simon_MD_114	stairs/supports	industrial	rundown	Thin metal pole
 industry_02_overgrown_Simon_MD_120	stairs/supports	industrial	rundown	Thin metal pole
 industry_02_overgrown_Simon_MD_121	stairs/supports	industrial	rundown	Thin metal pole
@@ -835,13 +800,6 @@ industry_02_overgrown_Simon_MD_152	industrial/machines	industrial	rundown	Convey
 industry_02_overgrown_Simon_MD_153	industrial/machines	industrial	rundown	Conveyor belt ramp
 industry_02_overgrown_Simon_MD_154	industrial/machines	industrial	rundown	Conveyor belt ramp
 industry_02_overgrown_Simon_MD_156	industrial/machines	industrial	rundown	Conveyor belt ramp
-industry_02_overgrown_Simon_MD_157	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_158	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_159	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_186	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_194	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_209	walls/metal	industrial	rundown	Dark metal louvred wall panel
-industry_02_overgrown_Simon_MD_236	walls/metal	industrial	rundown	Dark metal louvred wall panel
 industry_02_overgrown_Simon_MD_160	industrial/machines	industrial	rundown	Long conveyor belt section
 industry_02_overgrown_Simon_MD_161	industrial/machines	industrial	rundown	Long conveyor belt section
 industry_02_overgrown_Simon_MD_162	industrial/machines	industrial	rundown	Long conveyor belt section

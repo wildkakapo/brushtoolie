@@ -2913,13 +2913,6 @@ PitStop2_0	signs/shop	restaurant,shop		Bazza the Undead tea sign
 PitStop2_1	signs/shop	restaurant,shop		Bazza the Undead tea sign
 PitStop2_2	signs/shop	restaurant,shop		Bazza the Undead tea sign
 PitStop2_3	signs/shop	restaurant,shop		Bazza the Undead tea sign
-PitStop2_4	signs/shop	restaurant		Drunk on Life music bar sign piece
-PitStop2_5	signs/shop	restaurant		Drunk on Life music bar sign piece
-PitStop2_6	signs/shop	restaurant		Drunk on Life music bar sign piece
-PitStop2_8	signs/shop	sports		Orange Fitness gym sign piece
-PitStop2_9	signs/shop	sports		Orange Fitness gym sign piece
-PitStop2_10	signs/shop	sports		Orange Fitness gym sign piece
-PitStop2_11	signs/shop	sports		Orange Fitness gym sign piece
 PitStop2_12	rugs/mats	sports		Pink gym mat
 PitStop2_13	rugs/mats	sports		Pink gym mat
 PitStop2_14	rugs/mats	sports		Pink gym mat
@@ -2946,53 +2939,15 @@ PitStop2_34	rugs/mats	sports		Tan gym mat
 PitStop2_35	rugs/mats	sports		Tan gym mat
 PitStop2_36	signs/road	street		Crossroad Apartments direction sign
 PitStop2_37	signs/road	street		Crossroad Apartments direction sign
-PitStop2_40	signs/shop	restaurant	rustic	The P... Saloon wooden sign piece
-PitStop2_41	signs/letters	shop,restaurant		Pink Bakery sign letters
-PitStop2_42	signs/letters	shop,restaurant		Pink Bakery sign letters
-PitStop2_57	signs/letters	shop,restaurant		Pink Bakery sign letters
-PitStop2_58	signs/letters	shop,restaurant		Pink Bakery sign letters
 PitStop2_43	signs/shop	restaurant		Rowdawg Pizzeria sign
 PitStop2_44	signs/shop	restaurant		Rowdawg Pizzeria sign
 PitStop2_45	signs/shop	restaurant		Rowdawg Pizzeria sign
 PitStop2_46	signs/billboards	restaurant,street		Goth Girls Get Donuts advert
-PitStop2_48	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_49	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_50	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_51	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_52	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_53	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_54	signs/shop	restaurant,shop		Impossibly Sweet sign
-PitStop2_56	signs/letters	shop,restaurant		Pink Bakery sign letters
-PitStop2_59	signs/letters	shop,restaurant		Pink Bakery sign letters
-PitStop2_60	signs/shop	restaurant		Spudbudz sign
-PitStop2_61	signs/shop	restaurant		Spudbudz sign
-PitStop2_62	signs/shop	restaurant		Spudbudz sign
-PitStop2_63	signs/shop	restaurant		Spudbudz sign
-PitStop3_0	signs/shop	office,street		Tristar Building sign
-PitStop3_1	signs/shop	office,street		Tristar Building sign
-PitStop3_2	signs/shop	shop,garage		Tools shop sign piece
-PitStop3_3	signs/shop	shop		Roe Jog Trie sign piece
-PitStop3_4	signs/shop	shop,medical		Therapy advert sign piece
-PitStop3_5	signs/shop	shop,medical		Therapy advert sign piece
-PitStop3_6	signs/shop	shop,medical		Therapy advert sign piece
-PitStop3_7	signs/shop	shop,medical		Therapy advert sign piece
-PitStop3_8	signs/shop	shop		Clever Rabbits sign piece
-PitStop3_9	signs/shop	shop		Clever Rabbits sign piece
-PitStop3_10	signs/shop	shop		Clever Rabbits sign piece
 PitStop3_11	signs/shop	shop		No Regrets Tattoo Parlor sign
 PitStop3_12	signs/shop	shop		No Regrets Tattoo Parlor sign
-PitStop3_13	signs/letters	shop	classic	Gold serif shop lettering
-PitStop3_14	signs/letters	shop	classic	Gold serif shop lettering
-PitStop3_15	signs/letters	shop	classic	Gold serif shop lettering
-PitStop3_16	signs/shop	shop		Pork store sign piece
-PitStop3_17	signs/shop	shop		Fatriale's Pork Store meat market sign
-PitStop3_18	signs/shop	shop		Fatriale's Pork Store meat market sign
-PitStop3_19	signs/shop	shop		Fatriale's Pork Store meat market sign
 PitStop3_20	signs/shop	shop,street		Sidewalk poster stand
 PitStop3_21	paintings/paintings	living,restaurant	playful	Cartoon woman in green hat painting
 PitStop3_22	paintings/paintings	living,restaurant	playful	Cartoon woman in green hat painting
-PitStop3_35	paintings/paintings	living,restaurant	playful	Cartoon woman in green hat painting
-PitStop3_36	paintings/paintings	living,restaurant	playful	Cartoon woman in green hat painting
 PitStop3_23	paintings/paintings	living,restaurant	playful	This Is Fine dog meme painting
 PitStop3_24	paintings/murals	shop	playful	Lily pad decal
 PitStop3_25	paintings/murals	shop	playful	Green frog footprint decals
@@ -3015,19 +2970,8 @@ PitStop3_44	signs/flags	public		Pennsylvania state flag
 PitStop3_45	signs/flags	public		Pennsylvania state flag
 PitStop3_46	paintings/paintings	living,office		Dark sci-fi landscape painting
 PitStop3_47	paintings/paintings	living,office		Dark sci-fi landscape painting
-PitStop3_48	paintings/murals	shop	playful	Giant lily pad wall decal
-PitStop3_49	paintings/murals	shop	playful	Giant lily pad wall decal
-PitStop3_50	paintings/murals	shop	playful	Giant lily pad wall decal
-PitStop3_51	paintings/murals	shop	playful	Giant lily pad wall decal
-PitStop3_52	paintings/murals	shop	playful	Giant lily pad wall decal
-PitStop3_53	paintings/murals	shop	playful	Giant lily pad wall decal
 PitStop3_54	paintings/paintings	living,office		Dark abstract painting
 PitStop3_55	paintings/paintings	living,office		Portrait painting of woman by water
-PitStop3_56	signs/letters	shop		Large white and green store letters
-PitStop3_57	signs/letters	shop		Large white and green store letters
-PitStop3_60	signs/letters	shop		Large white and green store letters
-PitStop3_58	paintings/photos	living,office	classic	Black and white photo of woman
-PitStop3_59	paintings/photos	living,office	classic	Black and white photo of woman
 PitStop3_62	paintings/photos	living,office	classic	Black and white photo of woman
 PitStop3_63	paintings/photos	living,office	classic	Black and white photo of woman
 railings_ddd_01_0	stairs/railings			Beige solid balcony railing
@@ -3478,72 +3422,7 @@ shanty_ddd_01_12	roofs/flat		rundown	Grey tar paper shanty roof
 shanty_ddd_01_13	roofs/flat		rundown	Grey tar paper shanty roof
 shanty_ddd_01_14	roofs/other	wild,street	rundown	Corrugated shanty roof sheet on pole
 shanty_ddd_01_15	roofs/other	wild,street	rundown	Corrugated shanty roof sheet on pole
-signs_ddd_01_0	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_1	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_2	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_13	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_14	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_15	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_3	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_4	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_5	signs/letters	shop,restaurant		The Line wall lettering
-signs_ddd_01_6	signs/letters	shop,restaurant		The Line wall lettering
-signs_ddd_01_7	signs/letters	shop,restaurant		The Line wall lettering
-signs_ddd_01_8	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_9	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_10	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_11	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_12	signs/shop	restaurant,shop		Sean Bean sign
-signs_ddd_01_16	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_19	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_20	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_23	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_32	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_33	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_34	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_35	signs/shop	restaurant		Los Pollos Hermanos sign
-signs_ddd_01_17	signs/shop	restaurant		Noodle takeaway sign
-signs_ddd_01_18	signs/shop	restaurant		Noodle takeaway sign
-signs_ddd_01_21	signs/shop	restaurant		Noodle takeaway sign
-signs_ddd_01_22	signs/shop	restaurant		Noodle takeaway sign
-signs_ddd_01_24	signs/shop	medical	playful	Smiling tooth dentist sign
-signs_ddd_01_25	signs/shop	medical	playful	Smiling tooth dentist sign
-signs_ddd_01_26	signs/shop	medical	playful	Smiling tooth dentist sign
-signs_ddd_01_27	signs/shop	medical	playful	Smiling tooth dentist sign
-signs_ddd_01_28	signs/shop	shop	playful	Green face logo sign
-signs_ddd_01_29	signs/shop	shop	playful	Green face logo sign
-signs_ddd_01_30	signs/shop	shop	playful	Green face logo sign
-signs_ddd_01_31	signs/shop	shop	playful	Green face logo sign
 signs_ddd_01_39	signs/road	street		Welcome to Quint-tanamo sign
-signs_ddd_01_40	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_41	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_42	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_44	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_45	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_46	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_43	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_47	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_48	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_49	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_50	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_51	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_52	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_53	signs/shop	shop,restaurant		Tele Corn sign
-signs_ddd_01_54	signs/shop	shop,restaurant	retro	'n Joy sign
-signs_ddd_01_55	signs/shop	shop,restaurant	retro	'n Joy sign
-signs_ddd_01_56	signs/shop	shop,restaurant		Davey's sign
-signs_ddd_01_57	signs/shop	shop,restaurant		Davey's sign
-signs_ddd_01_58	signs/shop	shop,restaurant		Davey's sign
-signs_ddd_01_59	signs/shop	shop,restaurant		Davey's sign
-signs_ddd_01_65	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_66	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_67	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_68	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_69	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_70	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_71	signs/shop	auto,shop		NoMis garage and store sign
-signs_ddd_01_72	signs/neon	restaurant		Drunk on Life neon sign
-signs_ddd_01_73	signs/neon	restaurant		Drunk on Life neon sign
 tk_porch_01_0	floors/wood	garden		Wooden porch edge board
 tk_porch_01_2	floors/wood	garden		Wooden porch edge board
 tk_porch_01_1	floors/wood	garden		Wooden porch edge board

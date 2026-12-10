@@ -3316,17 +3316,6 @@ melos_tiles_doors_02_0	doors/single		classic	Oak panelled door
 melos_tiles_doors_02_1	doors/single		classic	Oak panelled door
 melos_tiles_doors_02_2	doors/single		classic	Oak panelled door
 melos_tiles_doors_02_3	doors/single		classic	Oak panelled door
-melos_tiles_doors_02_4	doors/single		classic	White panelled door
-melos_tiles_doors_02_5	doors/single		classic	White panelled door
-melos_tiles_doors_02_6	doors/single		classic	White panelled door
-melos_tiles_doors_02_7	doors/single		classic	White panelled door
-melos_tiles_doors_02_64	doors/single		classic	White panelled door
-melos_tiles_doors_02_65	doors/single		classic	White panelled door
-melos_tiles_doors_02_66	doors/single		classic	White panelled door
-melos_tiles_doors_02_67	doors/single		classic	White panelled door
-melos_tiles_doors_02_121	doors/single		classic	White panelled door
-melos_tiles_doors_02_122	doors/single		classic	White panelled door
-melos_tiles_doors_02_123	doors/single		classic	White panelled door
 melos_tiles_doors_02_8	doors/single		classic	Blue panelled door
 melos_tiles_doors_02_9	doors/single		classic	Blue panelled door
 melos_tiles_doors_02_10	doors/single		classic	Blue panelled door
@@ -3343,23 +3332,6 @@ melos_tiles_doors_02_20	doors/single		classic	Red panelled door
 melos_tiles_doors_02_21	doors/single		classic	Red panelled door
 melos_tiles_doors_02_22	doors/single		classic	Red panelled door
 melos_tiles_doors_02_23	doors/single		classic	Red panelled door
-melos_tiles_doors_02_32	doors/single			Purple door with small window
-melos_tiles_doors_02_33	doors/single			Purple door with small window
-melos_tiles_doors_02_34	doors/single			Purple door with small window
-melos_tiles_doors_02_35	doors/single			Door with small window
-melos_tiles_doors_02_36	doors/single			Door with small window
-melos_tiles_doors_02_37	doors/single			Grey door with window
-melos_tiles_doors_02_38	doors/single			Grey door with window
-melos_tiles_doors_02_39	doors/single			Grey door with window
-melos_tiles_doors_02_77	doors/single			Grey door with window
-melos_tiles_doors_02_81	doors/single			Grey door with window
-melos_tiles_doors_02_40	doors/single			Brown door with small window
-melos_tiles_doors_02_41	doors/single			Brown door with small window
-melos_tiles_doors_02_42	doors/single			Brown door with small window
-melos_tiles_doors_02_43	doors/single			Brown door with small window
-melos_tiles_doors_02_56	doors/single			Brown door with small window
-melos_tiles_doors_02_57	doors/single			Brown door with small window
-melos_tiles_doors_02_58	doors/single			Brown door with small window
 melos_tiles_doors_02_44	doors/double			Plain off-white double door
 melos_tiles_doors_02_52	doors/double			Plain off-white double door
 melos_tiles_doors_02_53	doors/double			Plain off-white double door
@@ -3372,15 +3344,8 @@ melos_tiles_doors_02_48	doors/double			Plain blue double door
 melos_tiles_doors_02_49	doors/double			Plain blue double door
 melos_tiles_doors_02_50	doors/double			Plain blue double door
 melos_tiles_doors_02_51	doors/double			Plain blue double door
-melos_tiles_doors_02_59	doors/single			Green and brown wooden doors
-melos_tiles_doors_02_60	doors/single			Green and brown wooden doors
-melos_tiles_doors_02_61	doors/single			Green and brown wooden doors
-melos_tiles_doors_02_70	doors/single			Green and brown wooden doors
-melos_tiles_doors_02_62	doors/single			Plain green door
-melos_tiles_doors_02_63	doors/single			Plain green door
 melos_tiles_doors_02_68	doors/single		classic	Brown door with diamond window
 melos_tiles_doors_02_71	doors/single		classic	Brown door with diamond window
-melos_tiles_doors_02_69	doors/single		classic	Brown door with diamond window
 melos_tiles_doors_02_72	doors/single		classic	Black door with diamond window
 melos_tiles_doors_02_75	doors/single		classic	Black door with diamond window
 melos_tiles_doors_02_73	doors/single		classic	Black door with diamond window
@@ -3388,9 +3353,6 @@ melos_tiles_doors_02_74	doors/single		classic	Black door with diamond window
 melos_tiles_doors_02_76	doors/single		classic	Black door with diamond window
 melos_tiles_doors_02_79	doors/single		classic	Black door with diamond window
 melos_tiles_doors_02_78	doors/single		classic	Grey door with diamond window
-melos_tiles_doors_02_80	doors/double			White glass-panel double door
-melos_tiles_doors_02_83	doors/double			White glass-panel double door
-melos_tiles_doors_02_82	doors/glass			White glass-panel door
 melos_tiles_doors_02_84	doors/double		classic,luxury	Stained glass double door
 melos_tiles_doors_02_85	doors/double		classic,luxury	Stained glass double door
 melos_tiles_doors_02_86	doors/double		classic,luxury	Stained glass double door
@@ -3403,19 +3365,6 @@ melos_tiles_doors_02_92	doors/double		classic,luxury	Stained glass double door
 melos_tiles_doors_02_93	doors/double		classic,luxury	Stained glass double door
 melos_tiles_doors_02_94	doors/double		classic,luxury	Stained glass double door
 melos_tiles_doors_02_95	doors/double		classic,luxury	Stained glass double door
-melos_tiles_doors_02_96	doors/double		retro	White glazed double door
-melos_tiles_doors_02_97	doors/double		retro	White glazed double door
-melos_tiles_doors_02_98	doors/double		retro	White glazed double door
-melos_tiles_doors_02_99	doors/double		retro	White glazed double door
-melos_tiles_doors_02_100	doors/double		retro	White glazed double door
-melos_tiles_doors_02_101	doors/double		retro	White glazed double door
-melos_tiles_doors_02_102	doors/double		retro	White glazed double door
-melos_tiles_doors_02_103	doors/double		retro	White glazed double door
-melos_tiles_doors_02_104	doors/double		retro	White glazed double door
-melos_tiles_doors_02_105	doors/double		retro	White glazed double door
-melos_tiles_doors_02_106	doors/double		retro	White glazed double door
-melos_tiles_doors_02_107	doors/double		retro	White glazed and paned door
-melos_tiles_doors_02_120	doors/double		retro	White glazed and paned door
 melos_tiles_doors_02a_0	doors/single			Light blue six-panel door
 melos_tiles_doors_02a_1	doors/single			Light blue six-panel door
 melos_tiles_doors_02a_2	doors/single			Light blue six-panel door
@@ -3432,20 +3381,6 @@ melos_tiles_doors_02a_68	doors/single			Beige six-panel door
 melos_tiles_doors_02a_69	doors/single			Beige six-panel door
 melos_tiles_doors_02a_70	doors/single			Beige six-panel door
 melos_tiles_doors_02a_71	doors/single			Beige six-panel door
-melos_tiles_doors_02a_8	doors/single			Black six-panel door
-melos_tiles_doors_02a_9	doors/single			Black six-panel door
-melos_tiles_doors_02a_10	doors/single			Black six-panel door
-melos_tiles_doors_02a_72	doors/single			Black six-panel door
-melos_tiles_doors_02a_73	doors/single			Black six-panel door
-melos_tiles_doors_02a_74	doors/single			Black six-panel door
-melos_tiles_doors_02a_11	doors/single			Black and navy six-panel doors
-melos_tiles_doors_02a_12	doors/single			Black and navy six-panel doors
-melos_tiles_doors_02a_13	doors/single			Navy six-panel door
-melos_tiles_doors_02a_14	doors/single			Navy six-panel door
-melos_tiles_doors_02a_15	doors/single			Navy six-panel door
-melos_tiles_doors_02a_77	doors/single			Navy six-panel door
-melos_tiles_doors_02a_78	doors/single			Navy six-panel door
-melos_tiles_doors_02a_79	doors/single			Navy six-panel door
 melos_tiles_doors_02a_16	doors/single			White six-panel door
 melos_tiles_doors_02a_17	doors/single			White six-panel door
 melos_tiles_doors_02a_18	doors/single			White six-panel door
@@ -3462,24 +3397,6 @@ melos_tiles_doors_02a_84	doors/single			Brown six-panel door
 melos_tiles_doors_02a_85	doors/single			Brown six-panel door
 melos_tiles_doors_02a_86	doors/single			Brown six-panel door
 melos_tiles_doors_02a_87	doors/single			Brown six-panel door
-melos_tiles_doors_02a_24	doors/single			Olive six-panel door
-melos_tiles_doors_02a_25	doors/single			Olive six-panel door
-melos_tiles_doors_02a_26	doors/single			Olive six-panel door
-melos_tiles_doors_02a_88	doors/single			Olive six-panel door
-melos_tiles_doors_02a_89	doors/single			Olive six-panel door
-melos_tiles_doors_02a_90	doors/single			Olive six-panel door
-melos_tiles_doors_02a_27	doors/single			Olive and maroon six-panel doors
-melos_tiles_doors_02a_28	doors/single			Olive and maroon six-panel doors
-melos_tiles_doors_02a_29	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_30	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_31	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_93	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_94	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_95	doors/single			Maroon six-panel door
-melos_tiles_doors_02a_75	doors/single			Black and navy six-panel doors
-melos_tiles_doors_02a_76	doors/single			Black and navy six-panel doors
-melos_tiles_doors_02a_91	doors/single			Olive and maroon six-panel doors
-melos_tiles_doors_02a_92	doors/single			Olive and maroon six-panel doors
 melos_tiles_doors_03_0	doors/double	public,shop		Blue half-glass double door
 melos_tiles_doors_03_1	doors/double	public,shop		Blue half-glass double door
 melos_tiles_doors_03_2	doors/double	public,shop		Blue half-glass double door
@@ -3640,14 +3557,6 @@ melos_tiles_doors_04_36	doors/single			Dark teal half-glass door
 melos_tiles_doors_04_37	doors/single			Dark teal half-glass door
 melos_tiles_doors_04_38	doors/single			Dark teal half-glass door
 melos_tiles_doors_04_39	doors/single			Dark teal half-glass door
-melos_tiles_doors_04_40	doors/single			Olive half-glass door
-melos_tiles_doors_04_41	doors/single			Olive half-glass door
-melos_tiles_doors_04_42	doors/single			Olive half-glass door
-melos_tiles_doors_04_43	doors/single			Olive and brown half-glass doors
-melos_tiles_doors_04_44	doors/single			Olive and brown half-glass doors
-melos_tiles_doors_04_45	doors/single			Brown half-glass door
-melos_tiles_doors_04_46	doors/single			Brown half-glass door
-melos_tiles_doors_04_47	doors/single			Brown half-glass door
 melos_tiles_doors_04_49	other/empty			Empty tile
 melos_tiles_doors_04_53	other/empty			Empty tile
 melos_tiles_doors_04_64	doors/glass		retro	Red sunburst glass door
@@ -3672,14 +3581,6 @@ melos_tiles_doors_04_81	doors/glass		retro	Brick red sunburst glass door
 melos_tiles_doors_04_82	doors/glass		retro	Brick red sunburst glass door
 melos_tiles_doors_04_84	doors/glass		retro	Pink sunburst glass door
 melos_tiles_doors_04_85	doors/glass		retro	Pink sunburst glass door
-melos_tiles_doors_04_86	doors/glass		retro	Pink sunburst glass door
-melos_tiles_doors_04_87	doors/glass		retro	Pink and grey sunburst glass doors
-melos_tiles_doors_04_88	doors/glass		retro	Pink and grey sunburst glass doors
-melos_tiles_doors_04_89	doors/glass		retro	Grey sunburst glass door
-melos_tiles_doors_04_90	doors/glass		retro	Grey sunburst glass door
-melos_tiles_doors_04_91	doors/glass		retro	Grey and green sunburst glass doors
-melos_tiles_doors_04_92	doors/glass		retro	Grey and green sunburst glass doors
-melos_tiles_doors_04_93	doors/glass		retro	Green sunburst glass door
 melos_tiles_doors_04_94	doors/glass		retro	Green sunburst glass door
 melos_tiles_doors_04_95	doors/glass		retro	Green sunburst glass door
 melos_tiles_doors_04_96	doors/glass		retro	Black sunburst glass door
@@ -3690,30 +3591,10 @@ melos_tiles_doors_04_100	doors/glass		retro	White sunburst glass door
 melos_tiles_doors_04_101	doors/glass		retro	White sunburst glass door
 melos_tiles_doors_04_102	doors/glass		retro	White sunburst glass door
 melos_tiles_doors_04_103	doors/glass		retro	White sunburst glass door
-melos_tiles_doors_04_104	doors/single			Orange six-panel door
-melos_tiles_doors_04_105	doors/single			Orange six-panel door
-melos_tiles_doors_04_106	doors/single			Orange six-panel door
-melos_tiles_doors_04_107	doors/single			Orange door with fan window
 melos_tiles_doors_04_108	doors/single			Orange door with fan window
 melos_tiles_doors_04_109	doors/single			Orange door with fan window
 melos_tiles_doors_04_110	doors/single			Orange door with fan window
 melos_tiles_doors_04_111	doors/single			Orange door with fan window
-melos_tiles_doors_04a_0	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_2	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_5	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_32	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_33	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_34	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_35	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_96	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_97	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_98	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_1	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_103	doors/single	shop	rundown	Barred door with "For Lease" sign
-melos_tiles_doors_04a_3	doors/single	shop	rundown	Brown shop door, boarded up
-melos_tiles_doors_04a_4	doors/single	shop	rundown	Brown shop door, boarded up
-melos_tiles_doors_04a_6	doors/single	shop	rundown	Brown shop door
-melos_tiles_doors_04a_7	doors/single	shop	rundown	Brown shop door
 melos_tiles_doors_04a_8	doors/double	shop	rundown	Brown boarded-up double door
 melos_tiles_doors_04a_9	doors/double	shop	rundown	Brown boarded-up double door
 melos_tiles_doors_04a_10	doors/double	shop	rundown	Brown boarded-up double door
@@ -3752,8 +3633,6 @@ melos_tiles_doors_04a_46	doors/double	shop	rundown	Blue barred double door
 melos_tiles_doors_04a_47	doors/double	shop	rundown	Blue barred double door
 melos_tiles_doors_04a_48	doors/single	shop	rundown	Red barred door with graffiti
 melos_tiles_doors_04a_49	doors/single	shop	rundown	Red barred door with graffiti
-melos_tiles_doors_04a_50	doors/single	shop	rundown	Red shop door
-melos_tiles_doors_04a_51	doors/single	shop	rundown	Red barred door with "Closed" sign
 melos_tiles_doors_04a_52	doors/single	shop	rundown	Red barred door with "Closed" sign
 melos_tiles_doors_04a_53	doors/single	shop	rundown	Red barred door with "Closed" sign
 melos_tiles_doors_04a_54	doors/single	shop	rundown	Red shop door
@@ -3766,10 +3645,6 @@ melos_tiles_doors_04a_60	doors/double	shop	rundown	Red barred double door
 melos_tiles_doors_04a_61	doors/double	shop	rundown	Red barred double door
 melos_tiles_doors_04a_62	doors/double	shop	rundown	Red barred double door
 melos_tiles_doors_04a_63	doors/double	shop	rundown	Red barred double door
-melos_tiles_doors_04a_64	doors/single	shop	rundown	Green door with US flag, boarded
-melos_tiles_doors_04a_67	doors/single	shop	rundown	Green door with US flag, boarded
-melos_tiles_doors_04a_65	doors/single	shop	rundown	Green boarded-up door
-melos_tiles_doors_04a_66	doors/single	shop	rundown	Green door with torn US flag
 melos_tiles_doors_04a_72	doors/double	shop	rundown	Green boarded-up double door
 melos_tiles_doors_04a_73	doors/double	shop	rundown	Green boarded-up double door
 melos_tiles_doors_04a_74	doors/double	shop	rundown	Green boarded-up double door
@@ -3790,8 +3665,6 @@ melos_tiles_doors_04a_92	doors/double	shop	rundown	Black barred double door
 melos_tiles_doors_04a_93	doors/double	shop	rundown	Black barred double door
 melos_tiles_doors_04a_94	doors/double	shop	rundown	Black barred double door
 melos_tiles_doors_04a_95	doors/double	shop	rundown	Black barred double door
-melos_tiles_doors_04a_99	doors/single	shop	rundown	Grey louvred shop door
-melos_tiles_doors_04a_100	doors/single	shop	rundown	Grey louvred shop door
 melos_tiles_doors_04a_101	doors/single	shop	rundown	Grey louvred shop door
 melos_tiles_doors_04a_102	doors/single	shop	rundown	Grey louvred shop door
 melos_tiles_doors_04a_104	doors/double	shop	rundown	Grey louvred double door
@@ -3944,14 +3817,6 @@ melos_tiles_doors_06_4	doors/double		rustic	Orange wooden plank double door
 melos_tiles_doors_06_5	doors/double		rustic	Orange wooden plank double door
 melos_tiles_doors_06_6	doors/double		rustic	Orange wooden plank double door
 melos_tiles_doors_06_7	doors/double		rustic	Orange wooden plank double door
-melos_tiles_doors_06_8	doors/single		rustic	Orange wooden plank door
-melos_tiles_doors_06_9	doors/single		rustic	Orange wooden plank door
-melos_tiles_doors_06_10	doors/single		rustic	Orange wooden plank door
-melos_tiles_doors_06_11	doors/single		rustic	Wooden plank doors
-melos_tiles_doors_06_12	doors/single		rustic	Wooden plank doors
-melos_tiles_doors_06_13	doors/single		rustic	Pine wooden plank door
-melos_tiles_doors_06_14	doors/single		rustic	Pine wooden plank door
-melos_tiles_doors_06_15	doors/single		rustic	Pine wooden plank door
 melos_tiles_doors_06_16	doors/double		rustic	Pine wooden plank double door
 melos_tiles_doors_06_17	doors/double		rustic	Pine wooden plank double door
 melos_tiles_doors_06_18	doors/double		rustic	Pine wooden plank double door
@@ -3968,14 +3833,6 @@ melos_tiles_doors_06_28	doors/double		rustic	Khaki wooden plank double door
 melos_tiles_doors_06_29	doors/double		rustic	Khaki wooden plank double door
 melos_tiles_doors_06_30	doors/double		rustic	Khaki wooden plank double door
 melos_tiles_doors_06_31	doors/double		rustic	Khaki wooden plank double door
-melos_tiles_doors_06_32	doors/single		rustic	Khaki wooden plank door
-melos_tiles_doors_06_33	doors/single		rustic	Khaki wooden plank door
-melos_tiles_doors_06_34	doors/single		rustic	Khaki wooden plank door
-melos_tiles_doors_06_35	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_36	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_37	doors/single		rustic	Sage wooden plank door
-melos_tiles_doors_06_38	doors/single		rustic	Sage wooden plank door
-melos_tiles_doors_06_39	doors/single		rustic	Sage wooden plank door
 melos_tiles_doors_06_40	doors/double		rustic	Sage wooden plank double door
 melos_tiles_doors_06_41	doors/double		rustic	Sage wooden plank double door
 melos_tiles_doors_06_42	doors/double		rustic	Sage wooden plank double door
@@ -3992,14 +3849,6 @@ melos_tiles_doors_06_52	doors/double		rustic	Green wooden plank double door
 melos_tiles_doors_06_53	doors/double		rustic	Green wooden plank double door
 melos_tiles_doors_06_54	doors/double		rustic	Green wooden plank double door
 melos_tiles_doors_06_55	doors/double		rustic	Green wooden plank double door
-melos_tiles_doors_06_56	doors/single		rustic	Green wooden plank door
-melos_tiles_doors_06_57	doors/single		rustic	Green wooden plank door
-melos_tiles_doors_06_58	doors/single		rustic	Green wooden plank door
-melos_tiles_doors_06_59	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_60	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_61	doors/single		rustic	Teal wooden plank door
-melos_tiles_doors_06_62	doors/single		rustic	Teal wooden plank door
-melos_tiles_doors_06_63	doors/single		rustic	Teal wooden plank door
 melos_tiles_doors_06_64	doors/double		rustic	Teal wooden plank double door
 melos_tiles_doors_06_65	doors/double		rustic	Teal wooden plank double door
 melos_tiles_doors_06_66	doors/double		rustic	Teal wooden plank double door
@@ -4016,14 +3865,6 @@ melos_tiles_doors_06_76	doors/double		rustic	Sky blue wooden plank double door
 melos_tiles_doors_06_77	doors/double		rustic	Sky blue wooden plank double door
 melos_tiles_doors_06_78	doors/double		rustic	Sky blue wooden plank double door
 melos_tiles_doors_06_79	doors/double		rustic	Sky blue wooden plank double door
-melos_tiles_doors_06_80	doors/single		rustic	Sky blue wooden plank door
-melos_tiles_doors_06_81	doors/single		rustic	Sky blue wooden plank door
-melos_tiles_doors_06_82	doors/single		rustic	Sky blue wooden plank door
-melos_tiles_doors_06_83	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_84	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_85	doors/single		rustic	Navy wooden plank door
-melos_tiles_doors_06_86	doors/single		rustic	Navy wooden plank door
-melos_tiles_doors_06_87	doors/single		rustic	Navy wooden plank door
 melos_tiles_doors_06_88	doors/double		rustic	Navy wooden plank double door
 melos_tiles_doors_06_89	doors/double		rustic	Navy wooden plank double door
 melos_tiles_doors_06_90	doors/double		rustic	Navy wooden plank double door
@@ -4040,14 +3881,6 @@ melos_tiles_doors_06_100	doors/double		rustic	Blue wooden plank double door
 melos_tiles_doors_06_101	doors/double		rustic	Blue wooden plank double door
 melos_tiles_doors_06_102	doors/double		rustic	Blue wooden plank double door
 melos_tiles_doors_06_103	doors/double		rustic	Blue wooden plank double door
-melos_tiles_doors_06_104	doors/single		rustic	Blue wooden plank door
-melos_tiles_doors_06_105	doors/single		rustic	Blue wooden plank door
-melos_tiles_doors_06_106	doors/single		rustic	Blue wooden plank door
-melos_tiles_doors_06_107	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_108	doors/single		rustic	Painted wooden plank doors
-melos_tiles_doors_06_109	doors/single		rustic	Purple wooden plank door
-melos_tiles_doors_06_110	doors/single		rustic	Purple wooden plank door
-melos_tiles_doors_06_111	doors/single		rustic	Purple wooden plank door
 melos_tiles_doors_06_112	doors/double		rustic	Purple wooden plank double door
 melos_tiles_doors_06_113	doors/double		rustic	Purple wooden plank double door
 melos_tiles_doors_06_114	doors/double		rustic	Purple wooden plank double door
@@ -4186,32 +4019,6 @@ melos_tiles_doors_locked_01_48	doors/single			White six-panel door (locked)
 melos_tiles_doors_locked_01_49	doors/single			White six-panel door (locked)
 melos_tiles_doors_locked_01_50	doors/single			White six-panel door (locked)
 melos_tiles_doors_locked_01_51	doors/single			White six-panel door (locked)
-melos_tiles_doors_locked_01_4	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_5	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_6	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_7	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_8	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_9	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_10	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_11	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_12	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_13	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_14	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_15	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_28	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_29	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_30	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_31	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_52	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_53	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_54	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_55	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_61	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_62	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_63	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_88	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_89	doors/single			Brown six-panel door (locked)
-melos_tiles_doors_locked_01_90	doors/single			Brown six-panel door (locked)
 melos_tiles_doors_locked_01_26	doors/single			White four-pane glass door (locked)
 melos_tiles_doors_locked_01_27	doors/single			White four-pane glass door (locked)
 melos_tiles_doors_locked_01_32	doors/single			Light blue six-panel door (locked)
@@ -4222,39 +4029,10 @@ melos_tiles_doors_locked_01_36	doors/single			Beige six-panel door (locked)
 melos_tiles_doors_locked_01_37	doors/single			Beige six-panel door (locked)
 melos_tiles_doors_locked_01_38	doors/single			Beige six-panel door (locked)
 melos_tiles_doors_locked_01_39	doors/single			Beige six-panel door (locked)
-melos_tiles_doors_locked_01_40	doors/single			Black six-panel door (locked)
-melos_tiles_doors_locked_01_41	doors/single			Black six-panel door (locked)
-melos_tiles_doors_locked_01_42	doors/single			Black six-panel door (locked)
-melos_tiles_doors_locked_01_43	doors/single			Black and navy six-panel doors (locked)
-melos_tiles_doors_locked_01_44	doors/single			Black and navy six-panel doors (locked)
-melos_tiles_doors_locked_01_45	doors/single			Navy six-panel door (locked)
-melos_tiles_doors_locked_01_46	doors/single			Navy six-panel door (locked)
-melos_tiles_doors_locked_01_47	doors/single			Navy six-panel door (locked)
-melos_tiles_doors_locked_01_56	doors/single			Olive six-panel door (locked)
-melos_tiles_doors_locked_01_57	doors/single			Olive six-panel door (locked)
-melos_tiles_doors_locked_01_58	doors/single			Olive six-panel door (locked)
-melos_tiles_doors_locked_01_59	doors/single			Olive and maroon panel doors (locked)
-melos_tiles_doors_locked_01_60	doors/single			Olive and maroon panel doors (locked)
-melos_tiles_doors_locked_01_64	doors/single			Plain off-white door (locked)
-melos_tiles_doors_locked_01_65	doors/single			Plain off-white door (locked)
-melos_tiles_doors_locked_01_66	doors/single			Plain off-white door (locked)
-melos_tiles_doors_locked_01_84	doors/single			Plain off-white door (locked)
-melos_tiles_doors_locked_01_67	doors/single			Off-white windowed door (locked)
-melos_tiles_doors_locked_01_68	doors/single			Off-white windowed door (locked)
-melos_tiles_doors_locked_01_69	doors/single	medical,restaurant		White door with porthole (locked)
-melos_tiles_doors_locked_01_70	doors/single	medical,restaurant		White door with porthole (locked)
-melos_tiles_doors_locked_01_71	doors/single	medical,restaurant		White door with porthole (locked)
 melos_tiles_doors_locked_01_72	doors/single	industrial		Yellow metal door (locked)
 melos_tiles_doors_locked_01_73	doors/single	industrial		Yellow metal door (locked)
 melos_tiles_doors_locked_01_74	doors/single	industrial		Yellow metal door (locked)
 melos_tiles_doors_locked_01_75	doors/single	industrial		Yellow metal door (locked)
-melos_tiles_doors_locked_01_76	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_77	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_78	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_79	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_109	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_110	doors/single	industrial		Grey metal door (locked)
-melos_tiles_doors_locked_01_111	doors/single	industrial		Grey metal door (locked)
 melos_tiles_doors_locked_01_80	doors/single	industrial		Blue metal door (locked)
 melos_tiles_doors_locked_01_81	doors/single	industrial		Blue metal door (locked)
 melos_tiles_doors_locked_01_82	doors/single	industrial		Blue metal door (locked)
@@ -4263,11 +4041,6 @@ melos_tiles_doors_locked_01_85	doors/single	industrial		Off-white metal door (lo
 melos_tiles_doors_locked_01_86	doors/single	industrial		Off-white metal door (locked)
 melos_tiles_doors_locked_01_87	doors/single	industrial		Off-white metal door (locked)
 melos_tiles_doors_locked_01_116	doors/single	industrial		Off-white metal door (locked)
-melos_tiles_doors_locked_01_91	doors/single	industrial		Brown and green metal doors (locked)
-melos_tiles_doors_locked_01_92	doors/single	industrial		Brown and green metal doors (locked)
-melos_tiles_doors_locked_01_93	doors/single	industrial		Green metal door (locked)
-melos_tiles_doors_locked_01_94	doors/single	industrial		Green metal door (locked)
-melos_tiles_doors_locked_01_95	doors/single	industrial		Green metal door (locked)
 melos_tiles_doors_locked_01_96	doors/security	industrial,public		Yellow door with wired window (locked)
 melos_tiles_doors_locked_01_97	doors/security	industrial,public		Yellow door with wired window (locked)
 melos_tiles_doors_locked_01_98	doors/security	industrial,public		Yellow door with wired window (locked)
@@ -4276,11 +4049,6 @@ melos_tiles_doors_locked_01_100	doors/security	industrial,public		Black door wit
 melos_tiles_doors_locked_01_101	doors/security	industrial,public		Black door with wired window (locked)
 melos_tiles_doors_locked_01_102	doors/security	industrial,public		Black door with wired window (locked)
 melos_tiles_doors_locked_01_103	doors/security	industrial,public		Black door with wired window (locked)
-melos_tiles_doors_locked_01_104	doors/security	industrial,public		Purple door with wired window (locked)
-melos_tiles_doors_locked_01_105	doors/security	industrial,public		Purple door with wired window (locked)
-melos_tiles_doors_locked_01_106	doors/security	industrial,public		Purple door with wired window (locked)
-melos_tiles_doors_locked_01_107	doors/security	industrial,public		Purple and grey wired doors (locked)
-melos_tiles_doors_locked_01_108	doors/security	industrial,public		Purple and grey wired doors (locked)
 melos_tiles_doors_locked_01_112	doors/security	industrial,public		Brown door with wired window (locked)
 melos_tiles_doors_locked_01_113	doors/security	industrial,public		Brown door with wired window (locked)
 melos_tiles_doors_locked_01_114	doors/security	industrial,public		Brown door with wired window (locked)
@@ -4329,22 +4097,6 @@ melos_tiles_doors_locked_01a_44	doors/double	industrial,public	industrial	Navy m
 melos_tiles_doors_locked_01a_45	doors/double	industrial,public	industrial	Navy metal double door (locked)
 melos_tiles_doors_locked_01a_46	doors/double	industrial,public	industrial	Navy metal double door (locked)
 melos_tiles_doors_locked_01a_47	doors/double	industrial,public	industrial	Navy metal double door (locked)
-melos_tiles_doors_locked_01b_0	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_2	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_5	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_32	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_33	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_34	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_35	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_96	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_97	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_98	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_1	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_103	doors/single	shop	rundown	Barred "For Lease" door (locked)
-melos_tiles_doors_locked_01b_3	doors/single	shop	rundown	Brown shop door, boarded up (locked)
-melos_tiles_doors_locked_01b_4	doors/single	shop	rundown	Brown shop door, boarded up (locked)
-melos_tiles_doors_locked_01b_6	doors/single	shop	rundown	Brown shop door (locked)
-melos_tiles_doors_locked_01b_7	doors/single	shop	rundown	Brown shop door (locked)
 melos_tiles_doors_locked_01b_8	doors/double	shop	rundown	Brown boarded-up double door (locked)
 melos_tiles_doors_locked_01b_9	doors/double	shop	rundown	Brown boarded-up double door (locked)
 melos_tiles_doors_locked_01b_10	doors/double	shop	rundown	Brown boarded-up double door (locked)
@@ -4383,8 +4135,6 @@ melos_tiles_doors_locked_01b_46	doors/double	shop	rundown	Blue barred double doo
 melos_tiles_doors_locked_01b_47	doors/double	shop	rundown	Blue barred double door (locked)
 melos_tiles_doors_locked_01b_48	doors/single	shop	rundown	Red barred door with graffiti (locked)
 melos_tiles_doors_locked_01b_49	doors/single	shop	rundown	Red barred door with graffiti (locked)
-melos_tiles_doors_locked_01b_50	doors/single	shop	rundown	Red shop door (locked)
-melos_tiles_doors_locked_01b_51	doors/single	shop	rundown	Red barred "Closed" door (locked)
 melos_tiles_doors_locked_01b_52	doors/single	shop	rundown	Red barred "Closed" door (locked)
 melos_tiles_doors_locked_01b_53	doors/single	shop	rundown	Red barred "Closed" door (locked)
 melos_tiles_doors_locked_01b_54	doors/single	shop	rundown	Red shop door (locked)
@@ -4397,10 +4147,6 @@ melos_tiles_doors_locked_01b_60	doors/double	shop	rundown	Red barred double door
 melos_tiles_doors_locked_01b_61	doors/double	shop	rundown	Red barred double door (locked)
 melos_tiles_doors_locked_01b_62	doors/double	shop	rundown	Red barred double door (locked)
 melos_tiles_doors_locked_01b_63	doors/double	shop	rundown	Red barred double door (locked)
-melos_tiles_doors_locked_01b_64	doors/single	shop	rundown	Green US flag door, boarded (locked)
-melos_tiles_doors_locked_01b_67	doors/single	shop	rundown	Green US flag door, boarded (locked)
-melos_tiles_doors_locked_01b_65	doors/single	shop	rundown	Green boarded-up door (locked)
-melos_tiles_doors_locked_01b_66	doors/single	shop	rundown	Green door with torn US flag (locked)
 melos_tiles_doors_locked_01b_72	doors/double	shop	rundown	Green boarded-up double door (locked)
 melos_tiles_doors_locked_01b_73	doors/double	shop	rundown	Green boarded-up double door (locked)
 melos_tiles_doors_locked_01b_74	doors/double	shop	rundown	Green boarded-up double door (locked)
@@ -4421,8 +4167,6 @@ melos_tiles_doors_locked_01b_92	doors/double	shop	rundown	Black barred double do
 melos_tiles_doors_locked_01b_93	doors/double	shop	rundown	Black barred double door (locked)
 melos_tiles_doors_locked_01b_94	doors/double	shop	rundown	Black barred double door (locked)
 melos_tiles_doors_locked_01b_95	doors/double	shop	rundown	Black barred double door (locked)
-melos_tiles_doors_locked_01b_99	doors/single	shop	rundown	Grey louvred shop door (locked)
-melos_tiles_doors_locked_01b_100	doors/single	shop	rundown	Grey louvred shop door (locked)
 melos_tiles_doors_locked_01b_101	doors/single	shop	rundown	Grey louvred shop door (locked)
 melos_tiles_doors_locked_01b_102	doors/single	shop	rundown	Grey louvred shop door (locked)
 melos_tiles_doors_locked_01b_104	doors/double	shop	rundown	Grey louvred double door (locked)
@@ -4449,14 +4193,10 @@ melos_tiles_doors_special_01_0	doors/single		rundown	Grimy white door
 melos_tiles_doors_special_01_1	doors/single		rundown	Grimy white door
 melos_tiles_doors_special_01_10	doors/single		rundown	Grimy white door
 melos_tiles_doors_special_01_11	doors/single		rundown	Grimy white door
-melos_tiles_doors_special_01_2	doors/single		rundown	Door with "Stay Away" anarchy graffiti
-melos_tiles_doors_special_01_3	doors/single		rundown	White door with anarchy graffiti
-melos_tiles_doors_special_01_8	doors/single		rundown	White door with anarchy graffiti
 melos_tiles_doors_special_01_4	doors/single		rundown	Smashed brown panel door
 melos_tiles_doors_special_01_5	doors/single		rundown	Smashed brown panel door
 melos_tiles_doors_special_01_6	doors/single		rundown	Smashed brown panel door
 melos_tiles_doors_special_01_7	doors/single		rundown	Smashed brown panel door
-melos_tiles_doors_special_01_9	doors/single			Plain white door
 melos_tiles_doors_special_01_32	doors/double	shop,public	rundown	Glass double door, smashed
 melos_tiles_doors_special_01_33	doors/double	shop,public	rundown	Glass double door, smashed
 melos_tiles_doors_special_01_34	doors/double	shop,public	rundown	Glass double door, smashed

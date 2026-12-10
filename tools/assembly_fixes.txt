@@ -5204,3 +5204,542 @@ reject melos_tiles_doors_special_01_109  # single door leaves 109+110 are not a 
 reject melos_tiles_doors_special_01_125  # single door leaves 125+126 are not a pair
 reject industry_02_overgrown_Simon_MD_79 industry_02_overgrown_Simon_MD_80 industry_02_overgrown_Simon_MD_81 industry_02_overgrown_Simon_MD_85 industry_02_overgrown_Simon_MD_86 industry_02_overgrown_Simon_MD_87 industry_02_overgrown_Simon_MD_88 industry_02_overgrown_Simon_MD_89 industry_02_overgrown_Simon_MD_105 industry_02_overgrown_Simon_MD_106 industry_02_overgrown_Simon_MD_117 industry_02_overgrown_Simon_MD_118 industry_02_overgrown_Simon_MD_149 industry_02_overgrown_Simon_MD_150 industry_02_overgrown_Simon_MD_179 industry_02_overgrown_Simon_MD_180 industry_02_overgrown_Simon_MD_210 industry_02_overgrown_Simon_MD_235 industry_02_overgrown_Simon_MD_243 
 nopuz industry_02_overgrown_Simon_MD_79 industry_02_overgrown_Simon_MD_80 industry_02_overgrown_Simon_MD_81 industry_02_overgrown_Simon_MD_85 industry_02_overgrown_Simon_MD_86 industry_02_overgrown_Simon_MD_87 industry_02_overgrown_Simon_MD_88 industry_02_overgrown_Simon_MD_89 industry_02_overgrown_Simon_MD_105 industry_02_overgrown_Simon_MD_106 industry_02_overgrown_Simon_MD_117 industry_02_overgrown_Simon_MD_118 industry_02_overgrown_Simon_MD_149 industry_02_overgrown_Simon_MD_150 industry_02_overgrown_Simon_MD_179 industry_02_overgrown_Simon_MD_180 industry_02_overgrown_Simon_MD_210 industry_02_overgrown_Simon_MD_235 industry_02_overgrown_Simon_MD_243 
+
+# structures reassembled by hand (parallel pass): mixsignsb
+# final_1: signs_one-off_02: FRYER TOOKS FISH N' CHIPS, split from FOSSOIL FIELD (was auto group with 401-413) (sure)
+place signs_one-off_02_40@0,5,0 signs_one-off_02_41@0,4,0 signs_one-off_02_42@0,3,0 signs_one-off_02_43@0,2,0 signs_one-off_02_44@0,1,0 signs_one-off_02_45@0,0,0
+# final_2: signs_one-off_02: FOSSOIL FIELD big letters, facing E, 14 slices along dy; split from FRYER TOOKS (sure)
+place signs_one-off_02_400@0,13,0 signs_one-off_02_401@0,12,0 signs_one-off_02_402@0,11,0 signs_one-off_02_403@0,10,0 signs_one-off_02_404@0,9,0 signs_one-off_02_405@0,8,0 signs_one-off_02_406@0,7,0 signs_one-off_02_407@0,6,0 signs_one-off_02_408@0,5,0 signs_one-off_02_409@0,4,0 signs_one-off_02_410@0,3,0 signs_one-off_02_411@0,2,0 signs_one-off_02_412@0,1,0 signs_one-off_02_413@0,0,0
+# final_3: signs_one-off_02: FOSSOIL FIELD big letters, facing S, 13 slices along dx (were stacked onto each other) (sure)
+place signs_one-off_02_387@0,0,0 signs_one-off_02_388@1,0,0 signs_one-off_02_389@2,0,0 signs_one-off_02_390@3,0,0 signs_one-off_02_391@4,0,0 signs_one-off_02_392@5,0,0 signs_one-off_02_393@6,0,0 signs_one-off_02_394@7,0,0 signs_one-off_02_395@8,0,0 signs_one-off_02_396@9,0,0 signs_one-off_02_397@10,0,0 signs_one-off_02_398@11,0,0 signs_one-off_02_399@12,0,0
+# final_4: signs_one-off_02: CONVEN-U-MART green letters; 277/278 were joined to Spitfire 267/268 (sure; same as 02_on hand line)
+place signs_one-off_02_274@0,0,0 signs_one-off_02_275@1,0,0 signs_one-off_02_276@2,0,0 signs_one-off_02_277@3,0,0 signs_one-off_02_278@4,0,0
+# final_5: signs_one-off_02: Spitfire FASHION orange sign, 5 slices; split from CONVEN-U-MART (sure; same as 02_on)
+place signs_one-off_02_264@0,4,0 signs_one-off_02_265@0,3,0 signs_one-off_02_266@0,2,0 signs_one-off_02_267@0,1,0 signs_one-off_02_268@0,0,0
+# final_6: signs_one-off_02: 24-HOUR ESSENTIALS red neon; was joined to MULDRAUGH letters 329/330 (sure)
+place signs_one-off_02_320@0,0,0 signs_one-off_02_321@1,0,0 signs_one-off_02_322@2,0,0
+# final_7: signs_one-off_02: MULDRAUGH big grey 3D letters; split from 24-HOUR ESSENTIALS (likely)
+place signs_one-off_02_328@0,5,0 signs_one-off_02_329@0,4,0 signs_one-off_02_330@0,3,0 signs_one-off_02_331@0,2,0 signs_one-off_02_332@0,1,0 signs_one-off_02_333@0,0,0
+# final_8: signs_one-off_02: U-STORE-IT; was corner-joined to FAMILY FUNZONE (sure)
+place signs_one-off_02_359@0,0,0 signs_one-off_02_363@1,0,0 signs_one-off_02_364@2,0,0 signs_one-off_02_365@3,0,0 signs_one-off_02_366@4,0,0 signs_one-off_02_367@5,0,0 signs_one-off_02_376@6,0,0 signs_one-off_02_377@7,0,0
+# final_9: signs_one-off_02: -FAMILY- FUNZONE; split from U-STORE-IT (sure)
+place signs_one-off_02_368@0,6,0 signs_one-off_02_369@0,5,0 signs_one-off_02_370@0,4,0 signs_one-off_02_371@0,3,0 signs_one-off_02_372@0,2,0 signs_one-off_02_373@0,1,0 signs_one-off_02_374@0,0,0
+# final_10: signs_one-off_02: expresso espresso; split from Paletti and Evan Philips (sure)
+place signs_one-off_02_427@0,2,0 signs_one-off_02_428@0,1,0 signs_one-off_02_429@0,0,0
+# final_11: signs_one-off_02: Paletti ART SUPPLIES (only these two slices on the sheet); split from expresso / Evan Philips (sure)
+place signs_one-off_02_430@0,1,0 signs_one-off_02_431@0,0,0
+# final_12: signs_one-off_02: EVAN PHILIPS TAX & ACCOUNTING; split from expresso / Paletti (sure)
+place signs_one-off_02_432@0,2,0 signs_one-off_02_433@0,1,0 signs_one-off_02_434@0,0,0
+# final_13: signs_one-off_02: KENTUCKY STATE PRISON engraved; split out of 28-tile jumble g23556, its layout kept (sure)
+place signs_one-off_02_216@0,7,0 signs_one-off_02_217@0,6,0 signs_one-off_02_218@0,5,0 signs_one-off_02_219@0,4,0 signs_one-off_02_220@0,3,0 signs_one-off_02_221@0,2,0 signs_one-off_02_222@0,1,0 signs_one-off_02_223@0,0,0
+# final_14: signs_one-off_02: WEST MAPLE COUNTRY CLUB engraved; 233/236 were in jumble g23556 (sure)
+place signs_one-off_02_232@0,0,0 signs_one-off_02_233@1,0,0 signs_one-off_02_234@2,0,0 signs_one-off_02_235@3,0,0 signs_one-off_02_236@4,0,0 signs_one-off_02_237@5,0,0
+# final_15: signs_one-off_02: ROSEWOOD CHRISTIAN CHURCH engraved; 204/205 were in jumble g23556 (sure)
+place signs_one-off_02_204@2,0,0 signs_one-off_02_205@3,0,0 signs_one-off_02_206@4,0,0 signs_one-off_02_207@5,0,0 signs_one-off_02_214@0,0,0 signs_one-off_02_215@1,0,0
+# final_16: signs_one-off_02: SACRED FLAME CHURCH engraved; 324/325 were in jumble g23556 (sure)
+place signs_one-off_02_324@0,0,0 signs_one-off_02_325@1,0,0 signs_one-off_02_326@2,0,0 signs_one-off_02_327@3,0,0
+# final_17: signs_one-off_02: HOLY GRACE CHURCH engraved; 296/297 were in jumble g23556 (sure)
+place signs_one-off_02_296@0,0,0 signs_one-off_02_297@1,0,0 signs_one-off_02_298@2,0,0
+# final_18: signs_one-off_02: BEEYER'S dark engraved lettering; split out of jumble g23556 (likely)
+place signs_one-off_02_101@0,5,0 signs_one-off_02_102@0,4,0 signs_one-off_02_103@0,3,0 signs_one-off_02_112@0,2,0 signs_one-off_02_120@0,1,0 signs_one-off_02_121@0,0,0
+# final_19: signs_one-off_02: script monogram, copy A; split out of jumble g23556 (likely)
+place signs_one-off_02_229@0,1,0 signs_one-off_02_230@0,0,0
+# final_20: signs_one-off_02: script monogram, copy B; split out of jumble g23556 (likely)
+place signs_one-off_02_238@0,0,0 signs_one-off_02_239@1,0,0
+# final_21: signs_one-off_02: engraved script sign (Old ... de Croix); 421/422 were in jumble g23556 (likely)
+place signs_one-off_02_420@0,3,0 signs_one-off_02_421@0,2,0 signs_one-off_02_422@0,1,0 signs_one-off_02_423@0,0,0
+# final_22: signs_one-off_02: cafe of WONDERS; 461/462 were in reverse order (sure)
+place signs_one-off_02_460@0,3,0 signs_one-off_02_461@0,2,0 signs_one-off_02_462@0,1,0 signs_one-off_02_463@0,0,0
+# final_23: signs_one-off_02: NITE green letters; slices were stacked onto each other (likely)
+place signs_one-off_02_16@0,0,0 signs_one-off_02_17@1,0,0 signs_one-off_02_18@2,0,0 signs_one-off_02_19@3,0,0
+# final_24: signs_one-off_02: PAWN $$$ SHOP; slices were stacked (sure)
+place signs_one-off_02_51@0,0,0 signs_one-off_02_52@1,0,0 signs_one-off_02_53@2,0,0 signs_one-off_02_54@3,0,0 signs_one-off_02_55@4,0,0
+# final_25: signs_one-off_02: DU CASE APARTMENTS; slices were stacked (sure)
+place signs_one-off_02_61@0,0,0 signs_one-off_02_62@1,0,0 signs_one-off_02_63@2,0,0 signs_one-off_02_69@3,0,0 signs_one-off_02_70@4,0,0 signs_one-off_02_71@5,0,0
+# final_26: signs_one-off_02: READY PREP / ARMY ISSUE SURPLUS; slices were stacked (sure)
+place signs_one-off_02_128@0,9,0 signs_one-off_02_129@0,8,0 signs_one-off_02_130@0,7,0 signs_one-off_02_131@0,6,0 signs_one-off_02_132@0,5,0 signs_one-off_02_133@0,4,0 signs_one-off_02_134@0,3,0 signs_one-off_02_135@0,2,0 signs_one-off_02_136@0,1,0 signs_one-off_02_137@0,0,0
+# final_27: signs_one-off_02: JIM'S AUTOSHOP; 140/141 swapped, 142/143 missing (sure)
+place signs_one-off_02_138@0,5,0 signs_one-off_02_139@0,4,0 signs_one-off_02_140@0,3,0 signs_one-off_02_141@0,2,0 signs_one-off_02_142@0,1,0 signs_one-off_02_143@0,0,0
+# final_28: signs_one-off_02: CHAPELMOUNT DOWNS; slices were stacked (sure)
+place signs_one-off_02_152@0,9,0 signs_one-off_02_153@0,8,0 signs_one-off_02_154@0,7,0 signs_one-off_02_155@0,6,0 signs_one-off_02_156@0,5,0 signs_one-off_02_157@0,4,0 signs_one-off_02_158@0,3,0 signs_one-off_02_159@0,2,0 signs_one-off_02_166@0,1,0 signs_one-off_02_167@0,0,0
+# final_29: signs_one-off_02: SKY BLUE BANKING (sure)
+place signs_one-off_02_160@0,4,0 signs_one-off_02_161@0,3,0 signs_one-off_02_162@0,2,0 signs_one-off_02_163@0,1,0 signs_one-off_02_164@0,0,0
+# final_30: signs_one-off_02: SHADY OAKS NURSING HOME; slices were stacked (sure)
+place signs_one-off_02_168@0,0,0 signs_one-off_02_169@1,0,0 signs_one-off_02_170@2,0,0 signs_one-off_02_171@3,0,0 signs_one-off_02_172@4,0,0 signs_one-off_02_173@5,0,0 signs_one-off_02_174@6,0,0 signs_one-off_02_175@7,0,0 signs_one-off_02_182@8,0,0 signs_one-off_02_183@9,0,0
+# final_31: signs_one-off_02: Lenny's CAR REPAIR; slices were stacked (sure)
+place signs_one-off_02_224@0,4,0 signs_one-off_02_225@0,3,0 signs_one-off_02_226@0,2,0 signs_one-off_02_227@0,1,0 signs_one-off_02_228@0,0,0
+# final_32: signs_one-off_02: ELECTROMAX MANUFACTURING; slices were stacked (sure)
+place signs_one-off_02_248@0,0,0 signs_one-off_02_249@1,0,0 signs_one-off_02_250@2,0,0 signs_one-off_02_251@3,0,0 signs_one-off_02_252@4,0,0 signs_one-off_02_253@5,0,0
+# final_33: signs_one-off_02: HAVE A BUTCHER'S; slices were stacked (sure)
+place signs_one-off_02_440@0,3,0 signs_one-off_02_441@0,2,0 signs_one-off_02_442@0,1,0 signs_one-off_02_443@0,0,0
+# final_34: signs_one-off_02: HOMEWARD REAL ESTATE; 458/459 were reversed (likely)
+place signs_one-off_02_456@0,3,0 signs_one-off_02_457@0,2,0 signs_one-off_02_458@0,1,0 signs_one-off_02_459@0,0,0
+# final_35: signs_one-off_02: KNOX MILITARY APARTMENTS; slices were stacked (sure)
+place signs_one-off_02_312@0,0,0 signs_one-off_02_313@1,0,0 signs_one-off_02_314@2,0,0 signs_one-off_02_315@3,0,0 signs_one-off_02_316@4,0,0 signs_one-off_02_317@5,0,0 signs_one-off_02_318@6,0,0 signs_one-off_02_319@7,0,0
+# final_36: signs_one-off_02: GAS N MORE, same layout as lit (sure)
+place signs_one-off_02_240@0,4,0 signs_one-off_02_241@0,3,0 signs_one-off_02_242@0,2,0 signs_one-off_02_243@0,1,0 signs_one-off_02_244@0,0,0
+# final_37: signs_one-off_02: WAITES MOTEL, same layout as lit (sure)
+place signs_one-off_02_299@0,4,0 signs_one-off_02_300@0,3,0 signs_one-off_02_301@0,2,0 signs_one-off_02_302@0,1,0 signs_one-off_02_303@0,0,0
+# final_38: signs_one-off_02: PRE-OWNED CARS, same layout as lit (sure)
+place signs_one-off_02_490@0,0,0 signs_one-off_02_491@1,0,0 signs_one-off_02_492@2,0,0 signs_one-off_02_493@3,0,0 signs_one-off_02_494@4,0,0 signs_one-off_02_495@5,0,0
+# final_39: signs_one-off_02: RED OWL INN, same layout as lit (sure)
+place signs_one-off_02_66@0,0,0 signs_one-off_02_67@1,0,0 signs_one-off_02_68@2,0,0
+# final_40: signs_one-off_02: ECONO ROOM$, same layout as lit (sure)
+place signs_one-off_02_208@0,4,0 signs_one-off_02_209@0,3,0 signs_one-off_02_210@0,2,0 signs_one-off_02_211@0,1,0 signs_one-off_02_212@0,0,0
+# final_41: signs_one-off_02: Spitfire small sign, same as 02_on hand line 424-426 (sure)
+place signs_one-off_02_424@0,2,0 signs_one-off_02_425@0,1,0 signs_one-off_02_426@0,0,0
+# final_42: signs_one-off_02_on: RED OWL INN lit; was joined to ECONO ROOMS 208-210 (sure)
+place signs_one-off_02_on_66@0,0,0 signs_one-off_02_on_67@1,0,0 signs_one-off_02_on_68@2,0,0
+# final_43: signs_one-off_02_on: ECONO ROOM$ lit, 5 slices; split from RED OWL INN (sure)
+place signs_one-off_02_on_208@0,4,0 signs_one-off_02_on_209@0,3,0 signs_one-off_02_on_210@0,2,0 signs_one-off_02_on_211@0,1,0 signs_one-off_02_on_212@0,0,0
+# final_44: signs_one-off_02_on: Ruby Gas lit; was corner-joined to FAMILY FUNZONE 371-374 (sure)
+place signs_one-off_02_on_338@0,0,0 signs_one-off_02_on_339@1,0,0 signs_one-off_02_on_340@2,0,0 signs_one-off_02_on_341@3,0,0
+# final_45: signs_one-off_02_on: -FAMILY- FUNZONE lit, whole (sure)
+place signs_one-off_02_on_368@0,6,0 signs_one-off_02_on_369@0,5,0 signs_one-off_02_on_370@0,4,0 signs_one-off_02_on_371@0,3,0 signs_one-off_02_on_372@0,2,0 signs_one-off_02_on_373@0,1,0 signs_one-off_02_on_374@0,0,0
+# final_46: signs_one-off_02_on: GAS N MORE lit; slices were stacked (sure)
+place signs_one-off_02_on_240@0,4,0 signs_one-off_02_on_241@0,3,0 signs_one-off_02_on_242@0,2,0 signs_one-off_02_on_243@0,1,0 signs_one-off_02_on_244@0,0,0
+# final_47: signs_one-off_02_on: WAITES MOTEL lit; slices were stacked (sure)
+place signs_one-off_02_on_299@0,4,0 signs_one-off_02_on_300@0,3,0 signs_one-off_02_on_301@0,2,0 signs_one-off_02_on_302@0,1,0 signs_one-off_02_on_303@0,0,0
+# final_48: signs_one-off_02_on: KNOX MILITARY APARTMENTS lit; slices were stacked (sure)
+place signs_one-off_02_on_312@0,0,0 signs_one-off_02_on_313@1,0,0 signs_one-off_02_on_314@2,0,0 signs_one-off_02_on_315@3,0,0 signs_one-off_02_on_316@4,0,0 signs_one-off_02_on_317@5,0,0 signs_one-off_02_on_318@6,0,0 signs_one-off_02_on_319@7,0,0
+# final_49: signs_one-off_02_on: PRE-OWNED CARS lit; slices were stacked (sure)
+place signs_one-off_02_on_490@0,0,0 signs_one-off_02_on_491@1,0,0 signs_one-off_02_on_492@2,0,0 signs_one-off_02_on_493@3,0,0 signs_one-off_02_on_494@4,0,0 signs_one-off_02_on_495@5,0,0
+# final_50: signs_one-off_03: CONVEN-U-MART, split from MEDICAL CENTER (g30785) (sure)
+place signs_one-off_03_125@0,4,0 signs_one-off_03_126@0,3,0 signs_one-off_03_127@0,2,0 signs_one-off_03_133@0,1,0 signs_one-off_03_134@0,0,0
+# final_51: signs_one-off_03: MEDICAL CENTER +, split from CONVEN-U-MART (g30785) (sure)
+place signs_one-off_03_147@0,0,0 signs_one-off_03_148@1,0,0 signs_one-off_03_149@2,0,0 signs_one-off_03_150@3,0,0 signs_one-off_03_151@4,0,0
+# final_52: signs_one-off_03_on: CONVEN-U-MART lit, split from MEDICAL CENTER (g30817) (sure)
+place signs_one-off_03_on_125@0,4,0 signs_one-off_03_on_126@0,3,0 signs_one-off_03_on_127@0,2,0 signs_one-off_03_on_133@0,1,0 signs_one-off_03_on_134@0,0,0
+# final_53: signs_one-off_03_on: MEDICAL CENTER + lit, split from CONVEN-U-MART (g30817) (sure)
+place signs_one-off_03_on_147@0,0,0 signs_one-off_03_on_148@1,0,0 signs_one-off_03_on_149@2,0,0 signs_one-off_03_on_150@3,0,0 signs_one-off_03_on_151@4,0,0
+# final_54: signs_one-off_03: DRESSED TO THE 90s, split from PLAZA (g30777) (sure)
+place signs_one-off_03_32@0,3,0 signs_one-off_03_33@0,2,0 signs_one-off_03_34@0,1,0 signs_one-off_03_35@0,0,0
+# final_55: signs_one-off_03: PLAZA dark letters, dx facing, split from DRESSED TO THE 90s (g30777) (sure)
+place signs_one-off_03_60@0,0,0 signs_one-off_03_61@1,0,0 signs_one-off_03_62@2,0,0 signs_one-off_03_63@3,0,0
+# final_56: signs_one-off_03_on: DRESSED TO THE 90s lit, split from Sleep Eazzze (g30810) (sure)
+place signs_one-off_03_on_32@0,3,0 signs_one-off_03_on_33@0,2,0 signs_one-off_03_on_34@0,1,0 signs_one-off_03_on_35@0,0,0
+# final_57: signs_one-off_03: expresso espresso sign, from g30778 (38-39) + loose 23,36,37 (sure)
+place signs_one-off_03_23@0,0,0 signs_one-off_03_36@1,0,0 signs_one-off_03_37@2,0,0 signs_one-off_03_38@3,0,0 signs_one-off_03_39@4,0,0
+# final_58: signs_one-off_03_on: expresso espresso lit, from g30809 + g30811 (38-39) (sure)
+place signs_one-off_03_on_23@0,0,0 signs_one-off_03_on_36@1,0,0 signs_one-off_03_on_37@2,0,0 signs_one-off_03_on_38@3,0,0 signs_one-off_03_on_39@4,0,0
+# final_59: signs_one-off_03: SLEEP EAZZZE INN oval, dy facing (96,97 + 89,90 were two groups) (sure)
+place signs_one-off_03_89@0,1,0 signs_one-off_03_90@0,0,0 signs_one-off_03_96@0,3,0 signs_one-off_03_97@0,2,0
+# final_60: signs_one-off_03_on: SLEEP EAZZZE INN oval lit, dx facing, split from DRESSED TO THE 90s (g30810) (sure)
+place signs_one-off_03_on_80@1,0,0 signs_one-off_03_on_81@2,0,0 signs_one-off_03_on_82@3,0,0 signs_one-off_03_on_88@0,0,0
+# final_61: signs_one-off_03_on: SLEEP EAZZZE INN oval lit, dy facing, split from expresso (g30811) + g30814 (sure)
+place signs_one-off_03_on_89@0,1,0 signs_one-off_03_on_90@0,0,0 signs_one-off_03_on_96@0,3,0 signs_one-off_03_on_97@0,2,0
+# final_62: signs_one-off_03: TOPCROWN dark letters, dy facing, from g30778 (47,48) + g23654 (49,56) + loose 45,46 (likely)
+place signs_one-off_03_45@0,5,0 signs_one-off_03_46@0,4,0 signs_one-off_03_47@0,3,0 signs_one-off_03_48@0,2,0 signs_one-off_03_49@0,1,0 signs_one-off_03_56@0,0,0
+# final_63: signs_one-off_03: TOPCROWN dark letters, dx facing, split from jumble g23649 (sure)
+place signs_one-off_03_50@0,0,0 signs_one-off_03_51@1,0,0 signs_one-off_03_52@2,0,0 signs_one-off_03_53@3,0,0 signs_one-off_03_54@4,0,0 signs_one-off_03_55@5,0,0
+# final_64: signs_one-off_03: PUBLIC LIBRARY / LOUISVILLE, from jumble g23649 (4,5) + loose 6-11 (sure)
+place signs_one-off_03_4@0,7,0 signs_one-off_03_5@0,6,0 signs_one-off_03_6@0,5,0 signs_one-off_03_7@0,4,0 signs_one-off_03_8@0,3,0 signs_one-off_03_9@0,2,0 signs_one-off_03_10@0,1,0 signs_one-off_03_11@0,0,0
+# final_65: signs_one-off_03: OAK PARK APARTMENTS, from jumble g23649 (164,165) + loose 163,166,167 (sure)
+place signs_one-off_03_163@0,4,0 signs_one-off_03_164@0,3,0 signs_one-off_03_165@0,2,0 signs_one-off_03_166@0,1,0 signs_one-off_03_167@0,0,0
+# final_66: signs_one-off_03: MARKSON & CO OFFICES, from jumble g23649 (368,369) + g23654 (221,222) + loose 370-372 (sure)
+place signs_one-off_03_221@0,1,0 signs_one-off_03_222@0,0,0 signs_one-off_03_368@0,6,0 signs_one-off_03_369@0,5,0 signs_one-off_03_370@0,4,0 signs_one-off_03_371@0,3,0 signs_one-off_03_372@0,2,0
+# final_67: signs_one-off_03: WALTER & PERRY LEGAL FIRM, split from g23654 (26,27) + loose 24,25 (sure)
+place signs_one-off_03_24@0,3,0 signs_one-off_03_25@0,2,0 signs_one-off_03_26@0,1,0 signs_one-off_03_27@0,0,0
+# final_68: signs_one-off_03: CITY HALL A.D. 1871 (was overlapped in g23650) (sure)
+place signs_one-off_03_12@0,3,0 signs_one-off_03_13@0,2,0 signs_one-off_03_14@0,1,0 signs_one-off_03_15@0,0,0 signs_one-off_03_16@0,6,0 signs_one-off_03_17@0,5,0 signs_one-off_03_18@0,4,0
+# final_69: signs_one-off_03_on: CITY HALL A.D. 1871 lit (was overlapped in g23737) (sure)
+place signs_one-off_03_on_12@0,3,0 signs_one-off_03_on_13@0,2,0 signs_one-off_03_on_14@0,1,0 signs_one-off_03_on_15@0,0,0 signs_one-off_03_on_16@0,6,0 signs_one-off_03_on_17@0,5,0 signs_one-off_03_on_18@0,4,0
+# final_70: signs_one-off_03: LOUISVILLE EXPO CENTER, dx facing, from g23686 (192-196) + g30788 (197-199) + loose 191,182,183 (likely)
+place signs_one-off_03_182@9,0,0 signs_one-off_03_183@10,0,0 signs_one-off_03_191@5,0,0 signs_one-off_03_192@0,0,0 signs_one-off_03_193@1,0,0 signs_one-off_03_194@2,0,0 signs_one-off_03_195@3,0,0 signs_one-off_03_196@4,0,0 signs_one-off_03_197@6,0,0 signs_one-off_03_198@7,0,0 signs_one-off_03_199@8,0,0
+# final_71: signs_one-off_03: LOUISVILLE EXPO CENTER, dy facing, from g30788 (201-203) + g23686 (188,189) + loose 200,204-207,190 (sure)
+place signs_one-off_03_188@0,2,0 signs_one-off_03_189@0,1,0 signs_one-off_03_190@0,0,0 signs_one-off_03_200@0,10,0 signs_one-off_03_201@0,9,0 signs_one-off_03_202@0,8,0 signs_one-off_03_203@0,7,0 signs_one-off_03_204@0,6,0 signs_one-off_03_205@0,5,0 signs_one-off_03_206@0,4,0 signs_one-off_03_207@0,3,0
+# final_72: signs_one-off_03: LOUISVILLE STATE UNIVERSITY + LSU flag, split from g23695 + loose 241,246,247,248 (sure)
+place signs_one-off_03_240@0,7,0 signs_one-off_03_241@0,6,0 signs_one-off_03_242@0,5,0 signs_one-off_03_243@0,4,0 signs_one-off_03_244@0,3,0 signs_one-off_03_245@0,2,0 signs_one-off_03_246@0,1,0 signs_one-off_03_247@0,0,0 signs_one-off_03_248@0,11,0 signs_one-off_03_249@0,10,0 signs_one-off_03_250@0,9,0 signs_one-off_03_251@0,8,0
+# final_73: signs_one-off_03: LSU SOUTH DORMS, split from g23695 (sure)
+place signs_one-off_03_305@0,0,0 signs_one-off_03_306@1,0,0 signs_one-off_03_307@2,0,0 signs_one-off_03_308@3,0,0 signs_one-off_03_309@4,0,0 signs_one-off_03_310@5,0,0
+# final_74: signs_one-off_03: LSU ATHLETIC CENTER, from g23695 (294,295) + g30793 (292,293) + loose 291,287 (sure)
+place signs_one-off_03_287@5,0,0 signs_one-off_03_291@0,0,0 signs_one-off_03_292@1,0,0 signs_one-off_03_293@2,0,0 signs_one-off_03_294@3,0,0 signs_one-off_03_295@4,0,0
+# final_75: signs_one-off_03: LSU flag logo, split from g30791 (sure)
+place signs_one-off_03_281@0,0,0 signs_one-off_03_282@1,0,0
+# final_76: signs_one-off_03: COURTHOUSE, split from g23667 (99,100) + loose 98,101 (sure)
+place signs_one-off_03_98@0,3,0 signs_one-off_03_99@0,2,0 signs_one-off_03_100@0,1,0 signs_one-off_03_101@0,0,0
+# final_77: signs_one-off_03: E. WRAYBURN BUILDING, split from g23667 (160,162) + loose 161 (sure)
+place signs_one-off_03_160@0,2,0 signs_one-off_03_161@0,1,0 signs_one-off_03_162@0,0,0
+# final_78: signs_one-off_03: Oasis swirl logo, dx facing, split from the dy one (g30787) (sure)
+place signs_one-off_03_176@0,0,0 signs_one-off_03_177@1,0,0 signs_one-off_03_178@2,0,0
+# final_79: signs_one-off_03: Oasis swirl logo, dy facing, split from the dx one (g30787) (sure)
+place signs_one-off_03_179@0,2,0 signs_one-off_03_180@0,1,0 signs_one-off_03_181@0,0,0
+# final_80: signs_one-off_03_on: Oasis swirl logo lit, dx facing (g30820) (sure)
+place signs_one-off_03_on_176@0,0,0 signs_one-off_03_on_177@1,0,0 signs_one-off_03_on_178@2,0,0
+# final_81: signs_one-off_03_on: Oasis swirl logo lit, dy facing (g30820) (sure)
+place signs_one-off_03_on_179@0,2,0 signs_one-off_03_on_180@0,1,0 signs_one-off_03_on_181@0,0,0
+# final_82: signs_one-off_03: music note + JUKE BOX BOWLING, split from BETTER FURNISHINGS (g30802), with loose 388,389 as in its lit twin (sure)
+place signs_one-off_03_388@0,0,0 signs_one-off_03_389@1,0,0 signs_one-off_03_416@2,0,0 signs_one-off_03_417@3,0,0 signs_one-off_03_418@4,0,0 signs_one-off_03_419@5,0,0 signs_one-off_03_420@6,0,0 signs_one-off_03_421@7,0,0 signs_one-off_03_422@8,0,0 signs_one-off_03_423@9,0,0
+# final_83: signs_one-off_03: BETTER FURNISHINGS, split from JUKE BOX BOWLING (g30802) (sure)
+place signs_one-off_03_424@0,7,0 signs_one-off_03_425@0,6,0 signs_one-off_03_426@0,5,0 signs_one-off_03_427@0,4,0 signs_one-off_03_428@0,3,0 signs_one-off_03_429@0,2,0 signs_one-off_03_430@0,1,0 signs_one-off_03_431@0,0,0
+# final_84: signs_one-off_03: LIQUORTI-SPLIT / OPEN 24 HOURS, from g30794 + g23702 + g30797 + loose 338 (sure)
+place signs_one-off_03_304@0,0,0 signs_one-off_03_318@1,0,0 signs_one-off_03_319@2,0,0 signs_one-off_03_336@3,0,0 signs_one-off_03_337@4,0,0 signs_one-off_03_338@5,0,0 signs_one-off_03_339@6,0,0 signs_one-off_03_340@7,0,0 signs_one-off_03_341@8,0,0 signs_one-off_03_342@9,0,0 signs_one-off_03_343@10,0,0
+# final_85: signs_one-off_03_on: LIQUORTI-SPLIT lit (only 336-343 exist lit), same frame as unlit (g23766 + g30825) (sure)
+place signs_one-off_03_on_336@0,0,0 signs_one-off_03_on_337@1,0,0 signs_one-off_03_on_338@2,0,0 signs_one-off_03_on_339@3,0,0 signs_one-off_03_on_340@4,0,0 signs_one-off_03_on_341@5,0,0 signs_one-off_03_on_342@6,0,0 signs_one-off_03_on_343@7,0,0
+# final_86: signs_one-off_03: ZLATKO'S (was overlapped in g23703) + loose 312,315 (sure)
+place signs_one-off_03_312@0,5,0 signs_one-off_03_313@0,4,0 signs_one-off_03_314@0,3,0 signs_one-off_03_315@0,2,0 signs_one-off_03_316@0,1,0 signs_one-off_03_317@0,0,0
+# final_87: signs_one-off_03: LOUISVILLE TRAIN STATION (was overlapped in g23714) + loose pieces (sure)
+place signs_one-off_03_373@0,0,0 signs_one-off_03_374@1,0,0 signs_one-off_03_375@2,0,0 signs_one-off_03_376@3,0,0 signs_one-off_03_377@4,0,0 signs_one-off_03_378@5,0,0 signs_one-off_03_379@6,0,0 signs_one-off_03_380@7,0,0 signs_one-off_03_381@8,0,0 signs_one-off_03_382@9,0,0 signs_one-off_03_383@10,0,0
+# final_88: signs_one-off_03: LOUISVILLE ANIMAL HOSPITAL (455 and 471 overlapped in g23728; 469 added, as in lit twin g23771) (sure)
+place signs_one-off_03_452@0,6,0 signs_one-off_03_453@0,5,0 signs_one-off_03_454@0,4,0 signs_one-off_03_455@0,3,0 signs_one-off_03_469@0,2,0 signs_one-off_03_470@0,1,0 signs_one-off_03_471@0,0,0
+# final_89: signs_one-off_03_on: LOUISVILLE POLICE DEPARTMENT AND DETENTION SERVICES lit (was overlapped in g23750) (sure)
+place signs_one-off_03_on_104@0,7,0 signs_one-off_03_on_105@0,6,0 signs_one-off_03_on_106@0,5,0 signs_one-off_03_on_107@0,4,0 signs_one-off_03_on_108@0,3,0 signs_one-off_03_on_109@0,2,0 signs_one-off_03_on_110@0,1,0 signs_one-off_03_on_111@0,0,0
+# final_90: signs_one-off_03: LOUISVILLE POLICE DEPARTMENT AND DETENTION SERVICES, unlit twin of the lit line (sure)
+place signs_one-off_03_104@0,7,0 signs_one-off_03_105@0,6,0 signs_one-off_03_106@0,5,0 signs_one-off_03_107@0,4,0 signs_one-off_03_108@0,3,0 signs_one-off_03_109@0,2,0 signs_one-off_03_110@0,1,0 signs_one-off_03_111@0,0,0
+# final_91: signs_one-off_03_on: THE REAL SWEAT lit, split from EDEN'S (g30815) + g30816 (123,124) (sure)
+place signs_one-off_03_on_120@0,4,0 signs_one-off_03_on_121@0,3,0 signs_one-off_03_on_122@0,2,0 signs_one-off_03_on_123@0,1,0 signs_one-off_03_on_124@0,0,0
+# final_92: signs_one-off_03: THE REAL SWEAT, unlit twin (loose 120-124) (sure)
+place signs_one-off_03_120@0,4,0 signs_one-off_03_121@0,3,0 signs_one-off_03_122@0,2,0 signs_one-off_03_123@0,1,0 signs_one-off_03_124@0,0,0
+# final_93: signs_one-off_03_on: EDEN'S lit, split from THE REAL SWEAT (g30815), same layout as unlit g23681 (sure)
+place signs_one-off_03_on_168@0,0,0 signs_one-off_03_on_169@1,0,0 signs_one-off_03_on_170@2,0,0 signs_one-off_03_on_171@3,0,0
+# final_94: signs_one-off_03_on: Tastee Foodz lit (was overlapped in g23767) (sure)
+place signs_one-off_03_on_357@0,4,0 signs_one-off_03_on_358@0,3,0 signs_one-off_03_on_365@0,2,0 signs_one-off_03_on_366@0,1,0 signs_one-off_03_on_367@0,0,0
+# final_95: signs_one-off_03: Tastee Foodz, unlit twin (g23711 + loose 365-367) (sure)
+place signs_one-off_03_357@0,4,0 signs_one-off_03_358@0,3,0 signs_one-off_03_365@0,2,0 signs_one-off_03_366@0,1,0 signs_one-off_03_367@0,0,0
+# final_96: signs_one-off_04: UPSCALE MOBILITY lettering, facing E; split out of group 23774 (was overlapped with AUTO DEALERSHIP) (sure)
+place signs_one-off_04_0@0,7,0 signs_one-off_04_1@0,6,0 signs_one-off_04_2@0,5,0 signs_one-off_04_3@0,4,0 signs_one-off_04_4@0,3,0 signs_one-off_04_5@0,2,0 signs_one-off_04_6@0,1,0 signs_one-off_04_7@0,0,0
+# final_97: signs_one-off_04: AUTO DEALERSHIP lettering, facing E; split out of group 23774 (sure)
+place signs_one-off_04_8@0,5,0 signs_one-off_04_9@0,4,0 signs_one-off_04_10@0,3,0 signs_one-off_04_11@0,2,0 signs_one-off_04_12@0,1,0 signs_one-off_04_13@0,0,0
+# final_98: signs_one-off_04: ST. PEREGRIN HOSPITAL big lettering, facing E (14 AL, 15 end piece); group 23775 had pieces stacked on each other (sure)
+place signs_one-off_04_14@0,1,0 signs_one-off_04_15@0,0,0 signs_one-off_04_16@0,13,0 signs_one-off_04_17@0,12,0 signs_one-off_04_18@0,11,0 signs_one-off_04_19@0,10,0 signs_one-off_04_20@0,9,0 signs_one-off_04_21@0,8,0 signs_one-off_04_22@0,7,0 signs_one-off_04_23@0,6,0 signs_one-off_04_24@0,5,0 signs_one-off_04_25@0,4,0 signs_one-off_04_26@0,3,0 signs_one-off_04_27@0,2,0
+# final_99: signs_one-off_04: ST. PEREGRIN HOSPITAL small two-line sign, facing E (sure)
+place signs_one-off_04_28@0,3,0 signs_one-off_04_29@0,2,0 signs_one-off_04_30@0,1,0 signs_one-off_04_31@0,0,0
+# final_100: signs_one-off_04: Scarlet Oak Distillery small logo, facing E; split from its other facing (group 23777) (sure)
+place signs_one-off_04_40@0,1,0 signs_one-off_04_41@0,0,0
+# final_101: signs_one-off_04: Scarlet Oak Distillery small logo, facing S; split from its other facing (group 23777) (sure)
+place signs_one-off_04_42@0,0,0 signs_one-off_04_43@1,0,0
+# final_102: signs_one-off_04: 3N small logo, facing S; split from its other facing (group 30829) (sure)
+place signs_one-off_04_44@0,0,0 signs_one-off_04_45@1,0,0
+# final_103: signs_one-off_04: 3N small logo, facing E; split from its other facing (group 30829) (sure)
+place signs_one-off_04_46@0,1,0 signs_one-off_04_47@0,0,0
+# final_104: signs_one-off_04: 3N small logo, facing E (third copy); was stuck on the front of 3N NEWS NETWORK (group 30830) (sure)
+place signs_one-off_04_54@0,1,0 signs_one-off_04_55@0,0,0
+# final_105: signs_one-off_04: 3N NEWS NETWORK sign, facing E, without the stray small logo 54-55 (group 30830) (sure)
+place signs_one-off_04_56@0,7,0 signs_one-off_04_57@0,6,0 signs_one-off_04_58@0,5,0 signs_one-off_04_59@0,4,0 signs_one-off_04_60@0,3,0 signs_one-off_04_61@0,2,0 signs_one-off_04_62@0,1,0 signs_one-off_04_63@0,0,0
+# final_106: signs_one-off_04: LAUNDR-O-MAX lettering, facing S; group 23787 had the pieces doubled up (sure)
+place signs_one-off_04_76@0,0,0 signs_one-off_04_77@1,0,0 signs_one-off_04_78@2,0,0 signs_one-off_04_79@3,0,0
+# final_107: signs_one-off_04: PURRFECT BARKNER PET SUPPLIES, facing E; 82-83 were joined with THE PLUMP CORNUCOPIA 408-409 (group 23788) (sure)
+place signs_one-off_04_80@0,3,0 signs_one-off_04_81@0,2,0 signs_one-off_04_82@0,1,0 signs_one-off_04_83@0,0,0
+# final_108: signs_one-off_04: EMMA'S EATERY, facing E; group 23789 had the pieces doubled up (sure)
+place signs_one-off_04_84@0,3,0 signs_one-off_04_85@0,2,0 signs_one-off_04_86@0,1,0 signs_one-off_04_87@0,0,0
+# final_109: signs_one-off_04: R. JOHNSON OFFICE BUILDING, facing E; was joined with LOWRY COURT 140-141 (group 23790) (sure)
+place signs_one-off_04_88@0,3,0 signs_one-off_04_89@0,2,0 signs_one-off_04_90@0,1,0 signs_one-off_04_91@0,0,0
+# final_110: signs_one-off_04: REED OFFICE BUILDING, facing E (104-106 then 100-102); 104-105 were in mixed group 23792 (sure)
+place signs_one-off_04_100@0,2,0 signs_one-off_04_101@0,1,0 signs_one-off_04_102@0,0,0 signs_one-off_04_104@0,5,0 signs_one-off_04_105@0,4,0 signs_one-off_04_106@0,3,0
+# final_111: signs_one-off_04: HUGO PLUSH, facing E; group 23794 had the pieces doubled up (sure)
+place signs_one-off_04_107@0,4,0 signs_one-off_04_108@0,3,0 signs_one-off_04_109@0,2,0 signs_one-off_04_110@0,1,0 signs_one-off_04_111@0,0,0
+# final_112: signs_one-off_04: SUNSET PINES FUNERAL HOME, facing E; 113-114 were in mixed group 23792 (sure)
+place signs_one-off_04_112@0,3,0 signs_one-off_04_113@0,2,0 signs_one-off_04_114@0,1,0 signs_one-off_04_115@0,0,0
+# final_113: signs_one-off_04: WEST POINT TOWN HALL, facing S; 120-122 were in mixed group 23792 (sure)
+place signs_one-off_04_120@0,0,0 signs_one-off_04_121@1,0,0 signs_one-off_04_122@2,0,0 signs_one-off_04_123@3,0,0 signs_one-off_04_124@4,0,0 signs_one-off_04_125@5,0,0
+# final_114: signs_one-off_04: CAMP lettering, facing S; 127 was joined with BUSY BEAVER 135 (group 23796) (likely)
+place signs_one-off_04_126@0,0,0 signs_one-off_04_127@1,0,0
+# final_115: signs_one-off_04: BUSY BEAVER lettering, facing S; 135 was joined with CAMP 127 (group 23796) (sure)
+place signs_one-off_04_134@0,0,0 signs_one-off_04_135@1,0,0 signs_one-off_04_142@2,0,0 signs_one-off_04_143@3,0,0
+# final_116: signs_one-off_04: LOWRY COURT, facing S; 140-141 were joined with R. JOHNSON OFFICE BUILDING (group 23790) (sure)
+place signs_one-off_04_139@0,0,0 signs_one-off_04_140@1,0,0 signs_one-off_04_141@2,0,0
+# final_117: signs_one-off_04: THE HORSESHOE hanging sign with bracket, facing E; 153/154/157 were in mixed group 23801 (sure)
+place signs_one-off_04_152@0,5,0 signs_one-off_04_153@0,4,0 signs_one-off_04_154@0,3,0 signs_one-off_04_155@0,2,0 signs_one-off_04_156@0,1,0 signs_one-off_04_157@0,0,0
+# final_118: signs_one-off_04: GENERAL STORE, facing E; 176/177/178/182 were in mixed group 23801 (sure)
+place signs_one-off_04_176@0,6,0 signs_one-off_04_177@0,5,0 signs_one-off_04_178@0,4,0 signs_one-off_04_179@0,3,0 signs_one-off_04_180@0,2,0 signs_one-off_04_181@0,1,0 signs_one-off_04_182@0,0,0
+# final_119: signs_one-off_04: Hickory Bakery Box, facing S; group 23814 had the pieces doubled up (sure)
+place signs_one-off_04_216@0,0,0 signs_one-off_04_217@1,0,0 signs_one-off_04_218@2,0,0 signs_one-off_04_219@3,0,0 signs_one-off_04_220@4,0,0 signs_one-off_04_221@5,0,0
+# final_120: signs_one-off_04: MED+U+WELL PHARMACY & MEDICAL CLINIC, facing S, 13 pieces; replaces groups 30838 and 23819 (sure)
+place signs_one-off_04_240@5,0,0 signs_one-off_04_241@6,0,0 signs_one-off_04_242@7,0,0 signs_one-off_04_243@8,0,0 signs_one-off_04_244@9,0,0 signs_one-off_04_245@10,0,0 signs_one-off_04_246@11,0,0 signs_one-off_04_247@12,0,0 signs_one-off_04_248@0,0,0 signs_one-off_04_249@1,0,0 signs_one-off_04_250@2,0,0 signs_one-off_04_251@3,0,0 signs_one-off_04_252@4,0,0
+# final_121: signs_one-off_04: NEWTON FREIGHT WAREHOUSE, facing S; group 23826 had the pieces doubled up (sure)
+place signs_one-off_04_288@0,0,0 signs_one-off_04_289@1,0,0 signs_one-off_04_290@2,0,0 signs_one-off_04_291@3,0,0 signs_one-off_04_292@4,0,0 signs_one-off_04_293@5,0,0 signs_one-off_04_294@6,0,0 signs_one-off_04_295@7,0,0
+# final_122: signs_one-off_04: EGENEREX, facing S; split from its other facing (group 30844) (sure)
+place signs_one-off_04_312@0,0,0 signs_one-off_04_313@1,0,0 signs_one-off_04_314@2,0,0 signs_one-off_04_315@3,0,0 signs_one-off_04_316@4,0,0 signs_one-off_04_317@5,0,0 signs_one-off_04_318@6,0,0
+# final_123: signs_one-off_04: EGENEREX, facing E (327 is the end tip); split from its other facing (group 30844) (sure)
+place signs_one-off_04_320@0,7,0 signs_one-off_04_321@0,6,0 signs_one-off_04_322@0,5,0 signs_one-off_04_323@0,4,0 signs_one-off_04_324@0,3,0 signs_one-off_04_325@0,2,0 signs_one-off_04_326@0,1,0 signs_one-off_04_327@0,0,0
+# final_124: signs_one-off_04: HIGH STREET APARTMENTS, facing S; group 23837 had the pieces doubled up and the fish emblem 448-449 on it (sure)
+place signs_one-off_04_344@0,0,0 signs_one-off_04_345@1,0,0 signs_one-off_04_346@2,0,0 signs_one-off_04_347@3,0,0 signs_one-off_04_348@4,0,0 signs_one-off_04_349@5,0,0 signs_one-off_04_350@6,0,0 signs_one-off_04_351@7,0,0
+# final_125: signs_one-off_04: PURPLE + BLACK sign, facing E; split from its other facing (group 30846) (sure)
+place signs_one-off_04_358@0,1,0 signs_one-off_04_359@0,0,0 signs_one-off_04_367@0,2,0
+# final_126: signs_one-off_04: PURPLE + BLACK sign, facing S; split from its other facing (group 30846) (sure)
+place signs_one-off_04_366@2,0,0 signs_one-off_04_374@0,0,0 signs_one-off_04_375@1,0,0
+# final_127: signs_one-off_04: BODY CHISEL GYM & FITNESS, facing S; 380-381 were joined with CHEF STEAKHOUSE (group 23845) (sure)
+place signs_one-off_04_376@0,0,0 signs_one-off_04_377@1,0,0 signs_one-off_04_378@2,0,0 signs_one-off_04_379@3,0,0 signs_one-off_04_380@4,0,0 signs_one-off_04_381@5,0,0
+# final_128: signs_one-off_04: CHEF STEAKHOUSE & BAR, facing E; split from BODY CHISEL (group 23845) (sure)
+place signs_one-off_04_384@0,3,0 signs_one-off_04_385@0,2,0 signs_one-off_04_386@0,1,0 signs_one-off_04_387@0,0,0
+# final_129: signs_one-off_04: THE PLUMP CORNUCOPIA, facing S; 408-409 were joined with PURRFECT BARKNER (group 23788) (sure)
+place signs_one-off_04_408@0,0,0 signs_one-off_04_409@1,0,0 signs_one-off_04_410@2,0,0 signs_one-off_04_411@3,0,0
+# final_130: signs_one-off_04: American EATS, facing S; 422-423 were joined with Sweets SATISFACTION (group 30855) (sure)
+place signs_one-off_04_420@0,0,0 signs_one-off_04_421@1,0,0 signs_one-off_04_422@2,0,0 signs_one-off_04_423@3,0,0
+# final_131: signs_one-off_04: Sweets SATISFACTION, facing E; 430-431 were joined with American EATS (group 30855) (sure)
+place signs_one-off_04_428@0,3,0 signs_one-off_04_429@0,2,0 signs_one-off_04_430@0,1,0 signs_one-off_04_431@0,0,0
+# final_132: signs_one-off_04: THE WATERFRONT lettering, facing S; split from THE SEA SHANTY (group 30856) (sure)
+place signs_one-off_04_436@0,0,0 signs_one-off_04_437@1,0,0 signs_one-off_04_438@2,0,0 signs_one-off_04_439@3,0,0
+# final_133: signs_one-off_04: THE SEA SHANTY sign with fish emblem, facing S; split from THE WATERFRONT (group 30856) (sure)
+place signs_one-off_04_440@0,0,0 signs_one-off_04_441@1,0,0 signs_one-off_04_442@2,0,0 signs_one-off_04_443@3,0,0
+# final_134: signs_one-off_04: small oval fish emblem, facing E; was stuck on HIGH STREET APARTMENTS (group 23837) (likely)
+place signs_one-off_04_448@0,1,0 signs_one-off_04_449@0,0,0
+# final_135: signs_one-off_04_on: lit ST. PEREGRIN HOSPITAL big lettering, same layout as unlit; group 23871 had 14-15 on top of 26-27 (sure)
+place signs_one-off_04_on_14@0,1,0 signs_one-off_04_on_15@0,0,0 signs_one-off_04_on_16@0,13,0 signs_one-off_04_on_17@0,12,0 signs_one-off_04_on_18@0,11,0 signs_one-off_04_on_19@0,10,0 signs_one-off_04_on_20@0,9,0 signs_one-off_04_on_21@0,8,0 signs_one-off_04_on_22@0,7,0 signs_one-off_04_on_23@0,6,0 signs_one-off_04_on_24@0,5,0 signs_one-off_04_on_25@0,4,0 signs_one-off_04_on_26@0,3,0 signs_one-off_04_on_27@0,2,0
+# final_136: signs_one-off_04_on: lit ST. PEREGRIN HOSPITAL small sign, same layout as unlit; group 23872 had the pieces doubled up (sure)
+place signs_one-off_04_on_28@0,3,0 signs_one-off_04_on_29@0,2,0 signs_one-off_04_on_30@0,1,0 signs_one-off_04_on_31@0,0,0
+# final_137: signs_one-off_04_on: lit LAUNDR-O-MAX, same layout as unlit; was joined with the pharmacy line 242-245 (group 23873) (sure)
+place signs_one-off_04_on_76@0,0,0 signs_one-off_04_on_77@1,0,0 signs_one-off_04_on_78@2,0,0 signs_one-off_04_on_79@3,0,0
+# final_138: signs_one-off_04_on: lit HARDY HAR BAR, same layout as unlit group 23791; the THE decal 103 was laid over BAR (group 30862) (sure)
+place signs_one-off_04_on_92@0,2,0 signs_one-off_04_on_93@0,1,0 signs_one-off_04_on_94@0,0,0
+# final_139: signs_one-off_04_on: lit Hickory Bakery Box, all six pieces (216 was missing from group 23879) (sure)
+place signs_one-off_04_on_216@0,0,0 signs_one-off_04_on_217@1,0,0 signs_one-off_04_on_218@2,0,0 signs_one-off_04_on_219@3,0,0 signs_one-off_04_on_220@4,0,0 signs_one-off_04_on_221@5,0,0
+# final_140: signs_one-off_04_on: lit MED+U+WELL PHARMACY & MEDICAL CLINIC, same layout as unlit; replaces groups 30864 and part of 23873 (sure)
+place signs_one-off_04_on_240@5,0,0 signs_one-off_04_on_241@6,0,0 signs_one-off_04_on_242@7,0,0 signs_one-off_04_on_243@8,0,0 signs_one-off_04_on_244@9,0,0 signs_one-off_04_on_245@10,0,0 signs_one-off_04_on_246@11,0,0 signs_one-off_04_on_247@12,0,0 signs_one-off_04_on_248@0,0,0 signs_one-off_04_on_249@1,0,0 signs_one-off_04_on_250@2,0,0 signs_one-off_04_on_251@3,0,0 signs_one-off_04_on_252@4,0,0
+# final_141: signs_one-off_05: THE GRAND OHIO MALL big gold letters, one sign (was split in g30870/g30871/g23901 with letters out of order) (sure)
+place signs_one-off_05_53@18,0,0 signs_one-off_05_54@19,0,0 signs_one-off_05_55@20,0,0 signs_one-off_05_60@14,0,0 signs_one-off_05_61@15,0,0 signs_one-off_05_62@16,0,0 signs_one-off_05_63@17,0,0 signs_one-off_05_69@8,0,0 signs_one-off_05_70@9,0,0 signs_one-off_05_71@10,0,0 signs_one-off_05_72@0,0,0 signs_one-off_05_73@1,0,0 signs_one-off_05_74@2,0,0 signs_one-off_05_75@3,0,0 signs_one-off_05_76@4,0,0 signs_one-off_05_77@5,0,0 signs_one-off_05_78@6,0,0 signs_one-off_05_79@7,0,0 signs_one-off_05_80@11,0,0 signs_one-off_05_81@12,0,0 signs_one-off_05_82@13,0,0
+# final_142: signs_one-off_05: BLUEGRASS STATE HIGH SCHOOL; split from Central Louisville sign in g23890 (sure)
+place signs_one-off_05_16@0,0,0 signs_one-off_05_17@1,0,0 signs_one-off_05_18@2,0,0 signs_one-off_05_19@3,0,0 signs_one-off_05_20@4,0,0 signs_one-off_05_21@5,0,0
+# final_143: signs_one-off_05: CENTRAL LOUISVILLE COMMUNITY CENTER; split from Bluegrass sign in g23890 (sure)
+place signs_one-off_05_312@0,5,0 signs_one-off_05_313@0,4,0 signs_one-off_05_314@0,3,0 signs_one-off_05_315@0,2,0 signs_one-off_05_316@0,1,0 signs_one-off_05_317@0,0,0
+# final_144: signs_one-off_05: SCENIC MILE car dealership; split from Louisville Bruiser in g30873 (sure)
+place signs_one-off_05_88@0,6,0 signs_one-off_05_89@0,5,0 signs_one-off_05_90@0,4,0 signs_one-off_05_91@0,3,0 signs_one-off_05_92@0,2,0 signs_one-off_05_93@0,1,0 signs_one-off_05_94@0,0,0
+# final_145: signs_one-off_05: Louisville BRUISER; split from Scenic Mile in g30873 (sure)
+place signs_one-off_05_113@0,0,0 signs_one-off_05_114@1,0,0 signs_one-off_05_115@2,0,0 signs_one-off_05_116@3,0,0 signs_one-off_05_117@4,0,0 signs_one-off_05_118@5,0,0 signs_one-off_05_119@6,0,0
+# final_146: signs_one-off_05: KNOX talk RADIO; split from Commander Publishing in g23913 (sure)
+place signs_one-off_05_120@0,4,0 signs_one-off_05_121@0,3,0 signs_one-off_05_122@0,2,0 signs_one-off_05_123@0,1,0 signs_one-off_05_124@0,0,0
+# final_147: signs_one-off_05: Commander PUBLISHING INC; split from KNOX in g23913 (sure)
+place signs_one-off_05_496@0,3,0 signs_one-off_05_497@0,2,0 signs_one-off_05_498@0,1,0 signs_one-off_05_499@0,0,0
+# final_148: signs_one-off_05: Chugg's script sign; split from LBMW in g30876 / lit g30910 (sure)
+place signs_one-off_05_168@0,0,0 signs_one-off_05_169@1,0,0 signs_one-off_05_170@2,0,0 signs_one-off_05_171@3,0,0 signs_one-off_05_172@4,0,0
+# final_149: signs_one-off_05_on: Chugg's script sign; split from LBMW in g30876 / lit g30910 (sure) [lit]
+place signs_one-off_05_on_168@0,0,0 signs_one-off_05_on_169@1,0,0 signs_one-off_05_on_170@2,0,0 signs_one-off_05_on_171@3,0,0 signs_one-off_05_on_172@4,0,0
+# final_150: signs_one-off_05: LBMW NETWORK sign, one facing; split from Chugg's (sure)
+place signs_one-off_05_173@0,2,0 signs_one-off_05_174@0,1,0 signs_one-off_05_175@0,0,0 signs_one-off_05_181@0,4,0 signs_one-off_05_182@0,3,0
+# final_151: signs_one-off_05_on: LBMW NETWORK sign, one facing; split from Chugg's (sure) [lit]
+place signs_one-off_05_on_173@0,2,0 signs_one-off_05_on_174@0,1,0 signs_one-off_05_on_175@0,0,0 signs_one-off_05_on_181@0,4,0 signs_one-off_05_on_182@0,3,0
+# final_152: signs_one-off_05: LBMW NETWORK sign, other facing (was 176-177 alone, 178-180 loose) (sure)
+place signs_one-off_05_176@0,0,0 signs_one-off_05_177@1,0,0 signs_one-off_05_178@2,0,0 signs_one-off_05_179@3,0,0 signs_one-off_05_180@4,0,0
+# final_153: signs_one-off_05_on: LBMW NETWORK sign, other facing (was 176-177 alone, 178-180 loose) (sure) [lit]
+place signs_one-off_05_on_176@0,0,0 signs_one-off_05_on_177@1,0,0 signs_one-off_05_on_178@2,0,0 signs_one-off_05_on_179@3,0,0 signs_one-off_05_on_180@4,0,0
+# final_154: signs_one-off_05: HAPPY RESTAURANT hanging sign with bracket; split from Candytown strip in g30882 (sure)
+place signs_one-off_05_232@0,4,0 signs_one-off_05_233@0,3,0 signs_one-off_05_234@0,2,0 signs_one-off_05_235@0,1,0 signs_one-off_05_236@0,0,0
+# final_155: signs_one-off_05: CANDYTOWN red strip sign; split from Happy Restaurant in g30882 (likely; 263 is its small end cap)
+place signs_one-off_05_244@0,4,0 signs_one-off_05_245@0,3,0 signs_one-off_05_246@0,2,0 signs_one-off_05_247@0,1,0 signs_one-off_05_263@0,0,0
+# final_156: signs_one-off_05: EVERGREEN PUBLIC SCHOOL, facing A; split from g23953 (sure)
+place signs_one-off_05_318@0,3,0 signs_one-off_05_319@0,2,0 signs_one-off_05_334@0,1,0 signs_one-off_05_335@0,0,0
+# final_157: signs_one-off_05: EVERGREEN PUBLIC SCHOOL, facing B; split from g23953/g30887 (sure)
+place signs_one-off_05_336@0,0,0 signs_one-off_05_337@1,0,0 signs_one-off_05_338@2,0,0 signs_one-off_05_339@3,0,0
+# final_158: signs_one-off_05: optima eyes; split from Evergreen School (g30887) and ORIO (g30886) / lit Knoxpack (g30916) (sure)
+place signs_one-off_05_340@0,5,0 signs_one-off_05_341@0,4,0 signs_one-off_05_342@0,3,0 signs_one-off_05_343@0,2,0 signs_one-off_05_357@0,1,0 signs_one-off_05_358@0,0,0
+# final_159: signs_one-off_05_on: optima eyes; split from Evergreen School (g30887) and ORIO (g30886) / lit Knoxpack (g30916) (sure) [lit]
+place signs_one-off_05_on_340@0,5,0 signs_one-off_05_on_341@0,4,0 signs_one-off_05_on_342@0,3,0 signs_one-off_05_on_343@0,2,0 signs_one-off_05_on_357@0,1,0 signs_one-off_05_on_358@0,0,0
+# final_160: signs_one-off_05: 'op' logo, small; split from United Shipping in g30888 (likely)
+place signs_one-off_05_360@0,1,0 signs_one-off_05_361@0,0,0
+# final_161: signs_one-off_05: ORIO OFFICE PLACE, facing A; split from optima in g30886 (sure)
+place signs_one-off_05_320@0,0,0 signs_one-off_05_321@1,0,0 signs_one-off_05_322@2,0,0 signs_one-off_05_323@3,0,0
+# final_162: signs_one-off_05: ORIO OFFICE PLACE, facing B; split from Sasha's in lit g30915 (sure)
+place signs_one-off_05_324@0,3,0 signs_one-off_05_325@0,2,0 signs_one-off_05_326@0,1,0 signs_one-off_05_327@0,0,0
+# final_163: signs_one-off_05_on: ORIO OFFICE PLACE, facing B; split from Sasha's in lit g30915 (sure) [lit]
+place signs_one-off_05_on_324@0,3,0 signs_one-off_05_on_325@0,2,0 signs_one-off_05_on_326@0,1,0 signs_one-off_05_on_327@0,0,0
+# final_164: signs_one-off_05: United Shipping LOGISTICS; split from 'op' in g30888 (sure)
+place signs_one-off_05_352@0,0,0 signs_one-off_05_353@1,0,0 signs_one-off_05_354@2,0,0 signs_one-off_05_355@3,0,0 signs_one-off_05_356@4,0,0
+# final_165: signs_one-off_05: KNOXPACK KITCHENS; split from optima in lit g30916 (sure)
+place signs_one-off_05_363@0,0,0 signs_one-off_05_364@1,0,0 signs_one-off_05_365@2,0,0 signs_one-off_05_366@3,0,0 signs_one-off_05_367@4,0,0
+# final_166: signs_one-off_05_on: KNOXPACK KITCHENS; split from optima in lit g30916 (sure) [lit]
+place signs_one-off_05_on_363@0,0,0 signs_one-off_05_on_364@1,0,0 signs_one-off_05_on_365@2,0,0 signs_one-off_05_on_366@3,0,0 signs_one-off_05_on_367@4,0,0
+# final_167: signs_one-off_05: LEAFHILL HEIGHTS OFFICES; split from Ameriglobe in g30891 (sure)
+place signs_one-off_05_400@0,7,0 signs_one-off_05_401@0,6,0 signs_one-off_05_402@0,5,0 signs_one-off_05_403@0,4,0 signs_one-off_05_404@0,3,0 signs_one-off_05_405@0,2,0 signs_one-off_05_406@0,1,0 signs_one-off_05_407@0,0,0
+# final_168: signs_one-off_05: AMERIGLOBE COMMUNICATIONS with globe logo; split from Leafhill (g30891) / lit LINE (g30919) (sure)
+place signs_one-off_05_392@0,0,0 signs_one-off_05_393@1,0,0 signs_one-off_05_394@2,0,0 signs_one-off_05_395@3,0,0 signs_one-off_05_396@4,0,0 signs_one-off_05_397@5,0,0 signs_one-off_05_398@6,0,0
+# final_169: signs_one-off_05_on: AMERIGLOBE COMMUNICATIONS with globe logo; split from Leafhill (g30891) / lit LINE (g30919) (sure) [lit]
+place signs_one-off_05_on_392@0,0,0 signs_one-off_05_on_393@1,0,0 signs_one-off_05_on_394@2,0,0 signs_one-off_05_on_395@3,0,0 signs_one-off_05_on_396@4,0,0 signs_one-off_05_on_397@5,0,0 signs_one-off_05_on_398@6,0,0
+# final_170: signs_one-off_05: BOW WOW! DOG NUTRITION; split from Temp Agency in g30904 (sure)
+place signs_one-off_05_494@0,0,0 signs_one-off_05_495@1,0,0 signs_one-off_05_500@2,0,0 signs_one-off_05_501@3,0,0 signs_one-off_05_502@4,0,0 signs_one-off_05_503@5,0,0
+# final_171: signs_one-off_05: TEMP AGENCY 'Ready, Aim, Hire!'; split from Bow Wow in g30904 (sure)
+place signs_one-off_05_504@0,3,0 signs_one-off_05_505@0,2,0 signs_one-off_05_506@0,1,0 signs_one-off_05_507@0,0,0
+# final_172: signs_one-off_05: SMOKEY'S SALOON & RESTAURANT, 95 is the NT end (was split in g23910/g30874) (sure)
+place signs_one-off_05_95@0,0,0 signs_one-off_05_104@0,8,0 signs_one-off_05_105@0,7,0 signs_one-off_05_106@0,6,0 signs_one-off_05_107@0,5,0 signs_one-off_05_108@0,4,0 signs_one-off_05_109@0,3,0 signs_one-off_05_110@0,2,0 signs_one-off_05_111@0,1,0
+# final_173: signs_one-off_05: Sammie's script sign (unlit was two overlapped halves in g23909) (sure)
+place signs_one-off_05_96@0,7,0 signs_one-off_05_97@0,6,0 signs_one-off_05_98@0,5,0 signs_one-off_05_99@0,4,0 signs_one-off_05_100@0,3,0 signs_one-off_05_101@0,2,0 signs_one-off_05_102@0,1,0 signs_one-off_05_103@0,0,0
+# final_174: signs_one-off_05_on: Sammie's script sign (unlit was two overlapped halves in g23909) (sure) [lit]
+place signs_one-off_05_on_96@0,7,0 signs_one-off_05_on_97@0,6,0 signs_one-off_05_on_98@0,5,0 signs_one-off_05_on_99@0,4,0 signs_one-off_05_on_100@0,3,0 signs_one-off_05_on_101@0,2,0 signs_one-off_05_on_102@0,1,0 signs_one-off_05_on_103@0,0,0
+# final_175: signs_one-off_05: LIQUORTY-SPLIT (was two rows overlapped in g23914) (sure)
+place signs_one-off_05_125@0,0,0 signs_one-off_05_126@1,0,0 signs_one-off_05_127@2,0,0 signs_one-off_05_133@3,0,0 signs_one-off_05_134@4,0,0 signs_one-off_05_135@5,0,0
+# final_176: signs_one-off_05: Romuald Dron Memorial Park plaque (was overlapped in g23932) (sure)
+place signs_one-off_05_200@0,7,0 signs_one-off_05_201@0,6,0 signs_one-off_05_202@0,5,0 signs_one-off_05_203@0,4,0 signs_one-off_05_204@0,3,0 signs_one-off_05_205@0,2,0 signs_one-off_05_206@0,1,0 signs_one-off_05_207@0,0,0
+# final_177: signs_one-off_05: HEALTH PAWMISE PET with paw logo (unlit overlapped in g23948; lit split g30914/g24008) (sure)
+place signs_one-off_05_269@0,0,0 signs_one-off_05_270@1,0,0 signs_one-off_05_280@2,0,0 signs_one-off_05_281@3,0,0 signs_one-off_05_282@4,0,0 signs_one-off_05_283@5,0,0 signs_one-off_05_284@6,0,0 signs_one-off_05_285@7,0,0 signs_one-off_05_286@8,0,0 signs_one-off_05_287@9,0,0 signs_one-off_05_288@10,0,0 signs_one-off_05_289@11,0,0
+# final_178: signs_one-off_05_on: HEALTH PAWMISE PET with paw logo (unlit overlapped in g23948; lit split g30914/g24008) (sure) [lit]
+place signs_one-off_05_on_269@0,0,0 signs_one-off_05_on_270@1,0,0 signs_one-off_05_on_280@2,0,0 signs_one-off_05_on_281@3,0,0 signs_one-off_05_on_282@4,0,0 signs_one-off_05_on_283@5,0,0 signs_one-off_05_on_284@6,0,0 signs_one-off_05_on_285@7,0,0 signs_one-off_05_on_286@8,0,0 signs_one-off_05_on_287@9,0,0 signs_one-off_05_on_288@10,0,0 signs_one-off_05_on_289@11,0,0
+# final_179: signs_one-off_05: EVERGREEN HILL COMMUNITY CENTER (was overlapped in g23956) (sure)
+place signs_one-off_05_328@0,0,0 signs_one-off_05_329@1,0,0 signs_one-off_05_330@2,0,0 signs_one-off_05_331@3,0,0 signs_one-off_05_332@4,0,0 signs_one-off_05_333@5,0,0
+# final_180: signs_one-off_05: KENTUCKY (THE) HERALD (was overlapped in g23980) (sure)
+place signs_one-off_05_468@0,0,0 signs_one-off_05_469@1,0,0 signs_one-off_05_470@2,0,0 signs_one-off_05_471@3,0,0 signs_one-off_05_478@4,0,0 signs_one-off_05_479@5,0,0
+# final_181: signs_one-off_05: THE ORANGE ANCHOR (was overlapped in g23903) (likely)
+place signs_one-off_05_64@0,0,0 signs_one-off_05_65@1,0,0 signs_one-off_05_66@2,0,0 signs_one-off_05_67@3,0,0 signs_one-off_05_68@4,0,0
+# final_182: signs_one-off_05: DOTTY 4 DONUTS with donut; split from Blue Plate Diner in lit g30922 (sure)
+place signs_one-off_05_424@0,0,0 signs_one-off_05_425@1,0,0 signs_one-off_05_426@2,0,0 signs_one-off_05_427@3,0,0 signs_one-off_05_428@4,0,0 signs_one-off_05_429@5,0,0 signs_one-off_05_430@6,0,0 signs_one-off_05_431@7,0,0
+# final_183: signs_one-off_05_on: DOTTY 4 DONUTS with donut; split from Blue Plate Diner in lit g30922 (sure) [lit]
+place signs_one-off_05_on_424@0,0,0 signs_one-off_05_on_425@1,0,0 signs_one-off_05_on_426@2,0,0 signs_one-off_05_on_427@3,0,0 signs_one-off_05_on_428@4,0,0 signs_one-off_05_on_429@5,0,0 signs_one-off_05_on_430@6,0,0 signs_one-off_05_on_431@7,0,0
+# final_184: signs_one-off_05: BLUE PLATE DINER; split from Dotty in lit g30922 (sure)
+place signs_one-off_05_416@0,7,0 signs_one-off_05_417@0,6,0 signs_one-off_05_418@0,5,0 signs_one-off_05_419@0,4,0 signs_one-off_05_420@0,3,0 signs_one-off_05_421@0,2,0 signs_one-off_05_422@0,1,0 signs_one-off_05_423@0,0,0
+# final_185: signs_one-off_05_on: BLUE PLATE DINER; split from Dotty in lit g30922 (sure) [lit]
+place signs_one-off_05_on_416@0,7,0 signs_one-off_05_on_417@0,6,0 signs_one-off_05_on_418@0,5,0 signs_one-off_05_on_419@0,4,0 signs_one-off_05_on_420@0,3,0 signs_one-off_05_on_421@0,2,0 signs_one-off_05_on_422@0,1,0 signs_one-off_05_on_423@0,0,0
+# final_186: signs_one-off_05: LINE by LINE DESIGN; split from Ameriglobe logo in lit g30919 (sure)
+place signs_one-off_05_408@0,4,0 signs_one-off_05_409@0,3,0 signs_one-off_05_410@0,2,0 signs_one-off_05_411@0,1,0 signs_one-off_05_412@0,0,0
+# final_187: signs_one-off_05_on: LINE by LINE DESIGN; split from Ameriglobe logo in lit g30919 (sure) [lit]
+place signs_one-off_05_on_408@0,4,0 signs_one-off_05_on_409@0,3,0 signs_one-off_05_on_410@0,2,0 signs_one-off_05_on_411@0,1,0 signs_one-off_05_on_412@0,0,0
+# final_188: signs_one-off_05: THE WANDERING SASHIMI; split from Stars & Stripes in lit g30909 (sure)
+place signs_one-off_05_148@0,3,0 signs_one-off_05_149@0,2,0 signs_one-off_05_150@0,1,0 signs_one-off_05_151@0,0,0
+# final_189: signs_one-off_05_on: THE WANDERING SASHIMI; split from Stars & Stripes in lit g30909 (sure) [lit]
+place signs_one-off_05_on_148@0,3,0 signs_one-off_05_on_149@0,2,0 signs_one-off_05_on_150@0,1,0 signs_one-off_05_on_151@0,0,0
+# final_190: signs_one-off_05: STARS & STRIPES; split from Sashimi in lit g30909 (sure)
+place signs_one-off_05_152@0,0,0 signs_one-off_05_153@1,0,0 signs_one-off_05_154@2,0,0 signs_one-off_05_155@3,0,0
+# final_191: signs_one-off_05_on: STARS & STRIPES; split from Sashimi in lit g30909 (sure) [lit]
+place signs_one-off_05_on_152@0,0,0 signs_one-off_05_on_153@1,0,0 signs_one-off_05_on_154@2,0,0 signs_one-off_05_on_155@3,0,0
+# final_192: signs_one-off_05: NAT'S Cafe; split from Family Dentistry in lit g30912 (sure)
+place signs_one-off_05_184@0,0,0 signs_one-off_05_185@1,0,0 signs_one-off_05_186@2,0,0 signs_one-off_05_187@3,0,0
+# final_193: signs_one-off_05_on: NAT'S Cafe; split from Family Dentistry in lit g30912 (sure) [lit]
+place signs_one-off_05_on_184@0,0,0 signs_one-off_05_on_185@1,0,0 signs_one-off_05_on_186@2,0,0 signs_one-off_05_on_187@3,0,0
+# final_194: signs_one-off_05: FAMILY DENTISTRY tooth sign; split from Nat's Cafe in lit g30912 (sure)
+place signs_one-off_05_290@0,3,0 signs_one-off_05_291@0,2,0 signs_one-off_05_292@0,1,0 signs_one-off_05_293@0,0,0
+# final_195: signs_one-off_05_on: FAMILY DENTISTRY tooth sign; split from Nat's Cafe in lit g30912 (sure) [lit]
+place signs_one-off_05_on_290@0,3,0 signs_one-off_05_on_291@0,2,0 signs_one-off_05_on_292@0,1,0 signs_one-off_05_on_293@0,0,0
+# final_196: signs_one-off_05: Better Than Dead, unlit twin of the lit 144-147 line (sure)
+place signs_one-off_05_144@0,3,0 signs_one-off_05_145@0,2,0 signs_one-off_05_146@0,1,0 signs_one-off_05_147@0,0,0
+# final_197: signs_one-off_05: MILK N' MORE with drinks/food/lottery end panel (g30879 had a gap at 193) (sure)
+place signs_one-off_05_192@0,0,0 signs_one-off_05_193@1,0,0 signs_one-off_05_194@2,0,0 signs_one-off_05_195@3,0,0 signs_one-off_05_196@4,0,0 signs_one-off_05_197@5,0,0
+# final_198: signs_one-off_05: TURBO, smaller facing (was split in g30881 and g30878) (sure)
+place signs_one-off_05_183@0,4,0 signs_one-off_05_188@0,3,0 signs_one-off_05_189@0,2,0 signs_one-off_05_190@0,1,0 signs_one-off_05_191@0,0,0 signs_one-off_05_216@0,9,0 signs_one-off_05_217@0,8,0 signs_one-off_05_218@0,7,0 signs_one-off_05_219@0,6,0 signs_one-off_05_220@0,5,0
+# final_199: signs_one-off_05_on: Sasha Sasha's lit, same layout as unlit line 3529; split from ORIO in lit g30915 (sure) [lit]
+place signs_one-off_05_on_368@0,0,0 signs_one-off_05_on_369@1,0,0 signs_one-off_05_on_370@2,0,0 signs_one-off_05_on_371@3,0,0 signs_one-off_05_on_372@4,0,0
+# final_200: signs_one-off_06: Porkin' Chophouse pig sign, split from g30927 (sure)
+place signs_one-off_06_36@0,2,0 signs_one-off_06_37@0,1,0 signs_one-off_06_38@0,0,0
+# final_201: signs_one-off_06: PAINFUL TOOTHS DENTAL CLINIC, split from g30927 (sure)
+place signs_one-off_06_40@0,0,0 signs_one-off_06_41@1,0,0 signs_one-off_06_42@2,0,0 signs_one-off_06_43@3,0,0 signs_one-off_06_44@4,0,0 signs_one-off_06_45@5,0,0
+# final_202: signs_one-off_06: CHURCH OF THE HOLY REDEEMER lettering with cross, split from g30928 (sure)
+place signs_one-off_06_48@0,0,0 signs_one-off_06_49@1,0,0 signs_one-off_06_50@2,0,0 signs_one-off_06_51@3,0,0
+# final_203: signs_one-off_06: BRANDENBURG COMMUNITY CENTER lettering, split from g30928 (sure)
+place signs_one-off_06_39@0,0,0 signs_one-off_06_46@1,0,0 signs_one-off_06_47@2,0,0 signs_one-off_06_53@3,0,0 signs_one-off_06_54@4,0,0 signs_one-off_06_55@5,0,0
+# final_204: signs_one-off_06: MEMENTO AMMORI lettering; its four slices were stacked two-deep (g24029) (sure)
+place signs_one-off_06_32@0,3,0 signs_one-off_06_33@0,2,0 signs_one-off_06_34@0,1,0 signs_one-off_06_35@0,0,0
+# final_205: signs_one-off_06: GROW HAVEN tulip sign, one facing; g30935 had both facings stacked (sure)
+place signs_one-off_06_224@0,0,0 signs_one-off_06_225@1,0,0 signs_one-off_06_226@2,0,0 signs_one-off_06_227@3,0,0
+# final_206: signs_one-off_06: GROW HAVEN tulip sign, other facing (sure)
+place signs_one-off_06_228@0,3,0 signs_one-off_06_229@0,2,0 signs_one-off_06_230@0,1,0 signs_one-off_06_231@0,0,0
+# final_207: signs_one-off_06: LUCKY NOODLE sign with bowl logo; was g30936 + stacked g24066 (sure)
+place signs_one-off_06_240@0,0,0 signs_one-off_06_241@1,0,0 signs_one-off_06_242@2,0,0 signs_one-off_06_243@3,0,0 signs_one-off_06_244@4,0,0 signs_one-off_06_245@5,0,0 signs_one-off_06_246@6,0,0 signs_one-off_06_247@7,0,0
+# final_208: signs_one-off_06_on: LUCKY NOODLE lit, same layout as unlit; was g30946 + stacked g24084 (sure)
+place signs_one-off_06_on_240@0,0,0 signs_one-off_06_on_241@1,0,0 signs_one-off_06_on_242@2,0,0 signs_one-off_06_on_243@3,0,0 signs_one-off_06_on_244@4,0,0 signs_one-off_06_on_245@5,0,0 signs_one-off_06_on_246@6,0,0 signs_one-off_06_on_247@7,0,0
+# final_209: signs_one-off_06: WELL REGULATED MILITIA GEAR & SUPPLY; was g30939 + stacked g24070 + g31236 (sure)
+place signs_one-off_06_269@8,0,0 signs_one-off_06_270@9,0,0 signs_one-off_06_272@0,0,0 signs_one-off_06_273@1,0,0 signs_one-off_06_274@2,0,0 signs_one-off_06_275@3,0,0 signs_one-off_06_276@4,0,0 signs_one-off_06_277@5,0,0 signs_one-off_06_278@6,0,0 signs_one-off_06_279@7,0,0
+# final_210: signs_one-off_06: Mr. Sunshine Diner, split from g30941 (sure)
+place signs_one-off_06_288@0,0,0 signs_one-off_06_289@1,0,0 signs_one-off_06_290@2,0,0 signs_one-off_06_291@3,0,0 signs_one-off_06_292@4,0,0 signs_one-off_06_293@5,0,0 signs_one-off_06_294@6,0,0
+# final_211: signs_one-off_06: Joey's CUPPA neon, was g31235 + g24035 (sure)
+place signs_one-off_06_56@0,5,0 signs_one-off_06_57@0,4,0 signs_one-off_06_58@0,3,0 signs_one-off_06_59@0,2,0 signs_one-off_06_60@0,1,0 signs_one-off_06_61@0,0,0
+# final_212: signs_one-off_06_on: Joey's CUPPA lit, same layout as unlit (no lit 56); was stacked g24078 (sure)
+place signs_one-off_06_on_57@0,4,0 signs_one-off_06_on_58@0,3,0 signs_one-off_06_on_59@0,2,0 signs_one-off_06_on_60@0,1,0 signs_one-off_06_on_61@0,0,0
+# final_213: signs_one-off_06: BAKER & FRYE TAX sign, g31239 completed (sure)
+place signs_one-off_06_253@0,1,0 signs_one-off_06_254@0,0,0 signs_one-off_06_256@0,5,0 signs_one-off_06_257@0,4,0 signs_one-off_06_258@0,3,0 signs_one-off_06_259@0,2,0
+# final_214: signs_one-off_06: DELILAH'S- blue lettering (likely)
+place signs_one-off_06_85@0,3,0 signs_one-off_06_86@0,2,0 signs_one-off_06_87@0,1,0 signs_one-off_06_93@0,0,0 signs_one-off_06_94@0,5,0 signs_one-off_06_95@0,4,0
+# final_215: signs_one-off_06_on: DELILAH'S- blue lettering lit; was stacked g24080 (sure)
+place signs_one-off_06_on_85@0,3,0 signs_one-off_06_on_86@0,2,0 signs_one-off_06_on_87@0,1,0 signs_one-off_06_on_93@0,0,0 signs_one-off_06_on_94@0,5,0 signs_one-off_06_on_95@0,4,0
+# final_216: signs_one-off_07: GUNS UNLIMITED / YOUR 2ND AMENDMENT PLAYGROUND, facing A (dy); split from g24090 (sure)
+place signs_one-off_07_6@0,2,0 signs_one-off_07_7@0,1,0 signs_one-off_07_15@0,3,0 signs_one-off_07_16@0,11,0 signs_one-off_07_17@0,10,0 signs_one-off_07_18@0,9,0 signs_one-off_07_19@0,8,0 signs_one-off_07_20@0,7,0 signs_one-off_07_21@0,6,0 signs_one-off_07_22@0,5,0 signs_one-off_07_23@0,4,0 signs_one-off_07_31@0,0,0
+# final_217: signs_one-off_07: GUNS UNLIMITED, facing B (dx), g24096 completed (sure)
+place signs_one-off_07_280@0,0,0 signs_one-off_07_281@1,0,0 signs_one-off_07_282@2,0,0 signs_one-off_07_283@3,0,0 signs_one-off_07_284@4,0,0 signs_one-off_07_285@5,0,0 signs_one-off_07_286@6,0,0
+# final_218: signs_one-off_07: STUR-D- lettering pair, split from g24090 (likely)
+place signs_one-off_07_238@0,1,0 signs_one-off_07_239@0,0,0
+# final_219: signs_one-off_07: BRANDENBURG MEDICAL WALK-IN CLINIC +, split from g30955 (sure)
+place signs_one-off_07_56@0,0,0 signs_one-off_07_57@1,0,0 signs_one-off_07_58@2,0,0 signs_one-off_07_59@3,0,0 signs_one-off_07_60@4,0,0 signs_one-off_07_61@5,0,0 signs_one-off_07_62@6,0,0 signs_one-off_07_63@7,0,0
+# final_220: signs_one-off_07: IRVINGTON PUBLIC POOL lettering, split from g30955 (sure)
+place signs_one-off_07_88@0,1,0 signs_one-off_07_89@0,0,0
+# final_221: signs_one-off_07: THE Darkwallow Lake GUEST HOUSE billboard with lamp rail on top; was g30951 + g30952 (sure)
+place signs_one-off_07_32@0,7,1 signs_one-off_07_33@0,6,1 signs_one-off_07_34@0,5,1 signs_one-off_07_35@0,4,1 signs_one-off_07_36@0,3,1 signs_one-off_07_37@0,2,1 signs_one-off_07_38@0,1,1 signs_one-off_07_39@0,0,1 signs_one-off_07_40@0,7,0 signs_one-off_07_41@0,6,0 signs_one-off_07_42@0,5,0 signs_one-off_07_43@0,4,0 signs_one-off_07_44@0,3,0 signs_one-off_07_45@0,2,0 signs_one-off_07_46@0,1,0 signs_one-off_07_47@0,0,0
+# final_222: signs_one-off_07: LV AIRPORT INTERNATIONAL, unlit, same layout as the lit group; was g30959 + g30960 (sure)
+place signs_one-off_07_144@0,2,0 signs_one-off_07_145@0,1,0 signs_one-off_07_146@0,0,0 signs_one-off_07_152@0,10,0 signs_one-off_07_153@0,9,0 signs_one-off_07_154@0,8,0 signs_one-off_07_155@0,7,0 signs_one-off_07_156@0,6,0 signs_one-off_07_157@0,5,0 signs_one-off_07_158@0,4,0 signs_one-off_07_159@0,3,0
+# final_223: signs_one-off_08: BEAUTIFUL FURNITURE; slices were stacked (g24168) (likely: 165 is a dropped letter)
+place signs_one-off_08_160@0,7,0 signs_one-off_08_161@0,6,0 signs_one-off_08_162@0,5,0 signs_one-off_08_163@0,4,0 signs_one-off_08_164@0,3,0 signs_one-off_08_165@0,2,0 signs_one-off_08_166@0,1,0 signs_one-off_08_167@0,0,0
+# final_224: signs_one-off_08: Griffin's BLACKSMITH SHOP, split from g24175 (sure)
+place signs_one-off_08_332@0,3,0 signs_one-off_08_333@0,2,0 signs_one-off_08_334@0,1,0 signs_one-off_08_335@0,0,0
+# final_225: signs_one-off_08: FALLAS LAKE LAW FIRM small hanging sign, split from g24175 (sure)
+place signs_one-off_08_184@0,2,0 signs_one-off_08_185@0,1,0 signs_one-off_08_186@0,0,0
+# final_226: signs_one-off_08: SHEPHERD & SONS; slices were stacked (g24176) (sure)
+place signs_one-off_08_187@0,4,0 signs_one-off_08_188@0,3,0 signs_one-off_08_189@0,2,0 signs_one-off_08_190@0,1,0 signs_one-off_08_191@0,0,0
+# final_227: signs_one-off_08: J. K. Johnson's SCRAPYARD recycling & restoration; slices were stacked (g24177) (sure)
+place signs_one-off_08_192@0,0,0 signs_one-off_08_193@1,0,0 signs_one-off_08_194@2,0,0 signs_one-off_08_195@3,0,0 signs_one-off_08_196@4,0,0 signs_one-off_08_197@5,0,0 signs_one-off_08_198@6,0,0 signs_one-off_08_199@7,0,0
+# final_228: signs_one-off_08: MOORES MECHANICS, split from g30981 (sure)
+place signs_one-off_08_240@0,0,0 signs_one-off_08_241@1,0,0 signs_one-off_08_242@2,0,0 signs_one-off_08_243@3,0,0
+# final_229: signs_one-off_08: Legal McWee - Personal Injury Lawyer, split from g30981 (sure)
+place signs_one-off_08_220@0,3,0 signs_one-off_08_221@0,2,0 signs_one-off_08_222@0,1,0 signs_one-off_08_223@0,0,0
+# final_230: signs_one-off_08: US 31W TRUCK STOP on two poles (TRUCK above STOP); was g30982 + 228 from g31255 (sure)
+place signs_one-off_08_228@0,2,0 signs_one-off_08_229@0,1,0 signs_one-off_08_230@0,0,0 signs_one-off_08_231@0,2,1 signs_one-off_08_232@0,1,1 signs_one-off_08_233@0,0,1
+# final_231: signs_one-off_08_on: US 31W TRUCK STOP lit, same layout as unlit (sure)
+place signs_one-off_08_on_228@0,2,0 signs_one-off_08_on_229@0,1,0 signs_one-off_08_on_230@0,0,0 signs_one-off_08_on_231@0,2,1 signs_one-off_08_on_232@0,1,1 signs_one-off_08_on_233@0,0,1
+# final_232: signs_one-off_08: WORMS & HOOKS bait sign, split from g31255 (sure)
+place signs_one-off_08_234@0,2,0 signs_one-off_08_235@0,1,0 signs_one-off_08_236@0,0,0
+# final_233: signs_one-off_08: RIVERSIDE'S FINEST MOTEL; slices were stacked (g24193) (sure)
+place signs_one-off_08_272@0,3,0 signs_one-off_08_273@0,2,0 signs_one-off_08_274@0,1,0 signs_one-off_08_275@0,0,0
+# final_234: signs_one-off_08_on: RIVERSIDE'S FINEST MOTEL lit, same layout as unlit (sure)
+place signs_one-off_08_on_272@0,3,0 signs_one-off_08_on_273@0,2,0 signs_one-off_08_on_274@0,1,0 signs_one-off_08_on_275@0,0,0
+# final_235: signs_one-off_08: MEAT MARKET, split from g24161 (sure)
+place signs_one-off_08_124@0,3,0 signs_one-off_08_125@0,2,0 signs_one-off_08_126@0,1,0 signs_one-off_08_127@0,0,0
+# final_236: signs_one-off_08: Baker & Sons Trusted Butchers, split from g24161 (sure)
+place signs_one-off_08_216@0,3,0 signs_one-off_08_217@0,2,0 signs_one-off_08_218@0,1,0 signs_one-off_08_219@0,0,0
+# final_237: signs_one-off_08: Welcome to BRANDENBURG, one facing, split from g31240 (sure)
+place signs_one-off_08_104@0,0,0 signs_one-off_08_105@1,0,0
+# final_238: signs_one-off_09: From the Dugout gifts & souvenirs, split from g31015 (sure)
+place signs_one-off_09_240@0,0,0 signs_one-off_09_241@1,0,0 signs_one-off_09_242@2,0,0 signs_one-off_09_243@3,0,0 signs_one-off_09_244@4,0,0 signs_one-off_09_245@5,0,0
+# final_239: signs_one-off_09: DOGS A-FLAMIN', split from g31015 (sure)
+place signs_one-off_09_264@0,5,0 signs_one-off_09_265@0,4,0 signs_one-off_09_266@0,3,0 signs_one-off_09_267@0,2,0 signs_one-off_09_268@0,1,0 signs_one-off_09_269@0,0,0
+# final_240: signs_one-off_09: SUPERKLEAN, split from g31016 (sure)
+place signs_one-off_09_246@0,0,0 signs_one-off_09_247@1,0,0 signs_one-off_09_251@2,0,0 signs_one-off_09_252@3,0,0 signs_one-off_09_253@4,0,0 signs_one-off_09_254@5,0,0 signs_one-off_09_255@6,0,0
+# final_241: signs_one-off_09: HIT VIDS! starburst, split from g31016 (sure)
+place signs_one-off_09_258@0,3,0 signs_one-off_09_259@0,2,0 signs_one-off_09_260@0,1,0 signs_one-off_09_261@0,0,0 signs_one-off_09_262@0,1,1 signs_one-off_09_263@0,0,1 signs_one-off_09_270@0,2,1
+# final_242: signs_one-off_01: McCOY LOGGING CO. lettering, one facing; slices were stacked (g23514) (sure)
+place signs_one-off_01_8@0,7,0 signs_one-off_01_9@0,6,0 signs_one-off_01_10@0,5,0 signs_one-off_01_11@0,4,0 signs_one-off_01_12@0,3,0 signs_one-off_01_13@0,2,0 signs_one-off_01_14@0,1,0 signs_one-off_01_15@0,0,0
+# final_243: signs_one-off_01: McCOY LOGGING CO. lettering, other facing (sure)
+place signs_one-off_01_16@0,0,0 signs_one-off_01_17@1,0,0 signs_one-off_01_18@2,0,0 signs_one-off_01_19@3,0,0 signs_one-off_01_20@4,0,0 signs_one-off_01_21@5,0,0 signs_one-off_01_22@6,0,0 signs_one-off_01_23@7,0,0
+# final_244: signs_one-off_01: LOUISVILLE GENERAL HOSPITAL lettering; was g23519 stacked (sure)
+place signs_one-off_01_72@0,0,0 signs_one-off_01_73@1,0,0 signs_one-off_01_74@2,0,0 signs_one-off_01_75@3,0,0 signs_one-off_01_76@4,0,0 signs_one-off_01_77@5,0,0 signs_one-off_01_78@6,0,0 signs_one-off_01_79@7,0,0 signs_one-off_01_86@8,0,0 signs_one-off_01_87@9,0,0
+# final_245: signs_one-off_01_on: LOUISVILLE GENERAL HOSPITAL lit; g23529 had 86/87 on top of 72/73 (sure)
+place signs_one-off_01_on_72@0,0,0 signs_one-off_01_on_73@1,0,0 signs_one-off_01_on_74@2,0,0 signs_one-off_01_on_75@3,0,0 signs_one-off_01_on_76@4,0,0 signs_one-off_01_on_77@5,0,0 signs_one-off_01_on_78@6,0,0 signs_one-off_01_on_79@7,0,0 signs_one-off_01_on_86@8,0,0 signs_one-off_01_on_87@9,0,0
+# final_246: signs_one-off_01: ART GALLERY OF LOUISVILLE lettering; was stacked g23517 (sure)
+place signs_one-off_01_61@0,2,0 signs_one-off_01_62@0,1,0 signs_one-off_01_63@0,0,0 signs_one-off_01_120@0,10,0 signs_one-off_01_121@0,9,0 signs_one-off_01_122@0,8,0 signs_one-off_01_123@0,7,0 signs_one-off_01_124@0,6,0 signs_one-off_01_125@0,5,0 signs_one-off_01_126@0,4,0 signs_one-off_01_127@0,3,0
+# final_247: signs_one-off_lights_01: POLE POSITION neon with flag girl; g31031 had the girl (6) on the pole dancer (sure)
+place signs_one-off_lights_01_2@0,0,0 signs_one-off_lights_01_3@1,0,0 signs_one-off_lights_01_4@2,0,0 signs_one-off_lights_01_5@3,0,0 signs_one-off_lights_01_6@4,0,0 signs_one-off_lights_01_7@5,0,0
+# final_248: signs_one-off_lights_01_on: POLE POSITION neon lit with flag girl, now including 7 (sure)
+place signs_one-off_lights_01_on_2@0,0,0 signs_one-off_lights_01_on_3@1,0,0 signs_one-off_lights_01_on_4@2,0,0 signs_one-off_lights_01_on_5@3,0,0 signs_one-off_lights_01_on_6@4,0,0 signs_one-off_lights_01_on_7@5,0,0
+# final_249: signs_one-off_lights_01: pole dancer neon figure, split from g31031 (sure)
+place signs_one-off_lights_01_0@0,0,0 signs_one-off_lights_01_1@1,0,0
+# final_250: signs_one-off_lights_01: pink SHOWGIRLS neon, facing A; g24320 had the two facings joined (sure)
+place signs_one-off_lights_01_16@0,1,0 signs_one-off_lights_01_17@0,0,0
+# final_251: signs_one-off_lights_01: pink LIVE SHOWS neon, facing A (sure)
+place signs_one-off_lights_01_18@0,1,0 signs_one-off_lights_01_19@0,0,0
+# final_252: signs_one-off_lights_01: pink SHOWGIRLS neon, facing B (sure)
+place signs_one-off_lights_01_20@0,0,0 signs_one-off_lights_01_21@1,0,0
+# final_253: signs_one-off_lights_01: pink LIVE SHOWS neon, facing B (sure)
+place signs_one-off_lights_01_22@0,0,0 signs_one-off_lights_01_23@1,0,0
+# final_254: signs_one-off_lights_01_on: pink SHOWGIRLS neon, facing A; g24320 had the two facings joined (sure)
+place signs_one-off_lights_01_on_16@0,1,0 signs_one-off_lights_01_on_17@0,0,0
+# final_255: signs_one-off_lights_01_on: pink LIVE SHOWS neon, facing A (sure)
+place signs_one-off_lights_01_on_18@0,1,0 signs_one-off_lights_01_on_19@0,0,0
+# final_256: signs_one-off_lights_01_on: pink SHOWGIRLS neon, facing B (sure)
+place signs_one-off_lights_01_on_20@0,0,0 signs_one-off_lights_01_on_21@1,0,0
+# final_257: signs_one-off_lights_01_on: pink LIVE SHOWS neon, facing B (sure)
+place signs_one-off_lights_01_on_22@0,0,0 signs_one-off_lights_01_on_23@1,0,0
+# final_258: signs_one-off_lights_01: blue SHOWGIRLS neon, facing A; g24321 had the two facings joined (sure)
+place signs_one-off_lights_01_24@0,1,0 signs_one-off_lights_01_25@0,0,0
+# final_259: signs_one-off_lights_01: blue LIVE SHOWS neon, facing A (sure)
+place signs_one-off_lights_01_26@0,1,0 signs_one-off_lights_01_27@0,0,0
+# final_260: signs_one-off_lights_01: blue SHOWGIRLS neon, facing B (sure)
+place signs_one-off_lights_01_28@0,0,0 signs_one-off_lights_01_29@1,0,0
+# final_261: signs_one-off_lights_01: blue LIVE SHOWS neon, facing B (sure)
+place signs_one-off_lights_01_30@0,0,0 signs_one-off_lights_01_31@1,0,0
+# final_262: signs_one-off_lights_01_on: blue SHOWGIRLS neon, facing A; g24321 had the two facings joined (sure)
+place signs_one-off_lights_01_on_24@0,1,0 signs_one-off_lights_01_on_25@0,0,0
+# final_263: signs_one-off_lights_01_on: blue LIVE SHOWS neon, facing A (sure)
+place signs_one-off_lights_01_on_26@0,1,0 signs_one-off_lights_01_on_27@0,0,0
+# final_264: signs_one-off_lights_01_on: blue SHOWGIRLS neon, facing B (sure)
+place signs_one-off_lights_01_on_28@0,0,0 signs_one-off_lights_01_on_29@1,0,0
+# final_265: signs_one-off_lights_01_on: blue LIVE SHOWS neon, facing B (sure)
+place signs_one-off_lights_01_on_30@0,0,0 signs_one-off_lights_01_on_31@1,0,0
+# mixsigns: loose slices that belonged to a different one-off sign
+reject signs_one-off_03_278 signs_one-off_03_279  # DIN / G pieces of an LSU building sign, wrongly joined to the LSU flag 281-282 (g30791)
+reject signs_one-off_04_on_103  # "THE" decal of HARDY HAR BAR, was laid over the BAR letters (g30862); its spot is unknown
+reject signs_one-off_06_309  # BEN'S CABIN single plaque, was joined to Mr. Sunshine Diner (g30941)
+reject signs_one-off_06_313  # loose red brush-letter piece, was joined to Mr. Sunshine Diner (g30941)
+reject signs_one-off_08_214  # round eagle seal, single tile, was joined to McWee / Moores signs (g30981)
+reject signs_one-off_08_117  # RJ's wooden sign, single tile, was joined to Welcome to Brandenburg (g31240)

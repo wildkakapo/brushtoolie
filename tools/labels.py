@@ -56,6 +56,23 @@ def main():
     old_rooms = [r["id"] for r in cat["rooms"]]
     old_styles = [x["id"] for x in cat.get("styles", [])]  # when run twice
     labels = load_labels()
+    # one label per gallery item: a group whose tiles were labelled apart (or regrouped since) takes the label most of
+    # its tiles have, the first tile's on a tie
+    votes = collections.defaultdict(collections.Counter)
+    first = {}
+    for mod in cat["mods"]:
+        for sh in mod["sheets"]:
+            for t in sh["tiles"]:
+                lab = labels.get(f'{sh["name"]}_{t["i"]}' if sh["name"] else str(t["i"]))
+                if t.get("g") and lab:
+                    key = (lab[0], tuple(lab[1]), tuple(lab[2]), lab[3])
+                    votes[t["g"]][key] += 1
+                    first.setdefault(t["g"], key)
+    group_label = {}
+    for g, c in votes.items():
+        top = max(c.values())
+        key = first[g] if c[first[g]] == top else c.most_common(1)[0][0]
+        group_label[g] = (key[0], list(key[1]), list(key[2]), key[3])
     names, NI = [], {}
     cnt_t, cnt_u, cnt_r, cnt_y = collections.Counter(), collections.Counter(), collections.Counter(), collections.Counter()
     done = left = 0
@@ -67,7 +84,7 @@ def main():
                 old_room_ids = [rid for k, rid in enumerate(old_rooms) if old_r & (1 << k)]
                 old_y = [sid for k, sid in enumerate(old_styles) if (t.get("y") or 0) & (1 << k)]
                 y = YB["cyberpunk"] if "cyberpunk" in old_room_ids or "cyberpunk" in old_y else 0  # themes.py's picks
-                lab = labels.get(spr)
+                lab = group_label.get(t.get("g")) or labels.get(spr)
                 t.pop("n", None)
                 if lab:
                     ts, rl, sl, name = lab

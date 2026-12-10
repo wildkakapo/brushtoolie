@@ -71,10 +71,6 @@ melos_tiles_windows_11a_69	windows/broken		rundown	Broken brown cross-pane windo
 melos_tiles_windows_11a_70	windows/standard			Brown cross-pane window (open)
 melos_tiles_windows_11a_71	windows/standard			Brown cross-pane window (open)
 melos_tiles_windows_11a_72	windows/standard			Light brown cross-pane window
-melos_tiles_windows_11a_73	windows/standard			Light brown double window
-melos_tiles_windows_11a_81	windows/standard			Light brown double window
-melos_tiles_windows_11a_96	windows/standard			Light brown double window
-melos_tiles_windows_11a_104	windows/standard			Light brown double window
 melos_tiles_windows_11a_74	windows/standard			Light brown cross-pane window (open)
 melos_tiles_windows_11a_75	windows/standard			Light brown cross-pane window (open)
 melos_tiles_windows_11a_76	windows/broken		rundown	Broken light brown cross-pane window
@@ -173,10 +169,6 @@ melos_tiles_windows_11b_50	windows/standard			Mud brown cross-pane window (open)
 melos_tiles_windows_11b_51	windows/standard			Mud brown double window (open)
 melos_tiles_windows_11b_59	windows/standard			Mud brown double window (open)
 melos_tiles_windows_11b_52	windows/broken		rundown	Broken mud brown cross-pane window
-melos_tiles_windows_11b_53	windows/broken		rundown	Broken mud brown double window
-melos_tiles_windows_11b_61	windows/broken		rundown	Broken mud brown double window
-melos_tiles_windows_11b_72	windows/broken		rundown	Broken mud brown double window
-melos_tiles_windows_11b_80	windows/broken		rundown	Broken mud brown double window
 melos_tiles_windows_11b_54	windows/standard			Mud brown cross-pane window (open)
 melos_tiles_windows_11b_55	windows/standard			Mud brown cross-pane window (open)
 melos_tiles_windows_11b_56	windows/standard			Mud brown cross-pane window
@@ -204,13 +196,9 @@ melos_tiles_windows_11b_82	windows/standard			Light green cross-pane window (ope
 melos_tiles_windows_11b_83	windows/standard			Light green cross-pane window (open)
 melos_tiles_windows_11b_84	windows/broken		rundown	Broken light green cross-pane window
 melos_tiles_windows_11b_85	windows/broken		rundown	Broken light green cross-pane window
-melos_tiles_windows_11b_86	windows/standard			Light green double window (open)
 melos_tiles_windows_11b_87	windows/standard			Light green double window (open)
-melos_tiles_windows_11b_91	windows/standard			Light green double window (open)
-melos_tiles_windows_11b_94	windows/standard			Light green double window (open)
 melos_tiles_windows_11b_88	windows/standard			Light green cross-pane window
 melos_tiles_windows_11b_89	windows/standard			Light green cross-pane window
-melos_tiles_windows_11b_90	windows/standard			Light green cross-pane window (open)
 melos_tiles_windows_11b_92	windows/broken		rundown	Broken light green cross-pane window
 melos_tiles_windows_11b_93	windows/broken		rundown	Broken light green cross-pane window
 melos_tiles_windows_11b_95	windows/standard			Light green cross-pane window (open)
@@ -243,10 +231,6 @@ melos_tiles_windows_11c_1	windows/standard			Red cross-pane window
 melos_tiles_windows_11c_2	windows/standard			Red cross-pane window (open)
 melos_tiles_windows_11c_3	windows/standard			Red cross-pane window (open)
 melos_tiles_windows_11c_4	windows/broken		rundown	Broken red cross-pane window
-melos_tiles_windows_11c_5	windows/broken		rundown	Broken red double window
-melos_tiles_windows_11c_13	windows/broken		rundown	Broken red double window
-melos_tiles_windows_11c_36	windows/broken		rundown	Broken red double window
-melos_tiles_windows_11c_42	windows/broken		rundown	Broken red double window
 melos_tiles_windows_11c_6	windows/standard			Red cross-pane window (open)
 melos_tiles_windows_11c_7	windows/standard			Red double window (open)
 melos_tiles_windows_11c_14	windows/standard			Red double window (open)
@@ -276,12 +260,10 @@ melos_tiles_windows_11c_32	windows/standard			Berry cross-pane window
 melos_tiles_windows_11c_33	windows/standard			Berry cross-pane window
 melos_tiles_windows_11c_34	windows/standard			Berry cross-pane window (open)
 melos_tiles_windows_11c_35	windows/standard			Berry cross-pane window (open)
-melos_tiles_windows_11c_37	windows/broken		rundown	Broken berry cross-pane window
 melos_tiles_windows_11c_38	windows/standard			Berry cross-pane window (open)
 melos_tiles_windows_11c_39	windows/standard			Berry cross-pane window (open)
 melos_tiles_windows_11c_40	windows/standard			Berry cross-pane window
 melos_tiles_windows_11c_41	windows/standard			Berry cross-pane window
-melos_tiles_windows_11c_43	windows/standard			Berry cross-pane window (open)
 melos_tiles_windows_11c_44	windows/broken		rundown	Broken berry cross-pane window
 melos_tiles_windows_11c_45	windows/broken		rundown	Broken berry cross-pane window
 melos_tiles_windows_11c_46	windows/standard			Berry cross-pane window (open)

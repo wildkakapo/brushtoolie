@@ -1582,19 +1582,9 @@ location_business_distillery_01_4	storage/shelves	industrial,restaurant	rustic	W
 location_business_distillery_01_8	storage/barrels	industrial,restaurant,farm	rustic	Upright wooden barrel
 location_business_distillery_01_9	storage/barrels	industrial,restaurant,farm	rustic	Wooden barrel on its side
 location_business_distillery_01_10	storage/barrels	industrial,restaurant,farm	rustic	Wooden barrel on its side
-location_business_distillery_01_11	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_12	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_13	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_25	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_28	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_29	industrial/machines	industrial	rustic	Copper pot still
-location_business_distillery_01_30	industrial/machines	industrial	rustic	Copper pot still
 location_business_distillery_01_14	other/empty			Empty tile
 location_business_distillery_01_18	other/empty			Empty tile
 location_business_distillery_01_19	other/empty			Empty tile
-location_business_distillery_01_24	industrial/machines	industrial	rustic	Copper still pipe
-location_business_distillery_01_26	industrial/machines	industrial	rustic	Copper still pipe
-location_business_distillery_01_27	industrial/tanks	industrial		Thin metal pipe
 location_business_distillery_01_34	other/empty			Empty tile
 location_business_machinery_01_0	industrial/machines	auto		Car wash gantry
 location_business_machinery_01_1	industrial/machines	auto		Car wash gantry

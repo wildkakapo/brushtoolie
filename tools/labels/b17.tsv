@@ -492,9 +492,7 @@ melos_tiles_windows_06_10	windows/large			White wide sash window (open)
 melos_tiles_windows_06_11	windows/large			White wide sash window (open)
 melos_tiles_windows_06_12	windows/broken			White wide sash window (smashed)
 melos_tiles_windows_06_13	windows/broken			White wide sash window (smashed)
-melos_tiles_windows_06_14	windows/broken			White wide sash window (smashed)
 melos_tiles_windows_06_20	windows/broken			White wide sash window (smashed)
-melos_tiles_windows_06_15	windows/broken			White wide sash window (no glass)
 melos_tiles_windows_06_16	windows/large			White wide sash window
 melos_tiles_windows_06_17	windows/large			White wide sash window
 melos_tiles_windows_06_18	windows/large			White wide sash window (open)
@@ -580,12 +578,8 @@ melos_tiles_windows_06_98	windows/large			Dark brown wide sash window (open)
 melos_tiles_windows_06_99	windows/large			Dark brown wide sash window (open)
 melos_tiles_windows_06_100	windows/broken			Dark brown wide sash window (smashed)
 melos_tiles_windows_06_101	windows/broken			Dark brown wide sash window (smashed)
-melos_tiles_windows_06_102	windows/large			Dark brown wide sash window
-melos_tiles_windows_06_106	windows/large			Dark brown wide sash window
-melos_tiles_windows_06_103	windows/broken			Dark brown wide sash window (no glass)
 melos_tiles_windows_06_104	windows/large			Dark brown wide sash window
 melos_tiles_windows_06_105	windows/large			Dark brown wide sash window
-melos_tiles_windows_06_107	windows/large			Dark brown wide sash window (open)
 melos_tiles_windows_06_108	windows/broken			Dark brown wide sash window (smashed)
 melos_tiles_windows_06_109	windows/broken			Dark brown wide sash window (smashed)
 melos_tiles_windows_06_110	windows/broken			Dark brown wide sash window (no glass)
@@ -652,17 +646,13 @@ melos_tiles_windows_06a_50	windows/large			Brown wide sash window (open)
 melos_tiles_windows_06a_51	windows/large			Brown wide sash window (open)
 melos_tiles_windows_06a_52	windows/broken			Brown wide sash window (smashed)
 melos_tiles_windows_06a_53	windows/broken			Brown wide sash window (smashed)
-melos_tiles_windows_06a_54	windows/broken			Brown wide sash window (no glass)
-melos_tiles_windows_06a_55	windows/broken			Brown wide sash window (smashed)
 melos_tiles_windows_06a_61	windows/broken			Brown wide sash window (smashed)
-melos_tiles_windows_06a_62	windows/broken			Brown wide sash window (smashed)
 melos_tiles_windows_06a_68	windows/broken			Brown wide sash window (smashed)
 melos_tiles_windows_06a_56	windows/large			Brown wide sash window
 melos_tiles_windows_06a_57	windows/large			Brown wide sash window
 melos_tiles_windows_06a_58	windows/large			Brown wide sash window (open)
 melos_tiles_windows_06a_59	windows/large			Brown wide sash window (open)
 melos_tiles_windows_06a_60	windows/broken			Brown wide sash window (smashed)
-melos_tiles_windows_06a_63	windows/broken			Brown wide sash window (no glass)
 melos_tiles_windows_06a_64	windows/large			Brown wide sash window
 melos_tiles_windows_06a_65	windows/large			Brown wide sash window
 melos_tiles_windows_06a_66	windows/large			Brown wide sash window (open)
@@ -684,9 +674,7 @@ melos_tiles_windows_06a_82	windows/large			Amber wide sash window (open)
 melos_tiles_windows_06a_83	windows/large			Amber wide sash window (open)
 melos_tiles_windows_06a_84	windows/broken			Amber wide sash window (smashed)
 melos_tiles_windows_06a_85	windows/broken			Amber wide sash window (smashed)
-melos_tiles_windows_06a_86	windows/broken			Amber wide sash window (smashed)
 melos_tiles_windows_06a_92	windows/broken			Amber wide sash window (smashed)
-melos_tiles_windows_06a_87	windows/broken			Amber wide sash window (no glass)
 melos_tiles_windows_06a_88	windows/large			Amber wide sash window
 melos_tiles_windows_06a_89	windows/large			Amber wide sash window
 melos_tiles_windows_06a_90	windows/large			Amber wide sash window (open)
@@ -916,12 +904,8 @@ melos_tiles_windows_06c_74	windows/large			Blue wide sash window (open)
 melos_tiles_windows_06c_75	windows/large			Blue wide sash window (open)
 melos_tiles_windows_06c_76	windows/broken			Blue wide sash window (smashed)
 melos_tiles_windows_06c_77	windows/broken			Blue wide sash window (smashed)
-melos_tiles_windows_06c_78	windows/large			Blue wide sash window
-melos_tiles_windows_06c_82	windows/large			Blue wide sash window
-melos_tiles_windows_06c_79	windows/broken			Blue wide sash window (no glass)
 melos_tiles_windows_06c_80	windows/large			Blue wide sash window
 melos_tiles_windows_06c_81	windows/large			Blue wide sash window
-melos_tiles_windows_06c_83	windows/large			Blue wide sash window (open)
 melos_tiles_windows_06c_84	windows/broken			Blue wide sash window (smashed)
 melos_tiles_windows_06c_85	windows/broken			Blue wide sash window (smashed)
 melos_tiles_windows_06c_86	windows/broken			Blue wide sash window (no glass)
@@ -1121,10 +1105,6 @@ melos_tiles_windows_08_45	windows/broken		rustic	Cream craftsman window (smashed
 melos_tiles_windows_08_46	windows/broken		rustic	Cream craftsman window (no glass)
 melos_tiles_windows_08_47	windows/broken		rustic	Cream craftsman window (no glass)
 melos_tiles_windows_08_48	windows/large		rustic	Grey craftsman window
-melos_tiles_windows_08_49	windows/large		rustic	Grey craftsman window
-melos_tiles_windows_08_57	windows/large		rustic	Grey craftsman window
-melos_tiles_windows_08_58	windows/large		rustic	Grey craftsman window
-melos_tiles_windows_08_66	windows/large		rustic	Grey craftsman window
 melos_tiles_windows_08_50	windows/large		rustic	Grey craftsman window (open)
 melos_tiles_windows_08_51	windows/large		rustic	Grey craftsman window (open)
 melos_tiles_windows_08_52	windows/broken		rustic	Grey craftsman window (smashed)
@@ -1146,18 +1126,12 @@ melos_tiles_windows_08_69	windows/broken		rustic	Grey craftsman window (smashed)
 melos_tiles_windows_08_71	windows/broken		rustic	Grey craftsman window (no glass)
 melos_tiles_windows_08_72	windows/large		rustic	Dark grey craftsman window
 melos_tiles_windows_08_73	windows/large		rustic	Dark grey craftsman window
-melos_tiles_windows_08_74	windows/large		rustic	Dark grey craftsman window (open)
-melos_tiles_windows_08_75	windows/large		rustic	Dark grey craftsman window
-melos_tiles_windows_08_83	windows/large		rustic	Dark grey craftsman window
-melos_tiles_windows_08_85	windows/large		rustic	Dark grey craftsman window
 melos_tiles_windows_08_76	windows/broken		rustic	Dark grey craftsman window (smashed)
 melos_tiles_windows_08_77	windows/broken		rustic	Dark grey craftsman window (smashed)
 melos_tiles_windows_08_78	windows/broken		rustic	Dark grey craftsman window (no glass)
 melos_tiles_windows_08_79	windows/broken		rustic	Dark grey craftsman window (no glass)
 melos_tiles_windows_08_80	windows/large		rustic	Dark grey craftsman window
 melos_tiles_windows_08_81	windows/large		rustic	Dark grey craftsman window
-melos_tiles_windows_08_82	windows/large		rustic	Dark grey craftsman window (open)
-melos_tiles_windows_08_84	windows/broken		rustic	Dark grey craftsman window (smashed)
 melos_tiles_windows_08_86	windows/broken		rustic	Dark grey craftsman window (no glass)
 melos_tiles_windows_08_87	windows/broken		rustic	Dark grey craftsman window (no glass)
 melos_tiles_windows_08_88	windows/large		rustic	Dark grey craftsman window
@@ -1174,9 +1148,7 @@ melos_tiles_windows_08_98	windows/large		rustic	Dark brown craftsman window (ope
 melos_tiles_windows_08_99	windows/large		rustic	Dark brown craftsman window (open)
 melos_tiles_windows_08_100	windows/broken		rustic	Dark brown craftsman window (smashed)
 melos_tiles_windows_08_101	windows/broken		rustic	Dark brown craftsman window (smashed)
-melos_tiles_windows_08_102	windows/broken		rustic	Dark brown craftsman window (smashed)
 melos_tiles_windows_08_108	windows/broken		rustic	Dark brown craftsman window (smashed)
-melos_tiles_windows_08_103	windows/broken		rustic	Dark brown craftsman window (no glass)
 melos_tiles_windows_08_104	windows/large		rustic	Dark brown craftsman window
 melos_tiles_windows_08_105	windows/large		rustic	Dark brown craftsman window
 melos_tiles_windows_08_106	windows/large		rustic	Dark brown craftsman window (open)
@@ -1195,10 +1167,6 @@ melos_tiles_windows_08_119	windows/broken		rustic	Dark brown craftsman window (n
 melos_tiles_windows_08a_0	windows/large		rustic	Black craftsman window
 melos_tiles_windows_08a_1	windows/large		rustic	Black craftsman window
 melos_tiles_windows_08a_2	windows/large		rustic	Black craftsman window (open)
-melos_tiles_windows_08a_3	windows/large		rustic	Black craftsman window
-melos_tiles_windows_08a_8	windows/large		rustic	Black craftsman window
-melos_tiles_windows_08a_11	windows/large		rustic	Black craftsman window
-melos_tiles_windows_08a_16	windows/large		rustic	Black craftsman window
 melos_tiles_windows_08a_4	windows/broken		rustic	Black craftsman window (smashed)
 melos_tiles_windows_08a_5	windows/broken		rustic	Black craftsman window (smashed)
 melos_tiles_windows_08a_6	windows/broken		rustic	Black craftsman window (no glass)
@@ -1207,9 +1175,7 @@ melos_tiles_windows_08a_9	windows/large		rustic	Black craftsman window
 melos_tiles_windows_08a_10	windows/large		rustic	Black craftsman window (open)
 melos_tiles_windows_08a_12	windows/broken		rustic	Black craftsman window (smashed)
 melos_tiles_windows_08a_13	windows/broken		rustic	Black craftsman window (smashed)
-melos_tiles_windows_08a_14	windows/broken		rustic	Black craftsman window (smashed)
 melos_tiles_windows_08a_20	windows/broken		rustic	Black craftsman window (smashed)
-melos_tiles_windows_08a_15	windows/broken		rustic	Black craftsman window (no glass)
 melos_tiles_windows_08a_17	windows/large		rustic	Black craftsman window
 melos_tiles_windows_08a_18	windows/large		rustic	Black craftsman window (open)
 melos_tiles_windows_08a_19	windows/large		rustic	Black craftsman window (open)
@@ -1246,11 +1212,7 @@ melos_tiles_windows_08a_50	windows/large		rustic	Brown craftsman window (open)
 melos_tiles_windows_08a_51	windows/large		rustic	Brown craftsman window (open)
 melos_tiles_windows_08a_52	windows/broken		rustic	Brown craftsman window (smashed)
 melos_tiles_windows_08a_53	windows/broken		rustic	Brown craftsman window (smashed)
-melos_tiles_windows_08a_54	windows/broken		rustic	Brown craftsman window (no glass)
-melos_tiles_windows_08a_55	windows/broken		rustic	Brown craftsman window (smashed)
 melos_tiles_windows_08a_61	windows/broken		rustic	Brown craftsman window (smashed)
-melos_tiles_windows_08a_86	windows/broken		rustic	Brown craftsman window (smashed)
-melos_tiles_windows_08a_92	windows/broken		rustic	Brown craftsman window (smashed)
 melos_tiles_windows_08a_56	windows/large		rustic	Brown craftsman window
 melos_tiles_windows_08a_57	windows/large		rustic	Brown craftsman window
 melos_tiles_windows_08a_58	windows/large		rustic	Brown craftsman window (open)
@@ -1280,12 +1242,10 @@ melos_tiles_windows_08a_82	windows/large		rustic	Amber craftsman window (open)
 melos_tiles_windows_08a_83	windows/large		rustic	Amber craftsman window (open)
 melos_tiles_windows_08a_84	windows/broken		rustic	Amber craftsman window (smashed)
 melos_tiles_windows_08a_85	windows/broken		rustic	Amber craftsman window (smashed)
-melos_tiles_windows_08a_87	windows/broken		rustic	Amber craftsman window (no glass)
 melos_tiles_windows_08a_88	windows/large		rustic	Amber craftsman window
 melos_tiles_windows_08a_89	windows/large		rustic	Amber craftsman window
 melos_tiles_windows_08a_90	windows/large		rustic	Amber craftsman window (open)
 melos_tiles_windows_08a_91	windows/large		rustic	Amber craftsman window (open)
-melos_tiles_windows_08a_93	windows/broken		rustic	Amber craftsman window (smashed)
 melos_tiles_windows_08a_94	windows/broken		rustic	Amber craftsman window (no glass)
 melos_tiles_windows_08a_95	windows/broken		rustic	Amber craftsman window (no glass)
 melos_tiles_windows_08a_96	windows/large		rustic	Orange craftsman window
@@ -1868,10 +1828,6 @@ melos_tiles_windows_10_72	windows/large		classic	Dark grey wide grid window
 melos_tiles_windows_10_80	windows/large		classic	Dark grey wide grid window
 melos_tiles_windows_10_88	windows/large		classic	Dark grey wide grid window
 melos_tiles_windows_10_73	windows/large		classic	Dark grey wide grid window
-melos_tiles_windows_10_74	windows/large		classic	Dark grey wide grid window
-melos_tiles_windows_10_81	windows/large		classic	Dark grey wide grid window
-melos_tiles_windows_10_82	windows/large		classic	Dark grey wide grid window
-melos_tiles_windows_10_89	windows/large		classic	Dark grey wide grid window
 melos_tiles_windows_10_75	windows/large		classic	Dark grey wide grid window (open)
 melos_tiles_windows_10_76	windows/broken		classic	Dark grey wide grid window (smashed)
 melos_tiles_windows_10_77	windows/broken		classic	Dark grey wide grid window (smashed)
@@ -1969,10 +1925,6 @@ melos_tiles_windows_10a_53	windows/broken		classic	Brown wide grid window (smash
 melos_tiles_windows_10a_54	windows/broken		classic	Brown wide grid window (no glass)
 melos_tiles_windows_10a_55	windows/broken		classic	Brown wide grid window (no glass)
 melos_tiles_windows_10a_56	windows/large		classic	Brown wide grid window
-melos_tiles_windows_10a_57	windows/large		classic	Brown wide grid window
-melos_tiles_windows_10a_65	windows/large		classic	Brown wide grid window
-melos_tiles_windows_10a_84	windows/large		classic	Brown wide grid window
-melos_tiles_windows_10a_92	windows/large		classic	Brown wide grid window
 melos_tiles_windows_10a_58	windows/large		classic	Brown wide grid window (open)
 melos_tiles_windows_10a_59	windows/large		classic	Brown wide grid window (open)
 melos_tiles_windows_10a_60	windows/broken		classic	Brown wide grid window (smashed)
@@ -1994,10 +1946,6 @@ melos_tiles_windows_10a_74	windows/large		classic	Amber wide grid window (open)
 melos_tiles_windows_10a_75	windows/large		classic	Amber wide grid window (open)
 melos_tiles_windows_10a_76	windows/broken		classic	Amber wide grid window (smashed)
 melos_tiles_windows_10a_77	windows/broken		classic	Amber wide grid window (smashed)
-melos_tiles_windows_10a_78	windows/large		classic	Amber wide grid window
-melos_tiles_windows_10a_81	windows/large		classic	Amber wide grid window
-melos_tiles_windows_10a_86	windows/large		classic	Amber wide grid window
-melos_tiles_windows_10a_89	windows/large		classic	Amber wide grid window
 melos_tiles_windows_10a_79	windows/broken		classic	Amber wide grid window (no glass)
 melos_tiles_windows_10a_82	windows/large		classic	Amber wide grid window (open)
 melos_tiles_windows_10a_83	windows/large		classic	Amber wide grid window (open)
@@ -2017,17 +1965,11 @@ melos_tiles_windows_10a_100	windows/broken		classic	Orange wide grid window (sma
 melos_tiles_windows_10a_101	windows/broken		classic	Orange wide grid window (smashed)
 melos_tiles_windows_10a_102	windows/broken		classic	Orange wide grid window (no glass)
 melos_tiles_windows_10a_103	windows/broken		classic	Orange wide grid window (no glass)
-melos_tiles_windows_10a_105	windows/large		classic	Orange wide grid window
-melos_tiles_windows_10a_110	windows/large		classic	Orange wide grid window
-melos_tiles_windows_10a_113	windows/large		classic	Orange wide grid window
-melos_tiles_windows_10a_114	windows/large		classic	Orange wide grid window
 melos_tiles_windows_10a_106	windows/large		classic	Orange wide grid window (open)
 melos_tiles_windows_10a_107	windows/large		classic	Orange wide grid window (open)
 melos_tiles_windows_10a_108	windows/broken		classic	Orange wide grid window (smashed)
 melos_tiles_windows_10a_109	windows/broken		classic	Orange wide grid window (smashed)
-melos_tiles_windows_10a_111	windows/broken		classic	Orange wide grid window (no glass)
 melos_tiles_windows_10a_112	windows/large		classic	Orange wide grid window
-melos_tiles_windows_10a_115	windows/large		classic	Orange wide grid window (open)
 melos_tiles_windows_10a_116	windows/broken		classic	Orange wide grid window (smashed)
 melos_tiles_windows_10a_117	windows/broken		classic	Orange wide grid window (smashed)
 melos_tiles_windows_10a_118	windows/broken		classic	Orange wide grid window (no glass)
@@ -2089,10 +2031,6 @@ melos_tiles_windows_10b_53	windows/broken		classic	Mustard wide grid window (sma
 melos_tiles_windows_10b_54	windows/broken		classic	Mustard wide grid window (no glass)
 melos_tiles_windows_10b_55	windows/broken		classic	Mustard wide grid window (no glass)
 melos_tiles_windows_10b_56	windows/large		classic	Mustard wide grid window
-melos_tiles_windows_10b_57	windows/large		classic	Mustard wide grid window
-melos_tiles_windows_10b_65	windows/large		classic	Mustard wide grid window
-melos_tiles_windows_10b_72	windows/large		classic	Mustard wide grid window
-melos_tiles_windows_10b_80	windows/large		classic	Mustard wide grid window
 melos_tiles_windows_10b_58	windows/large		classic	Mustard wide grid window (open)
 melos_tiles_windows_10b_59	windows/large		classic	Mustard wide grid window (open)
 melos_tiles_windows_10b_60	windows/broken		classic	Mustard wide grid window (smashed)
@@ -2161,10 +2099,6 @@ melos_tiles_windows_10c_5	windows/broken		classic	Red wide grid window (smashed)
 melos_tiles_windows_10c_6	windows/broken		classic	Red wide grid window (no glass)
 melos_tiles_windows_10c_7	windows/broken		classic	Red wide grid window (no glass)
 melos_tiles_windows_10c_8	windows/large		classic	Red wide grid window
-melos_tiles_windows_10c_9	windows/large		classic	Red wide grid window
-melos_tiles_windows_10c_17	windows/large		classic	Red wide grid window
-melos_tiles_windows_10c_38	windows/large		classic	Red wide grid window
-melos_tiles_windows_10c_44	windows/large		classic	Red wide grid window
 melos_tiles_windows_10c_10	windows/large		classic	Red wide grid window (open)
 melos_tiles_windows_10c_11	windows/large		classic	Red wide grid window (open)
 melos_tiles_windows_10c_12	windows/broken		classic	Red wide grid window (smashed)
@@ -2194,10 +2128,8 @@ melos_tiles_windows_10c_34	windows/large		classic	Berry wide grid window (open)
 melos_tiles_windows_10c_35	windows/large		classic	Berry wide grid window (open)
 melos_tiles_windows_10c_36	windows/broken		classic	Berry wide grid window (smashed)
 melos_tiles_windows_10c_37	windows/broken		classic	Berry wide grid window (smashed)
-melos_tiles_windows_10c_39	windows/broken		classic	Berry wide grid window (no glass)
 melos_tiles_windows_10c_42	windows/large		classic	Berry wide grid window (open)
 melos_tiles_windows_10c_43	windows/large		classic	Berry wide grid window (open)
-melos_tiles_windows_10c_45	windows/broken		classic	Berry wide grid window (smashed)
 melos_tiles_windows_10c_46	windows/broken		classic	Berry wide grid window (no glass)
 melos_tiles_windows_10c_47	windows/broken		classic	Berry wide grid window (no glass)
 melos_tiles_windows_10c_48	windows/large		classic	Purple wide grid window
@@ -2209,10 +2141,6 @@ melos_tiles_windows_10c_53	windows/broken		classic	Purple wide grid window (smas
 melos_tiles_windows_10c_54	windows/broken		classic	Purple wide grid window (no glass)
 melos_tiles_windows_10c_55	windows/broken		classic	Purple wide grid window (no glass)
 melos_tiles_windows_10c_56	windows/large		classic	Purple wide grid window
-melos_tiles_windows_10c_57	windows/large		classic	Purple wide grid window
-melos_tiles_windows_10c_65	windows/large		classic	Purple wide grid window
-melos_tiles_windows_10c_72	windows/large		classic	Purple wide grid window
-melos_tiles_windows_10c_80	windows/large		classic	Purple wide grid window
 melos_tiles_windows_10c_58	windows/large		classic	Purple wide grid window (open)
 melos_tiles_windows_10c_59	windows/large		classic	Purple wide grid window (open)
 melos_tiles_windows_10c_60	windows/broken		classic	Purple wide grid window (smashed)
@@ -2233,10 +2161,6 @@ melos_tiles_windows_10c_76	windows/broken		classic	Blue wide grid window (smashe
 melos_tiles_windows_10c_77	windows/broken		classic	Blue wide grid window (smashed)
 melos_tiles_windows_10c_78	windows/broken		classic	Blue wide grid window (no glass)
 melos_tiles_windows_10c_79	windows/broken		classic	Blue wide grid window (no glass)
-melos_tiles_windows_10c_81	windows/large		classic	Blue wide grid window
-melos_tiles_windows_10c_82	windows/large		classic	Blue wide grid window
-melos_tiles_windows_10c_89	windows/large		classic	Blue wide grid window
-melos_tiles_windows_10c_90	windows/large		classic	Blue wide grid window
 melos_tiles_windows_10c_83	windows/large		classic	Blue wide grid window (open)
 melos_tiles_windows_10c_84	windows/broken		classic	Blue wide grid window (smashed)
 melos_tiles_windows_10c_85	windows/broken		classic	Blue wide grid window (smashed)
@@ -2320,10 +2244,6 @@ melos_tiles_windows_11_44	windows/broken		classic	Cream square grid window (smas
 melos_tiles_windows_11_45	windows/broken		classic	Cream square grid window (smashed)
 melos_tiles_windows_11_46	windows/broken		classic	Cream square grid window (no glass)
 melos_tiles_windows_11_47	windows/broken		classic	Cream square grid window (no glass)
-melos_tiles_windows_11_48	windows/standard		classic	Grey square grid window
-melos_tiles_windows_11_56	windows/standard		classic	Grey square grid window
-melos_tiles_windows_11_75	windows/standard		classic	Grey square grid window
-melos_tiles_windows_11_83	windows/standard		classic	Grey square grid window
 melos_tiles_windows_11_49	windows/standard		classic	Grey square grid window
 melos_tiles_windows_11_50	windows/standard		classic	Grey square grid window (open)
 melos_tiles_windows_11_51	windows/standard		classic	Grey square grid window (open)
@@ -2352,10 +2272,6 @@ melos_tiles_windows_11_74	windows/standard		classic	Dark grey square grid window
 melos_tiles_windows_11_76	windows/broken		classic	Dark grey square grid window (smashed)
 melos_tiles_windows_11_77	windows/broken		classic	Dark grey square grid window (smashed)
 melos_tiles_windows_11_78	windows/broken		classic	Dark grey square grid window (no glass)
-melos_tiles_windows_11_79	windows/standard		classic	Dark grey square grid window
-melos_tiles_windows_11_87	windows/standard		classic	Dark grey square grid window
-melos_tiles_windows_11_96	windows/standard		classic	Dark grey square grid window
-melos_tiles_windows_11_104	windows/standard		classic	Dark grey square grid window
 melos_tiles_windows_11_80	windows/standard		classic	Dark grey square grid window
 melos_tiles_windows_11_81	windows/standard		classic	Dark grey square grid window
 melos_tiles_windows_11_82	windows/standard		classic	Dark grey square grid window (open)

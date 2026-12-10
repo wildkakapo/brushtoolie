@@ -105,35 +105,13 @@ DylanPitstopExpItems_21	signs/shop	shop		Unknownhost tattoo parlor sign
 DylanPitstopExpItems_22	paintings/posters	shop		Skull tattoo flash art
 DylanPitstopExpItems_23	paintings/posters	shop		Skull tattoo flash art
 DylanPitstopExpItems_24	signs/road	street		Pitstop car show road closed sign
-DylanPitstopExpItems_25	signs/shop	restaurant		Buddy's Ramen sign
-DylanPitstopExpItems_26	signs/shop	restaurant		Buddy's Ramen sign
-DylanPitstopExpItems_27	signs/shop	restaurant		Buddy's Ramen sign
 DylanPitstopExpItems_28	signs/neon	restaurant		Red Japanese ramen neon sign
 DylanPitstopExpItems_29	signs/neon	restaurant		Red Japanese ramen neon sign
 DylanPitstopExpItems_30	signs/flags	street,fun		Banner pole
 DylanPitstopExpItems_31	signs/flags	street,fun		Banner pole
-DylanPitstopExpItems_32	signs/flags	street,fun		Banner pole
-DylanPitstopExpItems_39	signs/flags	street,fun		Banner pole
-DylanPitstopExpItems_33	signs/flags	street,fun		Pitstop car show '93 banner
-DylanPitstopExpItems_34	signs/flags	street,fun		Pitstop car show '93 banner
-DylanPitstopExpItems_35	signs/flags	street,fun		Pitstop car show '93 banner
-DylanPitstopExpItems_36	signs/flags	street,fun		Pitstop car show '93 banner
-DylanPitstopExpItems_37	signs/flags	street,fun		Pitstop car show '93 banner
-DylanPitstopExpItems_38	signs/flags	street,fun		Checkered flag banner
 DylanPitstopExpItems_40	decor/books	living,office		Hobbit book
-DylanPitstopExpItems_41	fun/music	fun,restaurant		Mountain forest stage backdrop
-DylanPitstopExpItems_42	fun/music	fun,restaurant		Mountain forest stage backdrop
-DylanPitstopExpItems_43	fun/music	fun,restaurant		Mountain forest stage backdrop
-DylanPitstopExpItems_44	fun/music	fun,restaurant		Mountain forest stage backdrop
-DylanPitstopExpItems_45	fun/music	fun,restaurant		Mountain forest stage backdrop
 DylanPitstopExpItems_46	signs/shop	shop		Fluteman signing stand sign
 DylanPitstopExpItems_47	paintings/murals	shop		Flute mosaic art
-DylanPitstopExpItems_48	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
-DylanPitstopExpItems_49	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
-DylanPitstopExpItems_50	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
-DylanPitstopExpItems_51	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
-DylanPitstopExpItems_52	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
-DylanPitstopExpItems_53	signs/shop	fun,restaurant		Bert's Comedy Club and Bar sign
 DylanPitstopExpItems_54	decor/books	shop		Signed record album
 DylanPitstopExpItems_55	decor/books	shop		Signed record album
 DylanPitstopExpItems_56	signs/shop	shop		Fluteman signing banner
@@ -144,44 +122,6 @@ DylanPitstopExpItems_60	decor/statues	shop,kids		Scooby-Doo figurine
 DylanPitstopExpItems_61	paintings/posters	shop,bedroom		Cartoon pin-up art
 DylanPitstopExpItems_62	paintings/posters	shop,bedroom		Cartoon pin-up art
 DylanPitstopExpItems_63	paintings/posters	shop,bedroom		Cartoon pin-up art
-DylanPitstopExpSigns_0	signs/shop	shop		Sweet Chiclets shop sign
-DylanPitstopExpSigns_1	signs/shop	shop		Sweet Chiclets shop sign
-DylanPitstopExpSigns_2	signs/shop	shop		Sweet Chiclets shop sign
-DylanPitstopExpSigns_3	signs/shop	shop		Sweet Chiclets shop sign
-DylanPitstopExpSigns_4	signs/shop	shop		Jean Bean and Unknownhost sign
-DylanPitstopExpSigns_6	signs/shop	shop		Jean Bean and Unknownhost sign
-DylanPitstopExpSigns_5	signs/shop	shop		Unknownhost tattoo co. sign
-DylanPitstopExpSigns_7	signs/shop	restaurant		Jean Bean coffee sign
-DylanPitstopExpSigns_8	signs/shop	shop		MNDO art and media sign
-DylanPitstopExpSigns_9	signs/shop	shop		MNDO art and media sign
-DylanPitstopExpSigns_10	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_11	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_12	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_13	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_14	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_15	signs/shop	restaurant		Plenty o' Sausage sign
-DylanPitstopExpSigns_16	signs/shop	shop		Lilypad shop sign
-DylanPitstopExpSigns_17	signs/shop	shop		Lilypad shop sign
-DylanPitstopExpSigns_18	signs/shop	shop		Lilypad shop sign
-DylanPitstopExpSigns_19	signs/shop	auto		Gas lettering sign
-DylanPitstopExpSigns_20	signs/shop	restaurant		The Club lettering sign
-DylanPitstopExpSigns_21	signs/shop	restaurant		The Club lettering sign
-DylanPitstopExpSigns_22	signs/shop	shop		Cult-ivating since 1970 shop sign
-DylanPitstopExpSigns_24	signs/shop	shop		Cult-ivating since 1970 shop sign
-DylanPitstopExpSigns_25	signs/shop	church		Funeral home lettering sign
-DylanPitstopExpSigns_26	signs/shop	restaurant		Let's eat Bugs sign
-DylanPitstopExpSigns_27	signs/shop	restaurant		Let's eat Bugs sign
-DylanPitstopExpSigns_32	signs/shop	restaurant		Let's eat Bugs sign
-DylanPitstopExpSigns_33	signs/shop	restaurant		Let's eat Bugs sign
-DylanPitstopExpSigns_28	signs/shop	shop		Blades shop sign
-DylanPitstopExpSigns_29	signs/shop	shop		Blades shop sign
-DylanPitstopExpSigns_30	signs/shop	shop		Bull Bait shop sign
-DylanPitstopExpSigns_31	signs/shop	shop		Bull Bait shop sign
-DylanPitstopExpSigns_34	signs/shop	restaurant		Jean Bean coffee sign
-DylanPitstopExpSigns_35	signs/shop	restaurant		Jean Bean coffee sign
-DylanPitstopExpSigns_36	signs/shop	restaurant		Jean Bean coffee sign
-DylanPitstopExpSigns_37	paintings/boards	restaurant		Jean Bean coffee menu board
-DylanPitstopExpSigns_38	paintings/boards	restaurant		Jean Bean coffee menu board
 DylanPitstopExpSigns_39	signs/neon	restaurant		Jean Bean neon sign
 DylanPitstopExpSigns_40	signs/shop	auto		Tsurion's Autoshop sign
 DylanPitstopExpSigns_41	signs/shop	auto		Tsurion's Autoshop sign
@@ -198,14 +138,6 @@ DylansBar01_3	seating/stools	restaurant,kitchen		Black bar stool
 DylansBar01_4	seating/stools	restaurant,kitchen		Black bar stool
 DylansBar01_5	seating/stools	restaurant,kitchen		Black bar stool
 DylansBar01_6	seating/stools	restaurant,kitchen		Black bar stool
-DylansBar01_8	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_9	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_10	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_11	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_12	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_13	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_14	signs/shop	restaurant		Red script bar sign piece
-DylansBar01_15	signs/shop	restaurant		Red script bar sign piece
 DylansBar01_18	paintings/photos	restaurant,living		Framed picture collage
 DylansBar01_19	decor/clocks	restaurant,bathroom	rundown	Graffiti-scrawled mirror
 DylansBar01_20	signs/road	restaurant,garage		Stop sign wall decoration
@@ -664,8 +596,6 @@ DylansJunkstacks01_53	clutter/junk	garage,street	rundown	Junk pile with barrels 
 DylansJunkstacks01_55	clutter/junk	garage,street	rundown	Junk pile with barrels and mirror
 DylansJunkstacks01_8	clutter/junk	garage,street	rundown	Junk pile with stove and microwave
 DylansJunkstacks01_11	clutter/junk	garage,street	rundown	Junk pile with stove and microwave
-DylansJunkstacks01_10	clutter/junk	garage,street	rundown	Junk pile with barrels and For Lease sign
-DylansJunkstacks01_12	clutter/junk	garage,street	rundown	Junk pile with barrels and For Lease sign
 DylansJunkstacks01_13	clutter/junk	garage,street	rundown	Junk pile with washer and fryer
 DylansJunkstacks01_14	clutter/junk	garage,street	rundown	Junk pile with washing machine
 DylansJunkstacks01_17	clutter/junk	garage,street	rundown	Junk pile with wheelie bin and chair
@@ -792,9 +722,6 @@ DylansMotorcycles01_24	vehicles/wrecks	street,garage	rundown	Wrecked motorcycle
 DylansMotorcycles01_25	vehicles/wrecks	street,garage	rundown	Wrecked motorcycle
 DylansMotorcycles01_26	vehicles/bikes	street,garage	retro	Green scooter moped
 DylansMotorcycles01_27	vehicles/bikes	street,garage	retro	Green scooter moped
-DylansMusicStore_0	signs/shop	shop		Music Emporium sign
-DylansMusicStore_1	signs/shop	shop		Music Emporium sign
-DylansMusicStore_2	signs/shop	shop		Music Emporium sign
 DylansMusicStore_3	signs/shop	shop		Music Emporium sign
 DylansMusicStore_4	signs/shop	shop		Music Emporium sign
 DylansMusicStore_5	signs/shop	shop		Music Emporium sign
@@ -2695,65 +2622,27 @@ edit_ddd_RUS_Walls_house_56	walls/wallpaper	living,bedroom	soviet	Yellow pattern
 edit_ddd_RUS_Walls_house_57	walls/wallpaper	living,bedroom	soviet	Yellow patterned wallpaper wall
 edit_ddd_RUS_Walls_house_58	walls/wallpaper	living,bedroom	soviet	Yellow patterned wallpaper wall
 edit_ddd_RUS_Walls_house_59	walls/wallpaper	living,bedroom	soviet	Yellow patterned wallpaper wall
-Ekron01_0	signs/shop	shop,garage		Bazza Tools sign
-Ekron01_1	signs/shop	shop,garage		Bazza Tools sign
-Ekron01_2	signs/shop	shop,garage		Bazza Tools sign
 Ekron01_3	signs/flags	living,restaurant		Scottish flag
 Ekron01_4	signs/flags	living,restaurant		Union Jack flag
 Ekron01_5	paintings/murals	office,public		Whiteboard scribble
 Ekron01_6	paintings/posters	bedroom,shop		Wolverine comic poster
 Ekron01_7	paintings/posters	bedroom,shop		Comic book poster
 Ekron01_42	paintings/posters	bedroom,shop		Comic book poster
-Ekron01_8	signs/letters	office,shop		Today Tech wall lettering
-Ekron01_9	signs/letters	office,shop		Today Tech wall lettering
-Ekron01_10	signs/letters	office,shop		Today Tech wall lettering
-Ekron01_11	signs/letters	office,shop		Today Tech wall lettering
-Ekron01_12	signs/letters	office,shop		Today Tech wall lettering
 Ekron01_13	paintings/posters	office,shop		Tech Cool poster
 Ekron01_14	electronics/computers	office	retro	Retro PC with strange image
 Ekron01_15	electronics/computers	office	retro	Retro PC with strange image
-Ekron01_16	signs/shop	shop		The Pondering Parlor sign
-Ekron01_17	signs/shop	shop		The Pondering Parlor sign
-Ekron01_18	signs/shop	shop		The Pondering Parlor sign
-Ekron01_19	signs/shop	shop		The Pondering Parlor sign
-Ekron01_20	signs/shop	restaurant		Royale with Cheese Co. sign
-Ekron01_21	signs/shop	restaurant		Royale with Cheese Co. sign
-Ekron01_22	signs/shop	restaurant		Royale with Cheese Co. sign
-Ekron01_23	signs/shop	restaurant		Royale with Cheese Co. sign
-Ekron01_24	signs/letters	public		Ekron Elementary School lettering
-Ekron01_25	signs/letters	public		Ekron Elementary School lettering
-Ekron01_26	signs/letters	public		Ekron Elementary School lettering
-Ekron01_27	signs/letters	public		Ekron Elementary School lettering
-Ekron01_28	signs/letters	public		Ekron Elementary School lettering
-Ekron01_29	signs/letters	public		Ekron Elementary School lettering
-Ekron01_30	signs/letters	public		Ekron Elementary School lettering
-Ekron01_33	signs/letters	public		Ekron Elementary School lettering
-Ekron01_34	signs/letters	public		Ekron Elementary School lettering
 Ekron01_31	paintings/posters	bedroom,shop		Batman poster
-Ekron01_32	signs/shop	restaurant		Jean Bean coffee sign
-Ekron01_35	signs/shop	public		United Post Office sign
-Ekron01_36	signs/shop	public		United Post Office sign
-Ekron01_37	signs/road	public,street		Ekron Elementary School sign
-Ekron01_38	signs/road	public,street		Ekron Elementary School sign
 Ekron01_39	animals/remains	wild,public	spooky	Strange green creature carcass
 Ekron01_40	signs/plaques	shop,restaurant		No Dogs sign
 Ekron01_41	paintings/posters	bedroom,shop		Anime girls poster
 Ekron01_43	paintings/posters	bedroom,shop	medieval	Fantasy character art poster
 Ekron01_44	paintings/posters	bedroom,shop	medieval	Fantasy character art poster
-Ekron01_45	paintings/murals	office,public		Whiteboard scribble
-Ekron01_46	paintings/murals	office,public		Whiteboard scribble
 Ekron01_47	decor/statues	shop,living	playful	Junk robot figure
 Ekron01_48	signs/shop	restaurant		Jenny's Shakes sign
 Ekron01_49	signs/shop	restaurant		Jenny's Shakes sign
 Ekron01_50	signs/shop	restaurant		Jenny's Shakes sign
 Ekron01_51	signs/shop	restaurant		Jenny's Shakes sign
-Ekron01_52	paintings/murals	office,public		Whiteboard scribble
-Ekron01_53	paintings/murals	office,public		Whiteboard scribble
 Ekron01_55	fun/toys	kids,restaurant	playful	Burger toy
-Ekron01_56	signs/shop	hotel,street		Ekron Inn roadside sign
-Ekron01_57	signs/shop	hotel,street		Ekron Inn roadside sign
-Ekron01_58	signs/shop	hotel,street		Ekron Inn roadside sign
-Ekron01_59	signs/shop	hotel,street		Ekron Inn roadside sign
 Ekron01_60	fun/toys	kids,bedroom		Tiny TARDIS toy
 Ekron02_0	plants/potted	living,garden		Strange exotic potted plant
 Ekron02_1	signs/shop	restaurant		Lawful Falafel sign
@@ -2771,12 +2660,5 @@ Ekron02_15	curtains/curtains	industrial,medical		Clear plastic strip curtain
 Ekron02_11	curtains/curtains	industrial,medical		Clear plastic strip curtain
 Ekron02_14	curtains/curtains	industrial,medical		Clear plastic strip curtain
 Ekron02_12	curtains/curtains	industrial,medical		Clear plastic strip curtain
-Ekron02_16	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_17	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_18	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_19	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_20	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_21	signs/shop	shop		Been Trippin' Shoes sign
-Ekron02_22	signs/shop	shop		Been Trippin' Shoes sign
 Ekron02_24	storage/other	garage,industrial	rundown	Rusty wall holder board
 Ekron02_25	military/gear	military,living	military	Wall-mounted assault rifle

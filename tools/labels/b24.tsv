@@ -82,8 +82,6 @@ green_valley_lake_02_82	signs/shop	restaurant		Civil's Chicken lettering sign
 green_valley_lake_02_83	signs/shop	restaurant		Civil's Chicken lettering sign
 green_valley_lake_02_84	signs/shop	restaurant		Civil's Chicken lettering sign
 green_valley_lake_02_85	signs/shop	restaurant		Civil's Chicken lettering sign
-green_valley_lake_02_86	signs/shop	shop,wild	rustic	Hunting and fishing licenses sign
-green_valley_lake_02_87	signs/shop	shop,wild	rustic	Hunting and fishing licenses sign
 green_valley_lake_02_88	signs/shop	office		Homes by Petro realty sign
 green_valley_lake_02_89	signs/shop	office		Homes by Petro realty sign
 green_valley_lake_02_90	signs/shop	office		Homes by Petro realty sign
@@ -2587,9 +2585,6 @@ pineville_signs_03_32	signs/shop	shop		Vertical Hardware sign
 pineville_signs_03_33	signs/shop	shop		Hardware tools sign
 pineville_signs_03_34	signs/shop	shop		Hardware tools sign
 pineville_signs_03_35	signs/shop	shop		Hardware tools sign
-pineville_signs_03_36	signs/shop	shop		Roger's repair and construction sign
-pineville_signs_03_37	signs/shop	shop		Roger's repair and construction sign
-pineville_signs_03_38	signs/shop	shop		Roger's repair and construction sign
 pineville_signs_03_41	signs/neon	restaurant		Bar Girls neon sign
 pineville_signs_03_42	signs/neon	restaurant		Bar Girls neon sign
 pineville_signs_03_44	signs/neon	restaurant		Bar Girls neon sign
@@ -3925,8 +3920,6 @@ Bunker_03_83	signs/plaques	military,industrial		Private property do not enter si
 Bunker_03_84	signs/plaques	industrial,military		Danger high voltage sign
 Bunker_03_85	signs/plaques	industrial,military		Danger high voltage sign
 Bunker_03_86	signs/plaques	industrial,military		Danger electrical hazard sign
-Bunker_03_87	signs/plaques	industrial,military		Danger and emergency first aid signs
-Bunker_03_93	signs/plaques	industrial,military		Danger and emergency first aid signs
 Bunker_03_88	signs/plaques	military,industrial		Restricted area sign
 Bunker_03_89	signs/plaques	military,industrial		Restricted area sign
 Bunker_03_90	signs/plaques	medical,military		Danger biological hazard sign
