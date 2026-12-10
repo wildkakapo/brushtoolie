@@ -15,7 +15,7 @@ assembly_fixes.txt ("puzzle <sheet>"); "nopuz <sprite>" leaves a tile out; "plac
 tiles together by hand, one group per line, where the pictures alone can't say (modules made to repeat, flat walls);
 "item <sprite> ..." makes those tiles one gallery item (its facings or states, shown one at a time) and takes them out of
 whatever item they were in; a single sprite is left on its own ("alone <sheet> <id> ..." does that for many tiles of one sheet). "loose <sheet>" breaks every group on a kit sheet
-(floor tiles, wall runs) into single tiles before the place and item lines are applied.
+(floor tiles, wall runs) into single tiles before the place and item lines are applied. "face <sprite> <Facing> <x,y>" fixes a tile whose game data names the wrong facing or grid spot ("-" drops it).
 Run after pieces.py:
     .venv/bin/python -I tools/puzzle.py
 """
@@ -296,6 +296,18 @@ def load_loose():
     return out
 
 
+def load_faces():
+    """assembly_fixes.txt "face <sprite> <Facing> <x,y>" lines: a tile whose game data names the wrong facing or
+    grid spot (so one rotation of an item draws half of it); "-" drops the tag"""
+    path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
+    out = {}
+    for line in open(path):
+        w = line.split("#")[0].split()
+        if len(w) == 4 and w[0] == "face":
+            out[w[1]] = (w[2], w[3])
+    return out
+
+
 def sheet_job(job):
     file, cands, seeds, near = job
     with Image.open(os.path.join(ATLAS_DIR, file)) as im:
@@ -392,6 +404,13 @@ def main():
             if s in index:
                 t = index[s][1]
                 t["g"] = g; t.pop("a", None); t.pop("v", None)
+    # hand-fixed facing tags
+    for s, (face, pos) in load_faces().items():
+        if s in index:
+            p = index[s][1].setdefault("p", {})
+            for k, v in (("Facing", face), ("SpriteGridPos", pos)):
+                if v == "-": p.pop(k, None)
+                else: p[k] = v
     count_g = collections.Counter(t.get("g") for sh in sheets.values() for t in sh["tiles"] if t.get("g"))
     for sh in sheets.values():
         for t in sh["tiles"]:

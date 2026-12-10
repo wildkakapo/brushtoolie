@@ -8,6 +8,7 @@
 #   place <sprite>@dx,dy,level ...   put one structure together by hand (puzzle.py; one line per structure)
 #   loose <sheet>         kit sheet: every tile on its own unless a place / item line joins it (puzzle.py)
 #   alone <sheet> <id> ...  each of those tiles on its own, out of any item (puzzle.py)
+#   face <sprite> <Facing> <x,y>  fix a tile's facing / SpriteGridPos tag ("-" drops it) so each rotation draws whole (puzzle.py)
 #   item <sprite> ...     these tiles are one gallery item and nothing else is (its facings / states; puzzle.py); one alone = loose
 
 reject airplane_tiles_02_Simon_MD_54  # floors
@@ -2164,7 +2165,6 @@ place melos_tiles_castle_01_82@0,0,0 melos_tiles_castle_01_83@1,0,0
 # melos_tiles_castle_01: N-facing wide doorway, variant (2 wide)
 place melos_tiles_castle_01_86@0,0,0 melos_tiles_castle_01_87@1,0,0
 # theme_park_carousel_01_Simon_MD: carousel - round platform (ids 32-150) with central drum hub 10/11/12, spoke frame 15-23, star finial 13/14 on top
-place theme_park_carousel_01_Simon_MD_10@7,7,0 theme_park_carousel_01_Simon_MD_11@8,6,0 theme_park_carousel_01_Simon_MD_12@8,7,0 theme_park_carousel_01_Simon_MD_13@7,7,1 theme_park_carousel_01_Simon_MD_14@8,6,1 theme_park_carousel_01_Simon_MD_15@9,8,1 theme_park_carousel_01_Simon_MD_16@8,8,1 theme_park_carousel_01_Simon_MD_17@9,7,1 theme_park_carousel_01_Simon_MD_18@9,7,1 theme_park_carousel_01_Simon_MD_19@8,8,1 theme_park_carousel_01_Simon_MD_20@7,9,1 theme_park_carousel_01_Simon_MD_21@10,6,1 theme_park_carousel_01_Simon_MD_22@6,8,1 theme_park_carousel_01_Simon_MD_23@9,5,1 theme_park_carousel_01_Simon_MD_32@4,1,0 theme_park_carousel_01_Simon_MD_33@5,1,0 theme_park_carousel_01_Simon_MD_34@6,1,0 theme_park_carousel_01_Simon_MD_35@7,1,0 theme_park_carousel_01_Simon_MD_36@8,1,0 theme_park_carousel_01_Simon_MD_37@9,1,0 theme_park_carousel_01_Simon_MD_38@10,1,0 theme_park_carousel_01_Simon_MD_39@3,2,0 theme_park_carousel_01_Simon_MD_40@4,2,0 theme_park_carousel_01_Simon_MD_41@5,2,0 theme_park_carousel_01_Simon_MD_42@6,2,0 theme_park_carousel_01_Simon_MD_43@7,2,0 theme_park_carousel_01_Simon_MD_44@8,2,0 theme_park_carousel_01_Simon_MD_45@9,2,0 theme_park_carousel_01_Simon_MD_46@10,2,0 theme_park_carousel_01_Simon_MD_47@11,2,0 theme_park_carousel_01_Simon_MD_48@2,3,0 theme_park_carousel_01_Simon_MD_49@3,3,0 theme_park_carousel_01_Simon_MD_50@4,3,0 theme_park_carousel_01_Simon_MD_51@5,3,0 theme_park_carousel_01_Simon_MD_52@6,3,0 theme_park_carousel_01_Simon_MD_53@7,3,0 theme_park_carousel_01_Simon_MD_54@8,3,0 theme_park_carousel_01_Simon_MD_55@9,3,0 theme_park_carousel_01_Simon_MD_56@10,3,0 theme_park_carousel_01_Simon_MD_57@11,3,0 theme_park_carousel_01_Simon_MD_58@12,3,0 theme_park_carousel_01_Simon_MD_59@2,4,0 theme_park_carousel_01_Simon_MD_60@3,4,0 theme_park_carousel_01_Simon_MD_61@4,4,0 theme_park_carousel_01_Simon_MD_62@5,4,0 theme_park_carousel_01_Simon_MD_63@6,4,0 theme_park_carousel_01_Simon_MD_64@7,4,0 theme_park_carousel_01_Simon_MD_65@8,4,0 theme_park_carousel_01_Simon_MD_66@9,4,0 theme_park_carousel_01_Simon_MD_67@10,4,0 theme_park_carousel_01_Simon_MD_68@11,4,0 theme_park_carousel_01_Simon_MD_69@12,4,0 theme_park_carousel_01_Simon_MD_70@2,5,0 theme_park_carousel_01_Simon_MD_71@3,5,0 theme_park_carousel_01_Simon_MD_72@4,5,0 theme_park_carousel_01_Simon_MD_73@5,5,0 theme_park_carousel_01_Simon_MD_74@6,5,0 theme_park_carousel_01_Simon_MD_75@7,5,0 theme_park_carousel_01_Simon_MD_76@8,5,0 theme_park_carousel_01_Simon_MD_77@9,5,0 theme_park_carousel_01_Simon_MD_78@10,5,0 theme_park_carousel_01_Simon_MD_79@11,5,0 theme_park_carousel_01_Simon_MD_80@12,5,0 theme_park_carousel_01_Simon_MD_81@13,5,0 theme_park_carousel_01_Simon_MD_82@2,6,0 theme_park_carousel_01_Simon_MD_83@3,6,0 theme_park_carousel_01_Simon_MD_84@4,6,0 theme_park_carousel_01_Simon_MD_85@5,6,0 theme_park_carousel_01_Simon_MD_86@6,6,0 theme_park_carousel_01_Simon_MD_87@7,6,0 theme_park_carousel_01_Simon_MD_88@8,6,0 theme_park_carousel_01_Simon_MD_89@9,6,0 theme_park_carousel_01_Simon_MD_90@10,6,0 theme_park_carousel_01_Simon_MD_91@11,6,0 theme_park_carousel_01_Simon_MD_92@12,6,0 theme_park_carousel_01_Simon_MD_93@13,6,0 theme_park_carousel_01_Simon_MD_94@2,7,0 theme_park_carousel_01_Simon_MD_95@3,7,0 theme_park_carousel_01_Simon_MD_96@4,7,0 theme_park_carousel_01_Simon_MD_97@5,7,0 theme_park_carousel_01_Simon_MD_98@6,7,0 theme_park_carousel_01_Simon_MD_99@7,7,0 theme_park_carousel_01_Simon_MD_100@8,7,0 theme_park_carousel_01_Simon_MD_101@9,7,0 theme_park_carousel_01_Simon_MD_102@10,7,0 theme_park_carousel_01_Simon_MD_103@11,7,0 theme_park_carousel_01_Simon_MD_104@12,7,0 theme_park_carousel_01_Simon_MD_105@13,7,0 theme_park_carousel_01_Simon_MD_106@2,8,0 theme_park_carousel_01_Simon_MD_107@3,8,0 theme_park_carousel_01_Simon_MD_108@4,8,0 theme_park_carousel_01_Simon_MD_109@5,8,0 theme_park_carousel_01_Simon_MD_110@6,8,0 theme_park_carousel_01_Simon_MD_111@7,8,0 theme_park_carousel_01_Simon_MD_112@8,8,0 theme_park_carousel_01_Simon_MD_113@9,8,0 theme_park_carousel_01_Simon_MD_114@10,8,0 theme_park_carousel_01_Simon_MD_115@11,8,0 theme_park_carousel_01_Simon_MD_116@12,8,0 theme_park_carousel_01_Simon_MD_117@13,8,0 theme_park_carousel_01_Simon_MD_118@2,9,0 theme_park_carousel_01_Simon_MD_119@3,9,0 theme_park_carousel_01_Simon_MD_120@4,9,0 theme_park_carousel_01_Simon_MD_121@5,9,0 theme_park_carousel_01_Simon_MD_122@6,9,0 theme_park_carousel_01_Simon_MD_123@7,9,0 theme_park_carousel_01_Simon_MD_124@8,9,0 theme_park_carousel_01_Simon_MD_125@9,9,0 theme_park_carousel_01_Simon_MD_126@10,9,0 theme_park_carousel_01_Simon_MD_127@11,9,0 theme_park_carousel_01_Simon_MD_128@12,9,0 theme_park_carousel_01_Simon_MD_129@3,10,0 theme_park_carousel_01_Simon_MD_130@4,10,0 theme_park_carousel_01_Simon_MD_131@5,10,0 theme_park_carousel_01_Simon_MD_132@6,10,0 theme_park_carousel_01_Simon_MD_133@7,10,0 theme_park_carousel_01_Simon_MD_134@8,10,0 theme_park_carousel_01_Simon_MD_135@9,10,0 theme_park_carousel_01_Simon_MD_136@10,10,0 theme_park_carousel_01_Simon_MD_137@11,10,0 theme_park_carousel_01_Simon_MD_138@12,10,0 theme_park_carousel_01_Simon_MD_139@4,11,0 theme_park_carousel_01_Simon_MD_140@5,11,0 theme_park_carousel_01_Simon_MD_141@6,11,0 theme_park_carousel_01_Simon_MD_142@7,11,0 theme_park_carousel_01_Simon_MD_143@8,11,0 theme_park_carousel_01_Simon_MD_144@9,11,0 theme_park_carousel_01_Simon_MD_145@10,11,0 theme_park_carousel_01_Simon_MD_146@11,11,0 theme_park_carousel_01_Simon_MD_147@6,12,0 theme_park_carousel_01_Simon_MD_148@7,12,0 theme_park_carousel_01_Simon_MD_149@8,12,0 theme_park_carousel_01_Simon_MD_150@9,12,0
 # theme_park_carousel_01_Simon_MD: teacup ride car on saucer (0-7)
 place theme_park_carousel_01_Simon_MD_0@1,2,0 theme_park_carousel_01_Simon_MD_1@2,2,0 theme_park_carousel_01_Simon_MD_2@2,1,0 theme_park_carousel_01_Simon_MD_3@1,3,0 theme_park_carousel_01_Simon_MD_4@2,3,0 theme_park_carousel_01_Simon_MD_5@3,3,0 theme_park_carousel_01_Simon_MD_6@3,2,0 theme_park_carousel_01_Simon_MD_7@3,1,0
 # theme_park_carousel_01_Simon_MD: spare bent spoke beam (V) 25+24 - guess
@@ -6387,7 +6387,6 @@ place airplane_tiles_02_Simon_MD_246@0,0,0 airplane_tiles_02_Simon_MD_247@1,0,0 
 item airplane_tiles_04_Simon_MD_56 airplane_tiles_04_Simon_MD_57 airplane_tiles_04_Simon_MD_58 airplane_tiles_04_Simon_MD_59
 item airplane_tiles_04_Simon_MD_72 airplane_tiles_04_Simon_MD_73 airplane_tiles_04_Simon_MD_74 airplane_tiles_04_Simon_MD_75
 # 30975 airplane_tiles_04_Simon_MD WRONG: cockpit window skin, 96 directly under 97 (seamless)  [final_47.png]
-place airplane_tiles_04_Simon_MD_96@0,2,0 airplane_tiles_04_Simon_MD_97@0,1,0 airplane_tiles_04_Simon_MD_98@0,0,0
 # 26958 airplane_tiles_05_Simon_MD WRONG: airliner wing with engine pylon, 106 tiles; mirror (dx<->dy) of hand-placed airplane_tiles_02 wing line  [final_48.png]
 place airplane_tiles_05_Simon_MD_0@16,2,0 airplane_tiles_05_Simon_MD_1@16,3,0 airplane_tiles_05_Simon_MD_2@16,4,0 airplane_tiles_05_Simon_MD_3@16,5,0 airplane_tiles_05_Simon_MD_4@16,6,0 airplane_tiles_05_Simon_MD_5@16,7,0 airplane_tiles_05_Simon_MD_6@16,8,0 airplane_tiles_05_Simon_MD_7@16,9,0 airplane_tiles_05_Simon_MD_8@15,2,0 airplane_tiles_05_Simon_MD_9@15,3,0 airplane_tiles_05_Simon_MD_10@15,4,0 airplane_tiles_05_Simon_MD_11@15,5,0 airplane_tiles_05_Simon_MD_12@15,6,0 airplane_tiles_05_Simon_MD_13@15,7,0 airplane_tiles_05_Simon_MD_14@15,8,0 airplane_tiles_05_Simon_MD_15@15,9,0 airplane_tiles_05_Simon_MD_16@15,10,0 airplane_tiles_05_Simon_MD_17@14,3,0 airplane_tiles_05_Simon_MD_18@14,4,0 airplane_tiles_05_Simon_MD_19@14,5,0 airplane_tiles_05_Simon_MD_20@14,6,0 airplane_tiles_05_Simon_MD_21@14,7,0 airplane_tiles_05_Simon_MD_22@14,8,0 airplane_tiles_05_Simon_MD_23@14,9,0 airplane_tiles_05_Simon_MD_24@14,10,0 airplane_tiles_05_Simon_MD_25@13,4,0 airplane_tiles_05_Simon_MD_26@13,5,0 airplane_tiles_05_Simon_MD_27@13,6,0 airplane_tiles_05_Simon_MD_28@13,7,0 airplane_tiles_05_Simon_MD_29@13,8,0 airplane_tiles_05_Simon_MD_30@13,9,0 airplane_tiles_05_Simon_MD_31@13,10,0 airplane_tiles_05_Simon_MD_32@12,0,0 airplane_tiles_05_Simon_MD_33@12,1,0 airplane_tiles_05_Simon_MD_34@12,2,0 airplane_tiles_05_Simon_MD_35@12,3,0 airplane_tiles_05_Simon_MD_36@12,4,0 airplane_tiles_05_Simon_MD_37@12,5,0 airplane_tiles_05_Simon_MD_38@12,6,0 airplane_tiles_05_Simon_MD_39@12,7,0 airplane_tiles_05_Simon_MD_40@12,8,0 airplane_tiles_05_Simon_MD_41@12,9,0 airplane_tiles_05_Simon_MD_42@12,10,0 airplane_tiles_05_Simon_MD_43@11,2,0 airplane_tiles_05_Simon_MD_44@11,3,0 airplane_tiles_05_Simon_MD_45@11,4,0 airplane_tiles_05_Simon_MD_46@11,5,0 airplane_tiles_05_Simon_MD_47@11,6,0 airplane_tiles_05_Simon_MD_48@11,7,0 airplane_tiles_05_Simon_MD_49@11,8,0 airplane_tiles_05_Simon_MD_50@11,9,0 airplane_tiles_05_Simon_MD_51@11,10,0 airplane_tiles_05_Simon_MD_52@10,5,0 airplane_tiles_05_Simon_MD_53@10,6,0 airplane_tiles_05_Simon_MD_54@10,7,0 airplane_tiles_05_Simon_MD_55@10,8,0 airplane_tiles_05_Simon_MD_56@10,9,0 airplane_tiles_05_Simon_MD_57@10,10,0 airplane_tiles_05_Simon_MD_58@10,11,0 airplane_tiles_05_Simon_MD_59@9,6,0 airplane_tiles_05_Simon_MD_60@9,7,0 airplane_tiles_05_Simon_MD_61@9,8,0 airplane_tiles_05_Simon_MD_62@9,9,0 airplane_tiles_05_Simon_MD_63@9,10,0 airplane_tiles_05_Simon_MD_64@9,11,0 airplane_tiles_05_Simon_MD_65@8,7,0 airplane_tiles_05_Simon_MD_66@8,8,0 airplane_tiles_05_Simon_MD_67@8,9,0 airplane_tiles_05_Simon_MD_68@8,10,0 airplane_tiles_05_Simon_MD_69@8,11,0 airplane_tiles_05_Simon_MD_70@7,7,0 airplane_tiles_05_Simon_MD_71@7,8,0 airplane_tiles_05_Simon_MD_72@7,9,0 airplane_tiles_05_Simon_MD_73@7,10,0 airplane_tiles_05_Simon_MD_74@7,11,0 airplane_tiles_05_Simon_MD_75@7,12,0 airplane_tiles_05_Simon_MD_76@6,8,0 airplane_tiles_05_Simon_MD_77@6,9,0 airplane_tiles_05_Simon_MD_78@6,10,0 airplane_tiles_05_Simon_MD_79@6,11,0 airplane_tiles_05_Simon_MD_80@6,12,0 airplane_tiles_05_Simon_MD_81@5,9,0 airplane_tiles_05_Simon_MD_82@5,10,0 airplane_tiles_05_Simon_MD_83@5,11,0 airplane_tiles_05_Simon_MD_84@5,12,0 airplane_tiles_05_Simon_MD_85@4,9,0 airplane_tiles_05_Simon_MD_86@4,10,0 airplane_tiles_05_Simon_MD_87@4,11,0 airplane_tiles_05_Simon_MD_88@4,12,0 airplane_tiles_05_Simon_MD_89@4,13,0 airplane_tiles_05_Simon_MD_90@3,10,0 airplane_tiles_05_Simon_MD_91@3,11,0 airplane_tiles_05_Simon_MD_92@3,12,0 airplane_tiles_05_Simon_MD_93@3,13,0 airplane_tiles_05_Simon_MD_94@2,10,0 airplane_tiles_05_Simon_MD_95@2,11,0 airplane_tiles_05_Simon_MD_96@2,12,0 airplane_tiles_05_Simon_MD_97@2,13,0 airplane_tiles_05_Simon_MD_98@2,14,0 airplane_tiles_05_Simon_MD_99@1,11,0 airplane_tiles_05_Simon_MD_100@1,12,0 airplane_tiles_05_Simon_MD_101@1,13,0 airplane_tiles_05_Simon_MD_102@1,14,0 airplane_tiles_05_Simon_MD_103@0,12,0 airplane_tiles_05_Simon_MD_104@0,13,0 airplane_tiles_05_Simon_MD_105@0,14,0
 # 16335+29935+29936+16334+29937+30979 airplane_tiles_05_Simon_MD BIGGER: second wing panel 208-245 whole; mirror of hand-placed airplane_tiles_02 line (208-245)  [final_49.png]
@@ -6417,7 +6416,6 @@ place airplane_tiles_C47_04_Simon_MD_62@0,0,0 airplane_tiles_C47_04_Simon_MD_61@
 # 30992+30993 airplane_tiles_Simon_MD OVER: door facings/states not one object; trim bar apart
 item airplane_tiles_Simon_MD_57 airplane_tiles_Simon_MD_59
 # 30990 airplane_tiles_Simon_MD WRONG: cockpit window skin 98-97-96 along dx (seamless); thin bar 99 loose  [final_62.png]
-place airplane_tiles_Simon_MD_96@2,0,0 airplane_tiles_Simon_MD_97@1,0,0 airplane_tiles_Simon_MD_98@0,0,0
 # 30028 airport_01_Simon_MD BIGGER: whole baggage tug, rear 55 behind front 54  [final_63.png]
 place airport_01_Simon_MD_55@0,0,0 airport_01_Simon_MD_54@0,1,0 airport_01_Simon_MD_58@1,1,0
 # 30995 airport_01_Simon_MD OVER: one standing flight monitor per screen, both facings (81 taken from 16467 non-layout members)
@@ -8756,11 +8754,7 @@ item object_snow_overlay_03_56 object_snow_overlay_03_57 object_snow_overlay_03_
 # 32656 OVER (object_snow_overlay_03): icicle trim on 30-deg gable bargeboard, N wall; modular roof-edge icicle pieces, keep as one kit item without layout; hand-placed line 4723 should go
 item object_snow_overlay_03_72 object_snow_overlay_03_73 object_snow_overlay_03_74 object_snow_overlay_03_75 object_snow_overlay_03_76 object_snow_overlay_03_77 object_snow_overlay_03_78 object_snow_overlay_03_80 object_snow_overlay_03_81 object_snow_overlay_03_82 object_snow_overlay_03_83 object_snow_overlay_03_84 object_snow_overlay_03_85 object_snow_overlay_03_86 object_snow_overlay_03_96
 # 28908 OVER (object_snow_overlay_03): snowy shop window dark style (216 W / 217 N) and brown style (224 W / 225 N) are separate objects
-item object_snow_overlay_03_216 object_snow_overlay_03_217
-item object_snow_overlay_03_224 object_snow_overlay_03_225
 # 28909 OVER (object_snow_overlay_03): broken snowy shop window dark style (220 / 221) and brown style (228 / 229) are separate objects
-item object_snow_overlay_03_220 object_snow_overlay_03_221
-item object_snow_overlay_03_228 object_snow_overlay_03_229
 # 29411 WRONG + 29407 BIGGER + 29408 OVER (ornamental_ddd_01): round stone ring/planter on pale base, 3x3 with open centre, ring A pieces 0-7 -> final_3_stone_ring.png
 place ornamental_ddd_01_0@0,2,0 ornamental_ddd_01_1@0,1,0 ornamental_ddd_01_2@0,0,0 ornamental_ddd_01_3@1,0,0 ornamental_ddd_01_4@2,0,0 ornamental_ddd_01_5@2,1,0 ornamental_ddd_01_6@2,2,0 ornamental_ddd_01_7@1,2,0
 # 29411 WRONG + 29409 BIGGER (ornamental_ddd_01): round stone ring on beige base, ring B pieces 16-23 -> final_4_stone_ring.png
@@ -9599,7 +9593,7 @@ alone Obs_03 33
 alone airplane_tiles_05_Simon_MD 206 207
 alone airplane_tiles_C47_02_Simon_MD 48 71 78 86 88 95 112 113 114 146 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_C47_04_Simon_MD 48 110 112 113 162 163 176 177 178 198 199 200 201 202
-alone airplane_tiles_Simon_MD 62 72 99
+alone airplane_tiles_Simon_MD 62 72
 alone airport_01_Simon_MD 7 9 10 11 12 13 15 18 19 21
 alone appliances_refrigeration_01_on 20 21
 alone atf_grandprix_02 2 3
@@ -9613,7 +9607,7 @@ alone castle_tiles_02_Simon_MD 22
 alone clothing_01 39 43
 alone clothing_02 19
 alone constructedobjects_01 70 76 80 81 82 83 84 85
-alone construction_01 22 23 81 84 92 104
+alone construction_01 22 23
 alone construction_Simon_MD 88 92
 alone container_overlays_Simon_MD 122 131
 alone crafted_01 110 121
@@ -9793,7 +9787,7 @@ alone pineville_roads 0 1 2 3 4 5 6 7 16 17 18 19 20 21 22 23
 alone pineville_roofs_13 22 23
 alone pineville_tiles_02 74 75
 alone pineville_tiles_03 64 66 67 69
-alone quarantine_Simon_MD 38 46 57 58 59 60 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162
+alone quarantine_Simon_MD 58 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162
 alone quarry_Simon_MD 4 5 6 7 8 9 14 15 16 21 22 23 24 25 26 27 28 29 32 33 34 35 36 37 38 39 50 56 57 58 65 66 69 70 72 73 74 79 80 81 82 87 88 90 92 93 94 95 96 97 98 99 100 101 102 103 104 105 107 108 109 110 111 133 134 135 141 145 146 147 149 150
 alone recreational_sports_01 149 163
 alone recreational_sports_01_Simon_MD 0 1 2 3 4 5 6
@@ -9819,7 +9813,6 @@ alone street_trafficlines_curb_white_full 19 28 120 121 144 145 154 155
 alone street_trafficlines_curb_yellow_full 47 77 120 121 144 145 154 155
 alone subzero_furniture_01 19 20
 alone theme_park_01_Simon_MD 100 101 102
-alone theme_park_ghost_ride_02_Simon_MD 93
 alone tiled_cave_1_recolor_Simon_MD 21 22 23 40 41 42 43 44 45 46 47
 alone tiled_cave_Simon_MD 15 16 19 20 22 23 28 32 35 36 68 69 71 72 75 76 78 79 84 86 88 91 92 94
 alone underground_01 10 11
@@ -10050,7 +10043,6 @@ place construction_Simon_MD_90@0,1,0 construction_Simon_MD_91@0,0,0
 place construction_Simon_MD_95@0,0,0 construction_Simon_MD_96@1,0,0
 # kit tiles (floors, wall and trim pieces, curbs, decals) taken out of the shapes they were glued into
 alone pineville_signs_01 8
-alone pineville_signs_03 58 59
 
 # review of every connected item (../agents/tower): over-joined split, wrong fixed, bigger joined
 # Lattice fire tower (fire_tower_Simon_MD, all 112 tiles): 4 footings on an 8-cell square base, tapering legs, X-braced faces with open portal arch at the bottom, railed top platform. Front-face top railing is 2 tiles short per side (sheet has only 29/30 and 57/58 for 4 slots); 87/111 duplicate the right/left top corner (31/56) and sit in a spare cell.
@@ -10236,3 +10228,569 @@ alone melos_tiles_junk_ruins_01 16 17 18
 alone melos_tiles_overgrown_vehicles_03 64 67 71
 alone theme_park_rollercoaster_01_Simon_MD 18 20 21 22 23 45 80 82 84 85 86 87 109 188 194 195 197
 alone theme_park_rollercoaster_02_Simon_MD 13 37 44 61 67 127 137 156 162 166
+
+# sweep of every cut-off tile and every item facing: fragments joined, mixed items split, mis-tagged facings fixed, Dippy whole
+# airplane_tiles_04_Simon_MD: whole cockpit canopy shell, side view: nose 96, windscreen 97-98, roof 100-101 (window glass carries on into 100), cut shell end 102. REPLACES line 6391 (96-98 only) - likely  [final_1.png]
+# airplane_tiles_Simon_MD: the same canopy shell, mirrored facing (dx<->dy of the line above). REPLACES line 6421 (96-98 only) - likely  [final_2.png]
+# WRONG ITEM 23181 (object_snow_overlay_03) "Icicles on roof edge" held a lamp pole, three traffic-light tiles and a shop-window corner. Split by object:
+# snow on traffic light: 4 facings x front/back (116-119, 124-127)
+item object_snow_overlay_03_116 object_snow_overlay_03_117 object_snow_overlay_03_118 object_snow_overlay_03_119 object_snow_overlay_03_124 object_snow_overlay_03_125 object_snow_overlay_03_126 object_snow_overlay_03_127
+# snow on storefront window: W 208, N 209, corner 210
+item object_snow_overlay_03_208 object_snow_overlay_03_209 object_snow_overlay_03_210
+# location_business_distillery_01: 1 and 4 are the two facings of the full whiskey-barrel rack (both lone now; 2/3 and 0/5 are already paired)
+item location_business_distillery_01_1 location_business_distillery_01_4
+# pert_bathroom_01: steel utility sink, four facings (16 and 19 lone now, 17/18 paired)
+item pert_bathroom_01_16 pert_bathroom_01_17 pert_bathroom_01_18 pert_bathroom_01_19
+# [1] airplane_tiles_C47_02_Simon_MD: C-47 shark-mouth nose-art panels, nose tip to cargo-door wall (N-facing mirror of sheet 04 line 3097). Pulls 194/195 out of item 16396 where they sat with the unrelated grey fuselage scraps 96/97/101 - sure  [final_1.png]
+place airplane_tiles_C47_02_Simon_MD_192@0,0,0 airplane_tiles_C47_02_Simon_MD_193@1,0,0 airplane_tiles_C47_02_Simon_MD_194@2,0,0 airplane_tiles_C47_02_Simon_MD_195@3,0,0
+# [2] quarantine_Simon_MD: closed quarantine double door, W wall: 59 left leaf (runs into the cell's left edge) + 57 right leaf, both in one cell; together they fill the frame outline of 58 - likely  [final_2.png]
+place quarantine_Simon_MD_57@0,0,0 quarantine_Simon_MD_59@0,0,0
+# [3] quarantine_Simon_MD: closed quarantine double door, N wall: 62 left leaf + 60 right leaf (runs into the cell's right edge), one cell; fills the frame outline of 61 - likely  [final_3.png]
+place quarantine_Simon_MD_60@0,0,0 quarantine_Simon_MD_62@0,0,0
+# [5] industry_02: cable-spool machine, two facings (was item 22103 together with the unrelated small cabinet 62)
+item industry_02_52 industry_02_53
+# [6] industry_02: orange booth with window hatch, two facings (was in item 22102 with the conveyor housing 48/49 and cabinet 63)
+item industry_02_54 industry_02_55
+# [7] industry_02: small orange pillar cabinet with pipe, two facings (62 was with the spool, 63 with the booth)
+item industry_02_62 industry_02_63
+# [8] industry_railroad_ddd_01: window, W and N facings, intact (56-59) and smashed (48-51); 57 was loose and frame 63 sat in this item
+item industry_railroad_ddd_01_48 industry_railroad_ddd_01_49 industry_railroad_ddd_01_50 industry_railroad_ddd_01_51 industry_railroad_ddd_01_56 industry_railroad_ddd_01_57 industry_railroad_ddd_01_58 industry_railroad_ddd_01_59
+# [9] industry_railroad_ddd_01: empty window frame, W and N facings (63 was in the window item above)
+item industry_railroad_ddd_01_60 industry_railroad_ddd_01_61 industry_railroad_ddd_01_62 industry_railroad_ddd_01_63
+# [10] kitchen_misc_tk_01: ice machine, four facings (front 8/9, back 10/11; the backs were loose)
+item kitchen_misc_tk_01_8 kitchen_misc_tk_01_9 kitchen_misc_tk_01_10 kitchen_misc_tk_01_11
+# [11] kitchen_misc_tk_01: fryer station with hood, four facings (front 16/17 and back 18/19 were two items)
+item kitchen_misc_tk_01_16 kitchen_misc_tk_01_17 kitchen_misc_tk_01_18 kitchen_misc_tk_01_19
+# [12] melos_tiles_windows_triple_large_grey_brick_01: brick wall panel with small window, two facings; out of item 16280, which is otherwise the low brick balustrade kit
+item melos_tiles_windows_triple_large_grey_brick_01_98 melos_tiles_windows_triple_large_grey_brick_01_99
+# dungeon_keeper_02_Simon_MD: stone secret-wall door, 4 states (closed W 28, closed N 29, open N 30, open W 31); was lumped with the ornate door 32-34
+item dungeon_keeper_02_Simon_MD_28 dungeon_keeper_02_Simon_MD_29 dungeon_keeper_02_Simon_MD_30 dungeon_keeper_02_Simon_MD_31
+# dungeon_keeper_02_Simon_MD: ornate red door panel, 4 states (closed W 32, closed N 33, open N 34, open W 35); 35 had been split off on its own
+item dungeon_keeper_02_Simon_MD_32 dungeon_keeper_02_Simon_MD_33 dungeon_keeper_02_Simon_MD_34 dungeon_keeper_02_Simon_MD_35
+# melos_tiles_windows_triple_large_yellow_brick_01: low yellow-brick balustrade kit (sections, ends, posts, corner); no layout
+item melos_tiles_windows_triple_large_yellow_brick_01_56 melos_tiles_windows_triple_large_yellow_brick_01_57 melos_tiles_windows_triple_large_yellow_brick_01_58 melos_tiles_windows_triple_large_yellow_brick_01_59 melos_tiles_windows_triple_large_yellow_brick_01_60 melos_tiles_windows_triple_large_yellow_brick_01_70 melos_tiles_windows_triple_large_yellow_brick_01_71 melos_tiles_windows_triple_large_yellow_brick_01_78 melos_tiles_windows_triple_large_yellow_brick_01_79 melos_tiles_windows_triple_large_yellow_brick_01_86
+# melos_tiles_windows_triple_large_yellow_brick_01: full-height brick wall with a narrow window, W 98 / N 99; was lumped in with the balustrade kit
+item melos_tiles_windows_triple_large_yellow_brick_01_98 melos_tiles_windows_triple_large_yellow_brick_01_99
+# more_walls_ddd_02: horse-stall wall kit (bar walls 0-3, plain walls 6/7, arched walls 9/10, arch transitions N 8 / W 11); N transition 8 had been split off from its W mirror 11
+item more_walls_ddd_02_0 more_walls_ddd_02_1 more_walls_ddd_02_2 more_walls_ddd_02_3 more_walls_ddd_02_6 more_walls_ddd_02_7 more_walls_ddd_02_8 more_walls_ddd_02_9 more_walls_ddd_02_10 more_walls_ddd_02_11
+# walls_decoration_01: small red scalloped awning, two facings (like 112/113 and 120/121); was lumped with the big red canopy
+item walls_decoration_01_122 walls_decoration_01_123
+# walls_decoration_01: big red canopy, W/N, extended 128/129 and rolled 136/137
+item walls_decoration_01_128 walls_decoration_01_129 walls_decoration_01_136 walls_decoration_01_137
+# final_1: fixtures_windows_ddd_01: white sliding double window W (two halves along dy)
+place fixtures_windows_ddd_01_0@0,1,0 fixtures_windows_ddd_01_1@0,0,0
+# final_2: fixtures_windows_ddd_01: white sliding double window N (two halves along dx)
+place fixtures_windows_ddd_01_2@0,0,0 fixtures_windows_ddd_01_3@1,0,0
+# final_3: fixtures_windows_ddd_01: white casement (open) double window W (two halves along dy)
+place fixtures_windows_ddd_01_4@0,1,0 fixtures_windows_ddd_01_5@0,0,0
+# final_4: fixtures_windows_ddd_01: white casement (open) double window N (two halves along dx)
+place fixtures_windows_ddd_01_6@0,0,0 fixtures_windows_ddd_01_7@1,0,0
+# final_5: fixtures_windows_ddd_01: white sliding broken double window W (two halves along dy)
+place fixtures_windows_ddd_01_8@0,1,0 fixtures_windows_ddd_01_9@0,0,0
+# final_6: fixtures_windows_ddd_01: white sliding broken double window N (two halves along dx)
+place fixtures_windows_ddd_01_10@0,0,0 fixtures_windows_ddd_01_11@1,0,0
+# final_7: fixtures_windows_ddd_01: white single-pane double window W (two halves along dy)
+place fixtures_windows_ddd_01_12@0,1,0 fixtures_windows_ddd_01_13@0,0,0
+# final_8: fixtures_windows_ddd_01: white single-pane double window N (two halves along dx)
+place fixtures_windows_ddd_01_14@0,0,0 fixtures_windows_ddd_01_15@1,0,0
+# final_9: fixtures_windows_ddd_01: white sash double window W (two halves along dy)
+place fixtures_windows_ddd_01_16@0,1,0 fixtures_windows_ddd_01_17@0,0,0
+# final_10: fixtures_windows_ddd_01: white sash double window N (two halves along dx)
+place fixtures_windows_ddd_01_18@0,0,0 fixtures_windows_ddd_01_19@1,0,0
+# final_11: fixtures_windows_ddd_01: white sash (tinted top) double window W (two halves along dy)
+place fixtures_windows_ddd_01_20@0,1,0 fixtures_windows_ddd_01_21@0,0,0
+# final_12: fixtures_windows_ddd_01: white sash (tinted top) double window N (two halves along dx)
+place fixtures_windows_ddd_01_22@0,0,0 fixtures_windows_ddd_01_23@1,0,0
+# final_13: fixtures_windows_ddd_01: white single-pane broken double window W (two halves along dy)
+place fixtures_windows_ddd_01_24@0,1,0 fixtures_windows_ddd_01_25@0,0,0
+# final_14: fixtures_windows_ddd_01: white single-pane broken double window N (two halves along dx)
+place fixtures_windows_ddd_01_26@0,0,0 fixtures_windows_ddd_01_27@1,0,0
+# final_15: fixtures_windows_ddd_01: brown six-pane double window W (two halves along dy)
+place fixtures_windows_ddd_01_32@0,1,0 fixtures_windows_ddd_01_33@0,0,0
+# final_16: fixtures_windows_ddd_01: brown six-pane double window N (two halves along dx)
+place fixtures_windows_ddd_01_34@0,0,0 fixtures_windows_ddd_01_35@1,0,0
+# final_17: fixtures_windows_ddd_01: brown awning (open) double window W (two halves along dy)
+place fixtures_windows_ddd_01_36@0,1,0 fixtures_windows_ddd_01_37@0,0,0
+# final_18: fixtures_windows_ddd_01: brown awning (open) double window N (two halves along dx)
+place fixtures_windows_ddd_01_38@0,0,0 fixtures_windows_ddd_01_39@1,0,0
+# final_19: fixtures_windows_ddd_01: brown broken double window W (two halves along dy)
+place fixtures_windows_ddd_01_40@0,1,0 fixtures_windows_ddd_01_41@0,0,0
+# final_20: fixtures_windows_ddd_01: brown broken double window N (two halves along dx)
+place fixtures_windows_ddd_01_42@0,0,0 fixtures_windows_ddd_01_43@1,0,0
+# final_21: fixtures_windows_ddd_01: brown empty frame double window W (two halves along dy)
+place fixtures_windows_ddd_01_44@0,1,0 fixtures_windows_ddd_01_45@0,0,0
+# final_22: fixtures_windows_ddd_01: brown empty frame double window N (two halves along dx)
+place fixtures_windows_ddd_01_46@0,0,0 fixtures_windows_ddd_01_47@1,0,0
+# final_23: location_farm_accesories_01: hen hutch facing 1, 2x2, closed doors 44/45 (exact layout from vanilla HutchDefinitions.lua hutchhen)
+place location_farm_accesories_01_41@0,0,0 location_farm_accesories_01_42@1,1,0 location_farm_accesories_01_43@1,0,0 location_farm_accesories_01_44@0,1,0 location_farm_accesories_01_45@1,1,0 location_farm_accesories_01_50@0,1,0
+# final_24: location_farm_accesories_01: hen hutch facing 2, 2x2, closed (green roof)
+place location_farm_accesories_01_88@0,1,0 location_farm_accesories_01_89@0,0,0 location_farm_accesories_01_90@1,1,0 location_farm_accesories_01_91@1,0,0
+# final_25: location_farm_accesories_01: hen hutch facing 3, 2x2, door on gable closed by 120/121
+place location_farm_accesories_01_72@0,1,0 location_farm_accesories_01_73@1,1,0 location_farm_accesories_01_74@1,0,0 location_farm_accesories_01_75@0,0,0 location_farm_accesories_01_120@1,1,0 location_farm_accesories_01_121@1,0,0
+# final_26: location_farm_accesories_01: hen hutch facing 4, 2x2, closed
+place location_farm_accesories_01_80@0,1,0 location_farm_accesories_01_81@1,1,0 location_farm_accesories_01_82@1,0,0 location_farm_accesories_01_83@0,0,0
+# final_27: location_farm_accesories_01: turkey hutch facing 1, 2x2, closed doors 60/61 (exact layout from vanilla HutchDefinitions.lua hutchturkey)
+place location_farm_accesories_01_57@0,0,0 location_farm_accesories_01_58@1,1,0 location_farm_accesories_01_59@1,0,0 location_farm_accesories_01_60@0,1,0 location_farm_accesories_01_61@1,1,0 location_farm_accesories_01_66@0,1,0
+# final_28: location_farm_accesories_01: turkey hutch facing 2, 2x2, closed (red roof)
+place location_farm_accesories_01_112@0,1,0 location_farm_accesories_01_113@0,0,0 location_farm_accesories_01_114@1,1,0 location_farm_accesories_01_115@1,0,0
+# final_29: location_farm_accesories_01: turkey hutch facing 3, 2x2, door closed by 124/125
+place location_farm_accesories_01_96@0,1,0 location_farm_accesories_01_97@1,1,0 location_farm_accesories_01_98@1,0,0 location_farm_accesories_01_99@0,0,0 location_farm_accesories_01_124@1,1,0 location_farm_accesories_01_125@1,0,0
+# final_30: location_farm_accesories_01: turkey hutch facing 4, 2x2, closed
+place location_farm_accesories_01_104@0,1,0 location_farm_accesories_01_105@1,1,0 location_farm_accesories_01_106@1,0,0 location_farm_accesories_01_107@0,0,0
+# final_31: theme_park_carousel_01_Simon_MD: REPLACES line 2168: carousel whole, same layout plus 9@6,7,0 = left edge of the central drum lower tier (was cut flat)
+place theme_park_carousel_01_Simon_MD_9@6,7,0 theme_park_carousel_01_Simon_MD_10@7,7,0 theme_park_carousel_01_Simon_MD_11@8,6,0 theme_park_carousel_01_Simon_MD_12@8,7,0 theme_park_carousel_01_Simon_MD_13@7,7,1 theme_park_carousel_01_Simon_MD_14@8,6,1 theme_park_carousel_01_Simon_MD_15@9,8,1 theme_park_carousel_01_Simon_MD_16@8,8,1 theme_park_carousel_01_Simon_MD_17@9,7,1 theme_park_carousel_01_Simon_MD_18@9,7,1 theme_park_carousel_01_Simon_MD_19@8,8,1 theme_park_carousel_01_Simon_MD_20@7,9,1 theme_park_carousel_01_Simon_MD_21@10,6,1 theme_park_carousel_01_Simon_MD_22@6,8,1 theme_park_carousel_01_Simon_MD_23@9,5,1 theme_park_carousel_01_Simon_MD_32@4,1,0 theme_park_carousel_01_Simon_MD_33@5,1,0 theme_park_carousel_01_Simon_MD_34@6,1,0 theme_park_carousel_01_Simon_MD_35@7,1,0 theme_park_carousel_01_Simon_MD_36@8,1,0 theme_park_carousel_01_Simon_MD_37@9,1,0 theme_park_carousel_01_Simon_MD_38@10,1,0 theme_park_carousel_01_Simon_MD_39@3,2,0 theme_park_carousel_01_Simon_MD_40@4,2,0 theme_park_carousel_01_Simon_MD_41@5,2,0 theme_park_carousel_01_Simon_MD_42@6,2,0 theme_park_carousel_01_Simon_MD_43@7,2,0 theme_park_carousel_01_Simon_MD_44@8,2,0 theme_park_carousel_01_Simon_MD_45@9,2,0 theme_park_carousel_01_Simon_MD_46@10,2,0 theme_park_carousel_01_Simon_MD_47@11,2,0 theme_park_carousel_01_Simon_MD_48@2,3,0 theme_park_carousel_01_Simon_MD_49@3,3,0 theme_park_carousel_01_Simon_MD_50@4,3,0 theme_park_carousel_01_Simon_MD_51@5,3,0 theme_park_carousel_01_Simon_MD_52@6,3,0 theme_park_carousel_01_Simon_MD_53@7,3,0 theme_park_carousel_01_Simon_MD_54@8,3,0 theme_park_carousel_01_Simon_MD_55@9,3,0 theme_park_carousel_01_Simon_MD_56@10,3,0 theme_park_carousel_01_Simon_MD_57@11,3,0 theme_park_carousel_01_Simon_MD_58@12,3,0 theme_park_carousel_01_Simon_MD_59@2,4,0 theme_park_carousel_01_Simon_MD_60@3,4,0 theme_park_carousel_01_Simon_MD_61@4,4,0 theme_park_carousel_01_Simon_MD_62@5,4,0 theme_park_carousel_01_Simon_MD_63@6,4,0 theme_park_carousel_01_Simon_MD_64@7,4,0 theme_park_carousel_01_Simon_MD_65@8,4,0 theme_park_carousel_01_Simon_MD_66@9,4,0 theme_park_carousel_01_Simon_MD_67@10,4,0 theme_park_carousel_01_Simon_MD_68@11,4,0 theme_park_carousel_01_Simon_MD_69@12,4,0 theme_park_carousel_01_Simon_MD_70@2,5,0 theme_park_carousel_01_Simon_MD_71@3,5,0 theme_park_carousel_01_Simon_MD_72@4,5,0 theme_park_carousel_01_Simon_MD_73@5,5,0 theme_park_carousel_01_Simon_MD_74@6,5,0 theme_park_carousel_01_Simon_MD_75@7,5,0 theme_park_carousel_01_Simon_MD_76@8,5,0 theme_park_carousel_01_Simon_MD_77@9,5,0 theme_park_carousel_01_Simon_MD_78@10,5,0 theme_park_carousel_01_Simon_MD_79@11,5,0 theme_park_carousel_01_Simon_MD_80@12,5,0 theme_park_carousel_01_Simon_MD_81@13,5,0 theme_park_carousel_01_Simon_MD_82@2,6,0 theme_park_carousel_01_Simon_MD_83@3,6,0 theme_park_carousel_01_Simon_MD_84@4,6,0 theme_park_carousel_01_Simon_MD_85@5,6,0 theme_park_carousel_01_Simon_MD_86@6,6,0 theme_park_carousel_01_Simon_MD_87@7,6,0 theme_park_carousel_01_Simon_MD_88@8,6,0 theme_park_carousel_01_Simon_MD_89@9,6,0 theme_park_carousel_01_Simon_MD_90@10,6,0 theme_park_carousel_01_Simon_MD_91@11,6,0 theme_park_carousel_01_Simon_MD_92@12,6,0 theme_park_carousel_01_Simon_MD_93@13,6,0 theme_park_carousel_01_Simon_MD_94@2,7,0 theme_park_carousel_01_Simon_MD_95@3,7,0 theme_park_carousel_01_Simon_MD_96@4,7,0 theme_park_carousel_01_Simon_MD_97@5,7,0 theme_park_carousel_01_Simon_MD_98@6,7,0 theme_park_carousel_01_Simon_MD_99@7,7,0 theme_park_carousel_01_Simon_MD_100@8,7,0 theme_park_carousel_01_Simon_MD_101@9,7,0 theme_park_carousel_01_Simon_MD_102@10,7,0 theme_park_carousel_01_Simon_MD_103@11,7,0 theme_park_carousel_01_Simon_MD_104@12,7,0 theme_park_carousel_01_Simon_MD_105@13,7,0 theme_park_carousel_01_Simon_MD_106@2,8,0 theme_park_carousel_01_Simon_MD_107@3,8,0 theme_park_carousel_01_Simon_MD_108@4,8,0 theme_park_carousel_01_Simon_MD_109@5,8,0 theme_park_carousel_01_Simon_MD_110@6,8,0 theme_park_carousel_01_Simon_MD_111@7,8,0 theme_park_carousel_01_Simon_MD_112@8,8,0 theme_park_carousel_01_Simon_MD_113@9,8,0 theme_park_carousel_01_Simon_MD_114@10,8,0 theme_park_carousel_01_Simon_MD_115@11,8,0 theme_park_carousel_01_Simon_MD_116@12,8,0 theme_park_carousel_01_Simon_MD_117@13,8,0 theme_park_carousel_01_Simon_MD_118@2,9,0 theme_park_carousel_01_Simon_MD_119@3,9,0 theme_park_carousel_01_Simon_MD_120@4,9,0 theme_park_carousel_01_Simon_MD_121@5,9,0 theme_park_carousel_01_Simon_MD_122@6,9,0 theme_park_carousel_01_Simon_MD_123@7,9,0 theme_park_carousel_01_Simon_MD_124@8,9,0 theme_park_carousel_01_Simon_MD_125@9,9,0 theme_park_carousel_01_Simon_MD_126@10,9,0 theme_park_carousel_01_Simon_MD_127@11,9,0 theme_park_carousel_01_Simon_MD_128@12,9,0 theme_park_carousel_01_Simon_MD_129@3,10,0 theme_park_carousel_01_Simon_MD_130@4,10,0 theme_park_carousel_01_Simon_MD_131@5,10,0 theme_park_carousel_01_Simon_MD_132@6,10,0 theme_park_carousel_01_Simon_MD_133@7,10,0 theme_park_carousel_01_Simon_MD_134@8,10,0 theme_park_carousel_01_Simon_MD_135@9,10,0 theme_park_carousel_01_Simon_MD_136@10,10,0 theme_park_carousel_01_Simon_MD_137@11,10,0 theme_park_carousel_01_Simon_MD_138@12,10,0 theme_park_carousel_01_Simon_MD_139@4,11,0 theme_park_carousel_01_Simon_MD_140@5,11,0 theme_park_carousel_01_Simon_MD_141@6,11,0 theme_park_carousel_01_Simon_MD_142@7,11,0 theme_park_carousel_01_Simon_MD_143@8,11,0 theme_park_carousel_01_Simon_MD_144@9,11,0 theme_park_carousel_01_Simon_MD_145@10,11,0 theme_park_carousel_01_Simon_MD_146@11,11,0 theme_park_carousel_01_Simon_MD_147@6,12,0 theme_park_carousel_01_Simon_MD_148@7,12,0 theme_park_carousel_01_Simon_MD_149@8,12,0 theme_park_carousel_01_Simon_MD_150@9,12,0
+# location_farm_accesories_01: hen hutch open-state swap sprites (hatch open 48/49, 76/77, 84/85, 92/93; doors open 46/47); were lumped with plank covers/roof pieces
+item location_farm_accesories_01_46 location_farm_accesories_01_47 location_farm_accesories_01_48 location_farm_accesories_01_49 location_farm_accesories_01_76 location_farm_accesories_01_77 location_farm_accesories_01_84 location_farm_accesories_01_85 location_farm_accesories_01_92 location_farm_accesories_01_93
+# location_farm_accesories_01: turkey hutch open-state swap sprites (red analogues of the hen ones)
+item location_farm_accesories_01_62 location_farm_accesories_01_63 location_farm_accesories_01_64 location_farm_accesories_01_65 location_farm_accesories_01_100 location_farm_accesories_01_101 location_farm_accesories_01_108 location_farm_accesories_01_109 location_farm_accesories_01_116 location_farm_accesories_01_117
+# Bunker_01: WRONG ITEM: dark vertical pipe bundles, split from concrete shafts
+item Bunker_01_54 Bunker_01_55
+# Bunker_01: WRONG ITEM: twin concrete shafts (60 listed), split from pipes and panel box
+item Bunker_01_56 Bunker_01_57 Bunker_01_58 Bunker_01_59 Bunker_01_60 Bunker_01_61 Bunker_01_62 Bunker_01_63
+# Bunker_01: WRONG ITEM: electrical panel box, two facings (89 was in the pipe bundle item)
+item Bunker_01_88 Bunker_01_89
+# industry_overgrown_02_Simon_MD: WRONG ITEM: overgrown orange control cabinet with window (same object as industry_02 184/185), split from winch 52/53 + pillar 62/63
+item industry_overgrown_02_Simon_MD_54 industry_overgrown_02_Simon_MD_55
+# industry_overgrown_02_Simon_MD: WRONG ITEM: overgrown rusty blue concrete pillar blocks (192/193 listed), split from concrete ducts / crane hoist items
+item industry_overgrown_02_Simon_MD_192 industry_overgrown_02_Simon_MD_193 industry_overgrown_02_Simon_MD_194 industry_overgrown_02_Simon_MD_195 industry_overgrown_02_Simon_MD_196 industry_overgrown_02_Simon_MD_197 industry_overgrown_02_Simon_MD_198 industry_overgrown_02_Simon_MD_199 industry_overgrown_02_Simon_MD_200 industry_overgrown_02_Simon_MD_201 industry_overgrown_02_Simon_MD_202 industry_overgrown_02_Simon_MD_203 industry_overgrown_02_Simon_MD_204 industry_overgrown_02_Simon_MD_205 industry_overgrown_02_Simon_MD_206 industry_overgrown_02_Simon_MD_207
+# melos_tiles_overlays_01: WRONG ITEM: metal rack with storage bins, all 8 variants (96/98/100/102 were in Shelf of books)
+item melos_tiles_overlays_01_96 melos_tiles_overlays_01_97 melos_tiles_overlays_01_98 melos_tiles_overlays_01_99 melos_tiles_overlays_01_100 melos_tiles_overlays_01_101 melos_tiles_overlays_01_102 melos_tiles_overlays_01_103
+# walls_logs: WRONG ITEM: log palisade gable-end wall kit pieces (57/65/66/70/72 listed), split from wall shadows
+item walls_logs_56 walls_logs_57 walls_logs_58 walls_logs_59 walls_logs_60 walls_logs_61 walls_logs_62 walls_logs_63 walls_logs_64 walls_logs_65 walls_logs_66 walls_logs_67 walls_logs_68 walls_logs_69 walls_logs_70 walls_logs_71 walls_logs_72 walls_logs_73
+# walls_logs: log wall shadows
+item walls_logs_35 walls_logs_36 walls_logs_37 walls_logs_38 walls_logs_39
+# final_1: theme_park_ghost_ride_02_Simon_MD: iron candle chandelier, ring split over three cells (93 centre, 92 left candles, 94 right candles)
+place theme_park_ghost_ride_02_Simon_MD_92@0,1,0 theme_park_ghost_ride_02_Simon_MD_93@1,1,0 theme_park_ghost_ride_02_Simon_MD_94@1,0,0
+# final_2: walls_garage_02: grey roller garage door, closed, W wall (found next to listed 20/22; was in a wall item)
+place walls_garage_02_0@0,2,0 walls_garage_02_1@0,1,0 walls_garage_02_2@0,0,0
+# final_3: walls_garage_02: grey roller garage door, closed, N wall
+place walls_garage_02_3@0,0,0 walls_garage_02_4@1,0,0 walls_garage_02_5@2,0,0
+# final_4: walls_garage_02: grey roller garage door frame (open), W wall
+place walls_garage_02_8@0,2,0 walls_garage_02_9@0,1,0 walls_garage_02_10@0,0,0
+# final_5: walls_garage_02: grey roller garage door frame (open), N wall
+place walls_garage_02_11@0,0,0 walls_garage_02_12@1,0,0 walls_garage_02_13@2,0,0
+# final_6: walls_garage_02: red panel garage door with windows, closed, W wall
+place walls_garage_02_32@0,2,0 walls_garage_02_33@0,1,0 walls_garage_02_34@0,0,0
+# final_7: walls_garage_02: red panel garage door with windows, closed, N wall
+place walls_garage_02_35@0,0,0 walls_garage_02_36@1,0,0 walls_garage_02_37@2,0,0
+# walls_garage_02: low concrete wall with handrail (W, N, NW corner, post) was in one item with the roller doors and door frames
+item walls_garage_02_20 walls_garage_02_21 walls_garage_02_22 walls_garage_02_23
+# walls_garage_02: concrete door-frame wall, W and N
+item walls_garage_02_26 walls_garage_02_27
+# melos gas2go counters: auto items paired a corner with a straight; corners (even ids) and straights (odd ids) are each one piece in 4 facings
+item melos_tiles_overgrown_ruins_gas2go_01_72 melos_tiles_overgrown_ruins_gas2go_01_74 melos_tiles_overgrown_ruins_gas2go_01_76 melos_tiles_overgrown_ruins_gas2go_01_78
+item melos_tiles_overgrown_ruins_gas2go_01_73 melos_tiles_overgrown_ruins_gas2go_01_75 melos_tiles_overgrown_ruins_gas2go_01_77 melos_tiles_overgrown_ruins_gas2go_01_79
+# pert_trims_01: two auto items mixed eight trim styles; one item per style (W, N, corner, post and end pieces), one sheet row each
+# grey wall panel with handrail
+item pert_trims_01_64 pert_trims_01_65 pert_trims_01_66 pert_trims_01_67
+# low patterned baseboard
+item pert_trims_01_68 pert_trims_01_69 pert_trims_01_70 pert_trims_01_71
+# dark panel with separate top rail
+item pert_trims_01_72 pert_trims_01_73 pert_trims_01_74 pert_trims_01_75 pert_trims_01_76 pert_trims_01_77 pert_trims_01_78 pert_trims_01_79
+# dark raised-panel wainscot
+item pert_trims_01_80 pert_trims_01_81 pert_trims_01_82 pert_trims_01_83 pert_trims_01_84 pert_trims_01_85 pert_trims_01_86 pert_trims_01_87
+# brown wood-slat wainscot
+# dark arched-panel wainscot
+# tall moulded wall panel
+item pert_trims_01_104 pert_trims_01_105 pert_trims_01_106 pert_trims_01_107 pert_trims_01_108 pert_trims_01_109 pert_trims_01_110 pert_trims_01_111
+# tall moulded wall panel, open variant
+item pert_trims_01_112 pert_trims_01_113 pert_trims_01_114 pert_trims_01_115 pert_trims_01_116 pert_trims_01_117
+# d_furniture_bedroom_01: single bed, 2 tiles x 4 facings (0-7; the game groups split it across the next bed)
+item d_furniture_bedroom_01_0 d_furniture_bedroom_01_1 d_furniture_bedroom_01_2 d_furniture_bedroom_01_3 d_furniture_bedroom_01_4 d_furniture_bedroom_01_5 d_furniture_bedroom_01_6 d_furniture_bedroom_01_7
+# d_furniture_bedroom_01: single bed W back half tagged 1,1, belongs at 1,0
+face d_furniture_bedroom_01_7 W 1,0
+# d_furniture_bedroom_01: four-poster double bed, 4 tiles x 4 facings (W facing starts at 8)
+item d_furniture_bedroom_01_8 d_furniture_bedroom_01_9 d_furniture_bedroom_01_10 d_furniture_bedroom_01_11 d_furniture_bedroom_01_12 d_furniture_bedroom_01_13 d_furniture_bedroom_01_14 d_furniture_bedroom_01_15 d_furniture_bedroom_01_16 d_furniture_bedroom_01_17 d_furniture_bedroom_01_18 d_furniture_bedroom_01_19 d_furniture_bedroom_01_20 d_furniture_bedroom_01_21 d_furniture_bedroom_01_22 d_furniture_bedroom_01_23
+# d_furniture_bedroom_01: double bed W tile 11 tagged 1,1 (same spot as 10), belongs at 1,0
+face d_furniture_bedroom_01_11 W 1,0
+# d_furniture_bedroom_02: single bed, 2 tiles x 4 facings (0-7; the game groups split it across the next bed)
+item d_furniture_bedroom_02_0 d_furniture_bedroom_02_1 d_furniture_bedroom_02_2 d_furniture_bedroom_02_3 d_furniture_bedroom_02_4 d_furniture_bedroom_02_5 d_furniture_bedroom_02_6 d_furniture_bedroom_02_7
+# d_furniture_bedroom_02: single bed W back half tagged 1,1, belongs at 1,0
+face d_furniture_bedroom_02_7 W 1,0
+# d_furniture_bedroom_02: four-poster double bed, 4 tiles x 4 facings (W facing starts at 8)
+item d_furniture_bedroom_02_8 d_furniture_bedroom_02_9 d_furniture_bedroom_02_10 d_furniture_bedroom_02_11 d_furniture_bedroom_02_12 d_furniture_bedroom_02_13 d_furniture_bedroom_02_14 d_furniture_bedroom_02_15 d_furniture_bedroom_02_16 d_furniture_bedroom_02_17 d_furniture_bedroom_02_18 d_furniture_bedroom_02_19 d_furniture_bedroom_02_20 d_furniture_bedroom_02_21 d_furniture_bedroom_02_22 d_furniture_bedroom_02_23
+# d_furniture_bedroom_02: double bed W tile 11 tagged 1,1 (same spot as 10), belongs at 1,0
+face d_furniture_bedroom_02_11 W 1,0
+# d_furniture_bedroom_03: single bed, 2 tiles x 4 facings (0-7; the game groups split it across the next bed)
+item d_furniture_bedroom_03_0 d_furniture_bedroom_03_1 d_furniture_bedroom_03_2 d_furniture_bedroom_03_3 d_furniture_bedroom_03_4 d_furniture_bedroom_03_5 d_furniture_bedroom_03_6 d_furniture_bedroom_03_7
+# d_furniture_bedroom_03: single bed W back half tagged 1,1, belongs at 1,0
+face d_furniture_bedroom_03_7 W 1,0
+# d_furniture_bedroom_03: four-poster double bed, 4 tiles x 4 facings (W facing starts at 8)
+item d_furniture_bedroom_03_8 d_furniture_bedroom_03_9 d_furniture_bedroom_03_10 d_furniture_bedroom_03_11 d_furniture_bedroom_03_12 d_furniture_bedroom_03_13 d_furniture_bedroom_03_14 d_furniture_bedroom_03_15 d_furniture_bedroom_03_16 d_furniture_bedroom_03_17 d_furniture_bedroom_03_18 d_furniture_bedroom_03_19 d_furniture_bedroom_03_20 d_furniture_bedroom_03_21 d_furniture_bedroom_03_22 d_furniture_bedroom_03_23
+# d_furniture_bedroom_03: double bed W tile 11 tagged 1,1 (same spot as 10), belongs at 1,0
+face d_furniture_bedroom_03_11 W 1,0
+# d_furniture_bedroom_05: single bed, 2 tiles x 4 facings (0-7; the game groups split it across the next bed)
+item d_furniture_bedroom_05_0 d_furniture_bedroom_05_1 d_furniture_bedroom_05_2 d_furniture_bedroom_05_3 d_furniture_bedroom_05_4 d_furniture_bedroom_05_5 d_furniture_bedroom_05_6 d_furniture_bedroom_05_7
+# d_furniture_bedroom_05: single bed W back half tagged 1,1, belongs at 1,0
+face d_furniture_bedroom_05_7 W 1,0
+# d_furniture_bedroom_05: four-poster double bed, 4 tiles x 4 facings (W facing starts at 8)
+item d_furniture_bedroom_05_8 d_furniture_bedroom_05_9 d_furniture_bedroom_05_10 d_furniture_bedroom_05_11 d_furniture_bedroom_05_12 d_furniture_bedroom_05_13 d_furniture_bedroom_05_14 d_furniture_bedroom_05_15 d_furniture_bedroom_05_16 d_furniture_bedroom_05_17 d_furniture_bedroom_05_18 d_furniture_bedroom_05_19 d_furniture_bedroom_05_20 d_furniture_bedroom_05_21 d_furniture_bedroom_05_22 d_furniture_bedroom_05_23
+# d_furniture_bedroom_05: double bed W tile 11 tagged 1,1 (same spot as 10), belongs at 1,0
+face d_furniture_bedroom_05_11 W 1,0
+# d_furniture_bedroom_04: single bed: S/E 0-3, N/W 12-15
+item d_furniture_bedroom_04_0 d_furniture_bedroom_04_1 d_furniture_bedroom_04_2 d_furniture_bedroom_04_3 d_furniture_bedroom_04_12 d_furniture_bedroom_04_13 d_furniture_bedroom_04_14 d_furniture_bedroom_04_15
+# d_furniture_bedroom_04: double bed: S/E 4-11, N/W 16-23
+item d_furniture_bedroom_04_4 d_furniture_bedroom_04_5 d_furniture_bedroom_04_6 d_furniture_bedroom_04_7 d_furniture_bedroom_04_8 d_furniture_bedroom_04_9 d_furniture_bedroom_04_10 d_furniture_bedroom_04_11 d_furniture_bedroom_04_16 d_furniture_bedroom_04_17 d_furniture_bedroom_04_18 d_furniture_bedroom_04_19 d_furniture_bedroom_04_20 d_furniture_bedroom_04_21 d_furniture_bedroom_04_22 d_furniture_bedroom_04_23
+# d_furniture_bedroom_04: double bed N tile 19 tagged 0,1 (same spot as 16), belongs at 1,0
+face d_furniture_bedroom_04_19 N 1,0
+# furniture_more_ddd_01: pink single bed, S and E only (no N/W art on the sheet)
+item furniture_more_ddd_01_64 furniture_more_ddd_01_65 furniture_more_ddd_01_66 furniture_more_ddd_01_67
+# furniture_more_ddd_01: pink double bed, 2 facings (68-71, 76-79)
+item furniture_more_ddd_01_68 furniture_more_ddd_01_69 furniture_more_ddd_01_70 furniture_more_ddd_01_71 furniture_more_ddd_01_76 furniture_more_ddd_01_77 furniture_more_ddd_01_78 furniture_more_ddd_01_79
+# furniture_more_ddd_01: pink double bed: 68-71 were tagged N/W on wrong spots, 76-79 W with x,y swapped; one S and one E view
+face furniture_more_ddd_01_68 S 0,1
+face furniture_more_ddd_01_69 S 0,0
+face furniture_more_ddd_01_70 S 1,1
+face furniture_more_ddd_01_71 S 1,0
+face furniture_more_ddd_01_76 E 0,1
+face furniture_more_ddd_01_77 E 1,1
+face furniture_more_ddd_01_78 E 0,0
+face furniture_more_ddd_01_79 E 1,0
+# furniture_more_ddd_01: charcoal single bed, S and E only (no N/W art)
+item furniture_more_ddd_01_72 furniture_more_ddd_01_73 furniture_more_ddd_01_74 furniture_more_ddd_01_75
+# furniture_more_ddd_01: dark-wood double bed, 4 tiles x 4 facings
+item furniture_more_ddd_01_80 furniture_more_ddd_01_81 furniture_more_ddd_01_82 furniture_more_ddd_01_83 furniture_more_ddd_01_84 furniture_more_ddd_01_85 furniture_more_ddd_01_86 furniture_more_ddd_01_87 furniture_more_ddd_01_88 furniture_more_ddd_01_89 furniture_more_ddd_01_90 furniture_more_ddd_01_91 furniture_more_ddd_01_92 furniture_more_ddd_01_93 furniture_more_ddd_01_94 furniture_more_ddd_01_95
+# furniture_more_ddd_01: dark-wood double bed: this mod tags x,y swapped; N tiles 84/86 also shared a spot
+face furniture_more_ddd_01_80 E 0,1
+face furniture_more_ddd_01_83 E 1,0
+face furniture_more_ddd_01_84 N 0,1
+face furniture_more_ddd_01_86 N 1,1
+face furniture_more_ddd_01_87 N 1,0
+face furniture_more_ddd_01_88 S 0,1
+face furniture_more_ddd_01_91 S 1,0
+face furniture_more_ddd_01_92 W 0,1
+face furniture_more_ddd_01_95 W 1,0
+# furniture_more_ddd_01: light-blue single bed, S and E only (no N/W art)
+item furniture_more_ddd_01_96 furniture_more_ddd_01_97 furniture_more_ddd_01_98 furniture_more_ddd_01_99
+# furniture_more_ddd_01: light-blue single bed: x,y swapped, halves drawn apart
+face furniture_more_ddd_01_96 S 0,0
+face furniture_more_ddd_01_97 S 1,0
+face furniture_more_ddd_01_98 E 0,1
+face furniture_more_ddd_01_99 E 0,0
+# furniture_more_ddd_01: green bunk bed, N and E only (no S/W art)
+item furniture_more_ddd_01_100 furniture_more_ddd_01_101 furniture_more_ddd_01_102 furniture_more_ddd_01_103
+# furniture_more_ddd_01: bunk bed: N x,y swapped, E tile 102 tagged 0,3
+face furniture_more_ddd_01_101 N 1,0
+face furniture_more_ddd_01_102 E 0,1
+# furniture_more_ddd_01: navy double bed, 4 tiles x 4 facings
+item furniture_more_ddd_01_104 furniture_more_ddd_01_105 furniture_more_ddd_01_106 furniture_more_ddd_01_107 furniture_more_ddd_01_108 furniture_more_ddd_01_109 furniture_more_ddd_01_110 furniture_more_ddd_01_111 furniture_more_ddd_01_112 furniture_more_ddd_01_113 furniture_more_ddd_01_114 furniture_more_ddd_01_115 furniture_more_ddd_01_116 furniture_more_ddd_01_117 furniture_more_ddd_01_118 furniture_more_ddd_01_119
+# furniture_more_ddd_01: navy double bed: x,y swapped; N tiles 116/118 also shared a spot
+face furniture_more_ddd_01_104 W 0,1
+face furniture_more_ddd_01_107 W 1,0
+face furniture_more_ddd_01_108 S 0,1
+face furniture_more_ddd_01_111 S 1,0
+face furniture_more_ddd_01_112 E 0,1
+face furniture_more_ddd_01_115 E 1,0
+face furniture_more_ddd_01_116 N 0,1
+face furniture_more_ddd_01_118 N 1,1
+face furniture_more_ddd_01_119 N 1,0
+# melos_tiles_furniture_bedding_01: single simple white bed; N head tile 111 was left solo
+item melos_tiles_furniture_bedding_01_104 melos_tiles_furniture_bedding_01_105 melos_tiles_furniture_bedding_01_106 melos_tiles_furniture_bedding_01_107 melos_tiles_furniture_bedding_01_108 melos_tiles_furniture_bedding_01_109 melos_tiles_furniture_bedding_01_110 melos_tiles_furniture_bedding_01_111
+# melos_tiles_furniture_bedding_01: tile 111 is the N head (tagged S 0,0)
+face melos_tiles_furniture_bedding_01_111 N 0,0
+# melos_tiles_junk_01b: dirty stacked mattresses, E tile 39 has no grid spot
+face melos_tiles_junk_01b_39 E 0,0
+# melos_tiles_junk_furniture_01: broken bed, N front half tagged S
+face melos_tiles_junk_furniture_01_38 N 0,0
+face melos_tiles_junk_furniture_01_39 N 1,0
+# melos_tiles_junk_furniture_01: broken mossy bed, N front half tagged S
+face melos_tiles_junk_furniture_01_54 N 0,0
+face melos_tiles_junk_furniture_01_55 N 1,0
+# melos_tiles_random_props_02b: white laundry rack, S tile 10 has no grid spot
+face melos_tiles_random_props_02b_10 S 0,0
+# pert_bathroom_01: large green bath, tile 1 is the S head (tagged N 0,0); no N/W art
+face pert_bathroom_01_1 S 0,0
+# green_valley_lake_04: "Lucky Cat Garage" painting (The Cats 14), 3 tiles E + 3 tiles S
+item green_valley_lake_04_64 green_valley_lake_04_65 green_valley_lake_04_66 green_valley_lake_04_67 green_valley_lake_04_68 green_valley_lake_04_69
+# green_valley_lake_04: Lucky Cat painting: E tile 66 shared 0,1 with 65; S end tiles 67/69 swapped
+face green_valley_lake_04_66 E 0,0
+face green_valley_lake_04_67 S 0,0
+face green_valley_lake_04_69 S 2,0
+# location_business_office_generic_01: Desk Office L, L-shaped, 5 tiles x 4 facings
+item location_business_office_generic_01_104 location_business_office_generic_01_105 location_business_office_generic_01_106 location_business_office_generic_01_107 location_business_office_generic_01_108 location_business_office_generic_01_112 location_business_office_generic_01_113 location_business_office_generic_01_114 location_business_office_generic_01_115 location_business_office_generic_01_116 location_business_office_generic_01_120 location_business_office_generic_01_121 location_business_office_generic_01_122 location_business_office_generic_01_123 location_business_office_generic_01_124 location_business_office_generic_01_128 location_business_office_generic_01_129 location_business_office_generic_01_130 location_business_office_generic_01_131 location_business_office_generic_01_132
+# location_business_office_generic_01: Desk Office L: N tiles all on 0,0/1,0, W tiles on wrong spots; laid out as the L
+face location_business_office_generic_01_112 N 0,2
+face location_business_office_generic_01_113 N 1,2
+face location_business_office_generic_01_114 N 2,2
+face location_business_office_generic_01_115 N 2,1
+face location_business_office_generic_01_116 N 2,0
+face location_business_office_generic_01_128 W 2,2
+face location_business_office_generic_01_129 W 1,2
+face location_business_office_generic_01_130 W 0,2
+face location_business_office_generic_01_131 W 0,1
+face location_business_office_generic_01_132 W 0,0
+# location_business_office_generic_01: Desk Office L2, L-shaped, 5 tiles x 4 facings
+item location_business_office_generic_01_136 location_business_office_generic_01_137 location_business_office_generic_01_138 location_business_office_generic_01_139 location_business_office_generic_01_140 location_business_office_generic_01_144 location_business_office_generic_01_145 location_business_office_generic_01_146 location_business_office_generic_01_147 location_business_office_generic_01_148 location_business_office_generic_01_152 location_business_office_generic_01_153 location_business_office_generic_01_154 location_business_office_generic_01_155 location_business_office_generic_01_156 location_business_office_generic_01_160 location_business_office_generic_01_161 location_business_office_generic_01_162 location_business_office_generic_01_163 location_business_office_generic_01_164
+# location_business_office_generic_01: Desk Office L2: N tiles all on 0,0/1,0, W tiles on wrong spots; laid out as the L
+face location_business_office_generic_01_144 N 0,2
+face location_business_office_generic_01_145 N 1,2
+face location_business_office_generic_01_146 N 2,2
+face location_business_office_generic_01_147 N 2,1
+face location_business_office_generic_01_148 N 2,0
+face location_business_office_generic_01_160 W 2,2
+face location_business_office_generic_01_161 W 1,2
+face location_business_office_generic_01_162 W 0,2
+face location_business_office_generic_01_163 W 0,1
+face location_business_office_generic_01_164 W 0,0
+# location_shop_greenes_01: Greene's sign E: tile 40 (the G end) has no grid spot, so the app drew only it
+face location_shop_greenes_01_40 E 0,4
+# AuthenticZ_Store: "Shelves Long" gondola, retexture of vanilla location_shop_generic_ddd_01 44-47 (E: end+back panel 27@0,0, middles 26/25, logo end-cap 24@0,3); all four were tagged E 0,1 - sure  [after_1.png]
+item AuthenticZ_Store_24 AuthenticZ_Store_25 AuthenticZ_Store_26 AuthenticZ_Store_27
+face AuthenticZ_Store_27 E 0,0
+face AuthenticZ_Store_26 E 0,1
+face AuthenticZ_Store_25 E 0,2
+face AuthenticZ_Store_24 E 0,3
+# AuthenticZ_Store: 2-tile metal shelving unit, retexture of vanilla furniture_shelving_01 24/25 (37 is the 0,0 half, both were tagged 0,1) - sure  [after_2.png]
+item AuthenticZ_Store_36 AuthenticZ_Store_37
+face AuthenticZ_Store_37 E 0,0
+# DylansMusicStore: "Shelves Long" gondola, same as above (23 end+back panel @0,0 ... 20 end board @0,3); 23 taken out of item 7727 where it sat with the red bookcase - sure  [after_3.png]
+item DylansMusicStore_20 DylansMusicStore_21 DylansMusicStore_22 DylansMusicStore_23
+face DylansMusicStore_23 E 0,0
+face DylansMusicStore_22 E 0,1
+face DylansMusicStore_21 E 0,2
+face DylansMusicStore_20 E 0,3
+# DylansMusicStore: red bookcase, two halves along x (28 left side panel @0,0, 29 right side panel @1,0), facing S; both were tagged 0,1 - sure  [after_4.png]
+item DylansMusicStore_28 DylansMusicStore_29
+face DylansMusicStore_28 S 0,0
+face DylansMusicStore_29 S 1,0
+# Obs_02: 2-tile metal shelving unit (55 @0,0, 54 @0,1), same bboxes as vanilla furniture_shelving_01 25/24 - sure  [after_5.png]
+item Obs_02_54 Obs_02_55
+face Obs_02_55 E 0,0
+# ZombieMapTiles: four one-tile crates (0/3 closed, 1/2 open) that copied the vanilla shelf's "0,1" tag; no other piece exists - sure  [after_6.png]
+face ZombieMapTiles_0 E 0,0
+face ZombieMapTiles_1 E 0,0
+face ZombieMapTiles_2 S 0,0
+face ZombieMapTiles_3 S 0,0
+# melos_tiles_flags_stalker_01 / _alt / _dirty: 33 three-tile wall flags; the E end piece (16+8k) was tagged 0,3 instead of 0,2 (S facings 0,0 1,0 2,0 were right) - sure  [after_7.png]
+face melos_tiles_flags_stalker_01_16 E 0,2
+face melos_tiles_flags_stalker_01_24 E 0,2
+face melos_tiles_flags_stalker_01_32 E 0,2
+face melos_tiles_flags_stalker_01_40 E 0,2
+face melos_tiles_flags_stalker_01_48 E 0,2
+face melos_tiles_flags_stalker_01_56 E 0,2
+face melos_tiles_flags_stalker_01_64 E 0,2
+face melos_tiles_flags_stalker_01_72 E 0,2
+face melos_tiles_flags_stalker_01_80 E 0,2
+face melos_tiles_flags_stalker_01_88 E 0,2
+face melos_tiles_flags_stalker_01_96 E 0,2
+face melos_tiles_flags_stalker_01_alt_16 E 0,2
+face melos_tiles_flags_stalker_01_alt_24 E 0,2
+face melos_tiles_flags_stalker_01_alt_32 E 0,2
+face melos_tiles_flags_stalker_01_alt_40 E 0,2
+face melos_tiles_flags_stalker_01_alt_48 E 0,2
+face melos_tiles_flags_stalker_01_alt_56 E 0,2
+face melos_tiles_flags_stalker_01_alt_64 E 0,2
+face melos_tiles_flags_stalker_01_alt_72 E 0,2
+face melos_tiles_flags_stalker_01_alt_80 E 0,2
+face melos_tiles_flags_stalker_01_alt_88 E 0,2
+face melos_tiles_flags_stalker_01_alt_96 E 0,2
+face melos_tiles_flags_stalker_01_dirty_16 E 0,2
+face melos_tiles_flags_stalker_01_dirty_24 E 0,2
+face melos_tiles_flags_stalker_01_dirty_32 E 0,2
+face melos_tiles_flags_stalker_01_dirty_40 E 0,2
+face melos_tiles_flags_stalker_01_dirty_48 E 0,2
+face melos_tiles_flags_stalker_01_dirty_56 E 0,2
+face melos_tiles_flags_stalker_01_dirty_64 E 0,2
+face melos_tiles_flags_stalker_01_dirty_72 E 0,2
+face melos_tiles_flags_stalker_01_dirty_80 E 0,2
+face melos_tiles_flags_stalker_01_dirty_88 E 0,2
+face melos_tiles_flags_stalker_01_dirty_96 E 0,2
+# melos_tiles_furniture_random_01: Brown 3-tile shelf (Corner A + Middle + Corner B) in all four facings; was split into three items by piece type (10097/10098/10099). "Brown Single" 67/71/75/79 stays its own item - sure  [after_8.png]
+item melos_tiles_furniture_random_01_64 melos_tiles_furniture_random_01_65 melos_tiles_furniture_random_01_66 melos_tiles_furniture_random_01_68 melos_tiles_furniture_random_01_69 melos_tiles_furniture_random_01_70 melos_tiles_furniture_random_01_72 melos_tiles_furniture_random_01_73 melos_tiles_furniture_random_01_74 melos_tiles_furniture_random_01_76 melos_tiles_furniture_random_01_77 melos_tiles_furniture_random_01_78
+# melos_tiles_furniture_tables_low_01: Long Fancy White low table; 60 (S) and 63 (E) had no grid tag, so only one half drew - sure  [after_9.png]
+face melos_tiles_furniture_tables_low_01_60 S 0,0
+face melos_tiles_furniture_tables_low_01_63 E 0,0
+# melos_tiles_junk_01: Stacked Junk sofas; 81 (E) and 82 (S) had no grid tag - sure  [after_10.png]
+face melos_tiles_junk_01_81 E 0,0
+face melos_tiles_junk_01_82 S 0,0
+face melos_tiles_overgrown_objects_01_61 E 0,1,1
+face melos_tiles_overgrown_objects_01_62 E 1,1,1
+face melos_tiles_overgrown_objects_01_63 E 1,0,1
+face melos_tiles_overgrown_objects_01_53 E 0,1,2
+face melos_tiles_overgrown_objects_01_54 E 1,1,2
+face melos_tiles_overgrown_objects_01_55 E 1,0,2
+# green_valley_lake_01: "Green Valley Lake" road sign: S facing 0@0,0 + 1@1,0 (along x), E facing 3@0,0 + 2@0,1 (along y); were tagged 0,0/0,1/0,2 + a stray 0,1 - sure  [after_13.png]
+item green_valley_lake_01_0 green_valley_lake_01_1 green_valley_lake_01_2 green_valley_lake_01_3
+face green_valley_lake_01_1 S 1,0
+face green_valley_lake_01_3 E 0,0
+face green_valley_lake_01_2 E 0,1
+# green_valley_lake_01: "Power Up Donuts / Always Fresh" sign, six tiles along x; 89 (tagged S 1,1) is its right frame edge - sure  [after_14.png]
+place green_valley_lake_01_80@0,0,0 green_valley_lake_01_81@1,0,0 green_valley_lake_01_82@2,0,0 green_valley_lake_01_83@3,0,0 green_valley_lake_01_88@4,0,0 green_valley_lake_01_89@5,0,0
+# green_valley_lake_01: Nerf 2 "Battle Rules" and Nerf 3 "Danger" one-tile posters; E piece tagged 0,1 with no 0,0 - sure  [after_15.png]
+face green_valley_lake_01_110 E 0,0
+face green_valley_lake_01_112 E 0,0
+# green_valley_lake_03: "Pounce & Pour Cat Cafe" wall lettering, E facing, five strips (124 Po ... 111 afe); was split in two items (19752/19753) and 111 tagged 0,1 - sure  [after_16.png]
+item green_valley_lake_03_111 green_valley_lake_03_124 green_valley_lake_03_125 green_valley_lake_03_126 green_valley_lake_03_127
+face green_valley_lake_03_124 E 0,4
+face green_valley_lake_03_125 E 0,3
+face green_valley_lake_03_126 E 0,2
+face green_valley_lake_03_127 E 0,1
+face green_valley_lake_03_111 E 0,0
+# pineville_signs_03: "CONSTOWN MEDICAL" sign, 58 @0,0 + 59 @1,0 (tags already right). Overrides "alone pineville_signs_03 58 59" (assembly_fixes.txt line 10054), which should be deleted - sure  [after_17.png]
+item pineville_signs_03_58 pineville_signs_03_59
+# pineville_streetdecoration_01: temporary fence panel, along x (24+25) and along y (27+26); was one item mixing 24/25/26 in one facing, 27 alone - sure  [after_18.png]
+item pineville_streetdecoration_01_24 pineville_streetdecoration_01_25 pineville_streetdecoration_01_26 pineville_streetdecoration_01_27
+face pineville_streetdecoration_01_24 S 0,0
+face pineville_streetdecoration_01_25 S 1,0
+face pineville_streetdecoration_01_27 E 0,0
+face pineville_streetdecoration_01_26 E 0,1
+# pineville_streetdecoration_01: same fence with barbed wire (32+33 along x, 35+34 along y), all four were untagged singles - sure  [after_19.png]
+item pineville_streetdecoration_01_32 pineville_streetdecoration_01_33 pineville_streetdecoration_01_34 pineville_streetdecoration_01_35
+face pineville_streetdecoration_01_32 S 0,0
+face pineville_streetdecoration_01_33 S 1,0
+face pineville_streetdecoration_01_35 E 0,0
+face pineville_streetdecoration_01_34 E 0,1
+# pineville_tiles_01: Tattoo banner, complete in one tile; tagged E 2,0 - sure  [after_20.png]
+face pineville_tiles_01_0 E 0,0
+# subzero_furniture_01: TEST counter kit piece, one tile; tagged W 1,1,0 - likely  [after_21.png]
+face subzero_furniture_01_1 W 0,0
+# lighting_indoor_03: grey two-storey crystal chandelier: bowl 0+1 on floor 0, tiered top 2+3 on floor 1, each pair straddling a cell corner (@0,1 and @1,0); the data put 0 and 2 both at 0,0 - sure  [after_22.png]
+face lighting_indoor_03_0 E 0,1
+face lighting_indoor_03_1 E 1,0
+face lighting_indoor_03_2 E 0,1,1
+face lighting_indoor_03_3 E 1,0,1
+# location_entertainment_gallery_01: "Purple and Blue" two-storey diptych (purple/dark canvas right, blue canvas left), floor 0 124..120 @0,0..0,4, floor 1 116..112; was split in 3 items, 113/114 tagged x=1 - likely  [after_23.png]
+item location_entertainment_gallery_01_112 location_entertainment_gallery_01_113 location_entertainment_gallery_01_114 location_entertainment_gallery_01_115 location_entertainment_gallery_01_116 location_entertainment_gallery_01_120 location_entertainment_gallery_01_121 location_entertainment_gallery_01_122 location_entertainment_gallery_01_123 location_entertainment_gallery_01_124
+face location_entertainment_gallery_01_120 E 0,4
+face location_entertainment_gallery_01_112 E 0,4,1
+face location_entertainment_gallery_01_113 E 0,3,1
+face location_entertainment_gallery_01_114 E 0,2,1
+# walls_decoration_03: small Cyberkiller 2 posters, one tile each, S/E pairs (4+12 portrait, 5+13 landscape, 6+14 small, 7+15 small light); were paired wrongly and S pieces tagged 0,3 - sure  [after_24.png]
+item walls_decoration_03_4 walls_decoration_03_12
+item walls_decoration_03_5 walls_decoration_03_13
+item walls_decoration_03_6 walls_decoration_03_14
+item walls_decoration_03_7 walls_decoration_03_15
+face walls_decoration_03_5 S 0,0
+face walls_decoration_03_6 S 0,0
+face walls_decoration_03_7 S 0,0
+face walls_decoration_03_13 E 0,0
+face walls_decoration_03_14 E 0,0
+face walls_decoration_03_15 E 0,0
+# walls_decoration_03: small PAWS posters, same set (68+76, 69+77, 70+78, 71+79); 68 tagged 0,3, 69-71 had no facing - sure  [after_25.png]
+item walls_decoration_03_68 walls_decoration_03_76
+item walls_decoration_03_69 walls_decoration_03_77
+item walls_decoration_03_70 walls_decoration_03_78
+item walls_decoration_03_71 walls_decoration_03_79
+face walls_decoration_03_68 S 0,0
+face walls_decoration_03_69 S 0,0
+face walls_decoration_03_70 S 0,0
+face walls_decoration_03_71 S 0,0
+# location_community_museum_01_Gabester: Dippy the diplodocus skeleton, facing E, whole: Part 4 (dx0-2) + Part 3 tail on sand bed (dx3-6) + Part 2 body (dx7-10) + Part 1 neck (dx11-13) + head 103 (dx14); SpriteGridPos x,y = dx,dy inside each part  [final_1.png]
+place location_community_museum_01_Gabester_77@0,0,0 location_community_museum_01_Gabester_78@2,0,0 location_community_museum_01_Gabester_79@1,0,0 location_community_museum_01_Gabester_86@4,0,0 location_community_museum_01_Gabester_87@3,0,0 location_community_museum_01_Gabester_89@7,0,0 location_community_museum_01_Gabester_90@8,0,0 location_community_museum_01_Gabester_91@9,0,0 location_community_museum_01_Gabester_92@10,0,0 location_community_museum_01_Gabester_93@11,0,0 location_community_museum_01_Gabester_94@12,0,0 location_community_museum_01_Gabester_95@5,0,0 location_community_museum_01_Gabester_97@9,1,0 location_community_museum_01_Gabester_98@10,1,0 location_community_museum_01_Gabester_99@11,1,0 location_community_museum_01_Gabester_100@12,1,0 location_community_museum_01_Gabester_101@13,1,0 location_community_museum_01_Gabester_102@13,0,0 location_community_museum_01_Gabester_103@14,0,0 location_community_museum_01_Gabester_104@0,1,0 location_community_museum_01_Gabester_111@6,0,0 location_community_museum_01_Gabester_112@1,1,0 location_community_museum_01_Gabester_113@2,1,0 location_community_museum_01_Gabester_114@3,1,0 location_community_museum_01_Gabester_115@4,1,0 location_community_museum_01_Gabester_116@5,1,0 location_community_museum_01_Gabester_117@6,1,0 location_community_museum_01_Gabester_118@7,1,0 location_community_museum_01_Gabester_119@8,1,0
+# melos_tiles_overgrown_objects_01: overgrown Spiffo Monument, facing E: Melos Statue Bottom (69-71) lv0, Middle (61-63) lv1, Top (53-55) lv2; SpriteGridPos x,y = dx,dy  [final_2.png]
+place melos_tiles_overgrown_objects_01_53@0,1,2 melos_tiles_overgrown_objects_01_54@1,1,2 melos_tiles_overgrown_objects_01_55@1,0,2 melos_tiles_overgrown_objects_01_61@0,1,1 melos_tiles_overgrown_objects_01_62@1,1,1 melos_tiles_overgrown_objects_01_63@1,0,1 melos_tiles_overgrown_objects_01_69@0,1,0 melos_tiles_overgrown_objects_01_70@1,1,0 melos_tiles_overgrown_objects_01_71@1,0,0
+# single pieces from the sweep
+alone melos_tiles_overgrown_ruins_concrete_02 43 63
+alone object_snow_overlay_03 104
+
+# sweep leftovers: sculptures split per sculpture, girder kit by piece type, photo frames, C-47 fuselage end, quarantine door states
+# 1: airplane_tiles_04_Simon_MD: cockpit canopy shell, cutA's line plus the thin seam bar 99, which fills the 1-px gap between windscreen 98 and roof 100. SUPERSEDES cutA line 2 - likely  [final_1.png]
+place airplane_tiles_04_Simon_MD_96@0,4,0 airplane_tiles_04_Simon_MD_97@0,3,0 airplane_tiles_04_Simon_MD_98@0,2,0 airplane_tiles_04_Simon_MD_99@1,2,0 airplane_tiles_04_Simon_MD_100@1,1,0 airplane_tiles_04_Simon_MD_101@1,0,0 airplane_tiles_04_Simon_MD_102@2,0,0
+# 2: airplane_tiles_Simon_MD: the same canopy, mirrored facing, with its seam bar 99 (same gap). SUPERSEDES cutA line 4 - likely  [final_2.png]
+place airplane_tiles_Simon_MD_96@4,0,0 airplane_tiles_Simon_MD_97@3,0,0 airplane_tiles_Simon_MD_98@2,0,0 airplane_tiles_Simon_MD_99@2,1,0 airplane_tiles_Simon_MD_100@1,1,0 airplane_tiles_Simon_MD_101@0,1,0 airplane_tiles_Simon_MD_102@0,2,0
+# 3: airplane_tiles_C47_02_Simon_MD: C-47 broken fuselage end seen from inside: grey bulkhead 97 (lower) + 101 (upper, one floor up) and striped skin 96 beside it; ribs run on across the seams. Mirror of C47_04 auto group 30986 - likely  [final_3.png]
+place airplane_tiles_C47_02_Simon_MD_96@0,2,0 airplane_tiles_C47_02_Simon_MD_97@1,2,0 airplane_tiles_C47_02_Simon_MD_101@1,1,1
+# 4: airplane_tiles_C47_04_Simon_MD: same fuselage end, mirrored; adds the loose skin 96 to auto group 30986 (97+101) - likely  [final_4.png]
+place airplane_tiles_C47_04_Simon_MD_96@1,0,0 airplane_tiles_C47_04_Simon_MD_97@1,1,0 airplane_tiles_C47_04_Simon_MD_101@0,1,1
+# 5: pert_glorious_photoframes_01: FancyAddams wide portrait, E facing, two halves - sure  [final_5.png]
+place pert_glorious_photoframes_01_14@0,1,0 pert_glorious_photoframes_01_15@0,0,0
+# 6: pert_glorious_photoframes_01: FancyAddams wide portrait, S facing, two halves - sure  [final_6.png]
+place pert_glorious_photoframes_01_16@0,0,0 pert_glorious_photoframes_01_17@1,0,0
+# 7: pert_glorious_photoframes_01: FancyFamous wide portrait, E facing, two halves - sure  [final_7.png]
+place pert_glorious_photoframes_01_20@0,1,0 pert_glorious_photoframes_01_21@0,0,0
+# 8: pert_glorious_photoframes_01: FancyFamous wide portrait, S facing, two halves - sure  [final_8.png]
+place pert_glorious_photoframes_01_22@0,0,0 pert_glorious_photoframes_01_23@1,0,0
+# 9: pert_glorious_photoframes_01: FancyPrince wide portrait, E facing, two halves - sure  [final_9.png]
+place pert_glorious_photoframes_01_26@0,1,0 pert_glorious_photoframes_01_27@0,0,0
+# 10: pert_glorious_photoframes_01: FancyPrince wide portrait, S facing, two halves - sure  [final_10.png]
+place pert_glorious_photoframes_01_28@0,0,0 pert_glorious_photoframes_01_29@1,0,0
+# 11: pert_glorious_photoframes_01: FancyCouple wide portrait, E facing, two halves - sure  [final_11.png]
+place pert_glorious_photoframes_01_38@0,1,0 pert_glorious_photoframes_01_39@0,0,0
+# 12: pert_glorious_photoframes_01: FancyCouple wide portrait, S facing, two halves - sure  [final_12.png]
+place pert_glorious_photoframes_01_40@0,0,0 pert_glorious_photoframes_01_41@1,0,0
+# 13: pert_glorious_photoframes_01: SailShippy wide landscape picture, S facing, two halves - sure  [final_13.png]
+place pert_glorious_photoframes_01_56@0,0,0 pert_glorious_photoframes_01_57@1,0,0
+# 14: pert_glorious_photoframes_01: SailShippy wide landscape picture, E facing, two halves - sure  [final_14.png]
+place pert_glorious_photoframes_01_58@0,1,0 pert_glorious_photoframes_01_59@0,0,0
+# 15: pert_glorious_photoframes_01: AIGeneratedLandscape wide landscape picture, S facing, two halves - sure  [final_15.png]
+place pert_glorious_photoframes_01_60@0,0,0 pert_glorious_photoframes_01_61@1,0,0
+# 16: pert_glorious_photoframes_01: AIGeneratedLandscape wide landscape picture, E facing, two halves - sure  [final_16.png]
+place pert_glorious_photoframes_01_62@0,1,0 pert_glorious_photoframes_01_63@0,0,0
+# 17: pert_glorious_photoframes_01: SomeMountain wide landscape picture, S facing, two halves - sure  [final_17.png]
+place pert_glorious_photoframes_01_64@0,0,0 pert_glorious_photoframes_01_65@1,0,0
+# 18: pert_glorious_photoframes_01: SomeMountain wide landscape picture, E facing, two halves - sure  [final_18.png]
+place pert_glorious_photoframes_01_66@0,1,0 pert_glorious_photoframes_01_67@0,0,0
+# 19: pert_glorious_photoframes_01: BIGSPACE wide landscape picture, S facing, two halves - sure  [final_19.png]
+place pert_glorious_photoframes_01_68@0,0,0 pert_glorious_photoframes_01_69@1,0,0
+# 20: pert_glorious_photoframes_01: BIGSPACE wide landscape picture, E facing, two halves - sure  [final_20.png]
+place pert_glorious_photoframes_01_70@0,1,0 pert_glorious_photoframes_01_71@0,0,0
+# 21: pert_glorious_photoframes_01: RomanticSunset wide landscape picture, S facing, two halves - sure  [final_21.png]
+place pert_glorious_photoframes_01_72@0,0,0 pert_glorious_photoframes_01_73@1,0,0
+# 22: pert_glorious_photoframes_01: RomanticSunset wide landscape picture, E facing, two halves - sure  [final_22.png]
+place pert_glorious_photoframes_01_74@0,1,0 pert_glorious_photoframes_01_75@0,0,0
+# 23: pert_glorious_photoframes_01: AwesomeMountain wide landscape picture, S facing, two halves - sure  [final_23.png]
+place pert_glorious_photoframes_01_76@0,0,0 pert_glorious_photoframes_01_77@1,0,0
+# 24: pert_glorious_photoframes_01: AwesomeMountain wide landscape picture, E facing, two halves - sure  [final_24.png]
+place pert_glorious_photoframes_01_78@0,1,0 pert_glorious_photoframes_01_79@0,0,0
+# --- item fixes (no layout) ---
+# LS_Sculptures2 item 3080 lumped two stone carvings: toilet (8 rough, 9 nearly done)
+item LS_Sculptures2_8 LS_Sculptures2_9
+# LS_Sculptures2: stone man, three carving stages (10, 11, 12)
+item LS_Sculptures2_10 LS_Sculptures2_11 LS_Sculptures2_12
+# LS_Sculptures2 ice item 3082 lumped ten sculptures; one item per sculpture with its stages (finished pieces 24/25/31-45 stay their own items). Griffin 22, 23
+item LS_Sculptures2_22 LS_Sculptures2_23
+# LS_Sculptures2: siren/mermaid ice stages 26, 27, 28
+item LS_Sculptures2_26 LS_Sculptures2_27 LS_Sculptures2_28
+# LS_Sculptures2: swordfish ice stages 29, 30
+item LS_Sculptures2_29 LS_Sculptures2_30
+# LS_Sculptures2: dragon ice stages 46, 47, 48
+item LS_Sculptures2_46 LS_Sculptures2_47 LS_Sculptures2_48
+# LS_Sculptures2: unicorn ice stages 49, 50
+item LS_Sculptures2_49 LS_Sculptures2_50
+# LS_Sculptures2: fairy ice stages 51, 52
+item LS_Sculptures2_51 LS_Sculptures2_52
+# LS_Sculptures2: yeti ice stages 53 (head just showing on the block), 54, 55
+item LS_Sculptures2_53 LS_Sculptures2_54 LS_Sculptures2_55
+# LS_Sculptures2: kitty ice stages 56, 57
+item LS_Sculptures2_56 LS_Sculptures2_57
+# LS_Sculptures2: swan ice stages 58, 59
+item LS_Sculptures2_58 LS_Sculptures2_59
+# LS_Sculptures2: modern-fire ice stages 60, 61
+item LS_Sculptures2_60 LS_Sculptures2_61
+# LS_Sculptures2 rusty-scrap item 3081 lumped the same way: blank scrap pile shrinking 16, 17, 18
+item LS_Sculptures2_16 LS_Sculptures2_17 LS_Sculptures2_18
+# LS_Sculptures2: domed tower/rocket out of scrap, stages 13, 14, 15
+item LS_Sculptures2_13 LS_Sculptures2_14 LS_Sculptures2_15
+# LS_Sculptures2: robot out of scrap, stages 19, 20
+item LS_Sculptures2_19 LS_Sculptures2_20
+# furniture_02_Simon_MD Bar Wall: brown wine rack E/S (48, 49) with its brown corner post 51; dark post 50 has no dark rack to go with, so on its own
+item furniture_02_Simon_MD_48 furniture_02_Simon_MD_49 furniture_02_Simon_MD_51
+# furniture_02_Simon_MD: glass-topped barrel table, plain 52 and with open hatch 53 (52 was stuck with post 51)
+item furniture_02_Simon_MD_52 furniture_02_Simon_MD_53
+# construction_01 steel girder kit: item 13258 lumped every piece; one item per piece type with its facings/positions. Girder lying on the ground (40-43)
+item construction_01_40 construction_01_41 construction_01_42 construction_01_43
+# construction_01: square box column, two versions
+item construction_01_48 construction_01_52
+# construction_01: header beam at ceiling height, start/middle/end, both wall facings (49-51, 53-55)
+item construction_01_49 construction_01_50 construction_01_51 construction_01_53 construction_01_54 construction_01_55
+# construction_01: I-beam column at each of the four cell corners, two flange orientations (80-83, 84-87; brings 81/84 back from alone)
+item construction_01_80 construction_01_81 construction_01_82 construction_01_83 construction_01_84 construction_01_85 construction_01_86 construction_01_87
+# construction_01: floor-level beam pieces, full/half/short along each edge (88-103; brings 92 back from alone)
+item construction_01_88 construction_01_89 construction_01_90 construction_01_91 construction_01_92 construction_01_93 construction_01_94 construction_01_95 construction_01_96 construction_01_97 construction_01_98 construction_01_99 construction_01_100 construction_01_101 construction_01_102 construction_01_103
+# construction_01: the same beam pieces at ceiling level (104-119; brings 104 back from alone)
+item construction_01_104 construction_01_105 construction_01_106 construction_01_107 construction_01_108 construction_01_109 construction_01_110 construction_01_111 construction_01_112 construction_01_113 construction_01_114 construction_01_115 construction_01_116 construction_01_117 construction_01_118 construction_01_119
+# pert_trims_01 brown wood-slat wainscot: 88-95 plus its two other end pieces 102, 103 (same brown slat and grey base; the 4 ends sit at x 0/36/44/82 like 108-111). SUPERSEDES cutE: item pert_trims_01_88 pert_trims_01_89 pert_trims_01_90 pert_
+item pert_trims_01_88 pert_trims_01_89 pert_trims_01_90 pert_trims_01_91 pert_trims_01_92 pert_trims_01_93 pert_trims_01_94 pert_trims_01_95 pert_trims_01_102 pert_trims_01_103
+# pert_trims_01 dark arched-panel wainscot without the brown ends. SUPERSEDES cutE: item pert_trims_01_96 pert_trims_01_97 pert_trims_01_98 pert_
+item pert_trims_01_96 pert_trims_01_97 pert_trims_01_98 pert_trims_01_99 pert_trims_01_100 pert_trims_01_101
+# object_snow_overlay_03: snow on the broken full-glass storefront window W 212, N 213, corner 214; own item like the intact one (208-210) and like the other intact/broken pairs on this sheet
+item object_snow_overlay_03_212 object_snow_overlay_03_213 object_snow_overlay_03_214
+# object_snow_overlay_03: the snowy shop-window items 216/217, 220/221, 224/225, 228/229 were missing their corner pieces (218 sat in a mixed auto group, 222 likewise, 226/230 loose). Replaces repo lines 8760-8764
+item object_snow_overlay_03_216 object_snow_overlay_03_217 object_snow_overlay_03_218
+item object_snow_overlay_03_220 object_snow_overlay_03_221 object_snow_overlay_03_222
+item object_snow_overlay_03_224 object_snow_overlay_03_225 object_snow_overlay_03_226
+item object_snow_overlay_03_228 object_snow_overlay_03_229 object_snow_overlay_03_230
+# quarantine_Simon_MD Quarantine Sheet Door: 38 closed W leaf and 46 open W leaf (swung out along the cell edge) are the W states of the same door as 39 (closed N) and 47 (open N); 40/41 framed versions. Overrides 38/46 in alone line 9797
+item quarantine_Simon_MD_38 quarantine_Simon_MD_39 quarantine_Simon_MD_40 quarantine_Simon_MD_41 quarantine_Simon_MD_46 quarantine_Simon_MD_47
+# single pieces from the sweep leftovers
+alone furniture_02_Simon_MD 50
