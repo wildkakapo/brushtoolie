@@ -398,12 +398,12 @@ def layout(links):
     return comps
 
 
-def double_doors(sheets):
+def double_doors(sheets, marked=frozenset()):
     """A double door is 8 tiles in a row: leaf A closed on a W wall, closed on an N wall, open (W), open (N), then
     leaf B the same. Closed, the two leaves stand side by side along the wall, A first, so the handles meet in the
     middle; open, each leaf stays on its own square, swung back at its hinge. Matching pixels pairs a closed leaf with
     an open one, so they're laid out by that order instead: one group, four versions (closed W/N, open W/N), R turns
-    it. Returns how many doors."""
+    it. A door the fixes mark ("ddoor <first tile>") counts wherever it is. Returns how many doors."""
     next_g = 1 + max((t.get("g") or 0) for sh in sheets for t in sh["tiles"])
     door = lambda t, side: t is not None and f"door{side}" in (t.get("p") or {})
     n = 0
@@ -415,7 +415,7 @@ def double_doors(sheets):
         i0, top = min(by_i, default=0), max(by_i, default=-1)
         while i0 <= top:
             block = [by_i.get(i0 + k) for k in range(8)]
-            if (all(double(t) for t in block) and door(block[0], "W") and door(block[1], "N") and door(block[4], "W")
+            if ((f'{sh["name"]}_{i0}' in marked or all(double(t) for t in block)) and door(block[0], "W") and door(block[1], "N") and door(block[4], "W")
                     and door(block[5], "N") and not any(door(block[k], s_) for k in (2, 3, 6, 7) for s_ in "WN")):
                 gs = {t.get("g") for t in block}
                 g = gs.pop() if len(gs) == 1 and None not in gs else None
@@ -439,8 +439,8 @@ def main():
     cat = json.load(open(CATALOG))
     cats = [c["id"] for c in cat["categories"]]
     sheets = [sh for m in cat["mods"] for sh in m["sheets"]]
-    n_doors = double_doors(sheets)  # before the pixel matching, which pairs a closed leaf with an open one
     fixes = assemble.load_fixes()
+    n_doors = double_doors(sheets, fixes["ddoor"])  # before the pixel matching, which pairs a closed leaf with an open one
     jobs = []
     for sh in sheets:
         cand = [(pos, t["b"], t.get("g")) for pos, t in enumerate(sh["tiles"]) if eligible(t, cats)]

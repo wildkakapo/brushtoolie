@@ -3601,7 +3601,6 @@ place dungeon_keeper_02_Simon_MD_60@0,1,0 dungeon_keeper_02_Simon_MD_61@0,0,0
 # geo 80: dungeon_keeper_temple_01_Simon_MD
 place dungeon_keeper_temple_01_Simon_MD_32@0,1,0 dungeon_keeper_temple_01_Simon_MD_33@1,0,0 dungeon_keeper_temple_01_Simon_MD_34@1,1,0
 # geo 99: quarantine_Simon_MD
-place quarantine_Simon_MD_2@0,0,0 quarantine_Simon_MD_4@0,1,0
 # geo 111: rugs_Simon_MD
 place rugs_Simon_MD_88@1,0,0 rugs_Simon_MD_89@0,0,0
 # geo 112: rugs_Simon_MD
@@ -3736,3 +3735,458 @@ place theme_park_rollercoaster_01_Simon_MD_184@0,4,0 theme_park_rollercoaster_01
 place theme_park_rollercoaster_01_Simon_MD_171@2,0,0 theme_park_rollercoaster_01_Simon_MD_172@2,1,0 theme_park_rollercoaster_01_Simon_MD_182@0,2,0 theme_park_rollercoaster_01_Simon_MD_183@1,2,0
 # [3] Track set C: second sharp front corner (V), same design split differently: left post 159 shares the cell with 158, vertex 158|144, right post 145. REPLACES line 2258 (150, 157, 160 left out). (likely)
 place theme_park_rollercoaster_01_Simon_MD_144@1,1,0 theme_park_rollercoaster_01_Simon_MD_145@1,0,0 theme_park_rollercoaster_01_Simon_MD_158@0,2,0 theme_park_rollercoaster_01_Simon_MD_159@0,2,0
+
+# structures reassembled by hand (parallel pass): rus2 simon1 winsnowb
+# [1] edit_ddd_RUS_industry_crane_01: overhead lattice truss along y: end 82, middle 81, end 80 (LVHarbor map: 82,81..81,80 in a y-row) - sure
+place edit_ddd_RUS_industry_crane_01_82@0,0,0 edit_ddd_RUS_industry_crane_01_81@0,1,0 edit_ddd_RUS_industry_crane_01_80@0,2,0
+# [2] edit_ddd_RUS_industry_crane_01: overhead lattice truss along y, offset copy: end 85, middle 84, end 83 - likely
+place edit_ddd_RUS_industry_crane_01_85@0,0,0 edit_ddd_RUS_industry_crane_01_84@0,1,0 edit_ddd_RUS_industry_crane_01_83@0,2,0
+# [3] edit_ddd_RUS_industry_crane_01: overhead lattice truss along x: end 91, middle 92, end 93 - likely
+place edit_ddd_RUS_industry_crane_01_91@0,0,0 edit_ddd_RUS_industry_crane_01_92@1,0,0 edit_ddd_RUS_industry_crane_01_93@2,0,0
+# [4] edit_ddd_RUS_industry_crane_01: overhead lattice truss along x, offset copy: end 88, middle 89, end 90 - likely
+place edit_ddd_RUS_industry_crane_01_88@0,0,0 edit_ddd_RUS_industry_crane_01_89@1,0,0 edit_ddd_RUS_industry_crane_01_90@2,0,0
+# [5] edit_ddd_RUS_industry_crane_01: crane-rail ballast row along y: rounded cap 112 + block 114 (mirror of map rows 119+117) - likely
+place edit_ddd_RUS_industry_crane_01_112@0,0,0 edit_ddd_RUS_industry_crane_01_114@0,1,0
+# [6] edit_ddd_RUS_industry_crane_01: crane-rail ballast row along y: rounded cap 113 + block 115 (mirror of map rows 118+116) - likely
+place edit_ddd_RUS_industry_crane_01_113@0,0,0 edit_ddd_RUS_industry_crane_01_115@0,1,0
+# [7] edit_ddd_RUS_industry_crane_01_Simon_MD: overhead lattice truss along y: end 82, middle 81, end 80 (LVHarbor map: 82,81..81,80 in a y-row) - sure
+place edit_ddd_RUS_industry_crane_01_Simon_MD_82@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_81@0,1,0 edit_ddd_RUS_industry_crane_01_Simon_MD_80@0,2,0
+# [8] edit_ddd_RUS_industry_crane_01_Simon_MD: overhead lattice truss along y, offset copy: end 85, middle 84, end 83 - likely
+place edit_ddd_RUS_industry_crane_01_Simon_MD_85@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_84@0,1,0 edit_ddd_RUS_industry_crane_01_Simon_MD_83@0,2,0
+# [9] edit_ddd_RUS_industry_crane_01_Simon_MD: overhead lattice truss along x: end 91, middle 92, end 93 - likely
+place edit_ddd_RUS_industry_crane_01_Simon_MD_91@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_92@1,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_93@2,0,0
+# [10] edit_ddd_RUS_industry_crane_01_Simon_MD: overhead lattice truss along x, offset copy: end 88, middle 89, end 90 - likely
+place edit_ddd_RUS_industry_crane_01_Simon_MD_88@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_89@1,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_90@2,0,0
+# [11] edit_ddd_RUS_industry_crane_01_Simon_MD: crane-rail ballast row along y: rounded cap 112 + block 114 (mirror of map rows 119+117) - likely
+place edit_ddd_RUS_industry_crane_01_Simon_MD_112@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_114@0,1,0
+# [12] edit_ddd_RUS_industry_crane_01_Simon_MD: crane-rail ballast row along y: rounded cap 113 + block 115 (mirror of map rows 118+116) - likely
+place edit_ddd_RUS_industry_crane_01_Simon_MD_113@0,0,0 edit_ddd_RUS_industry_crane_01_Simon_MD_115@0,1,0
+# [13] rus_industry_crane_ddd_01: overhead lattice truss along y: end 37, middle 36, end 35 (same art as crane_01 85/84/83) - likely
+place rus_industry_crane_ddd_01_37@0,0,0 rus_industry_crane_ddd_01_36@0,1,0 rus_industry_crane_ddd_01_35@0,2,0
+# [14] rus_industry_crane_ddd_01: overhead lattice truss along x: end 32, middle 33, end 34 (same art as crane_01 88/89/90) - likely
+place rus_industry_crane_ddd_01_32@0,0,0 rus_industry_crane_ddd_01_33@1,0,0 rus_industry_crane_ddd_01_34@2,0,0
+# [15] edit_ddd_RUS_Forest Survival_01: stacked log crib, three layers 32 bottom, 33 middle, 34 top on one square (maps stack 32+33 on one square) - likely
+place edit_ddd_RUS_Forest Survival_01_32@0,0,0 edit_ddd_RUS_Forest Survival_01_33@0,0,0 edit_ddd_RUS_Forest Survival_01_34@0,0,0
+# [16] edit_ddd_RUS_Forest Survival_01: snow bed on log base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_88@0,0,0 edit_ddd_RUS_Forest Survival_01_89@1,0,0
+# [17] edit_ddd_RUS_Forest Survival_01: snow bed on log base, variant, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_96@0,0,0 edit_ddd_RUS_Forest Survival_01_97@1,0,0
+# [18] edit_ddd_RUS_Forest Survival_01: hay bed on log base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_104@0,0,0 edit_ddd_RUS_Forest Survival_01_105@1,0,0
+# [19] edit_ddd_RUS_Forest Survival_01: hay bed, no base (replaces wrong auto pair 109+111), 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_108@0,0,0 edit_ddd_RUS_Forest Survival_01_109@1,0,0
+# [20] edit_ddd_RUS_Forest Survival_01: leaf bed on log base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_112@0,0,0 edit_ddd_RUS_Forest Survival_01_113@1,0,0
+# [21] edit_ddd_RUS_Forest Survival_01: leaf bed, no base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_116@0,0,0 edit_ddd_RUS_Forest Survival_01_117@1,0,0
+# [22] edit_ddd_RUS_Forest Survival_01: leaf-litter bed on log base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_120@0,0,0 edit_ddd_RUS_Forest Survival_01_121@1,0,0
+# [23] edit_ddd_RUS_Forest Survival_01: leaf-litter bed, no base, 2 tiles along x (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_124@0,0,0 edit_ddd_RUS_Forest Survival_01_125@1,0,0
+# [24] edit_ddd_RUS_Forest Survival_01: snow bed on log base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_91@0,0,0 edit_ddd_RUS_Forest Survival_01_90@0,1,0
+# [25] edit_ddd_RUS_Forest Survival_01: snow bed on log base, variant, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_99@0,0,0 edit_ddd_RUS_Forest Survival_01_98@0,1,0
+# [26] edit_ddd_RUS_Forest Survival_01: snow bed, no base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_103@0,0,0 edit_ddd_RUS_Forest Survival_01_102@0,1,0
+# [27] edit_ddd_RUS_Forest Survival_01: hay bed on log base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_107@0,0,0 edit_ddd_RUS_Forest Survival_01_106@0,1,0
+# [28] edit_ddd_RUS_Forest Survival_01: hay bed, no base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_111@0,0,0 edit_ddd_RUS_Forest Survival_01_110@0,1,0
+# [29] edit_ddd_RUS_Forest Survival_01: leaf bed on log base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_115@0,0,0 edit_ddd_RUS_Forest Survival_01_114@0,1,0
+# [30] edit_ddd_RUS_Forest Survival_01: leaf bed, no base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_119@0,0,0 edit_ddd_RUS_Forest Survival_01_118@0,1,0
+# [31] edit_ddd_RUS_Forest Survival_01: leaf-litter bed on log base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_123@0,0,0 edit_ddd_RUS_Forest Survival_01_122@0,1,0
+# [32] edit_ddd_RUS_Forest Survival_01: leaf-litter bed, no base, 2 tiles along y (tileGeometry box spans both squares) - sure
+place edit_ddd_RUS_Forest Survival_01_127@0,0,0 edit_ddd_RUS_Forest Survival_01_126@0,1,0
+# [33] edit_ddd_RUS_power_station_01: L-shaped control desk: corner 20, consoles 0,2 along y, consoles 1,3 along x, end piece 6 (LVHarbor/Cedar Hill maps) - sure
+place edit_ddd_RUS_power_station_01_20@0,0,0 edit_ddd_RUS_power_station_01_0@0,1,0 edit_ddd_RUS_power_station_01_2@0,2,0 edit_ddd_RUS_power_station_01_1@1,0,0 edit_ddd_RUS_power_station_01_3@2,0,0 edit_ddd_RUS_power_station_01_6@3,0,0
+# [34] edit_ddd_RUS_power_station_01: cabinet row along x: tall start 21, cabinet 5, end panel 15 (maps: 21,5..5,15) - sure
+place edit_ddd_RUS_power_station_01_21@0,0,0 edit_ddd_RUS_power_station_01_5@1,0,0 edit_ddd_RUS_power_station_01_15@2,0,0
+# [35] edit_ddd_RUS_power_station_01: cabinet row along y (mirror of 21/5/15): tall start 22, cabinet 4, end panel 7 - likely
+place edit_ddd_RUS_power_station_01_22@0,0,0 edit_ddd_RUS_power_station_01_4@0,1,0 edit_ddd_RUS_power_station_01_7@0,2,0
+# [36] edit_ddd_RUS_Street_LEP_01: lattice power-line tower 2x2, 3 floors: legs 75/73/74/72, middle 79/77/78/76, top 82/83/81/80 (LVHarbor map; 82 is the missing back apex) - sure
+place edit_ddd_RUS_Street_LEP_01_75@0,0,0 edit_ddd_RUS_Street_LEP_01_79@0,0,1 edit_ddd_RUS_Street_LEP_01_82@0,0,2 edit_ddd_RUS_Street_LEP_01_73@0,1,0 edit_ddd_RUS_Street_LEP_01_77@0,1,1 edit_ddd_RUS_Street_LEP_01_83@0,1,2 edit_ddd_RUS_Street_LEP_01_74@1,0,0 edit_ddd_RUS_Street_LEP_01_78@1,0,1 edit_ddd_RUS_Street_LEP_01_81@1,0,2 edit_ddd_RUS_Street_LEP_01_72@1,1,0 edit_ddd_RUS_Street_LEP_01_76@1,1,1 edit_ddd_RUS_Street_LEP_01_80@1,1,2
+# [37] edit_ddd_RUS_Street_LEP_01: steel crossarm pair, stubs up: 92 + 97 meet mid-span - likely
+place edit_ddd_RUS_Street_LEP_01_92@0,1,0 edit_ddd_RUS_Street_LEP_01_97@1,0,0
+# [38] edit_ddd_RUS_Street_LEP_01: steel crossarm pair, stubs down: 96 + 93 meet mid-span - likely
+place edit_ddd_RUS_Street_LEP_01_96@0,1,0 edit_ddd_RUS_Street_LEP_01_93@1,0,0
+# 1: industry_02_Simon_MD: sloped wooden railing rising along -dy: bottom 162, middle 160, top post 161, post cap 163 one floor up  [final_1.png]
+place industry_02_Simon_MD_160@1,2,0 industry_02_Simon_MD_161@1,1,0 industry_02_Simon_MD_162@1,3,0 industry_02_Simon_MD_163@0,0,1
+# 2: industry_02_Simon_MD: sloped wooden railing rising along -dx: bottom 166, middle 164, top post 165, post cap 167 one floor up  [final_2.png]
+place industry_02_Simon_MD_164@2,1,0 industry_02_Simon_MD_165@1,1,0 industry_02_Simon_MD_166@3,1,0 industry_02_Simon_MD_167@0,0,1
+# 3: industry_02_overgrown_Simon_MD: overgrown twin: sloped railing rising along -dy (162, 160, 161, cap 163)  [final_3.png]
+place industry_02_overgrown_Simon_MD_160@1,2,0 industry_02_overgrown_Simon_MD_161@1,1,0 industry_02_overgrown_Simon_MD_162@1,3,0 industry_02_overgrown_Simon_MD_163@0,0,1
+# 4: industry_02_overgrown_Simon_MD: overgrown twin: sloped railing rising along -dx (166, 164, 165, cap 167)  [final_4.png]
+place industry_02_overgrown_Simon_MD_164@2,1,0 industry_02_overgrown_Simon_MD_165@1,1,0 industry_02_overgrown_Simon_MD_166@3,1,0 industry_02_overgrown_Simon_MD_167@0,0,1
+# 5: castle_tiles_02_Simon_MD: thick stone N wall end 36 closed by its thin end cap 38 (cut edges meet across the square corner)  [final_5.png]
+place castle_tiles_02_Simon_MD_36@0,1,0 castle_tiles_02_Simon_MD_38@1,0,0
+# 6: castle_tiles_02_Simon_MD: thick stone W wall end 37 with its thin end cap 39 on the left  [final_6.png]
+place castle_tiles_02_Simon_MD_37@1,0,0 castle_tiles_02_Simon_MD_39@0,1,0
+# 7: construction_Simon_MD: scaffold frame along dy: post with brace 80, beams 81, end post 82  [final_7.png]
+place construction_Simon_MD_80@0,2,0 construction_Simon_MD_81@0,1,0 construction_Simon_MD_82@0,0,0
+# 8: construction_Simon_MD: scaffold frame along dx: end post 83, beams 84, post with brace 85  [final_8.png]
+place construction_Simon_MD_83@0,0,0 construction_Simon_MD_84@1,0,0 construction_Simon_MD_85@2,0,0
+# 9: overlays_containers_Simon_MD: container side logo "M.A.S.H. Shipping", E-facing side (runs along dy)  [final_9.png]
+place overlays_containers_Simon_MD_0@0,3,0 overlays_containers_Simon_MD_1@0,2,0 overlays_containers_Simon_MD_2@0,1,0 overlays_containers_Simon_MD_3@0,0,0
+# 10: overlays_containers_Simon_MD: container side logo "M.A.S.H. Shipping", S-facing side (runs along dx)  [final_10.png]
+place overlays_containers_Simon_MD_4@0,0,0 overlays_containers_Simon_MD_5@1,0,0 overlays_containers_Simon_MD_6@2,0,0 overlays_containers_Simon_MD_7@3,0,0
+# 11: overlays_containers_Simon_MD: container side logo "Safe Marine", E-facing side (runs along dy)  [final_11.png]
+place overlays_containers_Simon_MD_8@0,2,0 overlays_containers_Simon_MD_9@0,1,0 overlays_containers_Simon_MD_10@0,0,0
+# 12: overlays_containers_Simon_MD: container side logo "Safe Marine", S-facing side (runs along dx)  [final_12.png]
+place overlays_containers_Simon_MD_12@0,0,0 overlays_containers_Simon_MD_13@1,0,0 overlays_containers_Simon_MD_14@2,0,0
+# 13: overlays_containers_Simon_MD: container side logo "TORGUE Shipping & Co.", E-facing side (runs along dy)  [final_13.png]
+place overlays_containers_Simon_MD_16@0,2,0 overlays_containers_Simon_MD_17@0,1,0 overlays_containers_Simon_MD_18@0,0,0
+# 14: overlays_containers_Simon_MD: container side logo "TORGUE Shipping & Co.", S-facing side (runs along dx)  [final_14.png]
+place overlays_containers_Simon_MD_20@0,0,0 overlays_containers_Simon_MD_21@1,0,0 overlays_containers_Simon_MD_22@2,0,0
+# 15: overlays_containers_Simon_MD: container side logo "A-Transport", E-facing side (runs along dy)  [final_15.png]
+place overlays_containers_Simon_MD_24@0,2,0 overlays_containers_Simon_MD_25@0,1,0 overlays_containers_Simon_MD_26@0,0,0
+# 16: overlays_containers_Simon_MD: container side logo "A-Transport", S-facing side (runs along dx)  [final_16.png]
+place overlays_containers_Simon_MD_28@0,0,0 overlays_containers_Simon_MD_29@1,0,0 overlays_containers_Simon_MD_30@2,0,0
+# 17: overlays_containers_Simon_MD: container side logo "M.A.G.N.T", E-facing side (runs along dy)  [final_17.png]
+place overlays_containers_Simon_MD_32@0,3,0 overlays_containers_Simon_MD_33@0,2,0 overlays_containers_Simon_MD_34@0,1,0 overlays_containers_Simon_MD_35@0,0,0
+# 18: overlays_containers_Simon_MD: container side logo "M.A.G.N.T", S-facing side (runs along dx)  [final_18.png]
+place overlays_containers_Simon_MD_36@0,0,0 overlays_containers_Simon_MD_37@1,0,0 overlays_containers_Simon_MD_38@2,0,0 overlays_containers_Simon_MD_39@3,0,0
+# 19: overlays_containers_Simon_MD: container side logo "MELONI VICE Shipping", E-facing side (runs along dy)  [final_19.png]
+place overlays_containers_Simon_MD_40@0,2,0 overlays_containers_Simon_MD_41@0,1,0 overlays_containers_Simon_MD_42@0,0,0
+# 20: overlays_containers_Simon_MD: container side logo "MELONI VICE Shipping", S-facing side (runs along dx)  [final_20.png]
+place overlays_containers_Simon_MD_44@0,0,0 overlays_containers_Simon_MD_45@1,0,0 overlays_containers_Simon_MD_46@2,0,0
+# 21: overlays_containers_Simon_MD: container side logo "MAC GULLIVER's Ocean Express", E-facing side (runs along dy)  [final_21.png]
+place overlays_containers_Simon_MD_48@0,3,0 overlays_containers_Simon_MD_49@0,2,0 overlays_containers_Simon_MD_50@0,1,0 overlays_containers_Simon_MD_51@0,0,0
+# 22: overlays_containers_Simon_MD: container side logo "MAC GULLIVER's Ocean Express", S-facing side (runs along dx)  [final_22.png]
+place overlays_containers_Simon_MD_52@0,0,0 overlays_containers_Simon_MD_53@1,0,0 overlays_containers_Simon_MD_54@2,0,0 overlays_containers_Simon_MD_55@3,0,0
+# 23: overlays_containers_Simon_MD: container side logo "NIGHT RAIDER Delivery", E-facing side (runs along dy)  [final_23.png]
+place overlays_containers_Simon_MD_56@0,2,0 overlays_containers_Simon_MD_57@0,1,0 overlays_containers_Simon_MD_58@0,0,0
+# 24: overlays_containers_Simon_MD: container side logo "NIGHT RAIDER Delivery", S-facing side (runs along dx)  [final_24.png]
+place overlays_containers_Simon_MD_60@0,0,0 overlays_containers_Simon_MD_61@1,0,0 overlays_containers_Simon_MD_62@2,0,0
+# 25: quarantine_Simon_MD: QUARANTINE / martial law sign, three panels along dy (replaces the 2+4 line, which mixed the two facings)  [final_25.png]
+place quarantine_Simon_MD_0@0,2,0 quarantine_Simon_MD_1@0,1,0 quarantine_Simon_MD_2@0,0,0
+# 26: quarantine_Simon_MD: QUARANTINE / martial law sign, three panels along dx  [final_26.png]
+place quarantine_Simon_MD_3@0,0,0 quarantine_Simon_MD_4@1,0,0 quarantine_Simon_MD_5@2,0,0
+# 27: trees_deco_Simon_MD: red maple tree: trunk 1 with leaf litter 0 and 2 beside it, crown 4 with sides 3 and 5 one floor up  [final_27.png]
+place trees_deco_Simon_MD_0@1,2,0 trees_deco_Simon_MD_1@1,1,0 trees_deco_Simon_MD_2@2,1,0 trees_deco_Simon_MD_3@0,1,1 trees_deco_Simon_MD_4@0,0,1 trees_deco_Simon_MD_5@1,0,1
+# 28: signs_street_Simon_MD: RUSTY Rascal's Roadkill Restaurant / OPEN 24 HRS sign along dy, with its right end frame 125  [final_28.png]
+place signs_street_Simon_MD_120@0,5,0 signs_street_Simon_MD_121@0,4,0 signs_street_Simon_MD_122@0,3,0 signs_street_Simon_MD_123@0,2,0 signs_street_Simon_MD_124@0,1,0 signs_street_Simon_MD_125@0,0,0
+# 29: signs_street_Simon_MD: "Ocean Drive" neon letters along dy (112-115)  [final_29.png]
+place signs_street_Simon_MD_112@0,3,0 signs_street_Simon_MD_113@0,2,0 signs_street_Simon_MD_114@0,1,0 signs_street_Simon_MD_115@0,0,0
+# 30: signs_street_Simon_MD: "Ocean Drive" neon letters along dx (116-119)  [final_30.png]
+place signs_street_Simon_MD_116@0,0,0 signs_street_Simon_MD_117@1,0,0 signs_street_Simon_MD_118@2,0,0 signs_street_Simon_MD_119@3,0,0
+# 31: walls_garage_01_Simon_MD: garage roller door, brown, three panels, W wall (along dy)  [final_31.png]
+place walls_garage_01_Simon_MD_0@0,2,0 walls_garage_01_Simon_MD_1@0,1,0 walls_garage_01_Simon_MD_2@0,0,0
+# 32: walls_garage_01_Simon_MD: garage roller door, grey, three panels, W wall (along dy)  [final_32.png]
+place walls_garage_01_Simon_MD_16@0,2,0 walls_garage_01_Simon_MD_17@0,1,0 walls_garage_01_Simon_MD_18@0,0,0
+# 33: walls_garage_01_Simon_MD: garage roller door, brown (second set), three panels, W wall (along dy)  [final_33.png]
+place walls_garage_01_Simon_MD_32@0,2,0 walls_garage_01_Simon_MD_33@0,1,0 walls_garage_01_Simon_MD_34@0,0,0
+# 34: walls_garage_01_Simon_MD: garage roller door, brown (second set), three panels, N wall (along dx)  [final_34.png]
+place walls_garage_01_Simon_MD_35@0,0,0 walls_garage_01_Simon_MD_36@1,0,0 walls_garage_01_Simon_MD_37@2,0,0
+# 35: walls_garage_01_Simon_MD: garage roller door, grey (second set), three panels, W wall (along dy)  [final_35.png]
+place walls_garage_01_Simon_MD_48@0,2,0 walls_garage_01_Simon_MD_49@0,1,0 walls_garage_01_Simon_MD_50@0,0,0
+# 36: walls_garage_01_Simon_MD: garage roller door, grey (second set), three panels, N wall (along dx)  [final_36.png]
+place walls_garage_01_Simon_MD_51@0,0,0 walls_garage_01_Simon_MD_52@1,0,0 walls_garage_01_Simon_MD_53@2,0,0
+# 37: walls_garage_01_Simon_MD: garage door frame, brown: post, header, post, W wall (along dy)  [final_37.png]
+place walls_garage_01_Simon_MD_8@0,2,0 walls_garage_01_Simon_MD_9@0,1,0 walls_garage_01_Simon_MD_10@0,0,0
+# 38: walls_garage_01_Simon_MD: garage door frame, brown: post, header, post, N wall (along dx)  [final_38.png]
+place walls_garage_01_Simon_MD_11@0,0,0 walls_garage_01_Simon_MD_12@1,0,0 walls_garage_01_Simon_MD_13@2,0,0
+# 39: walls_garage_01_Simon_MD: garage door frame, grey: post, header, post, W wall (along dy)  [final_39.png]
+place walls_garage_01_Simon_MD_24@0,2,0 walls_garage_01_Simon_MD_25@0,1,0 walls_garage_01_Simon_MD_26@0,0,0
+# 40: walls_garage_01_Simon_MD: garage door frame, grey: post, header, post, N wall (along dx)  [final_40.png]
+place walls_garage_01_Simon_MD_27@0,0,0 walls_garage_01_Simon_MD_28@1,0,0 walls_garage_01_Simon_MD_29@2,0,0
+# 41: walls_garage_01_Simon_MD: garage door frame, brown (second set): post, header, post, W wall (along dy)  [final_41.png]
+place walls_garage_01_Simon_MD_40@0,2,0 walls_garage_01_Simon_MD_41@0,1,0 walls_garage_01_Simon_MD_42@0,0,0
+# 42: walls_garage_01_Simon_MD: garage door frame, brown (second set): post, header, post, N wall (along dx)  [final_42.png]
+place walls_garage_01_Simon_MD_43@0,0,0 walls_garage_01_Simon_MD_44@1,0,0 walls_garage_01_Simon_MD_45@2,0,0
+# 43: walls_garage_01_Simon_MD: garage door frame, grey (second set): post, header, post, W wall (along dy)  [final_43.png]
+place walls_garage_01_Simon_MD_56@0,2,0 walls_garage_01_Simon_MD_57@0,1,0 walls_garage_01_Simon_MD_58@0,0,0
+# 44: walls_garage_01_Simon_MD: garage door frame, grey (second set): post, header, post, N wall (along dx)  [final_44.png]
+place walls_garage_01_Simon_MD_59@0,0,0 walls_garage_01_Simon_MD_60@1,0,0 walls_garage_01_Simon_MD_61@2,0,0
+# [37] pert_doors_fire_1: double-wide fire-door frame with EXIT sign, W wall (sure)  [final_37.png]
+place pert_doors_fire_1_24@0,1,0 pert_doors_fire_1_25@0,0,0
+# [38] pert_doors_fire_1: double-wide fire-door frame with EXIT sign, N wall (sure)  [final_38.png]
+place pert_doors_fire_1_26@0,0,0 pert_doors_fire_1_27@1,0,0
+# [39] pert_doors_fire_1: double fire door set in its wall with EXIT sign, W wall (sure)  [final_39.png]
+place pert_doors_fire_1_32@0,1,0 pert_doors_fire_1_33@0,0,0
+# [40] pert_doors_fire_1: double fire door set in its wall with EXIT sign, N wall (sure)  [final_40.png]
+place pert_doors_fire_1_34@0,0,0 pert_doors_fire_1_35@1,0,0
+# [41] fixtures_doors_fences_Simon_MD: scrap-wood double gate, 4 wide, W wall, closed (DoubleDoor 1-4 south to north) (sure)  [final_41.png]
+place fixtures_doors_fences_Simon_MD_0@0,1,0 fixtures_doors_fences_Simon_MD_1@0,0,0 fixtures_doors_fences_Simon_MD_8@0,3,0 fixtures_doors_fences_Simon_MD_9@0,2,0
+# [42] fixtures_doors_fences_Simon_MD: scrap-wood double gate, 4 wide, N wall, closed (DoubleDoor 1-4 west to east) (sure)  [final_42.png]
+place fixtures_doors_fences_Simon_MD_2@0,0,0 fixtures_doors_fences_Simon_MD_3@1,0,0 fixtures_doors_fences_Simon_MD_10@2,0,0 fixtures_doors_fences_Simon_MD_11@3,0,0
+# [43] fixtures_doors_fences_Simon_MD: scrap-wood double gate, W wall, open: leaves swung east at both ends (sure)  [final_43.png]
+place fixtures_doors_fences_Simon_MD_4@0,0,0 fixtures_doors_fences_Simon_MD_5@1,0,0 fixtures_doors_fences_Simon_MD_12@0,3,0 fixtures_doors_fences_Simon_MD_13@1,3,0
+# [44] fixtures_doors_fences_Simon_MD: scrap-wood double gate, N wall, open: leaves swung south at both ends (sure)  [final_44.png]
+place fixtures_doors_fences_Simon_MD_6@0,1,0 fixtures_doors_fences_Simon_MD_7@0,0,0 fixtures_doors_fences_Simon_MD_14@3,1,0 fixtures_doors_fences_Simon_MD_15@3,0,0
+# [45] fixtures_doors_fences_Simon_MD: U.S. ARMY PROPERTY metal double gate, 4 wide, W wall, closed (a sign on each leaf) (sure)  [final_45.png]
+place fixtures_doors_fences_Simon_MD_16@0,1,0 fixtures_doors_fences_Simon_MD_17@0,0,0 fixtures_doors_fences_Simon_MD_24@0,3,0 fixtures_doors_fences_Simon_MD_25@0,2,0
+# [46] fixtures_doors_fences_Simon_MD: U.S. ARMY PROPERTY metal double gate, 4 wide, N wall, closed (a sign on each leaf) (sure)  [final_46.png]
+place fixtures_doors_fences_Simon_MD_18@0,0,0 fixtures_doors_fences_Simon_MD_19@1,0,0 fixtures_doors_fences_Simon_MD_26@2,0,0 fixtures_doors_fences_Simon_MD_27@3,0,0
+# [47] fixtures_doors_fences_Simon_MD: U.S. ARMY metal double gate, W wall, open (only the leaf edges show; 20 and 29 are blank cells) (likely)  [final_47.png]
+place fixtures_doors_fences_Simon_MD_21@1,0,0 fixtures_doors_fences_Simon_MD_28@0,3,0
+# [48] fixtures_doors_fences_Simon_MD: U.S. ARMY metal double gate, N wall, open (only the leaf edges show; 23 and 31 are blank cells) (likely)  [final_48.png]
+place fixtures_doors_fences_Simon_MD_22@0,0,0 fixtures_doors_fences_Simon_MD_30@3,0,0
+# [49] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, glass: end posts outside, thin mullions inside (sure)  [final_49.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_0@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_1@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_2@0,0,0
+# [50] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, glass: end posts outside, thin mullions inside (sure)  [final_50.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_3@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_4@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_5@2,0,0
+# [51] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, smashed: end posts outside, thin mullions inside (sure)  [final_51.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_8@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_9@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_10@0,0,0
+# [52] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, smashed: end posts outside, thin mullions inside (sure)  [final_52.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_11@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_12@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_13@2,0,0
+# [53] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, glass removed: end posts outside, thin mullions inside (sure)  [final_53.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_16@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_17@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_18@0,0,0
+# [54] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, glass removed: end posts outside, thin mullions inside (sure)  [final_54.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_19@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_20@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_21@2,0,0
+# [55] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_55.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_32@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_33@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_34@0,0,0
+# [56] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_56.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_35@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_36@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_37@2,0,0
+# [57] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_57.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_40@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_41@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_42@0,0,0
+# [58] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_58.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_43@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_44@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_45@2,0,0
+# [59] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_59.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_48@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_49@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_50@0,0,0
+# [60] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_60.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_51@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_52@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_53@2,0,0
+# [61] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_61.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_64@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_65@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_66@0,0,0
+# [62] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_62.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_67@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_68@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_69@2,0,0
+# [63] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_63.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_72@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_73@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_74@0,0,0
+# [64] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_64.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_75@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_76@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_77@2,0,0
+# [65] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, W wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_65.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_80@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_81@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_82@0,0,0
+# [66] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple large window, N wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_66.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_83@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_84@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_85@2,0,0
+# [67] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple-window surround (posts and lintel), W wall (sure)  [final_67.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_88@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_89@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_90@0,0,0
+# [68] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick triple-window surround (posts and lintel), N wall (sure)  [final_68.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_91@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_92@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_93@2,0,0
+# [69] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red triple-window top shadow strip, W wall (sure)  [final_69.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_24@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_25@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_26@0,0,0
+# [70] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red triple-window top shadow strip, N wall (sure)  [final_70.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_27@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_28@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_29@2,0,0
+# [71] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red triple-window inner shadow frame, W wall (sure)  [final_71.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_104@0,2,0 melos_tiles_windows_triple_large_dark_red_brick_01_105@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_106@0,0,0
+# [72] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red triple-window inner shadow frame, N wall (sure)  [final_72.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_107@0,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_108@1,0,0 melos_tiles_windows_triple_large_dark_red_brick_01_109@2,0,0
+# [73] melos_tiles_windows_triple_large_dark_red_brick_01: dark_red brick V corner cap split over two diagonal cells (102 right arm, 103 left arm) (likely)  [final_73.png]
+place melos_tiles_windows_triple_large_dark_red_brick_01_102@0,1,0 melos_tiles_windows_triple_large_dark_red_brick_01_103@1,0,0
+# [74] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, glass: end posts outside, thin mullions inside (sure)  [final_74.png]
+place melos_tiles_windows_triple_large_grey_brick_01_0@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_1@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_2@0,0,0
+# [75] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, glass: end posts outside, thin mullions inside (sure)  [final_75.png]
+place melos_tiles_windows_triple_large_grey_brick_01_3@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_4@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_5@2,0,0
+# [76] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, smashed: end posts outside, thin mullions inside (sure)  [final_76.png]
+place melos_tiles_windows_triple_large_grey_brick_01_8@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_9@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_10@0,0,0
+# [77] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, smashed: end posts outside, thin mullions inside (sure)  [final_77.png]
+place melos_tiles_windows_triple_large_grey_brick_01_11@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_12@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_13@2,0,0
+# [78] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, glass removed: end posts outside, thin mullions inside (sure)  [final_78.png]
+place melos_tiles_windows_triple_large_grey_brick_01_16@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_17@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_18@0,0,0
+# [79] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, glass removed: end posts outside, thin mullions inside (sure)  [final_79.png]
+place melos_tiles_windows_triple_large_grey_brick_01_19@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_20@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_21@2,0,0
+# [80] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_80.png]
+place melos_tiles_windows_triple_large_grey_brick_01_32@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_33@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_34@0,0,0
+# [81] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_81.png]
+place melos_tiles_windows_triple_large_grey_brick_01_35@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_36@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_37@2,0,0
+# [82] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_82.png]
+place melos_tiles_windows_triple_large_grey_brick_01_40@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_41@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_42@0,0,0
+# [83] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_83.png]
+place melos_tiles_windows_triple_large_grey_brick_01_43@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_44@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_45@2,0,0
+# [84] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_84.png]
+place melos_tiles_windows_triple_large_grey_brick_01_48@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_49@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_50@0,0,0
+# [85] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_85.png]
+place melos_tiles_windows_triple_large_grey_brick_01_51@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_52@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_53@2,0,0
+# [86] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_86.png]
+place melos_tiles_windows_triple_large_grey_brick_01_64@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_65@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_66@0,0,0
+# [87] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_87.png]
+place melos_tiles_windows_triple_large_grey_brick_01_67@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_68@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_69@2,0,0
+# [88] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_88.png]
+place melos_tiles_windows_triple_large_grey_brick_01_72@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_73@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_74@0,0,0
+# [89] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_89.png]
+place melos_tiles_windows_triple_large_grey_brick_01_75@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_76@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_77@2,0,0
+# [90] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, W wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_90.png]
+place melos_tiles_windows_triple_large_grey_brick_01_80@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_81@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_82@0,0,0
+# [91] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple large window, N wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_91.png]
+place melos_tiles_windows_triple_large_grey_brick_01_83@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_84@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_85@2,0,0
+# [92] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple-window surround (posts and lintel), W wall (sure)  [final_92.png]
+place melos_tiles_windows_triple_large_grey_brick_01_88@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_89@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_90@0,0,0
+# [93] melos_tiles_windows_triple_large_grey_brick_01: grey brick triple-window surround (posts and lintel), N wall (sure)  [final_93.png]
+place melos_tiles_windows_triple_large_grey_brick_01_91@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_92@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_93@2,0,0
+# [94] melos_tiles_windows_triple_large_grey_brick_01: grey triple-window top shadow strip, W wall (sure)  [final_94.png]
+place melos_tiles_windows_triple_large_grey_brick_01_24@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_25@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_26@0,0,0
+# [95] melos_tiles_windows_triple_large_grey_brick_01: grey triple-window top shadow strip, N wall (sure)  [final_95.png]
+place melos_tiles_windows_triple_large_grey_brick_01_27@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_28@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_29@2,0,0
+# [96] melos_tiles_windows_triple_large_grey_brick_01: grey triple-window inner shadow frame, W wall (sure)  [final_96.png]
+place melos_tiles_windows_triple_large_grey_brick_01_104@0,2,0 melos_tiles_windows_triple_large_grey_brick_01_105@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_106@0,0,0
+# [97] melos_tiles_windows_triple_large_grey_brick_01: grey triple-window inner shadow frame, N wall (sure)  [final_97.png]
+place melos_tiles_windows_triple_large_grey_brick_01_107@0,0,0 melos_tiles_windows_triple_large_grey_brick_01_108@1,0,0 melos_tiles_windows_triple_large_grey_brick_01_109@2,0,0
+# [98] melos_tiles_windows_triple_large_grey_brick_01: grey brick V corner cap split over two diagonal cells (102 right arm, 103 left arm) (likely)  [final_98.png]
+place melos_tiles_windows_triple_large_grey_brick_01_102@0,1,0 melos_tiles_windows_triple_large_grey_brick_01_103@1,0,0
+# [99] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, glass: end posts outside, thin mullions inside (sure)  [final_99.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_0@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_1@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_2@0,0,0
+# [100] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, glass: end posts outside, thin mullions inside (sure)  [final_100.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_3@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_4@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_5@2,0,0
+# [101] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, smashed: end posts outside, thin mullions inside (sure)  [final_101.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_8@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_9@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_10@0,0,0
+# [102] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, smashed: end posts outside, thin mullions inside (sure)  [final_102.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_11@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_12@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_13@2,0,0
+# [103] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, glass removed: end posts outside, thin mullions inside (sure)  [final_103.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_16@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_17@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_18@0,0,0
+# [104] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, glass removed: end posts outside, thin mullions inside (sure)  [final_104.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_19@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_20@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_21@2,0,0
+# [105] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_105.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_32@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_33@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_34@0,0,0
+# [106] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, low, brick above, glass: end posts outside, thin mullions inside (sure)  [final_106.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_35@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_36@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_37@2,0,0
+# [107] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_107.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_40@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_41@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_42@0,0,0
+# [108] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, low, brick above, smashed: end posts outside, thin mullions inside (sure)  [final_108.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_43@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_44@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_45@2,0,0
+# [109] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_109.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_48@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_49@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_50@0,0,0
+# [110] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, low, brick above, glass removed: end posts outside, thin mullions inside (sure)  [final_110.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_51@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_52@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_53@2,0,0
+# [111] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_111.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_64@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_65@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_66@0,0,0
+# [112] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, gridded glass: end posts outside, thin mullions inside (sure)  [final_112.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_67@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_68@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_69@2,0,0
+# [113] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_113.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_72@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_73@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_74@0,0,0
+# [114] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, gridded, smashed: end posts outside, thin mullions inside (sure)  [final_114.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_75@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_76@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_77@2,0,0
+# [115] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, W wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_115.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_80@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_81@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_82@0,0,0
+# [116] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple large window, N wall, gridded, glass removed: end posts outside, thin mullions inside (sure)  [final_116.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_83@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_84@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_85@2,0,0
+# [117] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple-window surround (posts and lintel), W wall (sure)  [final_117.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_88@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_89@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_90@0,0,0
+# [118] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick triple-window surround (posts and lintel), N wall (sure)  [final_118.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_91@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_92@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_93@2,0,0
+# [119] melos_tiles_windows_triple_large_yellow_brick_01: yellow triple-window top shadow strip, W wall (sure)  [final_119.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_24@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_25@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_26@0,0,0
+# [120] melos_tiles_windows_triple_large_yellow_brick_01: yellow triple-window top shadow strip, N wall (sure)  [final_120.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_27@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_28@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_29@2,0,0
+# [121] melos_tiles_windows_triple_large_yellow_brick_01: yellow triple-window inner shadow frame, W wall (sure)  [final_121.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_104@0,2,0 melos_tiles_windows_triple_large_yellow_brick_01_105@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_106@0,0,0
+# [122] melos_tiles_windows_triple_large_yellow_brick_01: yellow triple-window inner shadow frame, N wall (sure)  [final_122.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_107@0,0,0 melos_tiles_windows_triple_large_yellow_brick_01_108@1,0,0 melos_tiles_windows_triple_large_yellow_brick_01_109@2,0,0
+# [123] melos_tiles_windows_triple_large_yellow_brick_01: yellow brick V corner cap split over two diagonal cells (102 right arm, 103 left arm) (likely)  [final_123.png]
+place melos_tiles_windows_triple_large_yellow_brick_01_102@0,1,0 melos_tiles_windows_triple_large_yellow_brick_01_103@1,0,0
+# [124] object_snow_overlay_01: snow on camping_01 Picknic Table (facing S), laid out as the object it covers (sure)  [final_124.png]
+place object_snow_overlay_01_0@0,1,0 object_snow_overlay_01_1@0,0,0 object_snow_overlay_01_2@1,1,0 object_snow_overlay_01_3@1,0,0
+# [125] object_snow_overlay_01: snow on camping_01 6 Log Stack (facing E), laid out as the object it covers (sure)  [final_125.png]
+place object_snow_overlay_01_8@0,0,0 object_snow_overlay_01_9@1,0,0
+# [126] object_snow_overlay_01: snow on camping_01 6 Log Stack (facing E), laid out as the object it covers (sure)  [final_126.png]
+place object_snow_overlay_01_12@0,0,0 object_snow_overlay_01_13@1,0,0
+# [127] object_snow_overlay_01: snow on camping_01 6 Log Stack (facing E), laid out as the object it covers (sure)  [final_127.png]
+place object_snow_overlay_01_10@0,0,0 object_snow_overlay_01_11@1,0,0
+# [128] object_snow_overlay_01: snow on camping_01 6 Log Stack (facing E), laid out as the object it covers (sure)  [final_128.png]
+place object_snow_overlay_01_14@0,0,0 object_snow_overlay_01_15@1,0,0
+# [129] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing S), laid out as the object it covers (sure)  [final_129.png]
+place object_snow_overlay_01_16@0,1,0 object_snow_overlay_01_17@0,0,0
+# [130] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing S), laid out as the object it covers (sure)  [final_130.png]
+place object_snow_overlay_01_20@0,1,0 object_snow_overlay_01_21@0,0,0
+# [131] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing S), laid out as the object it covers (sure)  [final_131.png]
+place object_snow_overlay_01_18@0,1,0 object_snow_overlay_01_19@0,0,0
+# [132] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing S), laid out as the object it covers (sure)  [final_132.png]
+place object_snow_overlay_01_22@0,1,0 object_snow_overlay_01_23@0,0,0
+# [133] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing E), laid out as the object it covers (sure)  [final_133.png]
+place object_snow_overlay_01_24@0,0,0 object_snow_overlay_01_25@1,0,0
+# [134] object_snow_overlay_01: snow on camping_01 5 Log Stack (facing S), laid out as the object it covers (sure)  [final_134.png]
+place object_snow_overlay_01_26@0,1,0 object_snow_overlay_01_27@0,0,0
+# [135] object_snow_overlay_01: snow on camping_01 Large Log Stack (facing E), laid out as the object it covers (sure)  [final_135.png]
+place object_snow_overlay_01_32@0,1,0 object_snow_overlay_01_33@1,1,0 object_snow_overlay_01_34@2,1,0 object_snow_overlay_01_35@0,0,0 object_snow_overlay_01_36@1,0,0 object_snow_overlay_01_37@2,0,0
+# [136] object_snow_overlay_01: snow on camping_01 Large Log Stack (facing S), laid out as the object it covers (sure)  [final_136.png]
+place object_snow_overlay_01_40@0,2,0 object_snow_overlay_01_41@0,1,0 object_snow_overlay_01_42@0,0,0 object_snow_overlay_01_43@1,2,0 object_snow_overlay_01_44@1,1,0 object_snow_overlay_01_45@1,0,0
+# [137] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Park Bench (facing S), laid out as the object it covers (sure)  [final_137.png]
+place object_snow_overlay_01_48@0,0,0 object_snow_overlay_01_49@1,0,0
+# [138] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Park Bench (facing E), laid out as the object it covers (sure)  [final_138.png]
+place object_snow_overlay_01_50@0,1,0 object_snow_overlay_01_51@0,0,0
+# [139] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Park Bench (facing N), laid out as the object it covers (sure)  [final_139.png]
+place object_snow_overlay_01_52@0,0,0 object_snow_overlay_01_53@1,0,0
+# [140] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Park Bench (facing W), laid out as the object it covers (sure)  [final_140.png]
+place object_snow_overlay_01_54@0,1,0 object_snow_overlay_01_55@0,0,0
+# [141] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Fancy Outdoors Bench (facing E), laid out as the object it covers (sure)  [final_141.png]
+place object_snow_overlay_01_56@0,1,0 object_snow_overlay_01_57@0,0,0
+# [142] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Fancy Outdoors Bench (facing S), laid out as the object it covers (sure)  [final_142.png]
+place object_snow_overlay_01_58@1,0,0 object_snow_overlay_01_59@0,0,0
+# [143] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Fancy Outdoors Bench (facing N), laid out as the object it covers (sure)  [final_143.png]
+place object_snow_overlay_01_60@0,0,0 object_snow_overlay_01_61@1,0,0
+# [144] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Fancy Outdoors Bench (facing W), laid out as the object it covers (sure)  [final_144.png]
+place object_snow_overlay_01_62@0,1,0 object_snow_overlay_01_63@0,0,0
+# [145] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Beach Chair (facing E), laid out as the object it covers (sure)  [final_145.png]
+place object_snow_overlay_01_74@0,0,0 object_snow_overlay_01_75@1,0,0
+# [146] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Beach Chair (facing N), laid out as the object it covers (sure)  [final_146.png]
+place object_snow_overlay_01_76@0,1,0 object_snow_overlay_01_77@0,0,0
+# [147] object_snow_overlay_01: snow on furniture_seating_outdoor_01 Beach Chair (facing W), laid out as the object it covers (sure)  [final_147.png]
+place object_snow_overlay_01_78@0,0,0 object_snow_overlay_01_79@1,0,0
+# [148] object_snow_overlay_01: snow on location_community_park_01 Playground Slide (facing E), laid out as the object it covers (sure)  [final_148.png]
+place object_snow_overlay_01_82@0,0,0 object_snow_overlay_01_83@1,0,0
+# [149] object_snow_overlay_01: snow on location_community_park_01 Merry Go Round (facing N), laid out as the object it covers (sure)  [final_149.png]
+place object_snow_overlay_01_84@0,1,0 object_snow_overlay_01_85@1,1,0 object_snow_overlay_01_86@1,0,0 object_snow_overlay_01_87@0,0,0
+# [150] object_snow_overlay_01: snow on location_community_park_01 Playground Slide (facing N), laid out as the object it covers (sure)  [final_150.png]
+place object_snow_overlay_01_94@0,1,0 object_snow_overlay_01_95@0,0,0
+# [151] object_snow_overlay_01: snow on trashcontainers_01 Orange Dumpster (facing E), laid out as the object it covers (sure)  [final_151.png]
+place object_snow_overlay_01_156@0,1,0 object_snow_overlay_01_157@0,0,0
+# [152] object_snow_overlay_01: snow on trashcontainers_01 Orange Dumpster (facing S), laid out as the object it covers (sure)  [final_152.png]
+place object_snow_overlay_01_158@0,0,0 object_snow_overlay_01_159@1,0,0
+# [153] object_snow_overlay_01: snow on crafted_02 Large Wooden Table (facing S), laid out as the object it covers (sure)  [final_153.png]
+place object_snow_overlay_01_194@0,0,0 object_snow_overlay_01_195@1,0,0
+# [154] object_snow_overlay_01: snow on crafted_02 Log Bench (facing E), laid out as the object it covers (sure)  [final_154.png]
+place object_snow_overlay_01_196@0,1,0 object_snow_overlay_01_197@0,0,0
+# [155] object_snow_overlay_01: snow on crafted_02 Log Bench (facing S), laid out as the object it covers (sure)  [final_155.png]
+place object_snow_overlay_01_198@0,0,0 object_snow_overlay_01_199@1,0,0
+# [156] object_snow_overlay_03: snow on location_entertainment_gallery_02 Horse Statue (facing S), laid out as the object it covers (sure)  [final_156.png]
+place object_snow_overlay_03_256@0,1,1 object_snow_overlay_03_257@1,1,1 object_snow_overlay_03_258@2,1,1 object_snow_overlay_03_259@3,1,1 object_snow_overlay_03_264@0,1,0 object_snow_overlay_03_265@1,1,0 object_snow_overlay_03_266@2,1,0 object_snow_overlay_03_267@0,0,0 object_snow_overlay_03_268@1,0,0 object_snow_overlay_03_269@2,0,0
+# [157] object_snow_overlay_04: snow on furniture_seating_outdoor_01 Oakwood Bench (facing E), laid out as the object it covers (sure)  [final_157.png]
+place object_snow_overlay_04_214@0,1,0 object_snow_overlay_04_215@0,0,0
+# [158] object_snow_overlay_04: snow on furniture_tables_high_01 Large White Table (facing S), laid out as the object it covers (sure)  [final_158.png]
+place object_snow_overlay_04_220@0,0,0 object_snow_overlay_04_221@1,0,0
+# [159] object_snow_overlay_04: snow on furniture_tables_high_01 Large Smooth Table (facing E), laid out as the object it covers (sure)  [final_159.png]
+place object_snow_overlay_04_224@0,1,0 object_snow_overlay_04_225@0,0,0
+# [160] object_snow_overlay_04: snow on furniture_tables_high_01 Large Smooth Table (facing S), laid out as the object it covers (sure)  [final_160.png]
+place object_snow_overlay_04_226@0,0,0 object_snow_overlay_04_227@1,0,0
+# [161] object_snow_overlay_04: snow on furniture_tables_high_01 Large Simple Table (facing S), laid out as the object it covers (sure)  [final_161.png]
+place object_snow_overlay_04_228@0,0,0 object_snow_overlay_04_229@1,0,0
+# [162] object_snow_overlay_04: snow on furniture_tables_high_01 Large Simple Table (facing E), laid out as the object it covers (sure)  [final_162.png]
+place object_snow_overlay_04_230@0,1,0 object_snow_overlay_04_231@0,0,0
+# [163] object_snow_overlay_04: snow on furniture_tables_high_01 Large Plastic Table (facing S), laid out as the object it covers (sure)  [final_163.png]
+place object_snow_overlay_04_232@0,0,0 object_snow_overlay_04_233@1,0,0
+# [164] object_snow_overlay_04: snow on furniture_tables_high_01 Large Plastic Table (facing E), laid out as the object it covers (sure)  [final_164.png]
+place object_snow_overlay_04_234@0,1,0 object_snow_overlay_04_235@0,0,0
+# [165] object_snow_overlay_04: snow on trashcontainers_01 Blue Dumpster (facing W), laid out as the object it covers (sure)  [final_165.png]
+place object_snow_overlay_04_248@0,1,0 object_snow_overlay_04_249@0,0,0
+# [166] object_snow_overlay_04: snow on trashcontainers_01 Blue Dumpster (facing S), laid out as the object it covers (sure)  [final_166.png]
+place object_snow_overlay_04_250@0,0,0 object_snow_overlay_04_251@1,0,0
+# [167] object_snow_overlay_03: snow on the lying horse statue on its plinth (location_entertainment_gallery_02 80-95), plinth 4x2, horse one level up (sure)  [final_167.png]
+place object_snow_overlay_03_272@0,1,1 object_snow_overlay_03_273@1,1,1 object_snow_overlay_03_274@2,1,1 object_snow_overlay_03_275@3,1,1 object_snow_overlay_03_280@0,1,0 object_snow_overlay_03_281@1,1,0 object_snow_overlay_03_282@2,1,0 object_snow_overlay_03_283@3,1,0 object_snow_overlay_03_284@0,0,0 object_snow_overlay_03_285@1,0,0 object_snow_overlay_03_286@2,0,0 object_snow_overlay_03_287@3,0,0
+# [168] object_snow_overlay_04: snow on steel truss (industry_01 50-52): end, middle, end along y (sure)  [final_168.png]
+place object_snow_overlay_04_242@0,2,0 object_snow_overlay_04_243@0,1,0 object_snow_overlay_04_244@0,0,0
+# [169] object_snow_overlay_04: snow on steel truss (industry_01 53-55): end, middle, end along x (sure)  [final_169.png]
+place object_snow_overlay_04_245@0,0,0 object_snow_overlay_04_246@1,0,0 object_snow_overlay_04_247@2,0,0
+
+# double doors on sheets whose names don't say "double" (checked by render: the leaves meet with the handles together)
+ddoor d_doors_02_0
+ddoor d_doors_02_8
+ddoor d_doors_02_16
+ddoor d_doors_02_40
+ddoor fixtures_doors_02_40
+ddoor fixtures_doors_02_48
+ddoor fixtures_doors_02_56
+ddoor pert_doors_fire_1_0
+ddoor pert_doors_fire_1_8
+# rus2: crate with rail clips stacked on it; door joined to a window wall two squares away
+reject edit_ddd_RUS_industry_crane_01_Simon_MD_4 edit_ddd_RUS_industry_crane_01_Simon_MD_5 edit_ddd_RUS_industry_crane_01_Simon_MD_6
+reject edit_ddd_RUS_Forest Survival_01_8 edit_ddd_RUS_Forest Survival_01_12
+# winsnow: a door's closed picture joined to its own open one; stacked overlays and unrelated pairs
+reject fixtures_doors_02_0 fixtures_doors_02_3 fixtures_doors_02_4 fixtures_doors_02_7 fixtures_doors_02_9 fixtures_doors_02_10 fixtures_doors_02_13 fixtures_doors_02_14 fixtures_doors_02_20 fixtures_doors_02_23 fixtures_doors_02_24 fixtures_doors_02_27
+reject d_doors_02_25 d_doors_02_27 d_doors_02_32 d_doors_02_35 d_doors_02_36 d_doors_02_39 d_doors_02_48 d_doors_02_51
+reject pert_doors_fire_1_14 pert_doors_fire_1_16 pert_doors_fire_1_19 pert_doors_fire_1_20
+reject melos_tiles_windows_triple_large_dark_red_brick_01_87 melos_tiles_windows_triple_large_dark_red_brick_01_94
+reject melos_tiles_windows_triple_large_yellow_brick_01_87 melos_tiles_windows_triple_large_yellow_brick_01_94
+reject object_snow_overlay_01_64 object_snow_overlay_01_67 object_snow_overlay_01_152 object_snow_overlay_01_154 object_snow_overlay_01_208 object_snow_overlay_01_209 object_snow_overlay_01_210 object_snow_overlay_01_211 object_snow_overlay_01_216 object_snow_overlay_01_220 object_snow_overlay_01_253 object_snow_overlay_01_254
+reject object_snow_overlay_03_216 object_snow_overlay_03_224 object_snow_overlay_03_220 object_snow_overlay_03_228
+reject object_snow_overlay_04_20 object_snow_overlay_04_22 object_snow_overlay_04_26 object_snow_overlay_04_30 object_snow_overlay_04_94 object_snow_overlay_04_102 object_snow_overlay_04_111 object_snow_overlay_04_127

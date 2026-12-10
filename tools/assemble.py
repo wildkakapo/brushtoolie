@@ -254,8 +254,10 @@ def load_fixes():
     "noedge <sprite>": that tile got joined wrongly across its cell's edge (pieces.py, edge_fit()); keep the rest.
     "norow <sprite>": that tile got joined wrongly to its sheet neighbour as the next letters (pieces.py, row_next()).
     "puzzle <sheet>": that sheet is one big structure (or a few) to put together whole (puzzle.py); "nopuz <sprite>":
-    leave that tile out of it."""
-    out = {"reject": set(), "grow": set(), "noedge": set(), "norow": set(), "puzzle": set(), "nopuz": set()}
+    leave that tile out of it. "ddoor <sprite>": the 8 tiles from that one are a double door (pieces.py, double_doors()),
+    on a sheet whose name doesn't say so."""
+    out = {"reject": set(), "grow": set(), "noedge": set(), "norow": set(), "puzzle": set(), "nopuz": set(),
+           "ddoor": set()}
     path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
     if os.path.exists(path):
         for line in open(path):
