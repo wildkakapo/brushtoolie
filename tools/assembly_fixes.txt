@@ -3530,7 +3530,6 @@ place dungeon_keeper_02_Simon_MD_60@0,1,0 dungeon_keeper_02_Simon_MD_61@0,0,0
 # geo 80: dungeon_keeper_temple_01_Simon_MD
 # geo 99: quarantine_Simon_MD
 # geo 111: rugs_Simon_MD
-place rugs_Simon_MD_88@1,0,0 rugs_Simon_MD_89@0,0,0
 # geo 112: rugs_Simon_MD
 place rugs_Simon_MD_96@0,2,0 rugs_Simon_MD_97@0,1,0 rugs_Simon_MD_98@0,0,0
 # geo 118: castle_tiles_02_Simon_MD
@@ -6392,7 +6391,6 @@ place airplane_tiles_C47_04_Simon_MD_168@2,1,0 airplane_tiles_C47_04_Simon_MD_17
 place airplane_tiles_C47_04_Simon_MD_60@0,0,0 airplane_tiles_C47_04_Simon_MD_63@0,1,0
 place airplane_tiles_C47_04_Simon_MD_62@0,0,0 airplane_tiles_C47_04_Simon_MD_61@1,0,0
 # 30992+30993 airplane_tiles_Simon_MD OVER: door facings/states not one object; trim bar apart
-item airplane_tiles_Simon_MD_57 airplane_tiles_Simon_MD_59
 # 30990 airplane_tiles_Simon_MD WRONG: cockpit window skin 98-97-96 along dx (seamless); thin bar 99 loose  [final_62.png]
 # 30028 airport_01_Simon_MD BIGGER: whole baggage tug, rear 55 behind front 54  [final_63.png]
 place airport_01_Simon_MD_55@0,0,0 airport_01_Simon_MD_54@0,1,0 airport_01_Simon_MD_58@1,1,0
@@ -6735,8 +6733,6 @@ item fixtures_doors_01_68 fixtures_doors_01_69 fixtures_doors_01_70 fixtures_doo
 # G30061/G17058/G17061 OVER: fixtures_doors_Simon_MD single doors, 4 states each as one item
 item fixtures_doors_Simon_MD_0 fixtures_doors_Simon_MD_1 fixtures_doors_Simon_MD_2 fixtures_doors_Simon_MD_3
 item fixtures_doors_Simon_MD_4 fixtures_doors_Simon_MD_5 fixtures_doors_Simon_MD_6 fixtures_doors_Simon_MD_7
-item fixtures_doors_Simon_MD_8 fixtures_doors_Simon_MD_9 fixtures_doors_Simon_MD_10 fixtures_doors_Simon_MD_11
-item fixtures_doors_Simon_MD_12 fixtures_doors_Simon_MD_13 fixtures_doors_Simon_MD_14 fixtures_doors_Simon_MD_15
 item fixtures_doors_Simon_MD_20 fixtures_doors_Simon_MD_21 fixtures_doors_Simon_MD_22 fixtures_doors_Simon_MD_23
 # G30476 OVER: fixtures_fireplaces_01 brick chimney face is 11+13 (half panels); wooden shelf 14 is its own
 place fixtures_fireplaces_01_11@0,0,0 fixtures_fireplaces_01_13@1,0,0
@@ -9368,7 +9364,6 @@ item subzero_umbrella_corp_01_2 subzero_umbrella_corp_01_3
 # subzero_umbrella_corp_01: group 20179 OVER -> Umbrella security door: 16 doorW, 17 doorN, 18/19 open states (no layout)
 item subzero_umbrella_corp_01_16 subzero_umbrella_corp_01_17 subzero_umbrella_corp_01_18 subzero_umbrella_corp_01_19
 # subzero_unbreakable_window_01: group 20194 OVER -> arched window, W/N facings and open states (single-tile window sprites)
-item subzero_unbreakable_window_01_0 subzero_unbreakable_window_01_1 subzero_unbreakable_window_01_2 subzero_unbreakable_window_01_3
 # subzero_unbreakable_window_01: group 20194 OVER -> rectangular window, W/N facings and open states (single-tile window sprites)
 item subzero_unbreakable_window_01_10 subzero_unbreakable_window_01_11 subzero_unbreakable_window_01_16 subzero_unbreakable_window_01_17 subzero_unbreakable_window_01_18 subzero_unbreakable_window_01_19
 # trashcontainers_overgrown_01_Simon_MD: group 18688 OVER -> overgrown wheelie bin, S/E/N/W facings (single tile each)
@@ -9558,7 +9553,7 @@ alone Obs_03 33
 alone airplane_tiles_05_Simon_MD 206 207
 alone airplane_tiles_C47_02_Simon_MD 48 71 78 86 88 95 112 113 114 162 163 176 177 178 198 199 200 201 202
 alone airplane_tiles_C47_04_Simon_MD 48 110 112 113 162 163 176 177 178 198 199 200 201 202
-alone airplane_tiles_Simon_MD 62 72
+alone airplane_tiles_Simon_MD 62
 alone airport_01_Simon_MD 7 9 10 11 12 13 15 18 19 21
 alone atf_grandprix_02 2 3
 alone blends_natural_01 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 41 42 43 44 45 46 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127
@@ -11245,19 +11240,15 @@ item object_snow_overlay_01_201 object_snow_overlay_01_202
 # [#2345 MIXED] snow on tall wrought-iron fence and post
 item object_snow_overlay_01_224 object_snow_overlay_01_227 object_snow_overlay_01_228 object_snow_overlay_01_229
 # [#2357 MIXED] snow on rocks
-item object_snow_overlay_02_9 object_snow_overlay_02_10 object_snow_overlay_02_12 object_snow_overlay_02_17 object_snow_overlay_02_18
 # [#2357 MIXED] snow on dark-framed windows
 item object_snow_overlay_02_96 object_snow_overlay_02_97 object_snow_overlay_02_98 object_snow_overlay_02_99 object_snow_overlay_02_227 object_snow_overlay_02_229 object_snow_overlay_02_231 object_snow_overlay_02_239 object_snow_overlay_02_240 object_snow_overlay_02_241 object_snow_overlay_02_243 object_snow_overlay_02_249 object_snow_overlay_02_253 object_snow_overlay_02_255
 # [#2358 MIXED] snow piles
-item object_snow_overlay_02_11 object_snow_overlay_02_34 object_snow_overlay_02_42 object_snow_overlay_02_47
 # [#2358 MIXED] snow on white window frame (two facings)
 item object_snow_overlay_02_61 object_snow_overlay_02_77
 # [#2359 MIXED] snow on boulders
-item object_snow_overlay_02_13 object_snow_overlay_02_21
 # [#2359 MIXED] snow on dark-framed windows
 item object_snow_overlay_02_48 object_snow_overlay_02_49 object_snow_overlay_02_83 object_snow_overlay_02_100 object_snow_overlay_02_101 object_snow_overlay_02_102 object_snow_overlay_02_103 object_snow_overlay_02_105 object_snow_overlay_02_112 object_snow_overlay_02_113 object_snow_overlay_02_114 object_snow_overlay_02_115 object_snow_overlay_02_267 object_snow_overlay_02_269 object_snow_overlay_02_289 object_snow_overlay_02_293
 # [#2360 MIXED] snow on tall rocks
-item object_snow_overlay_02_16 object_snow_overlay_02_20
 # [#2360 MIXED] snow on brown-framed windows
 item object_snow_overlay_02_88 object_snow_overlay_02_89 object_snow_overlay_02_90 object_snow_overlay_02_91
 # [#2361 MIXED] snow on white window frame (two facings)
@@ -12103,7 +12094,7 @@ alone blackwood1 24
 alone edit_ddd_RUS_Street_01 6 13 16 73
 alone furniture_storage_ddd_01 12
 alone object_snow_overlay_01 38
-alone object_snow_overlay_02 19 45
+alone object_snow_overlay_02 45
 alone object_snow_overlay_03 121
 alone object_snow_overlay_04 209
 alone signs_one-off_08 264 358
@@ -12973,3 +12964,130 @@ place melos_tiles_overgrown_objects_02_56@0,0,0 melos_tiles_overgrown_objects_02
 place fears_rp_tiles_30@0,0,0 fears_rp_tiles_31@1,0,0
 # single pieces from sweep 5
 alone melos_tiles_random_props_corpses_01 1 5
+
+# sweep 6, rugs, doors, windows, overlays and plants: 2x2 boulders, rugs and stair runners, gothic and arched windows, drapes, barn and French double doors, basketball hoops, single doors un-paired
+# zA (xscan3 p000-p008, candidates #0-#215)
+# [1] boulders_Simon_MD: big mossy boulder A, 2x2 (19 back, 18 right, 16 left, 17 front); was four separate cards (scan #28-31) - sure  [final_1.png]
+place boulders_Simon_MD_16@0,1,0 boulders_Simon_MD_17@1,1,0 boulders_Simon_MD_18@1,0,0 boulders_Simon_MD_19@0,0,0
+# [2] boulders_Simon_MD: big mossy boulder B, 2x2 (23 back, 22 right, 20 left, 21 front) (scan #32-35) - sure  [final_2.png]
+place boulders_Simon_MD_20@0,1,0 boulders_Simon_MD_21@1,1,0 boulders_Simon_MD_22@1,0,0 boulders_Simon_MD_23@0,0,0
+# [3] boulders_Simon_MD: big mossy boulder C, 2x2 (27 back, 26 right, 24 left, 25 front) (scan #36-38) - sure  [final_3.png]
+place boulders_Simon_MD_24@0,1,0 boulders_Simon_MD_25@1,1,0 boulders_Simon_MD_26@1,0,0 boulders_Simon_MD_27@0,0,0
+# [4] boulders_Simon_MD: big mossy boulder D, 2x2 (31 back, 30 right, 28 left, 29 front) (scan #39-40) - sure  [final_4.png]
+place boulders_Simon_MD_28@0,1,0 boulders_Simon_MD_29@1,1,0 boulders_Simon_MD_30@1,0,0 boulders_Simon_MD_31@0,0,0
+# [5] location_barn_01: barn double door frame (two halves), W wall (scan #141) - sure  [final_5.png]
+place location_barn_01_4@0,1,0 location_barn_01_5@0,0,0
+# [6] location_barn_01: barn double door frame (two halves), N wall - sure  [final_6.png]
+place location_barn_01_6@0,0,0 location_barn_01_7@1,0,0
+# [7] location_restaurant_pizzawhirled_01: red glass single door, its 4 states (W/N closed, W/N open); 57+58 were glued as a fake double door, 56/59 loose (scan #144) - sure
+item location_restaurant_pizzawhirled_01_56 location_restaurant_pizzawhirled_01_57 location_restaurant_pizzawhirled_01_58 location_restaurant_pizzawhirled_01_59
+# [8] location_restaurant_pizzawhirled_01: green single door, 4 states; 61+62 were glued as a fake double door, 60/63 loose - sure
+item location_restaurant_pizzawhirled_01_60 location_restaurant_pizzawhirled_01_61 location_restaurant_pizzawhirled_01_62 location_restaurant_pizzawhirled_01_63
+# [9] location_restaurant_seahorse_01: red glass single door, 4 states; 48+51 were glued as a fake double door, 49/50 loose (scan #146) - sure
+item location_restaurant_seahorse_01_48 location_restaurant_seahorse_01_49 location_restaurant_seahorse_01_50 location_restaurant_seahorse_01_51
+# [10] location_shop_fossoil_01: blue glass single door, 4 states; 60+63 were glued as a fake double door, 61/62 loose (scan #147) - sure
+item location_shop_fossoil_01_60 location_shop_fossoil_01_61 location_shop_fossoil_01_62 location_shop_fossoil_01_63
+# [11] location_shop_fossoil_overgrown_Simon_MD: overgrown blue glass single door, 4 states (60/61 loose, 62/63 apart) (scan #148) - sure
+item location_shop_fossoil_overgrown_Simon_MD_60 location_shop_fossoil_overgrown_Simon_MD_61 location_shop_fossoil_overgrown_Simon_MD_62 location_shop_fossoil_overgrown_Simon_MD_63
+# [12] airplane_tiles_Simon_MD: cockpit (STOP sign) door, 4 states; REPLACES line 6395 (item 57 59), 56/58 were lumped with the exit door group - sure
+item airplane_tiles_Simon_MD_56 airplane_tiles_Simon_MD_57 airplane_tiles_Simon_MD_58 airplane_tiles_Simon_MD_59
+# [13] airplane_tiles_Simon_MD: lavatory door, 4 states (same art as airplane_tiles_04 72-75); 72 was loose, 73-75 lumped with the exit door group (scan #24/25) - sure
+item airplane_tiles_Simon_MD_72 airplane_tiles_Simon_MD_73 airplane_tiles_Simon_MD_74 airplane_tiles_Simon_MD_75
+# [14] fixtures_doors_Simon_MD: dark wood door with plaque, 4 states (closed 16/17 and open 18/19 were in two items) (scan #126/127) - sure
+item fixtures_doors_Simon_MD_16 fixtures_doors_Simon_MD_17 fixtures_doors_Simon_MD_18 fixtures_doors_Simon_MD_19
+# [15] fixtures_doors_Simon_MD: barricaded metal door, 4 states (27 was in the vault door's item) (scan #129-132) - sure
+item fixtures_doors_Simon_MD_24 fixtures_doors_Simon_MD_25 fixtures_doors_Simon_MD_26 fixtures_doors_Simon_MD_27
+# [16] fixtures_doors_Simon_MD: grey vault door, 4 states, without 27 - sure
+item fixtures_doors_Simon_MD_36 fixtures_doors_Simon_MD_37 fixtures_doors_Simon_MD_38 fixtures_doors_Simon_MD_39
+# [final_1] object_snow_overlay_02: snow cap for big 2x2 boulder A (tiles 8-11; mirrors vanilla boulders 16-19); pulls 8-11 out of the MIXED rock items (sure)
+place object_snow_overlay_02_11@0,0,0 object_snow_overlay_02_10@1,0,0 object_snow_overlay_02_8@0,1,0 object_snow_overlay_02_9@1,1,0
+# [final_2] object_snow_overlay_02: snow cap for big 2x2 boulder B (tiles 12-15; mirrors vanilla boulders 20-23); pulls 12-15 out of the MIXED rock items (sure)
+place object_snow_overlay_02_15@0,0,0 object_snow_overlay_02_14@1,0,0 object_snow_overlay_02_12@0,1,0 object_snow_overlay_02_13@1,1,0
+# [final_3] object_snow_overlay_02: snow cap for big 2x2 boulder C (tiles 16-19; mirrors vanilla boulders 24-27); pulls 16-19 out of the MIXED rock items (sure)
+place object_snow_overlay_02_19@0,0,0 object_snow_overlay_02_18@1,0,0 object_snow_overlay_02_16@0,1,0 object_snow_overlay_02_17@1,1,0
+# [final_4] object_snow_overlay_02: snow cap for big 2x2 boulder D (tiles 20-23; mirrors vanilla boulders 28-31); pulls 20-23 out of the MIXED rock items (sure)
+place object_snow_overlay_02_23@0,0,0 object_snow_overlay_02_22@1,0,0 object_snow_overlay_02_20@0,1,0 object_snow_overlay_02_21@1,1,0
+# [final_5] boulders (vanilla): big 2x2 boulder A, tiles 16-19, was four loose pieces (sure)
+place boulders_19@0,0,0 boulders_18@1,0,0 boulders_16@0,1,0 boulders_17@1,1,0
+# [final_6] boulders (vanilla): big 2x2 boulder B, tiles 20-23, was four loose pieces (sure)
+place boulders_23@0,0,0 boulders_22@1,0,0 boulders_20@0,1,0 boulders_21@1,1,0
+# [final_7] boulders (vanilla): big 2x2 boulder C, tiles 24-27, was four loose pieces (sure)
+place boulders_27@0,0,0 boulders_26@1,0,0 boulders_24@0,1,0 boulders_25@1,1,0
+# [final_8] boulders (vanilla): big 2x2 boulder D, tiles 28-31, was four loose pieces (sure)
+place boulders_31@0,0,0 boulders_30@1,0,0 boulders_28@0,1,0 boulders_29@1,1,0
+# [final_9] object_snow_overlay_02: snow on small gothic arched window, intact, W wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_130@0,0,0 object_snow_overlay_02_128@0,1,0
+# [final_10] object_snow_overlay_02: snow on small gothic arched window, intact, N wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_129@0,0,0 object_snow_overlay_02_131@1,0,0
+# [final_11] object_snow_overlay_02: snow on tall gothic arched window, intact, W wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_134@0,0,0 object_snow_overlay_02_132@0,1,0
+# [final_12] object_snow_overlay_02: snow on tall gothic arched window, intact, N wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_133@0,0,0 object_snow_overlay_02_135@1,0,0
+# [final_13] object_snow_overlay_02: snow on small gothic arched window, broken, W wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_162@0,0,0 object_snow_overlay_02_160@0,1,0
+# [final_14] object_snow_overlay_02: snow on small gothic arched window, broken, N wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_161@0,0,0 object_snow_overlay_02_163@1,0,0
+# [final_15] object_snow_overlay_02: snow on tall gothic arched window, broken, W wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_166@0,0,0 object_snow_overlay_02_164@0,1,0
+# [final_16] object_snow_overlay_02: snow on tall gothic arched window, broken, N wall, two halves of the arch (was shown as separate variants) (sure)
+place object_snow_overlay_02_165@0,0,0 object_snow_overlay_02_167@1,0,0
+# [final_17] pert_mansions_01: teal tied-back drapes with scalloped valance, W wall (33 from item 19296 + 32 from item 19295; matches 36/37) (sure)
+place pert_mansions_01_33@0,0,0 pert_mansions_01_32@0,1,0
+# [final_18] pert_mansions_01: teal tied-back drapes with scalloped valance, N wall (34 from item 19296 + 35 from item 19295; matches 38/39) (sure)
+place pert_mansions_01_34@0,0,0 pert_mansions_01_35@1,0,0
+# [final_19] rugs_Simon_MD: blue medallion rug 3x3 (0-8; was a 2x2 + item + loose) (sure)
+place rugs_Simon_MD_8@0,0,0 rugs_Simon_MD_5@1,0,0 rugs_Simon_MD_2@2,0,0 rugs_Simon_MD_7@0,1,0 rugs_Simon_MD_4@1,1,0 rugs_Simon_MD_1@2,1,0 rugs_Simon_MD_6@0,2,0 rugs_Simon_MD_3@1,2,0 rugs_Simon_MD_0@2,2,0
+# [final_20] rugs_Simon_MD: red/yellow abstract rug 3x2 (9-14) (sure)
+place rugs_Simon_MD_14@0,0,0 rugs_Simon_MD_12@1,0,0 rugs_Simon_MD_10@2,0,0 rugs_Simon_MD_13@0,1,0 rugs_Simon_MD_11@1,1,0 rugs_Simon_MD_9@2,1,0
+# [final_21] rugs_Simon_MD: green medallion rug 3x3 (15-23; was a 2x2 + item) (sure)
+place rugs_Simon_MD_23@0,0,0 rugs_Simon_MD_20@1,0,0 rugs_Simon_MD_17@2,0,0 rugs_Simon_MD_22@0,1,0 rugs_Simon_MD_19@1,1,0 rugs_Simon_MD_16@2,1,0 rugs_Simon_MD_21@0,2,0 rugs_Simon_MD_18@1,2,0 rugs_Simon_MD_15@2,2,0
+# [final_22] rugs_Simon_MD: crimson floral rug 3x3 (24-32) (sure)
+place rugs_Simon_MD_32@0,0,0 rugs_Simon_MD_29@1,0,0 rugs_Simon_MD_26@2,0,0 rugs_Simon_MD_31@0,1,0 rugs_Simon_MD_28@1,1,0 rugs_Simon_MD_25@2,1,0 rugs_Simon_MD_30@0,2,0 rugs_Simon_MD_27@1,2,0 rugs_Simon_MD_24@2,2,0
+# [final_23] rugs_Simon_MD: black floral rug with white border 3x2, along x (41-46) (sure)
+place rugs_Simon_MD_46@0,0,0 rugs_Simon_MD_44@1,0,0 rugs_Simon_MD_42@2,0,0 rugs_Simon_MD_45@0,1,0 rugs_Simon_MD_43@1,1,0 rugs_Simon_MD_41@2,1,0
+# [final_24] rugs_Simon_MD: grey medallion rug 3x3 (53-61; was three pairs + item) (sure)
+place rugs_Simon_MD_61@0,0,0 rugs_Simon_MD_58@1,0,0 rugs_Simon_MD_55@2,0,0 rugs_Simon_MD_60@0,1,0 rugs_Simon_MD_57@1,1,0 rugs_Simon_MD_54@2,1,0 rugs_Simon_MD_59@0,2,0 rugs_Simon_MD_56@1,2,0 rugs_Simon_MD_53@2,2,0
+# [final_25] rugs_Simon_MD: kilim rug 3x2, along x (62-67) (sure)
+place rugs_Simon_MD_67@0,0,0 rugs_Simon_MD_65@1,0,0 rugs_Simon_MD_63@2,0,0 rugs_Simon_MD_66@0,1,0 rugs_Simon_MD_64@1,1,0 rugs_Simon_MD_62@2,1,0
+# [final_26] rugs_Simon_MD: black floral rug with white border 2x3, along y (47-52; mirror of 41-46) (sure)
+place rugs_Simon_MD_51@0,0,0 rugs_Simon_MD_52@1,0,0 rugs_Simon_MD_49@0,1,0 rugs_Simon_MD_50@1,1,0 rugs_Simon_MD_47@0,2,0 rugs_Simon_MD_48@1,2,0
+# [final_27] rugs_Simon_MD: kilim rug 2x3, along y (68-73; mirror of 62-67) (sure)
+place rugs_Simon_MD_72@0,0,0 rugs_Simon_MD_73@1,0,0 rugs_Simon_MD_71@0,1,0 rugs_Simon_MD_70@1,1,0 rugs_Simon_MD_69@0,2,0 rugs_Simon_MD_68@1,2,0
+# [final_28] rugs_Simon_MD: peach rug with two medallions, borders along y (74-77; was pair 76/77 + item 74/75) (likely)
+place rugs_Simon_MD_75@0,0,0 rugs_Simon_MD_77@1,0,0 rugs_Simon_MD_74@0,1,0 rugs_Simon_MD_76@1,1,0
+# [final_29] rugs_Simon_MD: peach rug with two medallions, borders along x (78-81; mirror of 74-77; was pair 78/80 + item 79/81) (likely)
+place rugs_Simon_MD_80@0,0,0 rugs_Simon_MD_81@1,0,0 rugs_Simon_MD_78@0,1,0 rugs_Simon_MD_79@1,1,0
+# [final_30] rugs_Simon_MD: red stair runner along x, bottom 88 / middle 89 / top 90; REPLACES assembly_fixes line 3533 (which left top 90 out) (sure)
+place rugs_Simon_MD_90@0,0,0 rugs_Simon_MD_89@1,0,0 rugs_Simon_MD_88@2,0,0
+# [final_31] rugs_Simon_MD: blue stair runner along x, bottom 91 / middle 92 / top 93 (was split by step across items 18398-18400) (sure)
+place rugs_Simon_MD_93@0,0,0 rugs_Simon_MD_92@1,0,0 rugs_Simon_MD_91@2,0,0
+# [final_32] rugs_Simon_MD: blue stair runner along y, bottom 99 / middle 100 / top 101 (was split by step across items 18398-18400) (sure)
+place rugs_Simon_MD_101@0,0,0 rugs_Simon_MD_100@0,1,0 rugs_Simon_MD_99@0,2,0
+# [final_33] subzero_unbreakable_window_01: arched window, W wall, two halves of the arch; needs line 9371 (item 0-3) dropped (sure)
+place subzero_unbreakable_window_01_2@0,0,0 subzero_unbreakable_window_01_0@0,1,0
+# [final_34] subzero_unbreakable_window_01: arched window, N wall, two halves of the arch; needs line 9371 (item 0-3) dropped (sure)
+place subzero_unbreakable_window_01_1@0,0,0 subzero_unbreakable_window_01_3@1,0,0
+# object_snow_overlay_02 leftovers of mixed items 23167 / 23170 / 23162 once the gothic windows are pulled out: one item per window kind (W/N facings)
+item object_snow_overlay_02_142 object_snow_overlay_02_143
+item object_snow_overlay_02_144 object_snow_overlay_02_145
+item object_snow_overlay_02_146 object_snow_overlay_02_147
+item object_snow_overlay_02_174 object_snow_overlay_02_175
+item object_snow_overlay_02_176 object_snow_overlay_02_177
+# pert_doors_fire_1: 16-23 are two SINGLE fire doors (closed W, closed N, open W, open N each; open leaf shows the other face): bar-side door 16-19 and sign-side door 20-23. Their leaves were mixed across items 19156/19158/19159/19160 (likely)
+item pert_doors_fire_1_16 pert_doors_fire_1_17 pert_doors_fire_1_18 pert_doors_fire_1_19
+item pert_doors_fire_1_20 pert_doors_fire_1_21 pert_doors_fire_1_22 pert_doors_fire_1_23
+# [final_1] recreational_sports_01: basketball hoop facing S (rim toward viewer), backboard 24 one level up over the tall double post 105 standing behind it. 105 spreads along x like the board, and the game's tileGeometry puts it just north of the board (sure)
+place recreational_sports_01_24@0,0,1 recreational_sports_01_105@0,0,0
+# [final_2] recreational_sports_01: basketball hoop facing E, backboard 25 one level up over the tall double post 106 (spreads along y, west of the board per tileGeometry) (sure)
+place recreational_sports_01_25@0,0,1 recreational_sports_01_106@0,0,0
+# [final_3] recreational_sports_01: basketball hoop facing N (seen from behind), backboard 26 one level up over single centre pole 32; the pole meets the rear mounting bracket (sure)
+place recreational_sports_01_26@0,0,1 recreational_sports_01_32@0,0,0
+# [final_4] recreational_sports_01: basketball hoop facing W (seen from behind), backboard 27 one level up over single centre pole 33 (32 and 33 are near-identical copies) (sure)
+place recreational_sports_01_27@0,0,1 recreational_sports_01_33@0,0,0
+# fixtures_doors_Simon_MD 8-15: white grid glass French double door; closed leaves meet at the strip on 12/13 (checked by render)
+place fixtures_doors_Simon_MD_12@0,0,0 fixtures_doors_Simon_MD_8@0,1,0
+place fixtures_doors_Simon_MD_13@0,0,0 fixtures_doors_Simon_MD_9@1,0,0
+# its open leaves, each on its own square
+item fixtures_doors_Simon_MD_10 fixtures_doors_Simon_MD_11 fixtures_doors_Simon_MD_14 fixtures_doors_Simon_MD_15
+# leftover of old line 11252 (snow overlay item minus boulder tile 11)
+item object_snow_overlay_02_34 object_snow_overlay_02_42 object_snow_overlay_02_47
