@@ -1,0 +1,835 @@
+blackwood2_40	signs/letters	restaurant	-	The Dutch van der Linde red lettering
+blackwood2_41	signs/letters	restaurant	-	The Dutch van der Linde red lettering
+blackwood2_42	signs/letters	restaurant	-	The Dutch van der Linde red lettering
+blackwood2_43	signs/letters	restaurant	-	The Dutch van der Linde red lettering
+blackwood2_44	signs/letters	restaurant	-	The Dutch van der Linde red lettering
+melos_tiles_doors_02_44	doors/single	-	-	Off-white door with small window
+melos_tiles_doors_02_52	doors/single	-	-	Plain off-white door
+melos_tiles_doors_02_53	doors/single	-	-	Plain off-white door
+melos_tiles_doors_02_54	doors/single	-	-	Plain off-white door
+melos_tiles_doors_02_55	doors/single	-	-	Plain off-white door
+melos_tiles_doors_02_45	doors/single	-	-	Off-white door with small window
+melos_tiles_doors_02_46	doors/single	-	-	Off-white door with small window
+melos_tiles_doors_02_47	doors/single	-	-	Off-white door with small window
+melos_tiles_doors_02_68	doors/single	-	classic	Brown door with diamond window
+melos_tiles_doors_02_71	doors/single	-	classic	Brown door with diamond window
+melos_tiles_doors_02_72	doors/single	-	classic	Black door with diamond window
+melos_tiles_doors_02_75	doors/single	-	classic	Black door with diamond window
+melos_tiles_doors_02_73	doors/single	-	classic	Black door with diamond window
+melos_tiles_doors_02_74	doors/single	-	classic	Black door with diamond window
+melos_tiles_doors_02_76	doors/single	-	classic	Grey door with diamond window
+melos_tiles_doors_02_79	doors/single	-	classic	Grey door with diamond window
+melos_tiles_doors_02_78	doors/single	-	classic	Grey door with diamond window
+melos_tiles_doors_02_84	doors/single	-	classic,luxury	Brown door with green stained glass
+melos_tiles_doors_02_85	doors/single	-	classic,luxury	Brown door with green stained glass
+melos_tiles_doors_02_86	doors/single	-	classic,luxury	Brown door with green stained glass
+melos_tiles_doors_02_87	doors/single	-	classic,luxury	Brown door with green stained glass
+melos_tiles_doors_02_88	doors/single	-	classic,luxury	Brown door with blue leaded glass
+melos_tiles_doors_02_89	doors/single	-	classic,luxury	Brown door with blue leaded glass
+melos_tiles_doors_02_90	doors/single	-	classic,luxury	Brown door with blue leaded glass
+melos_tiles_doors_02_91	doors/single	-	classic,luxury	Brown door with blue leaded glass
+melos_tiles_doors_02_92	doors/single	-	classic,luxury	Brown door with diamond leaded glass
+melos_tiles_doors_02_93	doors/single	-	classic,luxury	Brown door with diamond leaded glass
+melos_tiles_doors_02_94	doors/single	-	classic,luxury	Brown door with diamond leaded glass
+melos_tiles_doors_02_95	doors/single	-	classic,luxury	Brown door with diamond leaded glass
+melos_tiles_doors_04a_16	doors/single	shop	rundown	Rust-red barred door, boarded
+melos_tiles_doors_04a_17	doors/single	shop	rundown	Rust-red barred door, boarded
+melos_tiles_doors_04a_18	doors/single	shop	rundown	Rust-red barred door, boarded
+melos_tiles_doors_04a_19	doors/single	shop	rundown	Rust-red barred door, boarded
+melos_tiles_doors_04a_20	doors/single	shop	rundown	Yellow barred shop door
+melos_tiles_doors_04a_21	doors/single	shop	rundown	Yellow barred shop door
+melos_tiles_doors_04a_22	doors/single	shop	rundown	Yellow barred shop door
+melos_tiles_doors_04a_23	doors/single	shop	rundown	Yellow barred shop door
+melos_tiles_doors_04a_36	doors/single	shop	rundown	Blue barred shop door
+melos_tiles_doors_04a_39	doors/single	shop	rundown	Blue barred shop door
+melos_tiles_doors_04a_37	doors/single	shop	rundown	Blue barred shop door
+melos_tiles_doors_04a_38	doors/single	shop	rundown	Blue barred shop door
+melos_tiles_doors_04a_48	doors/single	shop	rundown	Red barred door, Beware of the Dog
+melos_tiles_doors_04a_49	doors/single	shop	rundown	Red barred door, Beware of the Dog
+melos_tiles_doors_04a_52	doors/single	shop	rundown	Red barred door with Closed sign
+melos_tiles_doors_04a_53	doors/single	shop	rundown	Red barred door with Closed sign
+melos_tiles_doors_04a_54	doors/single	shop	rundown	Red barred door with Closed sign
+melos_tiles_doors_04a_55	doors/single	shop	rundown	Red barred door with Closed sign
+melos_tiles_doors_04a_101	doors/single	shop	rundown	Grey door with shutter blind
+melos_tiles_doors_04a_102	doors/single	shop	rundown	Grey door with shutter blind
+melos_tiles_doors_locked_01_0	doors/single	-	-	White six-panel door (locked)
+melos_tiles_doors_locked_01_1	doors/single	-	-	White six-panel door (locked)
+melos_tiles_doors_locked_01_2	doors/single	-	-	White six-panel door (locked)
+melos_tiles_doors_locked_01_3	doors/single	-	-	White six-panel door (locked)
+melos_tiles_doors_locked_01_24	doors/single	-	-	White door, four-pane window (locked)
+melos_tiles_doors_locked_01_25	doors/single	-	-	White door, four-pane window (locked)
+melos_tiles_doors_locked_01_48	doors/single	-	-	White panel door, peephole (locked)
+melos_tiles_doors_locked_01_49	doors/single	-	-	White panel door, peephole (locked)
+melos_tiles_doors_locked_01_50	doors/single	-	-	White panel door, peephole (locked)
+melos_tiles_doors_locked_01_51	doors/single	-	-	White panel door, peephole (locked)
+melos_tiles_doors_locked_01_26	doors/single	-	-	White door, four-pane window (locked)
+melos_tiles_doors_locked_01_27	doors/single	-	-	White door, four-pane window (locked)
+melos_tiles_doors_locked_01_85	doors/single	industrial	-	Off-white metal door (locked)
+melos_tiles_doors_locked_01_86	doors/single	industrial	-	Off-white metal door (locked)
+melos_tiles_doors_locked_01_87	doors/single	industrial	-	Off-white metal door (locked)
+melos_tiles_doors_locked_01_116	doors/security	industrial,public	-	White door, barred window (locked)
+melos_tiles_doors_locked_01_117	doors/security	industrial,public	-	White door, barred window (locked)
+melos_tiles_doors_locked_01_118	doors/security	industrial,public	-	White door, barred window (locked)
+melos_tiles_doors_locked_01_119	doors/security	industrial,public	-	White door, barred window (locked)
+melos_tiles_doors_locked_01b_16	doors/single	shop	rundown	Rust-red barred door, boarded (locked)
+melos_tiles_doors_locked_01b_17	doors/single	shop	rundown	Rust-red barred door, boarded (locked)
+melos_tiles_doors_locked_01b_18	doors/single	shop	rundown	Rust-red barred door, boarded (locked)
+melos_tiles_doors_locked_01b_19	doors/single	shop	rundown	Rust-red barred door, boarded (locked)
+melos_tiles_doors_locked_01b_20	doors/single	shop	rundown	Yellow barred shop door (locked)
+melos_tiles_doors_locked_01b_21	doors/single	shop	rundown	Yellow barred shop door (locked)
+melos_tiles_doors_locked_01b_22	doors/single	shop	rundown	Yellow barred shop door (locked)
+melos_tiles_doors_locked_01b_23	doors/single	shop	rundown	Yellow barred shop door (locked)
+melos_tiles_doors_locked_01b_36	doors/single	shop	rundown	Blue barred shop door (locked)
+melos_tiles_doors_locked_01b_39	doors/single	shop	rundown	Blue barred shop door (locked)
+melos_tiles_doors_locked_01b_37	doors/single	shop	rundown	Blue barred shop door (locked)
+melos_tiles_doors_locked_01b_38	doors/single	shop	rundown	Blue barred shop door (locked)
+melos_tiles_doors_locked_01b_48	doors/single	shop	rundown	Red barred Beware of Dog door (locked)
+melos_tiles_doors_locked_01b_49	doors/single	shop	rundown	Red barred Beware of Dog door (locked)
+melos_tiles_doors_locked_01b_52	doors/single	shop	rundown	Red barred Closed door (locked)
+melos_tiles_doors_locked_01b_53	doors/single	shop	rundown	Red barred Closed door (locked)
+melos_tiles_doors_locked_01b_54	doors/single	shop	rundown	Red barred Closed door (locked)
+melos_tiles_doors_locked_01b_55	doors/single	shop	rundown	Red barred Closed door (locked)
+melos_tiles_doors_locked_01b_101	doors/single	shop	rundown	Grey shutter-blind door (locked)
+melos_tiles_doors_locked_01b_102	doors/single	shop	rundown	Grey shutter-blind door (locked)
+industry_02_overgrown_Simon_MD_29	industrial/other	industrial	rundown	Rusty air duct section
+industry_02_overgrown_Simon_MD_132	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_189	clutter/trash	industrial,street	-	Trash pile
+industry_02_overgrown_Simon_MD_210	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_overgrown_Simon_MD_218	clutter/trash	industrial,street	-	Trash pile
+industry_02_overgrown_Simon_MD_235	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_overgrown_Simon_MD_31	industrial/other	industrial	rundown	Rusty air duct elbow
+industry_02_overgrown_Simon_MD_78	walls/metal	industrial	industrial,rundown	Riveted metal wall panel
+industry_02_overgrown_Simon_MD_81	walls/metal	industrial	industrial,rundown	Riveted metal wall with warning label
+industry_02_overgrown_Simon_MD_86	walls/metal	industrial	industrial,rundown	Riveted metal wall with warning label
+industry_02_overgrown_Simon_MD_96	industrial/machines	industrial,military	industrial,rundown	Control panel wall unit
+industry_02_overgrown_Simon_MD_97	industrial/machines	industrial,military	industrial,rundown	Control panel wall unit
+industry_02_overgrown_Simon_MD_105	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_106	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_114	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_120	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_121	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_119	industrial/power	industrial	rundown	Ribbed insulator
+industry_02_overgrown_Simon_MD_187	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_overgrown_Simon_MD_221	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_overgrown_Simon_MD_229	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_overgrown_Simon_MD_243	kitchen/stoves	industrial,kitchen	rundown	Grimy old wood stove
+industry_02_overgrown_Simon_MD_128	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_129	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_130	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_131	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_133	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_134	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_135	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_136	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_137	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_138	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_139	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_140	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_141	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_142	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_143	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_147	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_155	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_172	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_173	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_174	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_175	industrial/machines	industrial	rundown	Conveyor belt set
+industry_02_overgrown_Simon_MD_203	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_overgrown_Simon_MD_204	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_overgrown_Simon_MD_246	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_overgrown_Simon_MD_190	clutter/trash	industrial,street	-	Box of trash
+industry_02_overgrown_Simon_MD_191	clutter/trash	industrial,street	-	Scattered litter
+industry_02_overgrown_Simon_MD_192	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_overgrown_Simon_MD_193	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_overgrown_Simon_MD_195	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_overgrown_Simon_MD_198	clutter/trash	industrial,street	-	Box of trash
+industry_02_overgrown_Simon_MD_200	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_overgrown_Simon_MD_217	clutter/trash	industrial,street	-	Box of trash
+industry_02_overgrown_Simon_MD_220	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_overgrown_Simon_MD_225	clutter/trash	industrial,street	-	Box of trash
+industry_02_overgrown_Simon_MD_228	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_overgrown_Simon_MD_230	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_overgrown_Simon_MD_231	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_overgrown_Simon_MD_238	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_overgrown_Simon_MD_239	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_overgrown_Simon_MD_197	clutter/trash	industrial,street	-	Trash pile
+industry_02_overgrown_Simon_MD_226	clutter/trash	industrial,street	-	Trash pile
+industry_02_overgrown_Simon_MD_199	clutter/trash	industrial,street	-	Scattered litter
+industry_02_overgrown_Simon_MD_201	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_overgrown_Simon_MD_216	clutter/trash	industrial,street	-	Scattered litter
+industry_02_overgrown_Simon_MD_224	clutter/trash	industrial,street	-	Scattered litter
+industry_02_overgrown_Simon_MD_202	electronics/computers	industrial,office	rundown	Old CRT monitor
+industry_02_overgrown_Simon_MD_247	electronics/computers	industrial,office	rundown	Old CRT monitor
+industry_02_overgrown_Simon_MD_205	kitchen/small	industrial,kitchen	rundown	Grimy toaster
+industry_02_overgrown_Simon_MD_244	kitchen/small	industrial,kitchen	rundown	Grimy toaster
+industry_02_overgrown_Simon_MD_206	kitchen/stoves	industrial,kitchen	rundown	Grimy old wood stove
+industry_02_overgrown_Simon_MD_233	kitchen/stoves	industrial,kitchen	rundown	Grimy old wood stove
+industry_02_overgrown_Simon_MD_208	electronics/computers	industrial,office	rundown	Old CRT monitor
+industry_02_overgrown_Simon_MD_237	electronics/computers	industrial,office	rundown	Old CRT monitor
+industry_02_overgrown_Simon_MD_211	kitchen/small	industrial,kitchen	rundown	Grimy toaster
+industry_02_overgrown_Simon_MD_234	kitchen/small	industrial,kitchen	rundown	Grimy toaster
+industry_02_overgrown_Simon_MD_245	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_Simon_MD_189	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_197	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_218	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_226	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_28	industrial/other	industrial	-	Air duct section
+industry_02_Simon_MD_29	industrial/other	industrial	-	Air duct section
+industry_02_Simon_MD_132	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_134	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_135	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_136	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_137	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_138	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_139	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_141	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_142	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_143	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_172	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_173	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_174	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_175	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_204	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_Simon_MD_210	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_Simon_MD_235	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_Simon_MD_245	kitchen/small	industrial,kitchen	rundown	Grimy microwave
+industry_02_Simon_MD_78	walls/metal	industrial	industrial	Riveted metal wall panel
+industry_02_Simon_MD_89	walls/metal	industrial	industrial	Riveted metal wall panel
+industry_02_Simon_MD_79	walls/metal	industrial	industrial	Plain steel wall panel
+industry_02_Simon_MD_88	walls/metal	industrial	industrial	Plain steel wall panel
+industry_02_Simon_MD_149	stairs/supports	industrial	-	Steel support posts
+industry_02_Simon_MD_150	stairs/supports	industrial	-	Steel support posts
+industry_02_Simon_MD_157	walls/wood	industrial	-	Wooden slat wall panel
+industry_02_Simon_MD_158	walls/wood	industrial	-	Wooden slat wall panel
+industry_02_Simon_MD_159	walls/wood	industrial	-	Wooden slat wall panel
+industry_02_Simon_MD_80	walls/metal	industrial	industrial	Riveted metal wall with fuse box
+industry_02_Simon_MD_81	walls/metal	industrial	industrial	Riveted metal wall with warning label
+industry_02_Simon_MD_82	walls/metal	industrial	industrial	Riveted metal wall panel
+industry_02_Simon_MD_85	walls/metal	industrial	industrial	Riveted metal wall panel
+industry_02_Simon_MD_86	walls/metal	industrial	industrial	Riveted metal wall with warning label
+industry_02_Simon_MD_87	walls/metal	industrial	industrial	Riveted metal wall with fuse box
+industry_02_Simon_MD_209	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_Simon_MD_236	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_Simon_MD_246	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_Simon_MD_105	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_106	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_107	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_116	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_117	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_118	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_120	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_121	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_108	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_109	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_110	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_111	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_112	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_113	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_114	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_115	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_122	stairs/supports	industrial	-	Thin metal rods
+industry_02_Simon_MD_128	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_129	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_130	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_131	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_133	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_140	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_147	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_155	industrial/machines	industrial	-	Conveyor belt set
+industry_02_Simon_MD_176	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_177	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_178	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_179	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_180	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_181	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_182	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_186	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_Simon_MD_194	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_Simon_MD_214	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_215	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_221	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_Simon_MD_222	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_223	clutter/junk	industrial	-	Crushed scrap metal bale
+industry_02_Simon_MD_229	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_Simon_MD_187	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_Simon_MD_195	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_Simon_MD_220	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_Simon_MD_228	clutter/trash	industrial,street	-	Black garbage bag with litter
+industry_02_Simon_MD_188	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_190	clutter/trash	industrial,street	-	Box of trash
+industry_02_Simon_MD_191	clutter/trash	industrial,street	-	Scattered litter
+industry_02_Simon_MD_192	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_Simon_MD_193	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_Simon_MD_196	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_198	clutter/trash	industrial,street	-	Box of trash
+industry_02_Simon_MD_199	clutter/trash	industrial,street	-	Scattered litter
+industry_02_Simon_MD_200	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_Simon_MD_201	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_Simon_MD_216	clutter/trash	industrial,street	-	Scattered litter
+industry_02_Simon_MD_217	clutter/trash	industrial,street	-	Box of trash
+industry_02_Simon_MD_219	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_224	clutter/trash	industrial,street	-	Scattered litter
+industry_02_Simon_MD_225	clutter/trash	industrial,street	-	Box of trash
+industry_02_Simon_MD_227	clutter/trash	industrial,street	-	Trash pile
+industry_02_Simon_MD_230	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_Simon_MD_231	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_Simon_MD_238	clutter/trash	industrial,street	-	Trash pile with broken planks
+industry_02_Simon_MD_239	clutter/trash	industrial,street	-	Scattered newspapers
+industry_02_Simon_MD_203	electronics/tv	industrial,living	rundown	Old grey CRT TV
+signs_one-off_01_0	signs/letters	medical	-	Cortman Medical lettering sign
+signs_one-off_01_1	signs/letters	medical	-	Cortman Medical lettering sign
+signs_one-off_01_2	signs/letters	medical	-	Cortman Medical lettering sign
+signs_one-off_01_3	signs/letters	medical	-	Cortman Medical lettering sign
+signs_one-off_01_4	signs/letters	medical	-	Cortman Medical lettering sign
+signs_one-off_01_96	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_97	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_98	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_99	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_103	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_111	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_64	signs/shop	shop	-	Guns-a-Blazinn sign
+signs_one-off_01_65	signs/shop	shop	-	Guns-a-Blazinn sign
+signs_one-off_01_66	signs/shop	shop	-	Guns-a-Blazinn sign
+signs_one-off_01_80	signs/shop	medical	-	Rosewood Medical sign
+signs_one-off_01_81	signs/shop	medical	-	Rosewood Medical sign
+signs_one-off_01_82	signs/shop	medical	-	Rosewood Medical sign
+signs_one-off_01_83	signs/shop	medical	-	Rosewood Medical sign
+signs_one-off_01_84	signs/shop	medical	-	Rosewood Medical sign
+signs_one-off_01_88	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_89	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_90	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_91	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_92	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_93	signs/letters	public	-	March Ridge Community Center lettering
+signs_one-off_01_100	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_101	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_102	signs/letters	shop,farm	-	Farming & Rural Supply lettering
+signs_one-off_01_112	signs/shop	hotel	-	Riverside Suites sign
+signs_one-off_01_113	signs/shop	hotel	-	Riverside Suites sign
+signs_one-off_01_114	signs/shop	hotel	-	Riverside Suites sign
+signs_one-off_01_on_64	signs/shop	shop	-	Guns-a-Blazinn sign (lit)
+signs_one-off_01_on_65	signs/shop	shop	-	Guns-a-Blazinn sign (lit)
+signs_one-off_01_on_66	signs/shop	shop	-	Guns-a-Blazinn sign (lit)
+signs_one-off_01_on_106	signs/shop	auto,street	-	Nolan's Used Cars sign (lit)
+signs_one-off_01_on_107	signs/shop	auto,street	-	Nolan's Used Cars sign (lit)
+signs_one-off_01_on_108	signs/shop	auto,street	-	Nolan's Used Cars sign (lit)
+signs_one-off_01_on_112	signs/shop	hotel	-	Riverside Suites sign (lit)
+signs_one-off_01_on_113	signs/shop	hotel	-	Riverside Suites sign (lit)
+signs_one-off_01_on_114	signs/shop	hotel	-	Riverside Suites sign (lit)
+signs_one-off_02_5	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_8	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_20	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_21	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_22	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_23	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_32	signs/shop	shop	-	Zac's Hardware sign
+signs_one-off_02_33	signs/shop	shop	-	Zac's Hardware sign
+signs_one-off_02_34	signs/shop	shop	-	Zac's Hardware sign
+signs_one-off_02_35	signs/shop	shop	-	Zac's Hardware sign
+signs_one-off_02_36	signs/shop	shop	-	Zac's Hardware sign
+signs_one-off_02_50	signs/shop	office	-	Account green sign
+signs_one-off_02_56	signs/shop	office	-	Account green sign
+signs_one-off_02_57	signs/letters	restaurant,sports	-	The Slugger lettering
+signs_one-off_02_58	signs/letters	restaurant,sports	-	The Slugger lettering
+signs_one-off_02_59	signs/letters	restaurant,sports	-	The Slugger lettering
+signs_one-off_02_60	signs/letters	restaurant,sports	-	The Slugger lettering
+signs_one-off_02_64	signs/neon	restaurant,fun	-	Live Music neon sign
+signs_one-off_02_65	signs/neon	restaurant,fun	-	Live Music neon sign
+signs_one-off_02_80	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_81	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_82	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_83	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_84	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_85	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_86	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_87	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_88	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_89	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_90	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_91	signs/letters	hotel	luxury	The Havisham Hotel Suites lettering
+signs_one-off_02_92	signs/shop	shop	luxury	Exquisite Pearl Fine Jewelry sign
+signs_one-off_02_93	signs/shop	shop	luxury	Exquisite Pearl Fine Jewelry sign
+signs_one-off_02_94	signs/shop	shop	luxury	Exquisite Pearl Fine Jewelry sign
+signs_one-off_02_95	signs/shop	shop	luxury	Exquisite Pearl Fine Jewelry sign
+signs_one-off_02_96	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_97	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_99	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_100	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_104	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_105	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_106	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_107	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_98	signs/letters	hotel	luxury	Gold script letter H
+signs_one-off_02_288	signs/letters	church	-	First Baptist Chapel lettering
+signs_one-off_02_289	signs/letters	church	-	First Baptist Chapel lettering
+signs_one-off_02_290	signs/letters	church	-	First Baptist Chapel lettering
+signs_one-off_02_291	signs/letters	church	-	First Baptist Chapel lettering
+signs_one-off_02_292	signs/letters	church	-	First Baptist Chapel lettering
+signs_one-off_02_113	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_114	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_115	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_116	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_117	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_118	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_119	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign
+signs_one-off_02_122	signs/letters	office	classic	Raney & Daye Investment Firm lettering
+signs_one-off_02_123	signs/letters	office	classic	Raney & Daye Investment Firm lettering
+signs_one-off_02_124	signs/letters	office	classic	Raney & Daye Investment Firm lettering
+signs_one-off_02_125	signs/letters	office	classic	Raney & Daye Investment Firm lettering
+signs_one-off_02_165	signs/shop	office	-	Marple & Christie Legal Services sign
+signs_one-off_02_196	signs/shop	office	-	Marple & Christie Legal Services sign
+signs_one-off_02_197	signs/shop	office	-	Marple & Christie Legal Services sign
+signs_one-off_02_198	signs/shop	office	-	Marple & Christie Legal Services sign
+signs_one-off_02_199	signs/shop	office	-	Marple & Christie Legal Services sign
+signs_one-off_02_176	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_177	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_178	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_179	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_180	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_181	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_184	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_185	signs/letters	sports	classic	Wellington Heights Golf Club lettering
+signs_one-off_02_192	signs/shop	restaurant	rustic	Rosewood Country Buffet sign
+signs_one-off_02_193	signs/shop	restaurant	rustic	Rosewood Country Buffet sign
+signs_one-off_02_194	signs/shop	restaurant	rustic	Rosewood Country Buffet sign
+signs_one-off_02_195	signs/shop	restaurant	rustic	Rosewood Country Buffet sign
+signs_one-off_02_200	signs/shop	restaurant	retro	Jenny's Table diner sign
+signs_one-off_02_201	signs/shop	restaurant	retro	Jenny's Table diner sign
+signs_one-off_02_202	signs/shop	restaurant	retro	Jenny's Table diner sign
+signs_one-off_02_203	signs/shop	restaurant	retro	Jenny's Table diner sign
+signs_one-off_02_269	signs/shop	industrial	-	L&B Warehousing sign
+signs_one-off_02_270	signs/shop	industrial	-	L&B Warehousing sign
+signs_one-off_02_272	signs/shop	industrial	-	L&B Warehousing sign
+signs_one-off_02_273	signs/shop	industrial	-	L&B Warehousing sign
+signs_one-off_02_279	signs/letters	industrial	-	Clark Storage stencil lettering
+signs_one-off_02_285	signs/letters	industrial	-	Clark Storage stencil lettering
+signs_one-off_02_286	signs/letters	industrial	-	Clark Storage stencil lettering
+signs_one-off_02_287	signs/letters	industrial	-	Clark Storage stencil lettering
+signs_one-off_02_295	signs/letters	industrial	-	Clark Storage stencil lettering
+signs_one-off_02_304	signs/letters	industrial	-	Stor-A-Max lettering
+signs_one-off_02_305	signs/letters	industrial	-	Stor-A-Max lettering
+signs_one-off_02_334	signs/letters	public	-	J. Tinsley Elementary School lettering
+signs_one-off_02_335	signs/letters	public	-	J. Tinsley Elementary School lettering
+signs_one-off_02_342	signs/letters	public	-	J. Tinsley Elementary School lettering
+signs_one-off_02_348	signs/letters	church	-	Eternal Light Chapel lettering
+signs_one-off_02_349	signs/letters	church	-	Eternal Light Chapel lettering
+signs_one-off_02_350	signs/letters	church	-	Eternal Light Chapel lettering
+signs_one-off_02_352	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_353	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_354	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_355	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_356	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_357	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_358	signs/letters	industrial,auto	-	Junk Baron scrap metal lettering
+signs_one-off_02_416	signs/shop	shop,garden	-	Thumbs of Green garden shop sign
+signs_one-off_02_419	signs/shop	shop,garden	-	Thumbs of Green garden shop sign
+signs_one-off_02_417	signs/shop	shop,garden	-	Thumbs of Green garden shop sign
+signs_one-off_02_418	signs/shop	shop,garden	-	Thumbs of Green garden shop sign
+signs_one-off_02_435	signs/shop	shop	-	Sooky's green sign
+signs_one-off_02_436	signs/shop	shop	-	Sooky's green sign
+signs_one-off_02_437	signs/shop	shop	-	Sooky's green sign
+signs_one-off_02_448	signs/shop	restaurant	medieval	Mead, Drink and Bloody Merry sign
+signs_one-off_02_468	signs/shop	shop	-	Electron House electronics sign
+signs_one-off_02_469	signs/shop	shop	-	Electron House electronics sign
+signs_one-off_02_470	signs/shop	shop	-	Electron House electronics sign
+signs_one-off_02_471	signs/shop	shop	-	Electron House electronics sign
+signs_one-off_02_476	signs/letters	restaurant	classic	Supper Delight gold script lettering
+signs_one-off_02_477	signs/letters	restaurant	classic	Supper Delight gold script lettering
+signs_one-off_02_478	signs/letters	restaurant	classic	Supper Delight gold script lettering
+signs_one-off_02_479	signs/letters	restaurant	classic	Supper Delight gold script lettering
+signs_one-off_02_485	signs/shop	shop,restaurant	retro	Jimmy's blue script sign
+signs_one-off_02_486	signs/shop	shop,restaurant	retro	Jimmy's blue script sign
+signs_one-off_02_487	signs/shop	shop,restaurant	retro	Jimmy's blue script sign
+signs_one-off_02_496	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_497	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_498	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_499	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_500	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_501	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_502	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_503	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_504	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_506	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_507	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_508	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_509	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_505	signs/letters	auto	-	Upscale Mobility Auto lettering
+signs_one-off_02_on_5	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_7	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_8	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_14	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_15	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_6	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_24	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_25	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_26	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_27	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_28	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_29	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_31	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_37	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_39	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_30	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_38	signs/letters	fun	-	Fun Xtreme lettering (lit)
+signs_one-off_02_on_64	signs/neon	restaurant,fun	-	Live Music neon sign (lit)
+signs_one-off_02_on_65	signs/neon	restaurant,fun	-	Live Music neon sign (lit)
+signs_one-off_02_on_113	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_114	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_115	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_116	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_117	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_118	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_119	signs/shop	shop,restaurant	playful	Milk Monarchy cow-print sign (lit)
+signs_one-off_02_on_416	signs/shop	shop,garden	-	Thumbs of Green garden shop sign (lit)
+signs_one-off_02_on_417	signs/shop	shop,garden	-	Thumbs of Green garden shop sign (lit)
+signs_one-off_02_on_418	signs/shop	shop,garden	-	Thumbs of Green garden shop sign (lit)
+signs_one-off_02_on_419	signs/shop	shop,garden	-	Thumbs of Green garden shop sign (lit)
+signs_one-off_02_on_468	signs/shop	shop	-	Electron House electronics sign (lit)
+signs_one-off_02_on_469	signs/shop	shop	-	Electron House electronics sign (lit)
+signs_one-off_02_on_470	signs/shop	shop	-	Electron House electronics sign (lit)
+signs_one-off_02_on_471	signs/shop	shop	-	Electron House electronics sign (lit)
+signs_one-off_03_0	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_1	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_2	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_3	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_19	signs/letters	-	-	Faint script lettering
+signs_one-off_03_20	signs/letters	-	-	Faint script lettering
+signs_one-off_03_57	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_58	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_59	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_64	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_65	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_66	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_67	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_68	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_69	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_70	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_71	signs/letters	public	classic	County Clerk and Records gold lettering
+signs_one-off_03_72	signs/shop	office	-	Greenwood Office Building sign
+signs_one-off_03_73	signs/shop	office	-	Greenwood Office Building sign
+signs_one-off_03_74	signs/shop	office	-	Greenwood Office Building sign
+signs_one-off_03_75	signs/shop	office	-	Greenwood Office Building sign
+signs_one-off_03_76	signs/letters	church	classic	Church of the Risen Christ lettering
+signs_one-off_03_77	signs/letters	church	classic	Church of the Risen Christ lettering
+signs_one-off_03_78	signs/letters	church	classic	Church of the Risen Christ lettering
+signs_one-off_03_79	signs/letters	church	classic	Church of the Risen Christ lettering
+signs_one-off_03_102	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_112	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_113	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_114	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_115	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_116	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_117	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_118	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_119	signs/letters	public,fun	-	Romero Performing Arts lettering
+signs_one-off_03_103	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_128	signs/shop	restaurant	-	O'Brien's Kitchen sign
+signs_one-off_03_129	signs/shop	restaurant	-	O'Brien's Kitchen sign
+signs_one-off_03_130	signs/shop	restaurant	-	O'Brien's Kitchen sign
+signs_one-off_03_131	signs/shop	restaurant	-	O'Brien's Kitchen sign
+signs_one-off_03_132	signs/shop	restaurant	-	O'Brien's Kitchen sign
+signs_one-off_03_135	signs/shop	shop	-	Barber of Yorke sign
+signs_one-off_03_141	signs/shop	shop	-	Barber of Yorke sign
+signs_one-off_03_142	signs/shop	shop	-	Barber of Yorke sign
+signs_one-off_03_143	signs/shop	shop	-	Barber of Yorke sign
+signs_one-off_03_144	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_145	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_146	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_152	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_153	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_154	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_155	signs/shop	office	retro	93.2 LBMW Radio sign
+signs_one-off_03_156	signs/shop	shop,industrial	-	A&S Trading Co. sign
+signs_one-off_03_157	signs/shop	shop,industrial	-	A&S Trading Co. sign
+signs_one-off_03_158	signs/shop	shop,industrial	-	A&S Trading Co. sign
+signs_one-off_03_184	signs/letters	shop	-	Cardinal Plaza lettering
+signs_one-off_03_185	signs/letters	shop	-	Cardinal Plaza lettering
+signs_one-off_03_186	signs/letters	shop	-	Cardinal Plaza lettering
+signs_one-off_03_187	signs/letters	shop	-	Cardinal Plaza lettering
+signs_one-off_03_208	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_209	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_216	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_210	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_211	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_212	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_213	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_214	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_215	signs/shop	church	classic	St. Michael's Cathedral sign
+signs_one-off_03_217	signs/letters	restaurant	-	Red Brick Restaurant lettering
+signs_one-off_03_218	signs/letters	restaurant	-	Red Brick Restaurant lettering
+signs_one-off_03_219	signs/letters	restaurant	-	Red Brick Restaurant lettering
+signs_one-off_03_220	signs/letters	restaurant	-	Red Brick Restaurant lettering
+signs_one-off_03_232	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_233	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_234	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_235	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_236	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_237	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_238	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_239	signs/letters	office	classic	Bateman Office Building gold lettering
+signs_one-off_03_270	signs/letters	public	classic	LSU Library lettering
+signs_one-off_03_271	signs/letters	public	classic	LSU Library lettering
+signs_one-off_03_252	walls/stone	-	-	Stone sign base wall
+signs_one-off_03_253	walls/stone	-	-	Stone sign base wall
+signs_one-off_03_254	walls/stone	-	-	Stone sign base wall
+signs_one-off_03_256	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_259	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_260	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_261	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_263	signs/letters	public	classic	LSU Library lettering
+blackwood2_32	signs/shop	shop	-	Vanessa & Berry greengrocer sign
+blackwood2_33	signs/shop	shop	-	Vanessa & Berry greengrocer sign
+blackwood2_34	signs/shop	shop	-	Vanessa & Berry greengrocer sign
+blackwood2_35	signs/shop	shop	-	Vanessa & Berry greengrocer sign
+melos_tiles_doors_02_4	doors/single	-	classic	White six-panel door
+melos_tiles_doors_02_5	doors/single	-	classic	White six-panel door
+melos_tiles_doors_02_6	doors/single	-	classic	White six-panel door
+melos_tiles_doors_02_7	doors/single	-	classic	White six-panel door
+melos_tiles_doors_02_64	doors/single	-	classic	White door with diamond window
+melos_tiles_doors_02_65	doors/single	-	classic	White door with diamond window
+melos_tiles_doors_02_66	doors/single	-	classic	White door with diamond window
+melos_tiles_doors_02_67	doors/single	-	classic	White door with diamond window
+melos_tiles_doors_02_121	doors/single	-	classic	White door with six-pane window
+melos_tiles_doors_02_122	doors/single	-	classic	White door with six-pane window
+melos_tiles_doors_02_123	doors/single	-	classic	White door with six-pane window
+melos_tiles_doors_02_36	doors/single	-	-	Grey door with small window
+melos_tiles_doors_02_37	doors/single	-	-	Grey door with small window
+melos_tiles_doors_02_38	doors/single	-	-	Grey door with small window
+melos_tiles_doors_02_39	doors/single	-	-	Grey door with small window
+melos_tiles_doors_02_77	doors/single	-	classic	Grey door with diamond window
+melos_tiles_doors_02_81	doors/single	-	-	Off-white door with tall window
+melos_tiles_doors_02_40	doors/single	-	-	Brown door with small window
+melos_tiles_doors_02_41	doors/single	-	-	Brown door with small window
+melos_tiles_doors_02_42	doors/single	-	-	Brown door with small window
+melos_tiles_doors_02_43	doors/single	-	-	Brown door with small window
+melos_tiles_doors_02_56	doors/single	-	-	Plain brown door
+melos_tiles_doors_02_57	doors/single	-	-	Plain brown door
+melos_tiles_doors_02_58	doors/single	-	-	Plain brown door
+melos_tiles_doors_02_59	doors/single	-	-	Plain brown door
+melos_tiles_doors_02_70	doors/single	-	classic	Brown door with diamond window
+melos_tiles_doors_02_69	doors/single	-	classic	Brown door with diamond window
+melos_tiles_doors_02_80	doors/single	-	-	Off-white door with tall window
+melos_tiles_doors_02_83	doors/single	-	-	Off-white door with tall window
+melos_tiles_doors_02_82	doors/single	-	-	Off-white door with tall window
+melos_tiles_doors_02_96	doors/single	-	retro	White glass door with teal band
+melos_tiles_doors_02_97	doors/single	-	retro	White glass door with teal band
+melos_tiles_doors_02_98	doors/single	-	retro	White glass door with teal band
+melos_tiles_doors_02_99	doors/single	-	retro	White glass door with teal band
+melos_tiles_doors_02_100	doors/single	-	retro	White glass door with yellow band
+melos_tiles_doors_02_101	doors/single	-	retro	White glass door with yellow band
+melos_tiles_doors_02_102	doors/single	-	retro	White glass door with yellow band
+melos_tiles_doors_02_103	doors/single	-	retro	White glass door with yellow band
+melos_tiles_doors_02_104	doors/single	-	retro	White glass door with red band
+melos_tiles_doors_02_105	doors/single	-	retro	White glass door with red band
+melos_tiles_doors_02_106	doors/single	-	retro	White glass door with red band
+melos_tiles_doors_02_107	doors/single	-	retro	White glass door with red band
+melos_tiles_doors_02_120	doors/single	-	classic	White door with six-pane window
+melos_tiles_doors_04a_0	doors/single	shop	rundown	Brown barred door with For Lease sign
+melos_tiles_doors_04a_2	doors/single	shop	rundown	Brown barred door with For Lease sign
+melos_tiles_doors_04a_5	doors/single	shop	rundown	Brown boarded-up shop door
+melos_tiles_doors_04a_32	doors/single	shop	rundown	Teal barred door, boarded
+melos_tiles_doors_04a_33	doors/single	shop	rundown	Teal barred door, boarded
+melos_tiles_doors_04a_34	doors/single	shop	rundown	Teal barred door, boarded
+melos_tiles_doors_04a_35	doors/single	shop	rundown	Teal barred door, boarded
+melos_tiles_doors_04a_96	doors/single	shop	rundown	Grey barred door, smashed glass
+melos_tiles_doors_04a_97	doors/single	shop	rundown	Grey barred door, smashed glass
+melos_tiles_doors_04a_98	doors/single	shop	rundown	Grey barred door, smashed glass
+melos_tiles_doors_04a_1	doors/single	shop	rundown	Brown barred door with For Lease sign
+melos_tiles_doors_04a_103	doors/single	shop	rundown	Grey door with shutter blind
+melos_tiles_doors_04a_3	doors/single	shop	rundown	Brown barred door with For Lease sign
+melos_tiles_doors_04a_4	doors/single	shop	rundown	Brown boarded-up shop door
+melos_tiles_doors_04a_6	doors/single	shop	rundown	Brown boarded-up shop door
+melos_tiles_doors_04a_7	doors/single	shop	rundown	Brown boarded-up shop door
+melos_tiles_doors_04a_50	doors/single	shop	rundown	Red barred door, Beware of the Dog
+melos_tiles_doors_04a_51	doors/single	shop	rundown	Red barred door, Beware of the Dog
+melos_tiles_doors_04a_64	doors/single	shop	rundown	Green door with US flag, boarded
+melos_tiles_doors_04a_67	doors/single	shop	rundown	Green door with US flag, boarded
+melos_tiles_doors_04a_65	doors/single	shop	rundown	Green door with US flag, boarded
+melos_tiles_doors_04a_66	doors/single	shop	rundown	Green door with US flag, boarded
+melos_tiles_doors_04a_99	doors/single	shop	rundown	Grey barred door, smashed glass
+melos_tiles_doors_04a_100	doors/single	shop	rundown	Grey door with shutter blind
+melos_tiles_doors_locked_01_4	doors/single	-	-	Brown six-panel door (locked)
+melos_tiles_doors_locked_01_5	doors/single	-	-	Brown six-panel door (locked)
+melos_tiles_doors_locked_01_6	doors/single	-	-	Brown six-panel door (locked)
+melos_tiles_doors_locked_01_7	doors/single	-	-	Brown six-panel door (locked)
+melos_tiles_doors_locked_01_8	doors/single	-	rustic	Wooden plank door (locked)
+melos_tiles_doors_locked_01_9	doors/single	-	rustic	Wooden plank door (locked)
+melos_tiles_doors_locked_01_10	doors/single	-	rustic	Wooden plank door (locked)
+melos_tiles_doors_locked_01_11	doors/single	-	rustic	Wooden plank door (locked)
+melos_tiles_doors_locked_01_12	doors/single	-	-	Mahogany six-panel door (locked)
+melos_tiles_doors_locked_01_13	doors/single	-	-	Mahogany six-panel door (locked)
+melos_tiles_doors_locked_01_14	doors/single	-	-	Mahogany six-panel door (locked)
+melos_tiles_doors_locked_01_15	doors/single	-	-	Mahogany six-panel door (locked)
+melos_tiles_doors_locked_01_28	doors/single	-	-	Brown door, four-pane window (locked)
+melos_tiles_doors_locked_01_29	doors/single	-	-	Brown door, four-pane window (locked)
+melos_tiles_doors_locked_01_30	doors/single	-	-	Brown door, four-pane window (locked)
+melos_tiles_doors_locked_01_31	doors/single	-	-	Brown door, four-pane window (locked)
+melos_tiles_doors_locked_01_52	doors/single	-	-	Brown panel door, peephole (locked)
+melos_tiles_doors_locked_01_53	doors/single	-	-	Brown panel door, peephole (locked)
+melos_tiles_doors_locked_01_54	doors/single	-	-	Brown panel door, peephole (locked)
+melos_tiles_doors_locked_01_55	doors/single	-	-	Brown panel door, peephole (locked)
+melos_tiles_doors_locked_01_61	doors/single	-	-	Mahogany panel door, peephole (locked)
+melos_tiles_doors_locked_01_62	doors/single	-	-	Mahogany panel door, peephole (locked)
+melos_tiles_doors_locked_01_63	doors/single	-	-	Mahogany panel door, peephole (locked)
+melos_tiles_doors_locked_01_88	doors/single	-	-	Plain brown door (locked)
+melos_tiles_doors_locked_01_89	doors/single	-	-	Plain brown door (locked)
+melos_tiles_doors_locked_01_90	doors/single	-	-	Plain brown door (locked)
+melos_tiles_doors_locked_01_60	doors/single	-	-	Mahogany panel door, peephole (locked)
+melos_tiles_doors_locked_01_64	doors/single	-	-	Plain off-white door (locked)
+melos_tiles_doors_locked_01_65	doors/single	-	-	Plain off-white door (locked)
+melos_tiles_doors_locked_01_66	doors/single	-	-	Plain off-white door (locked)
+melos_tiles_doors_locked_01_84	doors/single	industrial	-	Off-white metal door (locked)
+melos_tiles_doors_locked_01_67	doors/single	-	-	Plain off-white door (locked)
+melos_tiles_doors_locked_01_76	doors/single	industrial	-	Grey metal door (locked)
+melos_tiles_doors_locked_01_77	doors/single	industrial	-	Grey metal door (locked)
+melos_tiles_doors_locked_01_78	doors/single	industrial	-	Grey metal door (locked)
+melos_tiles_doors_locked_01_79	doors/single	industrial	-	Grey metal door (locked)
+melos_tiles_doors_locked_01_109	doors/security	industrial,public	-	Grey door, barred window (locked)
+melos_tiles_doors_locked_01_110	doors/security	industrial,public	-	Grey door, barred window (locked)
+melos_tiles_doors_locked_01_111	doors/security	industrial,public	-	Grey door, barred window (locked)
+melos_tiles_doors_locked_01_91	doors/single	-	-	Plain brown door (locked)
+melos_tiles_doors_locked_01_108	doors/security	industrial,public	-	Grey door, barred window (locked)
+melos_tiles_doors_locked_01b_0	doors/single	shop	rundown	Brown barred For Lease door (locked)
+melos_tiles_doors_locked_01b_2	doors/single	shop	rundown	Brown barred For Lease door (locked)
+melos_tiles_doors_locked_01b_5	doors/single	shop	rundown	Brown boarded-up shop door (locked)
+melos_tiles_doors_locked_01b_32	doors/single	shop	rundown	Teal barred door, boarded (locked)
+melos_tiles_doors_locked_01b_33	doors/single	shop	rundown	Teal barred door, boarded (locked)
+melos_tiles_doors_locked_01b_34	doors/single	shop	rundown	Teal barred door, boarded (locked)
+melos_tiles_doors_locked_01b_35	doors/single	shop	rundown	Teal barred door, boarded (locked)
+melos_tiles_doors_locked_01b_96	doors/single	shop	rundown	Grey barred door, smashed (locked)
+melos_tiles_doors_locked_01b_97	doors/single	shop	rundown	Grey barred door, smashed (locked)
+melos_tiles_doors_locked_01b_98	doors/single	shop	rundown	Grey barred door, smashed (locked)
+melos_tiles_doors_locked_01b_1	doors/single	shop	rundown	Brown barred For Lease door (locked)
+melos_tiles_doors_locked_01b_103	doors/single	shop	rundown	Grey shutter-blind door (locked)
+melos_tiles_doors_locked_01b_3	doors/single	shop	rundown	Brown barred For Lease door (locked)
+melos_tiles_doors_locked_01b_4	doors/single	shop	rundown	Brown boarded-up shop door (locked)
+melos_tiles_doors_locked_01b_6	doors/single	shop	rundown	Brown boarded-up shop door (locked)
+melos_tiles_doors_locked_01b_7	doors/single	shop	rundown	Brown boarded-up shop door (locked)
+melos_tiles_doors_locked_01b_50	doors/single	shop	rundown	Red barred Beware of Dog door (locked)
+melos_tiles_doors_locked_01b_51	doors/single	shop	rundown	Red barred Beware of Dog door (locked)
+melos_tiles_doors_locked_01b_64	doors/single	shop	rundown	Green US flag door, boarded (locked)
+melos_tiles_doors_locked_01b_67	doors/single	shop	rundown	Green US flag door, boarded (locked)
+melos_tiles_doors_locked_01b_65	doors/single	shop	rundown	Green US flag door, boarded (locked)
+melos_tiles_doors_locked_01b_66	doors/single	shop	rundown	Green US flag door, boarded (locked)
+melos_tiles_doors_locked_01b_99	doors/single	shop	rundown	Grey barred door, smashed (locked)
+melos_tiles_doors_locked_01b_100	doors/single	shop	rundown	Grey shutter-blind door (locked)
+industry_02_overgrown_Simon_MD_28	industrial/other	industrial	rundown	Rusty air duct section
+industry_02_overgrown_Simon_MD_30	industrial/other	industrial	rundown	Rusty air duct elbow
+industry_02_overgrown_Simon_MD_104	industrial/power	industrial	rundown	Ribbed insulator
+industry_02_overgrown_Simon_MD_21	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_22	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_23	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_24	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_25	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_26	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_27	stairs/ladders	industrial	rundown	Rusty ladder sections and brackets
+industry_02_overgrown_Simon_MD_107	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_108	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_109	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_110	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_111	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_112	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_113	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_115	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_122	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_79	walls/metal	industrial	industrial,rundown	Plain steel wall panel
+industry_02_overgrown_Simon_MD_80	walls/metal	industrial	industrial,rundown	Riveted metal wall with fuse box
+industry_02_overgrown_Simon_MD_87	walls/metal	industrial	industrial,rundown	Riveted metal wall with fuse box
+industry_02_overgrown_Simon_MD_89	walls/metal	industrial	industrial,rundown	Riveted metal wall panel
+industry_02_overgrown_Simon_MD_88	walls/metal	industrial	industrial,rundown	Plain steel wall panel
+industry_02_overgrown_Simon_MD_149	stairs/supports	industrial	rundown	Steel support posts
+industry_02_overgrown_Simon_MD_150	stairs/supports	industrial	rundown	Steel support posts
+industry_02_overgrown_Simon_MD_212	kitchen/stoves	industrial,kitchen	rundown	Grimy old wood stove
+industry_02_overgrown_Simon_MD_117	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_116	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_118	stairs/supports	industrial	rundown	Thin metal rods
+industry_02_overgrown_Simon_MD_157	walls/wood	industrial	rundown	Wooden slat wall panel
+industry_02_overgrown_Simon_MD_158	walls/wood	industrial	rundown	Wooden slat wall panel
+industry_02_overgrown_Simon_MD_159	walls/wood	industrial	rundown	Wooden slat wall panel
+industry_02_overgrown_Simon_MD_186	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_overgrown_Simon_MD_194	clutter/trash	industrial,street	-	Black garbage bags
+industry_02_overgrown_Simon_MD_209	electronics/tv	industrial,living	rundown	Old grey CRT TV
+industry_02_overgrown_Simon_MD_236	electronics/tv	industrial,living	rundown	Old grey CRT TV
+green_valley_lake_01_104	signs/shop	shop,fun	-	Riku's Nerfs sign
+green_valley_lake_01_105	signs/shop	shop,fun	-	Riku's Nerfs sign
+green_valley_lake_01_106	signs/shop	shop,fun	-	Riku's Nerfs sign
+green_valley_lake_01_107	signs/shop	shop,fun	-	Riku's Nerfs sign
+green_valley_lake_01_108	signs/shop	shop,fun	-	Riku's Nerfs sign
+green_valley_lake_01_109	signs/shop	shop,fun	-	Riku's Nerfs sign
+signs_one-off_02_6	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_7	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_9	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_10	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_11	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_12	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_14	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_15	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon
+signs_one-off_02_306	signs/letters	public	-	March Ridge School lettering
+signs_one-off_02_307	signs/letters	public	-	March Ridge School lettering
+signs_one-off_02_308	signs/letters	public	-	March Ridge School lettering
+signs_one-off_02_309	signs/letters	public	-	March Ridge School lettering
+signs_one-off_02_310	signs/letters	public	-	March Ridge School lettering
+signs_one-off_02_16	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_17	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_18	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_19	signs/neon	restaurant,fun	-	Nite Glo green neon lettering
+signs_one-off_02_213	signs/shop	auto	-	Al's Auto Shop sign
+signs_one-off_02_231	signs/shop	auto	-	Al's Auto Shop sign
+signs_one-off_02_323	signs/letters	public	-	J. Tinsley Elementary School lettering
+signs_one-off_02_343	signs/letters	public	-	J. Tinsley Elementary School lettering
+signs_one-off_02_328	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_331	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_329	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_330	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_332	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_333	signs/letters	public,street	-	Muldraugh grey 3D letters
+signs_one-off_02_449	signs/shop	restaurant	medieval	Mead, Drink and Bloody Merry sign
+signs_one-off_02_450	signs/shop	restaurant	medieval	Mead, Drink and Bloody Merry sign
+signs_one-off_02_451	signs/shop	restaurant	medieval	Mead, Drink and Bloody Merry sign
+signs_one-off_02_452	signs/shop	restaurant	medieval	Mead, Drink and Bloody Merry sign
+signs_one-off_02_on_9	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_10	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_11	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_02_on_12	signs/neon	fun,restaurant	retro	The Velvet Tassel script neon (lit)
+signs_one-off_03_4	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_5	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_6	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_7	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_8	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_9	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_10	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_11	signs/letters	public	-	Brooks Public Library lettering
+signs_one-off_03_50	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_51	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_52	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_53	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_54	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_55	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_45	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_46	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_49	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_56	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_60	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_61	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_62	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_63	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_47	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_48	signs/letters	shop	-	Topcrown Plaza lettering
+signs_one-off_03_104	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_105	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_106	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_107	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_108	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_109	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_110	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_111	signs/letters	military,public	-	Louisville Police Department lettering
+signs_one-off_03_255	signs/letters	public	classic	LSU Library lettering
+signs_one-off_03_257	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_258	signs/letters	public	classic	LSU Student Union lettering
+signs_one-off_03_262	signs/letters	public	classic	LSU Library lettering
+signs_one-off_03_264	signs/letters	public	classic	LSU Attenborough Sciences lettering
+signs_one-off_03_265	signs/letters	public	classic	LSU Attenborough Sciences lettering
+signs_one-off_03_266	signs/letters	public	classic	LSU Attenborough Sciences lettering
+signs_one-off_03_267	signs/letters	public	classic	LSU Attenborough Sciences lettering
+signs_one-off_03_268	signs/letters	public	classic	LSU Attenborough Sciences lettering
+signs_one-off_03_269	signs/letters	public	classic	LSU Attenborough Sciences lettering

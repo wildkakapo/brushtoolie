@@ -12,7 +12,10 @@ the two clusters then fit everywhere they meet and nothing lands on anything els
 
 What pieces.py already joined stays joined (it's where this starts from). It runs for the sheets named in
 assembly_fixes.txt ("puzzle <sheet>"); "nopuz <sprite>" leaves a tile out; "place <sprite>@dx,dy,level ..." puts
-tiles together by hand, one group per line, where the pictures alone can't say (modules made to repeat, flat walls).
+tiles together by hand, one group per line, where the pictures alone can't say (modules made to repeat, flat walls);
+"item <sprite> ..." makes those tiles one gallery item (its facings or states, shown one at a time) and takes them out of
+whatever item they were in; a single sprite is left on its own ("alone <sheet> <id> ..." does that for many tiles of one sheet). "loose <sheet>" breaks every group on a kit sheet
+(floor tiles, wall runs) into single tiles before the place and item lines are applied.
 Run after pieces.py:
     .venv/bin/python -I tools/puzzle.py
 """
@@ -263,6 +266,36 @@ def load_places():
     return out
 
 
+def load_items():
+    """assembly_fixes.txt "item <sprite> ..." lines: [[sprite, ...], ...]"""
+    out = []
+    path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
+    for line in open(path):
+        w = line.split("#")[0].split()
+        if len(w) >= 2 and w[0] == "item":
+            names, part = [], ""
+            for x in w[1:]:  # a sheet name may hold a space: a word not ending in a number is half of one
+                part = f"{part} {x}" if part else x
+                if x.rsplit("_", 1)[-1].isdigit():
+                    names.append(part); part = ""
+            out.append(names)
+        elif len(w) >= 3 and w[0] == "alone":  # "alone <sheet> <id> <id> ...": each of those tiles on its own
+            k = next(i for i, x in enumerate(w) if i and x.isdigit())
+            out += [[f"{' '.join(w[1:k])}_{x}"] for x in w[k:]]
+    return out
+
+
+def load_loose():
+    """assembly_fixes.txt "loose <sheet>" lines: sheets of kit tiles a builder places one at a time"""
+    path = os.path.join(ROOT, "tools", "assembly_fixes.txt")
+    out = set()
+    for line in open(path):
+        w = line.split("#")[0].split(None, 1)
+        if len(w) == 2 and w[0] == "loose":
+            out.add(w[1].strip())
+    return out
+
+
 def sheet_job(job):
     file, cands, seeds, near = job
     with Image.open(os.path.join(ATLAS_DIR, file)) as im:
@@ -335,6 +368,10 @@ def main():
             for p, a in to_squares(c, sides).items():
                 tiles[p]["g"] = g; tiles[p]["a"] = a + [0]; tiles[p].pop("v", None)
             n_comp += 1; n_tiles += len(c)
+    # kit sheets: every tile on its own (a place or item line below can still join some)
+    for name in load_loose():
+        for t in sheets.get(name, {}).get("tiles", []):
+            t.pop("g", None); t.pop("a", None); t.pop("v", None)
     # hand placements
     places = load_places()
     by_line = collections.defaultdict(list)
@@ -348,6 +385,13 @@ def main():
                 t = index[s][1]
                 t["g"] = g; t["a"] = a + [0]; t.pop("v", None)
         n_comp += 1; n_tiles += len(items)
+    # hand-made items: these tiles together, nothing else, no layout (the app shows them as rotations)
+    for items in load_items():
+        g = next_g; next_g += 1
+        for s in items:
+            if s in index:
+                t = index[s][1]
+                t["g"] = g; t.pop("a", None); t.pop("v", None)
     count_g = collections.Counter(t.get("g") for sh in sheets.values() for t in sh["tiles"] if t.get("g"))
     for sh in sheets.values():
         for t in sh["tiles"]:
