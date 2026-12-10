@@ -2245,7 +2245,6 @@ place theme_park_rollercoaster_02_Simon_MD_48@0,0,0 theme_park_rollercoaster_02_
 # [43] Sheet 02: long slanted red support leg on concrete base (sure)
 place theme_park_rollercoaster_02_Simon_MD_51@0,0,2 theme_park_rollercoaster_02_Simon_MD_52@0,0,1 theme_park_rollercoaster_02_Simon_MD_53@1,0,1 theme_park_rollercoaster_02_Simon_MD_54@1,0,0 theme_park_rollercoaster_02_Simon_MD_55@3,0,1 theme_park_rollercoaster_02_Simon_MD_56@2,0,0 theme_park_rollercoaster_02_Simon_MD_57@3,0,0
 # [44] Sheet 02: slanted red support leg on concrete base (sure)
-place theme_park_rollercoaster_02_Simon_MD_60@0,0,0 theme_park_rollercoaster_02_Simon_MD_62@2,3,0 theme_park_rollercoaster_02_Simon_MD_63@1,3,0
 # [45] Sheet 02: vertical loop: arc section (likely)
 place theme_park_rollercoaster_02_Simon_MD_71@0,3,0 theme_park_rollercoaster_02_Simon_MD_72@0,3,1 theme_park_rollercoaster_02_Simon_MD_73@0,3,2 theme_park_rollercoaster_02_Simon_MD_74@0,2,1 theme_park_rollercoaster_02_Simon_MD_75@0,2,2 theme_park_rollercoaster_02_Simon_MD_76@0,1,1 theme_park_rollercoaster_02_Simon_MD_77@0,1,2 theme_park_rollercoaster_02_Simon_MD_78@0,0,1 theme_park_rollercoaster_02_Simon_MD_79@0,0,2 theme_park_rollercoaster_02_Simon_MD_80@0,0,3
 # [46] Sheet 02: vertical loop: short arc section (low)
@@ -2261,7 +2260,6 @@ place theme_park_rollercoaster_02_Simon_MD_126@0,1,0 theme_park_rollercoaster_02
 # [56] Sheet 02: track section with slanted leg on base (low)
 place theme_park_rollercoaster_02_Simon_MD_151@0,0,0 theme_park_rollercoaster_02_Simon_MD_152@1,0,0 theme_park_rollercoaster_02_Simon_MD_172@0,0,1 theme_park_rollercoaster_02_Simon_MD_174@0,1,1 theme_park_rollercoaster_02_Simon_MD_175@0,1,0 theme_park_rollercoaster_02_Simon_MD_176@0,2,1 theme_park_rollercoaster_02_Simon_MD_177@0,2,0 theme_park_rollercoaster_02_Simon_MD_178@0,3,1 theme_park_rollercoaster_02_Simon_MD_179@0,3,0
 # [58] Sheet 02: slanted red support leg on concrete base (sure)
-place theme_park_rollercoaster_02_Simon_MD_155@0,0,0 theme_park_rollercoaster_02_Simon_MD_157@2,3,0
 # [59] Sheet 02: track end on pillar with base (likely)
 place theme_park_rollercoaster_02_Simon_MD_180@0,0,1 theme_park_rollercoaster_02_Simon_MD_181@0,0,0 theme_park_rollercoaster_02_Simon_MD_182@0,1,0
 
@@ -4527,7 +4525,6 @@ place theme_park_rollercoaster_01_Simon_MD_46@1,2,0 theme_park_rollercoaster_01_
 # [40] theme_park_rollercoaster_02_Simon_MD: Straight track run along y: 183 frame end, 184, 185, 186 frame end, 187 cap spill. REPLACES auto groups 31294 (183+187) and 31295 (185+186) (likely)
 place theme_park_rollercoaster_02_Simon_MD_183@0,0,0 theme_park_rollercoaster_02_Simon_MD_184@0,1,0 theme_park_rollercoaster_02_Simon_MD_185@0,2,0 theme_park_rollercoaster_02_Simon_MD_186@0,3,0 theme_park_rollercoaster_02_Simon_MD_187@0,4,0
 # [41] theme_park_rollercoaster_02_Simon_MD: Slanted red support leg on concrete base: base 147 + upper leg 149 (likely)
-place theme_park_rollercoaster_02_Simon_MD_147@2,0,0 theme_park_rollercoaster_02_Simon_MD_149@0,0,0
 # 1. The River - Fine Food & Wine, Restaurant & Bar (S facing)
 place melos_tiles_shop_signs_04_0@0,7,0 melos_tiles_shop_signs_04_1@0,6,0 melos_tiles_shop_signs_04_2@0,5,0 melos_tiles_shop_signs_04_3@0,4,0 melos_tiles_shop_signs_04_4@0,3,0 melos_tiles_shop_signs_04_5@0,2,0 melos_tiles_shop_signs_04_6@0,1,0 melos_tiles_shop_signs_04_7@0,0,0
 # 2. The River - Fine Food & Wine, Restaurant & Bar (E facing)
@@ -7400,7 +7397,6 @@ item melos_tiles_junk_02_59 melos_tiles_junk_02_62 melos_tiles_junk_02_68 melos_
 # [final_1] 31115 + 29475 (BIGGER/OVER) melos_tiles_overgrown_objects_02: overgrown stone slab, 4 pieces along dx (1 tapered end .. 4 sloped end)
 place melos_tiles_overgrown_objects_02_1@0,0,0 melos_tiles_overgrown_objects_02_2@1,0,0 melos_tiles_overgrown_objects_02_3@2,0,0 melos_tiles_overgrown_objects_02_4@3,0,0
 # [final_2] 29475 (OVER) melos_tiles_overgrown_objects_02: vine-covered stone column, 2 storeys, without slab 4
-place melos_tiles_overgrown_objects_02_12@0,0,1 melos_tiles_overgrown_objects_02_29@0,0,0
 # [final_3] 31123 + 31124 (BIGGER) melos_tiles_overgrown_vehicles_01: upside-down black car, two halves joined, with middle piece 58
 place melos_tiles_overgrown_vehicles_01_56@0,3,0 melos_tiles_overgrown_vehicles_01_57@1,3,0 melos_tiles_overgrown_vehicles_01_58@1,2,0 melos_tiles_overgrown_vehicles_01_59@1,1,0 melos_tiles_overgrown_vehicles_01_60@1,0,0
 # [final_4] 31119 (BIGGER) melos_tiles_overgrown_vehicles_01: red pickup with its right-end sliver 12
@@ -9614,7 +9610,6 @@ alone BlackCoffeeCo01 1
 alone Bunker_03 25 27 30 31
 alone Destroyed_Tiles_Simon_MD 9 10 11 12
 alone DylansBar01 24 26 27 30 32 34 35 38
-alone DylansBigItems01 53
 alone DylansJunkstacks01 10 12
 alone DylansJunkstacks02 25 33
 alone DylansOvergrown01 10 15
@@ -9886,3 +9881,196 @@ alone walls_ruins_14_Simon_MD 26 34 121 128
 alone walls_ruins_15_Simon_MD 217 236
 alone walls_ruins_16_Simon_MD 132 140
 alone z_templates_wallcutaways 6 9
+
+# review of every connected item (../agents/leadsA ../agents/leadsB ../agents/leadsC): over-joined split, wrong fixed, bigger joined
+# final_1: pineville_signs_01: THE SWEET SHOP pink wall sign
+place pineville_signs_01_0@0,0,0 pineville_signs_01_1@1,0,0 pineville_signs_01_2@2,0,0 pineville_signs_01_3@3,0,0
+# final_2: pineville_signs_01: DOUBLE BARREL SHOTGUN neon sign
+place pineville_signs_01_4@0,2,0 pineville_signs_01_5@0,1,0 pineville_signs_01_6@0,0,0
+# final_3: pineville_signs_01: JASON'S HARDWARE wall sign
+place pineville_signs_01_9@0,2,0 pineville_signs_01_10@0,1,0 pineville_signs_01_11@0,0,0
+# final_4: pineville_signs_01: Joel's BURGERS rooftop sign with burger
+place pineville_signs_01_12@0,3,0 pineville_signs_01_13@0,2,0 pineville_signs_01_14@0,1,0 pineville_signs_01_15@0,0,0
+# final_5: pineville_signs_01: Carhartt script neon sign
+place pineville_signs_01_17@0,1,0 pineville_signs_01_18@0,0,0
+# final_6: pineville_signs_01: MOTEL wall sign
+place pineville_signs_01_19@0,2,0 pineville_signs_01_20@0,1,0 pineville_signs_01_21@0,0,0
+# final_7: pineville_signs_01: car-shaped black prop (two-tile ground object)
+place pineville_signs_01_25@0,0,0 pineville_signs_01_26@1,0,0
+# final_8: pineville_signs_01: CAR REPAIR shopfront sign with car
+place pineville_signs_01_27@0,0,0 pineville_signs_01_28@1,0,0 pineville_signs_01_29@2,0,0
+# final_9: pineville_signs_01: KE.DO / BEST TASTE BEST PRICE ground billboard
+place pineville_signs_01_30@0,0,0 pineville_signs_01_31@1,0,0
+# final_10: pineville_signs_01: Rock'n'Leather script sign
+place pineville_signs_01_32@0,0,0 pineville_signs_01_33@1,0,0 pineville_signs_01_34@2,0,0
+# final_11: pineville_signs_01: K.D. SPARROW SCHOOL plaque
+place pineville_signs_01_35@0,1,0 pineville_signs_01_36@0,0,0
+# final_12: pineville_signs_01: Leather World wall lettering
+place pineville_signs_01_37@0,0,0 pineville_signs_01_38@1,0,0 pineville_signs_01_39@2,0,0
+# final_13: pineville_signs_01: EUROLINE 3D letters
+place pineville_signs_01_40@0,6,0 pineville_signs_01_41@0,5,0 pineville_signs_01_42@0,4,0 pineville_signs_01_43@0,3,0 pineville_signs_01_44@0,2,0 pineville_signs_01_45@0,1,0 pineville_signs_01_46@0,0,0
+# final_14: pineville_signs_01: CLOPP sign
+place pineville_signs_01_48@0,0,0 pineville_signs_01_49@1,0,0
+# final_15: pineville_signs_01: SWEETS red sign
+place pineville_signs_01_58@0,0,0 pineville_signs_01_59@1,0,0
+# final_16: pineville_signs_01: Petty's buns sign
+place pineville_signs_01_60@0,0,0 pineville_signs_01_61@1,0,0
+# final_17: pineville_signs_01: Jerry's BURGERS box sign
+place pineville_signs_01_62@0,0,0 pineville_signs_01_63@1,0,0
+# final_18: pineville_signs_02: Krypton Furniture wall lettering (facing along x)
+place pineville_signs_02_8@0,0,0 pineville_signs_02_9@1,0,0 pineville_signs_02_10@2,0,0 pineville_signs_02_11@3,0,0 pineville_signs_02_12@4,0,0 pineville_signs_02_13@5,0,0
+# final_19: pineville_signs_02: Eddie's BAR-AND-GIRLS sign
+place pineville_signs_02_16@0,0,0 pineville_signs_02_17@1,0,0 pineville_signs_02_18@2,0,0 pineville_signs_02_19@3,0,0 pineville_signs_02_20@4,0,0
+# final_20: pineville_signs_02: TRAVELER'S CHOICE MOTEL sign
+place pineville_signs_02_21@0,0,0 pineville_signs_02_22@1,0,0
+# final_21: pineville_signs_02: PINEVILLE FIRE DEPARTMENT wall lettering
+place pineville_signs_02_24@0,5,0 pineville_signs_02_25@0,4,0 pineville_signs_02_26@0,3,0 pineville_signs_02_27@0,2,0 pineville_signs_02_28@0,1,0 pineville_signs_02_29@0,0,0
+# final_22: pineville_signs_02: WORK HARD MARKET / ALWAYS LOW PRICES sign
+place pineville_signs_02_32@0,0,0 pineville_signs_02_33@1,0,0 pineville_signs_02_34@2,0,0 pineville_signs_02_35@3,0,0 pineville_signs_02_36@4,0,0 pineville_signs_02_37@5,0,0 pineville_signs_02_38@6,0,0 pineville_signs_02_39@7,0,0
+# final_23: pineville_signs_02: STARSHINE marquee board (ALL YOU NEED IS BAT / IT WOULD BE STUPID)
+place pineville_signs_02_40@0,7,0 pineville_signs_02_41@0,6,0 pineville_signs_02_42@0,5,0 pineville_signs_02_43@0,4,0 pineville_signs_02_44@0,3,0 pineville_signs_02_45@0,2,0 pineville_signs_02_46@0,1,0 pineville_signs_02_47@0,0,0
+# final_24: pineville_signs_02: chewed VHS sign, second facing (48,49 already placed)
+place pineville_signs_02_50@0,1,0 pineville_signs_02_51@0,0,0
+# final_25: pineville_signs_02: Simon's MEAT SHOP sign
+place pineville_signs_02_52@0,1,0 pineville_signs_02_53@0,0,0
+# final_26: pineville_signs_02: Wilhelm's PAINT STORE sign
+place pineville_signs_02_56@0,0,0 pineville_signs_02_57@1,0,0 pineville_signs_02_58@2,0,0 pineville_signs_02_59@3,0,0 pineville_signs_02_60@4,0,0
+# final_27: pineville_signs_03: MOLLY'S DINER sign
+place pineville_signs_03_0@0,0,0 pineville_signs_03_1@1,0,0 pineville_signs_03_2@2,0,0 pineville_signs_03_3@3,0,0 pineville_signs_03_4@4,0,0
+# final_28: pineville_signs_03: VHS STORE STARSHINE sign with reels
+place pineville_signs_03_5@0,0,0 pineville_signs_03_6@1,0,0 pineville_signs_03_7@2,0,0
+# final_29: pineville_signs_03: MOTEL rooftop letter cubes
+place pineville_signs_03_8@0,0,0 pineville_signs_03_9@1,0,0 pineville_signs_03_10@2,0,0 pineville_signs_03_11@3,0,0 pineville_signs_03_12@4,0,0
+# final_30: pineville_signs_03: THE BASEMENT green sign
+place pineville_signs_03_13@0,0,0 pineville_signs_03_14@1,0,0 pineville_signs_03_15@2,0,0
+# final_31: pineville_signs_03: Old Tire CAR REPAIR neon sign with tyre
+place pineville_signs_03_16@0,0,0 pineville_signs_03_17@1,0,0 pineville_signs_03_18@2,0,0 pineville_signs_03_19@3,0,0
+# final_32: pineville_signs_03: SUMMER TREE MOTEL roadside sign on posts
+place pineville_signs_03_20@0,3,0 pineville_signs_03_21@0,2,0 pineville_signs_03_22@0,1,0 pineville_signs_03_23@0,0,0
+# final_33: pineville_signs_03: THE SEAFOOD SHACK wall lettering
+place pineville_signs_03_24@0,0,0 pineville_signs_03_25@1,0,0 pineville_signs_03_26@2,0,0 pineville_signs_03_27@3,0,0 pineville_signs_03_28@4,0,0
+# final_34: pineville_signs_03: Red Thread script sign
+place pineville_signs_03_29@0,0,0 pineville_signs_03_30@1,0,0 pineville_signs_03_31@2,0,0
+# final_35: pineville_signs_03: HARDWARE (axes, crowbar, screwdrivers) sign
+place pineville_signs_03_33@0,0,0 pineville_signs_03_34@1,0,0 pineville_signs_03_35@2,0,0
+# final_36: pineville_signs_03: ROGER'S REPAIR / EVERYTHING 69 sign
+place pineville_signs_03_36@0,0,0 pineville_signs_03_37@1,0,0 pineville_signs_03_38@2,0,0
+# final_37: pineville_signs_03: U.S. POST OFFICE sign
+place pineville_signs_03_48@0,0,0 pineville_signs_03_49@1,0,0 pineville_signs_03_50@2,0,0 pineville_signs_03_51@3,0,0
+# final_38: pineville_signs_03: Flaming FINGERS neon sign
+place pineville_signs_03_52@0,0,0 pineville_signs_03_53@1,0,0 pineville_signs_03_54@2,0,0 pineville_signs_03_55@3,0,0
+# final_39: pineville_signs_03: LIQUOR MARKET beer & wine sign
+place pineville_signs_03_56@0,1,0 pineville_signs_03_57@0,0,0
+# final_40: pineville_signs_03: MINI-MARKET sign
+place pineville_signs_03_60@0,0,0 pineville_signs_03_61@1,0,0 pineville_signs_03_62@2,0,0 pineville_signs_03_63@3,0,0
+# final_41: pineville_signs_04: WELCOME TO CONSTOWN road sign
+place pineville_signs_04_24@0,1,0 pineville_signs_04_25@0,0,0
+# final_42: pineville_signs_04: WELCOME TO ABLECROW road sign, facing 1
+place pineville_signs_04_26@0,1,0 pineville_signs_04_27@0,0,0
+# final_43: pineville_signs_04: WELCOME TO ABLECROW road sign, facing 2
+place pineville_signs_04_28@0,0,0 pineville_signs_04_29@1,0,0
+# final_44: pineville_signs_04: WELCOME TO NEW HARTBURG road sign
+place pineville_signs_04_48@0,1,0 pineville_signs_04_49@0,0,0
+# final_45: pineville_signs_04: JOIN US / ABLECROW FIRE DEPARTMENT firefighter mural (4 strips x 3 floors)
+place pineville_signs_04_43@0,3,2 pineville_signs_04_44@0,2,2 pineville_signs_04_45@0,1,2 pineville_signs_04_46@0,0,2 pineville_signs_04_51@0,3,1 pineville_signs_04_52@0,2,1 pineville_signs_04_53@0,1,1 pineville_signs_04_54@0,0,1 pineville_signs_04_59@0,3,0 pineville_signs_04_60@0,2,0 pineville_signs_04_61@0,1,0 pineville_signs_04_62@0,0,0
+# final_46: pineville_signs_05: WELCOME TO THE POLICE DEPARTMENT mural with badge (3 strips x 2 floors)
+place pineville_signs_05_0@0,0,1 pineville_signs_05_1@1,0,1 pineville_signs_05_2@2,0,1 pineville_signs_05_8@0,0,0 pineville_signs_05_9@1,0,0 pineville_signs_05_10@2,0,0
+# pineville_signs_01: OPEN plaque, two facings
+item pineville_signs_01_7 pineville_signs_01_22
+# pineville_signs_02: DANGER KEEP OUT plate, two facings
+item pineville_signs_02_14 pineville_signs_02_15
+# DylansBigItems01: wind turbine, facing A: tower 40-41, nacelle+rotor 42, blade 43 (right), 44 (upper), 45 (lower tip)  [final_1.png]
+place DylansBigItems01_40@0,1,0 DylansBigItems01_41@0,1,1 DylansBigItems01_42@0,1,2 DylansBigItems01_43@1,0,2 DylansBigItems01_44@0,1,3 DylansBigItems01_45@0,2,2
+# DylansBigItems01: wind turbine, facing B (mirror): tower 53-52, nacelle+rotor 51, blades 50, 49, 48  [final_2.png]
+place DylansBigItems01_48@2,0,2 DylansBigItems01_49@1,0,3 DylansBigItems01_50@0,1,2 DylansBigItems01_51@1,0,2 DylansBigItems01_52@1,0,1 DylansBigItems01_53@1,0,0
+# airplane_tiles_04_Simon_MD: blue ground-shadow decal of the fuselage (nose 81 to tail 91), 14 pieces; 84 and 86 are alternate nose tips left out  [final_3.png]
+place airplane_tiles_04_Simon_MD_30@1,3,0 airplane_tiles_04_Simon_MD_31@2,2,0 airplane_tiles_04_Simon_MD_80@2,1,0 airplane_tiles_04_Simon_MD_81@2,0,0 airplane_tiles_04_Simon_MD_82@2,4,0 airplane_tiles_04_Simon_MD_83@2,3,0 airplane_tiles_04_Simon_MD_85@2,5,0 airplane_tiles_04_Simon_MD_87@1,0,0 airplane_tiles_04_Simon_MD_88@1,4,0 airplane_tiles_04_Simon_MD_89@1,5,0 airplane_tiles_04_Simon_MD_90@0,5,0 airplane_tiles_04_Simon_MD_91@0,6,0 airplane_tiles_04_Simon_MD_92@1,1,0 airplane_tiles_04_Simon_MD_93@1,2,0
+# airplane_tiles_Simon_MD: blue ground-shadow decal of the fuselage, mirror of the airplane_tiles_04 decal (28/29 = mirrored 31/30), nose tip 84; 30/31/81/86 left out  [final_4.png]
+place airplane_tiles_Simon_MD_28@2,2,0 airplane_tiles_Simon_MD_29@3,1,0 airplane_tiles_Simon_MD_80@1,2,0 airplane_tiles_Simon_MD_82@4,2,0 airplane_tiles_Simon_MD_83@3,2,0 airplane_tiles_Simon_MD_84@0,2,0 airplane_tiles_Simon_MD_85@5,2,0 airplane_tiles_Simon_MD_87@0,1,0 airplane_tiles_Simon_MD_88@4,1,0 airplane_tiles_Simon_MD_89@5,1,0 airplane_tiles_Simon_MD_90@5,0,0 airplane_tiles_Simon_MD_91@6,0,0 airplane_tiles_Simon_MD_92@1,1,0 airplane_tiles_Simon_MD_93@2,1,0
+# fixtures_escalators_01: escalator rising toward -x: top landing 5 (upper floor), steps 2-1-0, flat steps 3, bottom comb plate 4, far handrail 16-17-19-20-21, near handrail 24-25-26-27-28-29 (rails share the stair cells); replaces auto group 3/4/5  [final_5.png]
+place fixtures_escalators_01_0@3,0,0 fixtures_escalators_01_1@2,0,0 fixtures_escalators_01_2@1,0,0 fixtures_escalators_01_3@4,0,0 fixtures_escalators_01_4@5,0,0 fixtures_escalators_01_5@0,0,1 fixtures_escalators_01_16@0,0,1 fixtures_escalators_01_17@1,0,1 fixtures_escalators_01_19@2,0,0 fixtures_escalators_01_20@3,0,0 fixtures_escalators_01_21@4,0,0 fixtures_escalators_01_24@0,0,1 fixtures_escalators_01_25@1,0,1 fixtures_escalators_01_26@1,0,0 fixtures_escalators_01_27@2,0,0 fixtures_escalators_01_28@3,0,0 fixtures_escalators_01_29@4,0,0
+# fixtures_escalators_01: escalator rising toward -y: top landing 13 (upper floor), steps 10-9-8, flat steps 12, bottom comb plate 11, far handrail 37-36-34-33-32, near handrail 45-44-43-42-41-40; replaces auto group 11/12/13  [final_6.png]
+place fixtures_escalators_01_8@0,3,0 fixtures_escalators_01_9@0,2,0 fixtures_escalators_01_10@0,1,0 fixtures_escalators_01_11@0,5,0 fixtures_escalators_01_12@0,4,0 fixtures_escalators_01_13@0,0,1 fixtures_escalators_01_32@0,4,0 fixtures_escalators_01_33@0,3,0 fixtures_escalators_01_34@0,2,0 fixtures_escalators_01_36@0,1,1 fixtures_escalators_01_37@0,0,1 fixtures_escalators_01_40@0,4,0 fixtures_escalators_01_41@0,3,0 fixtures_escalators_01_42@0,2,0 fixtures_escalators_01_43@0,1,0 fixtures_escalators_01_44@0,1,1 fixtures_escalators_01_45@0,0,1
+# theme_park_rollercoaster_02_Simon_MD: slanted red support leg on concrete base 62 (+63), leg 60 continued by 59 and 58. REPLACES the hand line 60/62/63 (assembly_fixes line 2248)  [final_7.png]
+place theme_park_rollercoaster_02_Simon_MD_58@1,0,1 theme_park_rollercoaster_02_Simon_MD_59@1,0,0 theme_park_rollercoaster_02_Simon_MD_60@0,0,0 theme_park_rollercoaster_02_Simon_MD_62@2,3,0 theme_park_rollercoaster_02_Simon_MD_63@1,3,0
+# theme_park_rollercoaster_02_Simon_MD: slanted red support leg on concrete base 157, leg 155 continued by 154 and 153. REPLACES the hand line 155/157 (assembly_fixes line 2264)  [final_8.png]
+place theme_park_rollercoaster_02_Simon_MD_153@2,2,1 theme_park_rollercoaster_02_Simon_MD_154@0,0,0 theme_park_rollercoaster_02_Simon_MD_155@1,2,0 theme_park_rollercoaster_02_Simon_MD_157@3,5,0
+# theme_park_rollercoaster_02_Simon_MD: slanted red support leg on concrete base 147, leg 149 continued upward by 148. REPLACES the hand line 147/149 (assembly_fixes line 4530)  [final_9.png]
+place theme_park_rollercoaster_02_Simon_MD_147@2,0,0 theme_park_rollercoaster_02_Simon_MD_148@0,0,1 theme_park_rollercoaster_02_Simon_MD_149@0,0,0
+# [1] yard_deco_tk_01: broken trampoline 16-31, 4x4 like the clean one (line 9589) but the torn mat pieces sit 21@(1,2) 22@(1,1) 25@(2,2) 26@(2,1) so the slit lines up - sure  [final_1.png]
+place yard_deco_tk_01_16@0,3,0 yard_deco_tk_01_17@0,2,0 yard_deco_tk_01_18@0,1,0 yard_deco_tk_01_19@0,0,0 yard_deco_tk_01_20@1,3,0 yard_deco_tk_01_21@1,2,0 yard_deco_tk_01_22@1,1,0 yard_deco_tk_01_23@1,0,0 yard_deco_tk_01_24@2,3,0 yard_deco_tk_01_25@2,2,0 yard_deco_tk_01_26@2,1,0 yard_deco_tk_01_27@2,0,0 yard_deco_tk_01_28@3,3,0 yard_deco_tk_01_29@3,2,0 yard_deco_tk_01_30@3,1,0 yard_deco_tk_01_31@3,0,0
+# [2] melos_tiles_overgrown_vehicles_03: orange 4-door sedan full of rubbish and plants: near-side strip 24-27 at y=1, far-side strip 28-31 at y=0, 2x4 - sure  [final_2.png]
+place melos_tiles_overgrown_vehicles_03_24@0,1,0 melos_tiles_overgrown_vehicles_03_25@1,1,0 melos_tiles_overgrown_vehicles_03_26@2,1,0 melos_tiles_overgrown_vehicles_03_27@3,1,0 melos_tiles_overgrown_vehicles_03_28@0,0,0 melos_tiles_overgrown_vehicles_03_29@1,0,0 melos_tiles_overgrown_vehicles_03_30@2,0,0 melos_tiles_overgrown_vehicles_03_31@3,0,0
+# [3] melos_tiles_overgrown_vehicles_03: rusty 1940s coupe with red logs on the bonnet: near-side strip 32-35 at y=1, far-side strip 36-39 at y=0, 2x4 - sure  [final_3.png]
+place melos_tiles_overgrown_vehicles_03_32@0,1,0 melos_tiles_overgrown_vehicles_03_33@1,1,0 melos_tiles_overgrown_vehicles_03_34@2,1,0 melos_tiles_overgrown_vehicles_03_35@3,1,0 melos_tiles_overgrown_vehicles_03_36@0,0,0 melos_tiles_overgrown_vehicles_03_37@1,0,0 melos_tiles_overgrown_vehicles_03_38@2,0,0 melos_tiles_overgrown_vehicles_03_39@3,0,0
+# [4] melos_tiles_overgrown_vehicles_03: overgrown rusty 1940s coupe (overgrown twin of 32-39): near-side strip 40-43 at y=1, far-side strip 44-47 at y=0, 2x4 - sure  [final_4.png]
+place melos_tiles_overgrown_vehicles_03_40@0,1,0 melos_tiles_overgrown_vehicles_03_41@1,1,0 melos_tiles_overgrown_vehicles_03_42@2,1,0 melos_tiles_overgrown_vehicles_03_43@3,1,0 melos_tiles_overgrown_vehicles_03_44@0,0,0 melos_tiles_overgrown_vehicles_03_45@1,0,0 melos_tiles_overgrown_vehicles_03_46@2,0,0 melos_tiles_overgrown_vehicles_03_47@3,0,0
+# [5] melos_tiles_overgrown_vehicles_03: rusty 1930s sedan with tyre, toolbox and bottles on the roof: near-side strip 48-51 at y=1, far-side strip 52-55 at y=0, 2x4 - sure  [final_5.png]
+place melos_tiles_overgrown_vehicles_03_48@0,1,0 melos_tiles_overgrown_vehicles_03_49@1,1,0 melos_tiles_overgrown_vehicles_03_50@2,1,0 melos_tiles_overgrown_vehicles_03_51@3,1,0 melos_tiles_overgrown_vehicles_03_52@0,0,0 melos_tiles_overgrown_vehicles_03_53@1,0,0 melos_tiles_overgrown_vehicles_03_54@2,0,0 melos_tiles_overgrown_vehicles_03_55@3,0,0
+# [6] melos_tiles_overgrown_vehicles_03: overgrown 1930s sedan (overgrown twin of 48-55): near-side strip 56-59 at y=1, far-side strip 60-63 at y=0, 2x4 - sure  [final_6.png]
+place melos_tiles_overgrown_vehicles_03_56@0,1,0 melos_tiles_overgrown_vehicles_03_57@1,1,0 melos_tiles_overgrown_vehicles_03_58@2,1,0 melos_tiles_overgrown_vehicles_03_59@3,1,0 melos_tiles_overgrown_vehicles_03_60@0,0,0 melos_tiles_overgrown_vehicles_03_61@1,0,0 melos_tiles_overgrown_vehicles_03_62@2,0,0 melos_tiles_overgrown_vehicles_03_63@3,0,0
+# [7] melos_tiles_overgrown_ruins_fossoil_01: "FOSSOIL" fascia lettering facing E (wall along y): FO 80, SS 81, OIL 82 - sure  [final_7.png]
+place melos_tiles_overgrown_ruins_fossoil_01_80@0,2,0 melos_tiles_overgrown_ruins_fossoil_01_81@0,1,0 melos_tiles_overgrown_ruins_fossoil_01_82@0,0,0
+# [8] melos_tiles_overgrown_ruins_fossoil_01: "FOSSOIL" fascia lettering facing S (wall along x): FO 85, SS 86, OIL 87 - sure  [final_8.png]
+place melos_tiles_overgrown_ruins_fossoil_01_85@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_86@1,0,0 melos_tiles_overgrown_ruins_fossoil_01_87@2,0,0
+# [9] melos_tiles_overgrown_ruins_fossoil_01: torn "FOSSOIL" lettering facing E: peeled FO 88, SS 89, ripped OIL 90 - sure  [final_9.png]
+place melos_tiles_overgrown_ruins_fossoil_01_88@0,2,0 melos_tiles_overgrown_ruins_fossoil_01_89@0,1,0 melos_tiles_overgrown_ruins_fossoil_01_90@0,0,0
+# [10] melos_tiles_overgrown_ruins_fossoil_01: torn "FO$$OIL" lettering facing S: ripped FO 93, graffiti $$ 94, peeling OIL 95 - sure  [final_10.png]
+place melos_tiles_overgrown_ruins_fossoil_01_93@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_94@1,0,0 melos_tiles_overgrown_ruins_fossoil_01_95@2,0,0
+# [11] melos_tiles_overgrown_ruins_fossoil_01: oval dinosaur logo plaque facing E, 2 tiles - sure  [final_11.png]
+place melos_tiles_overgrown_ruins_fossoil_01_96@0,1,0 melos_tiles_overgrown_ruins_fossoil_01_97@0,0,0
+# [12] melos_tiles_overgrown_ruins_fossoil_01: oval dinosaur logo plaque facing S, 2 tiles - sure  [final_12.png]
+place melos_tiles_overgrown_ruins_fossoil_01_98@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_99@1,0,0
+# [13] melos_tiles_overgrown_ruins_fossoil_01: peeling dinosaur logo plaque facing E, 2 tiles - sure  [final_13.png]
+place melos_tiles_overgrown_ruins_fossoil_01_100@0,1,0 melos_tiles_overgrown_ruins_fossoil_01_101@0,0,0
+# [14] melos_tiles_overgrown_ruins_fossoil_01: peeling/ripped dinosaur logo plaque facing S, 2 tiles - sure  [final_14.png]
+place melos_tiles_overgrown_ruins_fossoil_01_102@0,0,0 melos_tiles_overgrown_ruins_fossoil_01_103@1,0,0
+# [15] melos_tiles_rugs_02: "Brown Shells" rug, 2 wide along x, 3 along y, ids [0, 1, 2, 3, 4, 5], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_15.png]
+place melos_tiles_rugs_02_0@0,2,0 melos_tiles_rugs_02_1@1,2,0 melos_tiles_rugs_02_2@0,1,0 melos_tiles_rugs_02_3@1,1,0 melos_tiles_rugs_02_4@0,0,0 melos_tiles_rugs_02_5@1,0,0
+# [16] melos_tiles_rugs_02: "Brown Shells" rug, 3 along x, 2 along y, ids [8, 9, 10, 11, 12, 13], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_16.png]
+place melos_tiles_rugs_02_8@0,1,0 melos_tiles_rugs_02_9@0,0,0 melos_tiles_rugs_02_10@1,1,0 melos_tiles_rugs_02_11@1,0,0 melos_tiles_rugs_02_12@2,1,0 melos_tiles_rugs_02_13@2,0,0
+# [17] melos_tiles_rugs_02: "Roses on Green" rug, 2 wide along x, 3 along y, ids [6, 7, 14, 15, 22, 23], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_17.png]
+place melos_tiles_rugs_02_6@0,2,0 melos_tiles_rugs_02_7@1,2,0 melos_tiles_rugs_02_14@0,1,0 melos_tiles_rugs_02_15@1,1,0 melos_tiles_rugs_02_22@0,0,0 melos_tiles_rugs_02_23@1,0,0
+# [18] melos_tiles_rugs_02: "Roses on Green" rug, 3 along x, 2 along y, ids [30, 31, 38, 39, 46, 47], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_18.png]
+place melos_tiles_rugs_02_30@0,1,0 melos_tiles_rugs_02_31@0,0,0 melos_tiles_rugs_02_38@1,1,0 melos_tiles_rugs_02_39@1,0,0 melos_tiles_rugs_02_46@2,1,0 melos_tiles_rugs_02_47@2,0,0
+# [19] melos_tiles_rugs_02: "Spilled Colors" rug, 2 wide along x, 3 along y, ids [32, 33, 34, 35, 36, 37], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_19.png]
+place melos_tiles_rugs_02_32@0,2,0 melos_tiles_rugs_02_33@1,2,0 melos_tiles_rugs_02_34@0,1,0 melos_tiles_rugs_02_35@1,1,0 melos_tiles_rugs_02_36@0,0,0 melos_tiles_rugs_02_37@1,0,0
+# [20] melos_tiles_rugs_02: "Spilled Colors" rug, 3 along x, 2 along y, ids [40, 41, 42, 43, 44, 45], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_20.png]
+place melos_tiles_rugs_02_40@0,1,0 melos_tiles_rugs_02_41@0,0,0 melos_tiles_rugs_02_42@1,1,0 melos_tiles_rugs_02_43@1,0,0 melos_tiles_rugs_02_44@2,1,0 melos_tiles_rugs_02_45@2,0,0
+# [21] melos_tiles_rugs_02: "Orange Abstract" rug, 2 wide along x, 3 along y, ids [48, 49, 50, 51, 52, 53], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_21.png]
+place melos_tiles_rugs_02_48@0,2,0 melos_tiles_rugs_02_49@1,2,0 melos_tiles_rugs_02_50@0,1,0 melos_tiles_rugs_02_51@1,1,0 melos_tiles_rugs_02_52@0,0,0 melos_tiles_rugs_02_53@1,0,0
+# [22] melos_tiles_rugs_02: "Orange Abstract" rug, 3 along x, 2 along y, ids [56, 57, 58, 59, 60, 61], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_22.png]
+place melos_tiles_rugs_02_56@0,1,0 melos_tiles_rugs_02_57@0,0,0 melos_tiles_rugs_02_58@1,1,0 melos_tiles_rugs_02_59@1,0,0 melos_tiles_rugs_02_60@2,1,0 melos_tiles_rugs_02_61@2,0,0
+# [23] melos_tiles_rugs_02: "Bordeaux Leaves" rug, 2 wide along x, 3 along y, ids [54, 55, 62, 63, 70, 71], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_23.png]
+place melos_tiles_rugs_02_54@0,2,0 melos_tiles_rugs_02_55@1,2,0 melos_tiles_rugs_02_62@0,1,0 melos_tiles_rugs_02_63@1,1,0 melos_tiles_rugs_02_70@0,0,0 melos_tiles_rugs_02_71@1,0,0
+# [24] melos_tiles_rugs_02: "Bordeaux Leaves" rug, 3 along x, 2 along y, ids [78, 79, 86, 87, 94, 95], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_24.png]
+place melos_tiles_rugs_02_78@0,1,0 melos_tiles_rugs_02_79@0,0,0 melos_tiles_rugs_02_86@1,1,0 melos_tiles_rugs_02_87@1,0,0 melos_tiles_rugs_02_94@2,1,0 melos_tiles_rugs_02_95@2,0,0
+# [25] melos_tiles_rugs_02: "Western Bear" rug, 2 wide along x, 3 along y, ids [64, 65, 66, 67, 68, 69], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_25.png]
+place melos_tiles_rugs_02_64@0,2,0 melos_tiles_rugs_02_65@1,2,0 melos_tiles_rugs_02_66@0,1,0 melos_tiles_rugs_02_67@1,1,0 melos_tiles_rugs_02_68@0,0,0 melos_tiles_rugs_02_69@1,0,0
+# [26] melos_tiles_rugs_02: "Western Bear" rug, 3 along x, 2 along y, ids [72, 73, 74, 75, 76, 77], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_26.png]
+place melos_tiles_rugs_02_72@0,1,0 melos_tiles_rugs_02_73@0,0,0 melos_tiles_rugs_02_74@1,1,0 melos_tiles_rugs_02_75@1,0,0 melos_tiles_rugs_02_76@2,1,0 melos_tiles_rugs_02_77@2,0,0
+# [27] melos_tiles_rugs_02: "Blue Classic" rug, 2 wide along x, 3 along y, ids [80, 81, 82, 83, 84, 85], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_27.png]
+place melos_tiles_rugs_02_80@0,2,0 melos_tiles_rugs_02_81@1,2,0 melos_tiles_rugs_02_82@0,1,0 melos_tiles_rugs_02_83@1,1,0 melos_tiles_rugs_02_84@0,0,0 melos_tiles_rugs_02_85@1,0,0
+# [28] melos_tiles_rugs_02: "Blue Classic" rug, 3 along x, 2 along y, ids [88, 89, 90, 91, 92, 93], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_28.png]
+place melos_tiles_rugs_02_88@0,1,0 melos_tiles_rugs_02_89@0,0,0 melos_tiles_rugs_02_90@1,1,0 melos_tiles_rugs_02_91@1,0,0 melos_tiles_rugs_02_92@2,1,0 melos_tiles_rugs_02_93@2,0,0
+# [29] melos_tiles_rugs_02: "Yellow Leaves" rug, 2 wide along x, 3 along y, ids [96, 97, 98, 99, 100, 101], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_29.png]
+place melos_tiles_rugs_02_96@0,2,0 melos_tiles_rugs_02_97@1,2,0 melos_tiles_rugs_02_98@0,1,0 melos_tiles_rugs_02_99@1,1,0 melos_tiles_rugs_02_100@0,0,0 melos_tiles_rugs_02_101@1,0,0
+# [30] melos_tiles_rugs_02: "Yellow Leaves" rug, 3 along x, 2 along y, ids [104, 105, 106, 107, 108, 109], 2x3 like the auto-grouped Green Mosaic rug (16-21 / 24-29) - sure  [final_30.png]
+place melos_tiles_rugs_02_104@0,1,0 melos_tiles_rugs_02_105@0,0,0 melos_tiles_rugs_02_106@1,1,0 melos_tiles_rugs_02_107@1,0,0 melos_tiles_rugs_02_108@2,1,0 melos_tiles_rugs_02_109@2,0,0
+# [31] melos_tiles_overgrown_objects_02: Lenin bust on its pedestal: head 8 9 10 11 (lv1) with goatee/mustache 16 17 18 (lv0) on the ivy pedestal 24-27, pedestal back end 28 and ivy 12 (lv1) over 29 covering the cut right edge of the head. Replaces auto group 29476 and hand line 7403 (12+29 column) - likely (head 8-11+16-18 sure)  [final_31.png]
+place melos_tiles_overgrown_objects_02_8@0,1,1 melos_tiles_overgrown_objects_02_9@1,1,1 melos_tiles_overgrown_objects_02_10@2,1,1 melos_tiles_overgrown_objects_02_11@3,1,1 melos_tiles_overgrown_objects_02_12@3,0,1 melos_tiles_overgrown_objects_02_16@0,1,0 melos_tiles_overgrown_objects_02_17@1,1,0 melos_tiles_overgrown_objects_02_18@2,1,0 melos_tiles_overgrown_objects_02_24@0,1,0 melos_tiles_overgrown_objects_02_25@1,1,0 melos_tiles_overgrown_objects_02_26@2,1,0 melos_tiles_overgrown_objects_02_27@3,1,0 melos_tiles_overgrown_objects_02_28@3,0,0 melos_tiles_overgrown_objects_02_29@3,0,0
+# [32] blackwood2: graffiti "FUCK THE / MAYOR" on a wall along x, two lines: FUCK@0 and THE@2 (one word-space apart), MA@0 + YOR@1 (join into MAYOR exactly) left-aligned under FUCK. THE@1 makes FUCKTHE touch; THE@2 is the only gap that reads - likely  [final_32.png]
+place blackwood2_24@0,0,0 blackwood2_25@2,0,0 blackwood2_26@0,0,0 blackwood2_27@1,0,0
+# [33] damiao_sign_01: wooden gun locker (WoodenGunlocker), its two facings S 16 and E 19 - sure
+item damiao_sign_01_16 damiao_sign_01_19
+# [34] damiao_sign_01: rifles-and-ammo contents overlay for that locker, S 17 / E 18 (drawn on top of 16 / 19 in the same cell; a place line would hide 18 behind 19 because the site draws same-cell pieces in id order) - sure
+item damiao_sign_01_17 damiao_sign_01_18
+# [35] crafted_01: leaf-covered charcoal pit: 124 and 126 are mirror lean-to halves, 125 the full cone; each fits inside one cell and no layout of the three makes one mound, so one item of facings/variants - guess
+item crafted_01_124 crafted_01_125 crafted_01_126
+# [36] construction_Simon_MD: steel girder long diagonal brace across two cells: 90 runs off its right cell edge and 91 picks it up one cell along -y (one straight line). Taken out of the scaffold-kit item 16650 - likely  [final_36.png]
+place construction_Simon_MD_90@0,1,0 construction_Simon_MD_91@0,0,0
+# [37] construction_Simon_MD: steel girder long diagonal brace, other direction: 95 rises to its right cell edge, 96 continues it one cell along +x. Taken out of kit item 16650 - likely  [final_37.png]
+place construction_Simon_MD_95@0,0,0 construction_Simon_MD_96@1,0,0
+# kit tiles (floors, wall and trim pieces, curbs, decals) taken out of the shapes they were glued into
+alone pineville_signs_01 8
+alone pineville_signs_03 58 59
