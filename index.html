@@ -8,7 +8,7 @@
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
   <meta name="theme-color" content="#2a251c">
-  <link rel="stylesheet" href="styles.css?v=7e055aba">
+  <link rel="stylesheet" href="styles.css?v=68165986">
 </head>
 <body>
   <header class="topbar">
@@ -48,6 +48,7 @@
         </div>
       </div>
       <button id="openPlanner" class="btn" title="Lay tiles out in an isometric room">▦ Design a room</button>
+      <button id="openFix" class="btn" title="Items you marked as broken">⚑ To fix <span id="fixCount" class="pill">0</span></button>
       <button id="openReq" class="btn primary">★ Favorites <span id="reqCount" class="pill">0</span></button>
     </div>
   </header>
@@ -103,9 +104,26 @@
     </div>
   </div>
 
+  <div id="fixPanel" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>⚑ To fix</h2>
+        <button class="x" id="closeFix" aria-label="Close">×</button>
+      </div>
+      <p class="muted">Items you marked as broken (half a sign, pieces in the wrong place, two things glued together). Saved in this browser. Copy the list and send it over.</p>
+      <ul id="fixItems" class="reqitems"></ul>
+      <div class="modal-foot">
+        <button id="clearFix" class="btn ghost danger">Clear all</button>
+        <span class="spacer"></span>
+        <button id="copyFixNames" class="btn">Copy tile names</button>
+        <button id="copyFix" class="btn primary">Copy list</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" hidden></div>
   <script src="catalog-art.js?v=39dabb9d"></script>
   <script src="planner.js?v=f4e7c03d"></script>
-  <script src="app.js?v=a97dce1b"></script>
+  <script src="app.js?v=e1bebeda"></script>
 </body>
 </html>

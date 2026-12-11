@@ -534,7 +534,7 @@ body.show-names .tile.stack .gn { bottom: 18px; }
 @media (max-width: 480px) {
   .brand h1 { font-size: 15px; }
   .controls .ctl.chk { order: 5; }
-  #openPlanner, #openReq { flex: 1 1 auto; justify-content: center; }
+  #openPlanner, #openReq, #openFix { flex: 1 1 auto; justify-content: center; }
 }
 .pl-help-touch { display: none; }
 @media (hover: none) and (pointer: coarse) {
@@ -586,3 +586,24 @@ body.night[data-bg=grass] { --tile-bg: #1a2214; }
 body.night[data-bg=light] { --tile-bg: #3a3f4c; }
 body.night .tile > i, body.night .bigtile { filter: brightness(.5) saturate(.8) hue-rotate(8deg); }
 .daynight[aria-pressed=true] { background: #1b2340; border-color: #3d4c86; color: #cfd8ff; }
+
+/* ---------- card buttons: copy a tile's name, mark a pieced item to fix ---------- */
+.tile .mini {
+  position: absolute; top: 2px; left: 2px; z-index: 2; width: 20px; height: 20px; border-radius: 5px;
+  display: none; place-items: center; font-size: 12px; line-height: 1;
+  background: rgba(0,0,0,.65); color: #eee; cursor: pointer;
+}
+.tile:hover .mini { display: grid; }
+.tile .mini:hover { background: #000; color: var(--accent-2); }
+@media (hover: none) { .tile.comp .mini { display: grid; opacity: .75; } }
+.tile.tofix { box-shadow: 0 0 0 2px #d0493a; }
+.tile.tofix .fixbtn { display: grid; background: #d0493a; color: #fff; }
+.reqitem .mini, .bigwhole .mini { display: none !important; }
+.btn.fixon { border-color: #d0493a; color: #ff9180; }
+#openFix.has .pill { background: #d0493a; color: #fff; }
+.fixnames { font: 11px ui-monospace, Menlo, monospace; color: var(--muted); word-break: break-all; margin-top: 4px; max-height: 64px; overflow: auto; }
+.pieces { margin-top: 8px; display: grid; gap: 4px; }
+.pieces-head { display: flex; align-items: center; justify-content: space-between; }
+.pieces-head h4 { font-size: 12px; color: var(--muted); font-weight: 600; margin: 6px 0; text-transform: uppercase; letter-spacing: .06em; }
+.spritename.small { font-size: 11.5px; font-weight: 500; padding: 4px 8px; }
+.spritename.small.cur { border-color: var(--accent); }

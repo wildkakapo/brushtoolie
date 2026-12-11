@@ -74,6 +74,7 @@
     selected: null,
     brush: null,     // tile index the room planner paints with
     req: store.get("req", []),
+    fix: store.get("fix", []),  // things marked as broken: {names, label, sheet, note}
     who: store.get("who", ""),
   };
   if (!VIEWS[state.view]) state.view = "build";  // e.g. the old "mods" view
@@ -516,6 +517,7 @@
       title: label ? `${t.name}\n${label}` : t.name,
       style: thumbVars(t),
     }, opts.atlas ? h("i", { style: `background-image:url("data/atlas/${encodeURIComponent(sh.file)}")` }) : tileThumb(t),
+    h("span", { class: "mini copybtn", "data-act": "copy", title: `Copy name: ${t.name}` }, "⧉"),
     opts.noLabel ? null : h("span", { class: "lbl" }, t.name));
   }
 
@@ -542,8 +544,10 @@
     const t = TILES[rep];
     const n = opts.g ? GROUPS.get(opts.g).length : 0;
     const label = opts.label || (opts.g ? groupLabel(opts.g) : t.name);
-    return h("button", {
-      class: "tile comp" + (opts.g ? " stack" : "") + (opts.big ? " big" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
+    const fix = { names: opts.g ? GROUPS.get(opts.g).map((i) => TILES[i].name) : [...new Set(parts.map((p) => TILES[p.idx].name))],
+      label: opts.g ? groupLabel(opts.g) : opts.label && !/^(Whole|Version|On an?|Facing)/.test(opts.label) ? opts.label : groupLabelOf(rep) };
+    const el = h("button", {
+      class: "tile comp" + (isFix(fix.names) ? " tofix" : "") + (opts.g ? " stack" : "") + (opts.big ? " big" : "") + (opts.cur ? " cur" : "") + (state.selected === rep && !opts.g ? " sel" : "") + (state.brush === rep && !opts.g ? " isbrush" : ""),
       "data-i": rep, "data-g": opts.g || null, "data-whole": opts.whole ? 1 : null,
       title: opts.g ? `${label}\n${groupSummary(opts.g)} — click to see them all`
         : opts.whole ? `${label}\nClick to place the whole picture in a room` : `${label}\n${t.name}`,
@@ -551,7 +555,16 @@
     }, opts.big ? cells.map(({ t: ct, ox, oy }) => h("i", {
       style: `background-image:url("data/atlas/${encodeURIComponent(SHEETS[ct.s].file)}");--px:${ox + sx};--py:${oy + sy};--bx:${-(ct.pos % COLS) * cw};--by:${-Math.floor(ct.pos / COLS) * ch}`,
     })) : thumbCanvas(parts.map((p) => `${p.idx}@${p.dx},${p.dy},${p.l || 0}`).join(" "),
-      cells.map(({ t: ct, ox, oy }) => ({ t: ct, x: ox + sx, y: oy + sy })), m), n ? h("span", { class: "gn" }, fmt(n)) : null, h("span", { class: "lbl" }, label));
+      cells.map(({ t: ct, ox, oy }) => ({ t: ct, x: ox + sx, y: oy + sy })), m), n ? h("span", { class: "gn" }, fmt(n)) : null,
+    h("span", { class: "mini fixbtn", "data-act": "fix", title: "Mark to fix (it looks broken)" }, "⚑"),
+    h("span", { class: "lbl" }, label));
+    el._fix = fix;
+    return el;
+  }
+  // name of whatever a tile belongs to, for the to-fix list
+  function groupLabelOf(idx) {
+    const t = TILES[idx];
+    return t.g && GROUPS.get(t.g) ? groupLabel(t.g) : t.nm || (t.p && t.p.CustomName ? [t.p.GroupName, t.p.CustomName].filter(Boolean).join(" ") : t.name);
   }
   // an entry of a section: a tile index, a collapsed group {g, members}, or a drawing {comp, label}
   function entryEl(e) {
@@ -664,6 +677,9 @@
       const g = state.group, t = TILES[GROUPS.get(g)[0]], mod = CAT.mods[t.m];
       c.prepend(h("button", { class: "btn small back", onclick: closeGroup, title: "Back to the list (Esc)" }, "‹ Back"));
       c.append(sep(), chip(CAT.categories[t.c].id, groupLabel(g), closeGroup), h("span", {}, `${groupSummary(g)} · ${SHEETS[t.s].name} · ${mod.title}`));
+      const names = GROUPS.get(g).map((i) => TILES[i].name);
+      c.append(h("button", { class: "btn small" + (isFix(names) ? " fixon" : ""), id: "groupFix", title: "Add this item to the To fix list",
+        onclick: () => toggleFix(names, groupLabel(g)) }, isFix(names) ? "⚑ Marked to fix" : "⚑ Mark to fix"));
       return;
     }
     const what = items != null && items !== total ? `${fmt(items)} items (${fmt(total)} tiles)` : `${fmt(total)} tiles`;
@@ -886,6 +902,17 @@
     const rows = Object.entries(p).sort(([a], [b]) => a.localeCompare(b));
     const reqBtn = h("button", { class: "btn primary", onclick: () => { toggleReq(t.name); openDetail(idx, false); } },
       inReq(t.name) ? "★ In favorites" : "☆ Add to favorites");
+    // pieced: every piece's name; mark the whole thing (or this one tile) to fix
+    const pieceNames = whole ? [...new Set(whole.parts.map((q) => TILES[q.idx].name))] : null;
+    const fixNames = pieceNames || [t.name];
+    const fixBtn = h("button", { class: "btn" + (isFix(fixNames) ? " fixon" : ""), title: "Add it to the To fix list",
+      onclick: () => { toggleFix(fixNames, title); openDetail(idx, false); } },
+      isFix(fixNames) ? "⚑ Marked to fix" : whole ? "⚑ Mark to fix" : "⚑ Mark tile to fix");
+    const piecesEl = pieceNames ? h("div", { class: "pieces" },
+      h("div", { class: "pieces-head" }, h("h4", {}, `Pieces (${pieceNames.length})`),
+        h("button", { class: "btn small", onclick: () => copy(pieceNames.join("\n"), `Copied ${pieceNames.length} names`) }, "Copy all")),
+      pieceNames.map((nm) => h("div", { class: "spritename small" + (nm === t.name ? " cur" : "") }, h("span", {}, nm),
+        h("button", { class: "btn small", onclick: () => copy(nm, `Copied ${nm}`) }, "Copy")))) : null;
 
     let related = [];
     if (t.g && GROUPS.get(t.g).length > 1) related = GROUPS.get(t.g).filter((i) => i !== idx);
@@ -910,12 +937,13 @@
       big,
       h("div", { class: "spritename" }, h("span", {}, t.name),
         h("button", { class: "btn small", onclick: () => copy(t.name, "Copied tile name") }, "Copy")),
+      piecesEl,
       h("h2", { class: "dtitle" }, title),
       h("p", { class: "dsub" }, "From ",
         modUrl(mod) ? h("a", { href: modUrl(mod), target: "_blank", rel: "noopener" }, mod.title) : mod.title,
         ` · sheet ${sh.name}`),
       h("div", { class: "tags" }, tags),
-      h("div", { class: "actions" }, reqBtn,
+      h("div", { class: "actions" }, reqBtn, fixBtn,
         h("button", { class: "btn", onclick: () => { openPlanner(true); useBrush(idx); } }, "▦ Place in a room"),
         t.g && GROUPS.get(t.g).length > 1 ? h("button", { class: "btn", onclick: () => openGroup(t.g) }, isWallGroup(t.g) ? "Whole wall pattern" : "Every facing") : null,
         h("button", { class: "btn", onclick: () => showSheet(t.s) }, "Show whole sheet")),
@@ -989,6 +1017,66 @@
     return lines.join("\n");
   }
 
+  // ---------- to fix: things marked as broken; the list is copied and sent to whoever fixes the catalog ----------
+  const fixKey = (names) => names.slice().sort().join(" ");
+  function fixIndex(names) { const k = fixKey(names); return state.fix.findIndex((f) => fixKey(f.names) === k); }
+  function isFix(names) { return fixIndex(names) >= 0; }
+  function saveFix() {
+    store.set("fix", state.fix);
+    $("#fixCount").textContent = state.fix.length;
+    $("#openFix").classList.toggle("has", state.fix.length > 0);
+  }
+  function toggleFix(names, label) {
+    const k = fixIndex(names);
+    if (k >= 0) state.fix.splice(k, 1);
+    else {
+      const i = BY_NAME.get(names[0]);
+      state.fix.push({ names, label: label || "", sheet: i != null ? SHEETS[TILES[i].s].name : "", note: "" });
+    }
+    saveFix();
+    syncFixMarks();
+    toast(k >= 0 ? "Removed from To fix" : `⚑ Marked to fix (${names.length} piece${names.length === 1 ? "" : "s"})`);
+  }
+  // cards, the open item's button and the detail button follow the list
+  function syncFixMarks() {
+    document.querySelectorAll(".tile.comp").forEach((el) => { if (el._fix) el.classList.toggle("tofix", isFix(el._fix.names)); });
+    if (state.group != null) {
+      const b = $("#groupFix"), on = isFix(GROUPS.get(state.group).map((i) => TILES[i].name));
+      if (b) { b.classList.toggle("fixon", on); b.textContent = on ? "⚑ Marked to fix" : "⚑ Mark to fix"; }
+    }
+    if (state.selected != null && !$("#detail").hidden) openDetail(state.selected, false);
+  }
+  function renderFix() {
+    const ul = $("#fixItems");
+    ul.textContent = "";
+    if (!state.fix.length) {
+      ul.append(h("li", { class: "reqempty" }, "Nothing marked yet. Hover a pieced item and click ⚑, or open a tile and click “Mark to fix”."));
+      return;
+    }
+    state.fix.forEach((f, k) => {
+      const i = BY_NAME.get(f.names[0]);
+      const parts = f.names.map((nm) => BY_NAME.get(nm)).filter((x) => x != null);
+      const thumb = parts.length > 1 && parts.every((x) => TILES[x].a) ? (assembledComps(parts)[0] ? compEl(assembledComps(parts)[0], { label: f.label }) : tileEl(i, { noLabel: true }))
+        : i != null ? tileEl(i, { noLabel: true }) : h("div");
+      ul.append(h("li", { class: "reqitem" }, thumb,
+        h("div", {},
+          h("div", { class: "nm" }, f.label || f.names[0]),
+          h("div", { class: "sub" }, `${f.sheet} · ${f.names.length} piece${f.names.length === 1 ? "" : "s"}`),
+          h("div", { class: "fixnames" }, f.names.join("  ")),
+          h("input", { type: "text", value: f.note, placeholder: "What's wrong? (optional)",
+            oninput: (e) => { state.fix[k].note = e.target.value; store.set("fix", state.fix); } })),
+        h("button", { class: "btn small ghost danger", title: "Remove", onclick: () => { toggleFix(f.names); renderFix(); } }, "Remove")));
+    });
+  }
+  function fixText() {
+    const lines = [`**Brushtoolie: to fix** (${state.fix.length} item${state.fix.length === 1 ? "" : "s"})`];
+    state.fix.forEach((f, k) => {
+      lines.push(`${k + 1}. ${f.label || "(unnamed)"} — sheet \`${f.sheet}\`${f.note ? ` — ${f.note}` : ""}`);
+      lines.push(`   ${f.names.map((nm) => `\`${nm}\``).join(" ")}`);
+    });
+    return lines.join("\n");
+  }
+
   // ---------- misc ----------
   let toastTimer;
   function toast(msg) {
@@ -1055,6 +1143,14 @@
     $("#nightBtn").addEventListener("click", () => setNight(!night));
 
     document.addEventListener("click", (e) => {
+      // the small buttons on a card: copy a tile's name, or mark a pieced thing to fix
+      const act = e.target.closest(".mini[data-act]");
+      if (act) {
+        const card = act.closest(".tile");
+        if (act.dataset.act === "copy") { const nm = TILES[+card.dataset.i].name; copy(nm, `Copied ${nm}`); }
+        else if (card._fix) { toggleFix(card._fix.names, card._fix.label); }
+        return;
+      }
       const tile = e.target.closest(".tile[data-i]");
       if (!tile || tile.closest(".reqitem, #planner")) return;
       const idx = +tile.dataset.i;
@@ -1083,6 +1179,15 @@
     $("#reqWho").addEventListener("input", (e) => store.set("who", e.target.value));
     $("#copyReq").addEventListener("click", () => state.req.length ? copy(requestText(), "Favorites copied") : toast("No favorites yet"));
     $("#copyNames").addEventListener("click", () => state.req.length ? copy(state.req.map((r) => r.name).join("\n"), "Tile names copied") : toast("No favorites yet"));
+    $("#openFix").addEventListener("click", () => { renderFix(); $("#fixPanel").hidden = false; });
+    $("#closeFix").addEventListener("click", () => ($("#fixPanel").hidden = true));
+    $("#fixPanel").addEventListener("click", (e) => { if (e.target.id === "fixPanel") $("#fixPanel").hidden = true; });
+    $("#copyFix").addEventListener("click", () => state.fix.length ? copy(fixText(), "To-fix list copied") : toast("Nothing marked yet"));
+    $("#copyFixNames").addEventListener("click", () => state.fix.length ? copy(state.fix.flatMap((f) => f.names).join("\n"), "Tile names copied") : toast("Nothing marked yet"));
+    $("#clearFix").addEventListener("click", () => {
+      if (!state.fix.length || !confirm("Clear the whole To fix list?")) return;
+      state.fix = []; saveFix(); syncFixMarks(); renderFix();
+    });
     $("#clearReq").addEventListener("click", () => {
       if (!state.req.length || !confirm("Remove all favorites?")) return;
       state.req = []; saveReq(); renderReq(); if (planner) planner.syncFav();
@@ -1094,6 +1199,7 @@
       if (e.key === "Escape") {
         if (!$("#modsPop").hidden) $("#modsPop").hidden = true;
         else if (!$("#reqPanel").hidden) $("#reqPanel").hidden = true;
+        else if (!$("#fixPanel").hidden) $("#fixPanel").hidden = true;
         else if (!$("#detail").hidden) closeDetail();
         else if (state.group != null && !designing()) closeGroup();
       }
@@ -1176,6 +1282,7 @@
     const names = store.get("names", false);
     $("#names").checked = names; document.body.classList.toggle("show-names", names);
     saveReq();
+    saveFix();
     wire();
     splitter($("#sideSplit"), $("#sidebar"), "sideW", 1, 200, () => Math.min(520, window.innerWidth * 0.4));
     splitter($("#catSplit"), main, "catW", -1, 260, () => Math.max(260, $(".center").clientWidth - 320));
