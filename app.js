@@ -15,6 +15,8 @@
     for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : String(kid));
     return el;
   };
+  // Google Apps Script web app that adds "To fix" reports to the team sheet (see tools/report_sheet.gs)
+  const REPORT_URL = "";
   const store = {
     get(k, d) { try { const v = localStorage.getItem("btl:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
     set(k, v) { try { localStorage.setItem("btl:" + k, JSON.stringify(v)); } catch { /* private mode */ } },
@@ -1107,7 +1109,30 @@
       lines.push(`   ${f.names.map((nm) => `\`${nm}\``).join(" ")}`);
     });
     return lines.join("\n");
+  }  // Send the list to the team sheet, after the reporter confirms; sent items leave the list.
+  // Until the sheet is connected (REPORT_URL empty) the button copies the list instead.
+  async function sendFix() {
+    if (!state.fix.length) return toast("Nothing marked yet");
+    if (!REPORT_URL) return copy(fixText(), "To-fix list copied");
+    const n = state.fix.length, who = $("#fixWho").value.trim();
+    if (!confirm(`Send ${n} item${n === 1 ? "" : "s"} to the fix sheet${who ? ` as ${who}` : ""}?`)) return;
+    const btn = $("#sendFix");
+    btn.disabled = true; btn.textContent = "Sending…";
+    const items = state.fix.map((f) => ({ label: f.label, sheet: f.sheet, names: f.names, note: f.note || "" }));
+    try {
+      const r = await fetch(REPORT_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ who, items, page: location.href }) });
+      const res = await r.json().catch(() => ({}));
+      if (!r.ok || res.ok === false) throw new Error(res.error || `HTTP ${r.status}`);
+      state.fix = []; saveFix(); syncFixMarks(); renderFix();
+      toast(`⚑ Sent ${n} item${n === 1 ? "" : "s"}. Thanks!`);
+    } catch (err) {
+      toast("Couldn't send: " + (err.message || err) + ". Your list is kept, try again.");
+    } finally {
+      btn.disabled = false; btn.textContent = "Send report";
+    }
   }
+
 
   // ---------- misc ----------
   let toastTimer;
@@ -1215,8 +1240,10 @@
     $("#openFix").addEventListener("click", () => { renderFix(); $("#fixPanel").hidden = false; });
     $("#closeFix").addEventListener("click", () => ($("#fixPanel").hidden = true));
     $("#fixPanel").addEventListener("click", (e) => { if (e.target.id === "fixPanel") $("#fixPanel").hidden = true; });
-    $("#copyFix").addEventListener("click", () => state.fix.length ? copy(fixText(), "To-fix list copied") : toast("Nothing marked yet"));
-    $("#copyFixNames").addEventListener("click", () => state.fix.length ? copy(state.fix.flatMap((f) => f.names).join("\n"), "Tile names copied") : toast("Nothing marked yet"));
+    $("#sendFix").addEventListener("click", sendFix);
+    if (!REPORT_URL) $("#sendFix").textContent = "Copy list";
+    $("#fixWho").value = state.who;
+    $("#fixWho").addEventListener("input", (e) => { state.who = e.target.value; store.set("who", e.target.value); $("#reqWho").value = e.target.value; });
     $("#clearFix").addEventListener("click", () => {
       if (!state.fix.length || !confirm("Clear the whole To fix list?")) return;
       state.fix = []; saveFix(); syncFixMarks(); renderFix();

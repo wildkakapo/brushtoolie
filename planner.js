@@ -216,6 +216,7 @@ window.Planner = (() => {
           <button class="btn small" data-act="rotate" title="Rotate the brush (R, Shift+R the other way)">⟳ Rotate</button>
           <button class="btn small" data-act="piece" title="Next piece of the same thing: wall, corner, window frame, door frame… (T, Shift+T back)">⇄ Piece</button>
           <button class="btn small" data-act="erase" title="Eraser (E). Right-click always erases">⌫ Erase</button>
+          <button class="btn small" data-act="pick" title="Pipette (I): click something in the room to paint with it. Alt-click also picks">⌖ Pipette</button>
           <span class="pl-sep"></span>
           <button class="btn small" data-act="undo" title="Undo (Ctrl/⌘+Z)">↶</button>
           <button class="btn small" data-act="redo" title="Redo (Shift+Ctrl/⌘+Z)">↷</button>
@@ -231,7 +232,7 @@ window.Planner = (() => {
         <button class="x pl-close" data-act="close" aria-label="Close the planner" title="Close the planner">×</button>
       </div>
       <div class="pl-stage"><canvas></canvas>
-        <div class="pl-help"><span class="pl-help-mouse">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> toggles pieces · <b>Alt</b>-click picks up · scroll zooms · <b>Space</b>/middle-drag pans</span><span class="pl-help-touch">Tap a tile in the catalog, then tap here to place it · drag paints · <b>two fingers</b> pan and zoom · <b>Erase</b> removes</span></div>
+        <div class="pl-help"><span class="pl-help-mouse">Pick a tile in the catalog · click to place, drag to paint · right-click removes · <b>R</b> rotates · <b>T</b> toggles pieces · <b>I</b> pipette (or <b>Alt</b>-click) picks up · scroll zooms · <b>Space</b>/middle-drag pans</span><span class="pl-help-touch">Tap a tile in the catalog, then tap here to place it · drag paints · <b>two fingers</b> pan and zoom · <b>Erase</b> removes · <b>Pipette</b> picks up</span></div>
       </div>
 `;
     const stage = root.querySelector(".pl-stage");
@@ -404,14 +405,14 @@ window.Planner = (() => {
         let w = 1, h = 1;
         if (ghost) for (const p of brush.parts) { w = Math.max(w, p.dx + 1); h = Math.max(h, p.dy + 1); }
         diamond(cam, ctx, hover[0], hover[1], w, h);
-        ctx.fillStyle = tool === "erase" ? "rgba(220,80,70,.28)" : "rgba(224,189,99,.18)";
+        ctx.fillStyle = tool === "erase" ? "rgba(220,80,70,.28)" : tool === "pick" ? "rgba(90,170,240,.25)" : "rgba(224,189,99,.18)";
         ctx.fill();
       }
       drawScene(ctx, cam, { lot: true, grid: showGrid, ghost });
       nightPass(ctx, cam, false);
       if (hover && inLot(...hover)) {
         diamond(cam, ctx, hover[0], hover[1]);
-        ctx.strokeStyle = tool === "erase" ? "#e06a5a" : "#f3d27a"; ctx.lineWidth = 1.5; ctx.stroke();
+        ctx.strokeStyle = tool === "erase" ? "#e06a5a" : tool === "pick" ? "#6cb8f5" : "#f3d27a"; ctx.lineWidth = 1.5; ctx.stroke();
       }
     }
     function dirty() { if (!needsDraw) { needsDraw = true; requestAnimationFrame(draw); } }
@@ -447,7 +448,7 @@ window.Planner = (() => {
       }
       if (e.button === 1 || (e.button === 0 && spaceDown)) { panning = { mx, my, ox: cam.ox, oy: cam.oy }; canvas.classList.add("panning"); return; }
       const [x, y] = squareAt(mx, my);
-      if (e.button === 0 && e.altKey) { const t = topTile(x, y); if (t != null) setBrush(t); return; }
+      if (e.button === 0 && (e.altKey || tool === "pick")) { pickAt(x, y); return; }
       const mode = e.button === 2 || tool === "erase" ? "erase" : "brush";
       if (mode === "brush" && brush.idx == null) { api.toast("Pick a tile in the catalog first"); return; }
       checkpoint();
@@ -519,6 +520,7 @@ window.Planner = (() => {
       if (k === "r") rotateBrush(e.shiftKey ? -1 : 1);
       else if (k === "t") pieceBrush(e.shiftKey ? -1 : 1);
       else if (k === "e") setTool(tool === "erase" ? "brush" : "erase");
+      else if (k === "i") setTool(tool === "pick" ? "brush" : "pick");
       else if (k === "b") setTool("brush");
       else if (k === "g") { showGrid = !showGrid; syncButtons(); dirty(); }
       else if (k === "f") fit();
@@ -532,6 +534,8 @@ window.Planner = (() => {
     function setTool(t) { tool = t; syncButtons(); dirty(); }
     function syncButtons() {
       root.querySelector('[data-act="erase"]').classList.toggle("on", tool === "erase");
+      root.querySelector('[data-act="pick"]').classList.toggle("on", tool === "pick");
+      canvas.classList.toggle("picking", tool === "pick");
       root.querySelector('[data-act="grid"]').classList.toggle("on", showGrid);
       canvas.classList.toggle("erasing", tool === "erase");
     }
@@ -545,6 +549,14 @@ window.Planner = (() => {
       if (!ms) return null;
       const parts = ms.filter((j) => TILES[j].a && compKey(j) === compKey(idx)).map((j) => { const [dx, dy, l] = TILES[j].a; return { idx: j, dx, dy, l }; });
       return parts.length > 1 ? parts : null;
+    }
+    // pipette: the topmost thing on the square becomes the brush, then back to painting
+    function pickAt(x, y) {
+      const t = inLot(x, y) ? topTile(x, y) : null;
+      if (t == null) { api.toast("Nothing there to pick up"); return; }
+      setBrush(t);
+      const p = TILES[t].p || {};
+      api.toast(`⌖ Picked ${p.CustomName ? [p.GroupName, p.CustomName].filter(Boolean).join(" ") : TILES[t].name}`);
     }
     function setBrush(idx, whole) {
       const all = whole ? wholeParts(idx) : null;
@@ -638,6 +650,7 @@ window.Planner = (() => {
       else if (act === "rotate") rotateBrush(1);
       else if (act === "piece") pieceBrush(1);
       else if (act === "erase") setTool(tool === "erase" ? "brush" : "erase");
+      else if (act === "pick") setTool(tool === "pick" ? "brush" : "pick");
       else if (act === "undo") undo();
       else if (act === "redo") redo();
       else if (act === "grid") { showGrid = !showGrid; syncButtons(); dirty(); }

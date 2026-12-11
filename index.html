@@ -8,7 +8,7 @@
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
   <meta name="theme-color" content="#2a251c">
-  <link rel="stylesheet" href="styles.css?v=f752444a">
+  <link rel="stylesheet" href="styles.css?v=cf228cb2">
 </head>
 <body>
   <header class="topbar">
@@ -110,20 +110,22 @@
         <h2>⚑ To fix</h2>
         <button class="x" id="closeFix" aria-label="Close">×</button>
       </div>
-      <p class="muted">Items you marked as broken (half a sign, pieces in the wrong place, two things glued together). Saved in this browser. Copy the list and send it over.</p>
+      <p class="muted">Items you marked as broken (half a sign, pieces in the wrong place, two things glued together). Check the list, add what's wrong if you like, then send it over.</p>
+      <label class="field">Your name (optional)
+        <input id="fixWho" type="text" placeholder="e.g. Bob">
+      </label>
       <ul id="fixItems" class="reqitems"></ul>
       <div class="modal-foot">
         <button id="clearFix" class="btn ghost danger">Clear all</button>
         <span class="spacer"></span>
-        <button id="copyFixNames" class="btn">Copy tile names</button>
-        <button id="copyFix" class="btn primary">Copy list</button>
+        <button id="sendFix" class="btn primary">Send report</button>
       </div>
     </div>
   </div>
 
   <div id="toast" class="toast" hidden></div>
   <script src="catalog-art.js?v=39dabb9d"></script>
-  <script src="planner.js?v=f4e7c03d"></script>
-  <script src="app.js?v=acfef8cb"></script>
+  <script src="planner.js?v=f022617d"></script>
+  <script src="app.js?v=bb31d7ad"></script>
 </body>
 </html>
