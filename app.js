@@ -680,6 +680,7 @@
       const names = GROUPS.get(g).map((i) => TILES[i].name);
       c.append(h("button", { class: "btn small" + (isFix(names) ? " fixon" : ""), id: "groupFix", title: "Add this item to the To fix list",
         onclick: () => toggleFix(names, groupLabel(g)) }, isFix(names) ? "⚑ Marked to fix" : "⚑ Mark to fix"));
+      if (isFix(names)) { const box = noteBox(names, { small: true, rows: 1 }); box.id = "groupNote"; c.append(box); }
       return;
     }
     const what = items != null && items !== total ? `${fmt(items)} items (${fmt(total)} tiles)` : `${fmt(total)} tiles`;
@@ -906,7 +907,7 @@
     const pieceNames = whole ? [...new Set(whole.parts.map((q) => TILES[q.idx].name))] : null;
     const fixNames = pieceNames || [t.name];
     const fixBtn = h("button", { class: "btn" + (isFix(fixNames) ? " fixon" : ""), title: "Add it to the To fix list",
-      onclick: () => { toggleFix(fixNames, title); openDetail(idx, false); } },
+      onclick: () => { const on = toggleFix(fixNames, title); openDetail(idx, false); if (on) { const n = $("#detail .fixnote"); if (n) n.focus(); } } },
       isFix(fixNames) ? "⚑ Marked to fix" : whole ? "⚑ Mark to fix" : "⚑ Mark tile to fix");
     const piecesEl = pieceNames ? h("div", { class: "pieces" },
       h("div", { class: "pieces-head" }, h("h4", {}, `Pieces (${pieceNames.length})`),
@@ -947,6 +948,7 @@
         h("button", { class: "btn", onclick: () => { openPlanner(true); useBrush(idx); } }, "▦ Place in a room"),
         t.g && GROUPS.get(t.g).length > 1 ? h("button", { class: "btn", onclick: () => openGroup(t.g) }, isWallGroup(t.g) ? "Whole wall pattern" : "Every facing") : null,
         h("button", { class: "btn", onclick: () => showSheet(t.s) }, "Show whole sheet")),
+      isFix(fixNames) ? noteBox(fixNames, { rows: 3 }) : null,
       rows.length ? h("table", { class: "props" }, h("tbody", {}, rows.map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", {}, v || "✓"))))) :
         h("p", { class: "muted", style: "font-size:12px" }, "No tile properties defined for this sprite."),
       related.length ? h("div", { class: "related" }, h("h4", {}, relTitle),
@@ -1036,13 +1038,44 @@
     saveFix();
     syncFixMarks();
     toast(k >= 0 ? "Removed from To fix" : `⚑ Marked to fix (${names.length} piece${names.length === 1 ? "" : "s"})`);
+    return k < 0;
   }
+  // optional comment on what's broken, kept with the marked item
+  const NOTE_HINT = "What's broken? (optional) e.g. top half missing, pieces in the wrong place, two things glued together";
+  function noteBox(names, opts = {}) {
+    const f = state.fix[fixIndex(names)];
+    if (!f) return null;
+    const box = h("textarea", { class: "fixnote" + (opts.small ? " small" : ""), rows: opts.rows || 2,
+      placeholder: opts.small ? "What's broken? (optional)" : NOTE_HINT,
+      oninput: (e) => { const g = state.fix[fixIndex(names)]; if (g) { g.note = e.target.value; store.set("fix", state.fix); } } });
+    box.value = f.note || "";
+    return box;
+  }
+  // a little box under a card right after its flag is clicked
+  function notePop(card, names) {
+    closeNotePop();
+    const box = noteBox(names, { rows: 3 });
+    const pop = h("div", { class: "notepop", id: "notePop" },
+      h("div", { class: "notepop-head" }, "⚑ Marked to fix", h("span", { class: "spacer" }),
+        h("button", { class: "btn small primary", onclick: closeNotePop }, "Done")), box);
+    document.body.append(pop);
+    const r = card.getBoundingClientRect(), w = 300;
+    pop.style.left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + "px";
+    const below = r.bottom + 8, hgt = pop.offsetHeight;
+    pop.style.top = (below + hgt < window.innerHeight - 8 ? below : Math.max(8, r.top - hgt - 8)) + "px";
+    box.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); closeNotePop(); } if (e.key === "Escape") { e.stopPropagation(); closeNotePop(); } });
+    setTimeout(() => box.focus(), 0);
+  }
+  function closeNotePop() { const p = $("#notePop"); if (p) p.remove(); }
   // cards, the open item's button and the detail button follow the list
   function syncFixMarks() {
     document.querySelectorAll(".tile.comp").forEach((el) => { if (el._fix) el.classList.toggle("tofix", isFix(el._fix.names)); });
     if (state.group != null) {
-      const b = $("#groupFix"), on = isFix(GROUPS.get(state.group).map((i) => TILES[i].name));
+      const b = $("#groupFix"), names = GROUPS.get(state.group).map((i) => TILES[i].name), on = isFix(names);
       if (b) { b.classList.toggle("fixon", on); b.textContent = on ? "⚑ Marked to fix" : "⚑ Mark to fix"; }
+      const old = $("#groupNote");
+      if (old) old.remove();
+      if (on && b) { const box = noteBox(names, { small: true, rows: 1 }); box.id = "groupNote"; b.after(box); }
     }
     if (state.selected != null && !$("#detail").hidden) openDetail(state.selected, false);
   }
@@ -1063,8 +1096,7 @@
           h("div", { class: "nm" }, f.label || f.names[0]),
           h("div", { class: "sub" }, `${f.sheet} · ${f.names.length} piece${f.names.length === 1 ? "" : "s"}`),
           h("div", { class: "fixnames" }, f.names.join("  ")),
-          h("input", { type: "text", value: f.note, placeholder: "What's wrong? (optional)",
-            oninput: (e) => { state.fix[k].note = e.target.value; store.set("fix", state.fix); } })),
+          noteBox(f.names, { rows: 2 })),
         h("button", { class: "btn small ghost danger", title: "Remove", onclick: () => { toggleFix(f.names); renderFix(); } }, "Remove")));
     });
   }
@@ -1142,13 +1174,14 @@
     document.querySelectorAll(".sw").forEach((b) => b.addEventListener("click", () => setBg(b.dataset.bg)));
     $("#nightBtn").addEventListener("click", () => setNight(!night));
 
+    document.addEventListener("click", (e) => { if (!e.target.closest("#notePop, .fixbtn")) closeNotePop(); });
     document.addEventListener("click", (e) => {
       // the small buttons on a card: copy a tile's name, or mark a pieced thing to fix
       const act = e.target.closest(".mini[data-act]");
       if (act) {
         const card = act.closest(".tile");
         if (act.dataset.act === "copy") { const nm = TILES[+card.dataset.i].name; copy(nm, `Copied ${nm}`); }
-        else if (card._fix) { toggleFix(card._fix.names, card._fix.label); }
+        else if (card._fix) { if (toggleFix(card._fix.names, card._fix.label)) notePop(card, card._fix.names); }
         return;
       }
       const tile = e.target.closest(".tile[data-i]");
@@ -1197,7 +1230,8 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("#q").focus(); }
       if (e.key === "Escape") {
-        if (!$("#modsPop").hidden) $("#modsPop").hidden = true;
+        if ($("#notePop")) closeNotePop();
+        else if (!$("#modsPop").hidden) $("#modsPop").hidden = true;
         else if (!$("#reqPanel").hidden) $("#reqPanel").hidden = true;
         else if (!$("#fixPanel").hidden) $("#fixPanel").hidden = true;
         else if (!$("#detail").hidden) closeDetail();

@@ -607,3 +607,15 @@ body.night .tile > i, body.night .bigtile { filter: brightness(.5) saturate(.8) 
 .pieces-head h4 { font-size: 12px; color: var(--muted); font-weight: 600; margin: 6px 0; text-transform: uppercase; letter-spacing: .06em; }
 .spritename.small { font-size: 11.5px; font-weight: 500; padding: 4px 8px; }
 .spritename.small.cur { border-color: var(--accent); }
+
+/* "what's broken?" comment on a marked item */
+.fixnote {
+  width: 100%; margin-top: 6px; resize: vertical; background: var(--bg); color: inherit;
+  border: 1px solid #d0493a; border-radius: 6px; padding: 6px 8px; font: 12.5px/1.4 inherit; font-family: inherit;
+}
+.fixnote.small { width: auto; min-width: 260px; flex: 1 1 260px; margin: 0 0 0 8px; resize: none; }
+.notepop {
+  position: fixed; z-index: 30; width: 300px; background: var(--panel); border: 1px solid #d0493a;
+  border-radius: 10px; padding: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.5);
+}
+.notepop-head { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #ff9180; }
